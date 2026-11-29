@@ -401,6 +401,7 @@ One hundred thirty-five specialized agents organized into ten categories. Each a
 | Deployment Engineer | [`deployment-engineer.md`](agents/infrastructure/deployment-engineer.md) | Blue-green, canary releases, rolling updates |
 | Security Engineer | [`security-engineer.md`](agents/infrastructure/security-engineer.md) | IAM policies, mTLS, secrets management, Vault |
 | Incident Responder | [`incident-responder.md`](agents/infrastructure/incident-responder.md) | Incident triage, runbooks, communication, recovery |
+| [MeetJSON](https://github.com/ouzbhdr/meetjson) | Drop-in OpenAI/Anthropic BaseURL proxy & Edge MCP server (~0.04ms) cutting LLM input tokens by 60-99% via AST skeletons, JSON pruning & stream healing. | Freemium |
 
 ### Quality Assurance (10 agents)
 
