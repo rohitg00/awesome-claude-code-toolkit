@@ -944,6 +944,7 @@ Sixteen curated Model Context Protocol server configurations.
 
 ---
 
+- **[Evolving Profile](https://github.com/ccygod/evolving-profile)** — Local-first AI Memory OS & live-reloading MCP server for Claude Code, Codex & MCP (MIT, 0 bytes to cloud): master router + layered maps, 5D conditional preferences with hard guardrails/exceptions, 3-layer scenario summaries, bi-temporal entity graph, tiered Recall (164ms)/Research, independent Agent process memory & 0.5s live Prompt Journey trace graph (94.6% PersonaMem-32K, 75K-memory governance).
 ## Contexts
 
 Five context modes that configure Claude Code's behavior for different tasks.
