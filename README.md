@@ -676,6 +676,8 @@ Thirty-five curated skill modules included in this repo, with access to **400,00
 | [Gear Foundation Skills](https://github.com/gear-foundation/vara-skills) | [Repo](https://github.com/gear-foundation/vara-skills) | 21 skills teaching AI coding agents to build and ship Rust smart contracts on Vara Network with Gear/Sails. Covers planning, implementation, testing, frontend, indexing, on-chain deployment, and safe program evolution. MIT. |
 | [Superpower Builder](https://github.com/redhuntlabs/superpower-builder) | `/plugin marketplace add redhuntlabs/superpower-builder` then `/plugin install superpower-builder@superpower-builder` | Interview-driven meta-builder that turns recurring tasks into reusable `SKILL.md` files. Routes by workflow/discipline/content/subagent kind, then pressure-tests baseline-without-skill vs. with-skill before saving. MIT, no telemetry. |
 
+| [starveil-comic-skill](https://github.com/gdfsdjj145/starveil-comic-skill) | `npx skills add gdfsdjj145/starveil-comic-skill` | 6 MIT comic & visual storytelling skills (5 work 100% offline: script-to-panels, git PR 4-panel dev comics, 7-point visual QA & 0..1 box repair, 6-language manga translation, indie game cutscenes) plus optional zero-MCP rendering CLI (1st page + 1st edit free). MIT |
+
 ### Installing Skills
 
 **Browse and install via SkillKit** (recommended):
