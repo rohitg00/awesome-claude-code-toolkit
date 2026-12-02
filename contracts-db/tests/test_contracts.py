@@ -221,8 +221,158 @@ def test_branding_parses_skill(monkeypatch, tmp_path):
         "# NTXP Brand\n- Primary: `#123456` - brand navy\n"
         "- Accent: `#ABCDEF` - orange\n- Headings: Montserrat\n- Body text: Inter\n")
     monkeypatch.setenv("NTXP_BRANDING_PATH", str(tmp_path / "skills"))
+    monkeypatch.setenv("HOME", str(tmp_path / "home"))   # ignore this machine's skills
+    monkeypatch.delenv("CLAUDE_CONFIG_DIR", raising=False)
     b = branding.resolve_brand()
     assert b.colors["primary"] == "#123456"
     assert b.colors["accent"] == "#ABCDEF"
     assert b.fonts["heading"].startswith("Montserrat")
     assert "ntxp-brand" in (b.skill_path or "")
+
+
+def test_import_json_full_record(tmp_path, repo):
+    from ntxp_contracts.importer import import_json
+    data = {
+        "source": "research",
+        "contracts": [{
+            "contract_title": "Regional JOC (Gordian ezIQC)", "contract_no": "825-26",
+            "contract_type": "Job Order Contract", "owner_entity": "BuyBoard",
+            "status": "awarded", "pricebook": "Gordian ezIQC", "is_executed": True,
+            "coefficients": [{"label": "Normal hours", "value": 1.02},
+                             {"label": "Non-normal hours", "value": 1.12}],
+            "owner": {"website": "buyboard.com", "customer_service_phone": "800-695-2919"},
+            "evidence": [{"what": "award email", "url": "https://mail.example/1"}],
+            "related_projects": ["Gym reroof"],
+        }],
+        "contacts": [{"name": "Jane Buyer", "role": "procurement", "org": "BuyBoard",
+                      "email": "Jane@BuyBoard.com", "phone": "(512) 555-0100",
+                      "contract_no": "825-26"}],
+        "jobs": [{"name": "Gym reroof", "jobtread_id": "JT1", "customer": "Lake ISD",
+                  "contract_value": "150000", "invoiced": "120000", "paid": "100000",
+                  "contract_no": "825-26", "link_confidence": "high"},
+                 {"name": "Unlinked job", "jobtread_id": "JT2"}],
+    }
+    p = tmp_path / "r.json"; p.write_text(json.dumps(data))
+    s1 = import_json(repo, p)
+    import_json(repo, p)                       # idempotent
+    assert s1["contracts_created"] == 1 and s1["jobs"] == 2
+    cid = repo.get_contract_by_no("825-26")["contract_id"]
+    prof = repo.get_profile(cid)
+    c = prof["contract"]
+    assert c["status"] == "awarded" and c["pricebook"] == "Gordian ezIQC"
+    assert c["is_executed"] is True and c["coefficient_multiplier"] == 1.02
+    assert [t["label"] for t in prof["coefficients"]] == ["Normal hours", "Non-normal hours"]
+    assert len(prof["contacts"]) == 1 and prof["contacts"][0]["email"] == "jane@buyboard.com"
+    assert prof["contacts"][0]["phone"] == "+15125550100"
+    assert len(prof["sources"]) == 1
+    assert prof["owner"]["customer_service_phone"] == "+18006952919"
+    assert prof["totals"]["job_count"] == 1 and prof["totals"]["total_sales"] == 120000
+    assert prof["jobs"][0]["paid_amount"] == 100000
+    assert [j["name"] for j in repo.list_unlinked_jobs()] == ["Unlinked job"]
+    assert c["attrs"]["related_projects"] == ["Gym reroof"]
+
+
+def test_export_xlsx_and_json(tmp_path, repo):
+    openpyxl = pytest.importorskip("openpyxl")
+    from ntxp_contracts.export import export_json, export_xlsx
+    cid, _ = repo.upsert_contract(Contract(contract_title="JOC", contract_no="J-9"))
+    repo.set_coefficients(cid, [{"label": "Normal", "value": 1.1}])
+    repo.upsert_job(Job(contract_no="J-9", name="Roof", contract_value=10.0, external_id="a"))
+    repo.upsert_job(Job(contract_no="", name="Loose job", external_id="b"))
+    repo.conn.commit()
+    out = export_xlsx(repo, tmp_path / "m.xlsx", open_questions=["Is it signed?"])
+    wb = openpyxl.load_workbook(out)
+    assert wb.sheetnames[:2] == ["Contract Log", "Coefficients"]
+    assert "Open Questions" in wb.sheetnames
+    assert wb["Contract Log"]["A4"].value == "J-9"
+    jobs = [c.value for c in wb["Jobs by Contract"]["B"]]
+    assert "Roof" in jobs and "Loose job" in jobs
+    data = export_json(repo)
+    assert data["contracts"][0]["coefficients"][0]["value"] == 1.1
+    assert data["unlinked_jobs"][0]["name"] == "Loose job"
+
+
+def test_contacts_scoped_per_contract_and_owner_level_shared(repo):
+    a, _ = repo.upsert_contract(Contract(contract_title="A", contract_no="A1", owner_entity="Co-op"))
+    b, _ = repo.upsert_contract(Contract(contract_title="B", contract_no="B1", owner_entity="Co-op"))
+    owner_id = repo.get_owner_by_name("Co-op")["owner_id"]
+    repo.upsert_contact({"name": "Jane Doe", "role": "PM"}, contract_id=a)
+    repo.upsert_contact({"name": "Jane Doe", "role": "accounting"}, contract_id=b)
+    repo.upsert_contact({"name": "Co-op Help Desk", "email": "help@coop.org"}, owner_id=owner_id)
+    repo.upsert_contact({"name": "Co-op Help Desk", "email": "HELP@coop.org"}, owner_id=owner_id)
+    repo.conn.commit()
+    ca = repo.list_contacts(a, owner_id); cb = repo.list_contacts(b, owner_id)
+    assert {c["role"] for c in ca if c["name"] == "Jane Doe"} == {"PM"}
+    assert {c["role"] for c in cb if c["name"] == "Jane Doe"} == {"accounting"}
+    assert sum(c["name"] == "Co-op Help Desk" for c in ca) == 1   # shared + deduped
+    assert any(c["name"] == "Co-op Help Desk" for c in cb)
+
+
+def test_branding_prefers_real_brand_skill_with_assets(monkeypatch, tmp_path):
+    root = tmp_path / "skills"
+    # A skill that only *produces* NTXP-branded output, with no palette: ignored.
+    itb = root / "itb-generator"; itb.mkdir(parents=True)
+    (itb / "SKILL.md").write_text("---\nname: itb-generator\ndescription: NTXP-branded ITBs\n---\n# ITB\n")
+    std = root / "ntxp-branded-document-2"
+    (std / "assets" / "fonts").mkdir(parents=True)
+    (std / "SKILL.md").write_text(
+        "---\nname: \"ntxp-branded-document-2\"\ndescription: \"The NTXP document standard. "
+        "Typed blocks for titles, headings, text and tables.\"\n---\n"
+        "| Navy | `#1B2A4E` | Header band |\n| Accent Red | `#C8102E` | THE accent |\n"
+        "| Signal Red | `#D0353C` | Alerts |\n| Link ink | `#2F529B` | Emails |\n"
+        "| Warm line | `#E2DAD0` | Rules |\n| Ink | `#1F2A3D` | Body copy |\n")
+    (std / "assets" / "ntxp_logo_reversed.png").write_bytes(b"png")
+    (std / "assets" / "ntxp_logo.png").write_bytes(b"png")
+    (std / "assets" / "fonts" / "OpenSans-SemiboldItalic.ttf").write_bytes(b"ttf")
+    monkeypatch.setenv("NTXP_BRANDING_PATH", str(root))
+    monkeypatch.setenv("HOME", str(tmp_path / "home"))
+    monkeypatch.delenv("CLAUDE_CONFIG_DIR", raising=False)
+    b = branding.resolve_brand()
+    assert b.skill_name == "ntxp-branded-document-2" and b.name == "NTXP"
+    assert b.colors["primary"] == "#1B2A4E" and b.colors["accent"] == "#C8102E"
+    assert b.colors["danger"] == "#D0353C" and b.colors["accent2"] == "#2F529B"
+    assert b.colors["dark"] == "#1F2A3D" and b.colors["border"] == "#E2DAD0"
+    assert b.fonts["body"].startswith("'Open Sans'")          # prose "headings" ignored
+    assert b.logo.endswith("ntxp_logo_reversed.png")          # dark top bar -> reversed
+    d = b.to_dict()
+    assert d["logo_url"] == "/api/branding/asset/ntxp_logo_reversed.png"
+    assert d["font_faces"][0]["weight"] == 600 and d["font_faces"][0]["style"] == "italic"
+    assert "assets" not in d                                   # no filesystem paths leak
+
+
+def test_json_export_round_trips_through_import(tmp_path, repo):
+    from ntxp_contracts.export import dumps, export_json
+    from ntxp_contracts.importer import import_json
+    cid, _ = repo.upsert_contract(Contract(contract_title="JOC", contract_no="J-9", owner_entity="Co-op"))
+    repo.set_coefficients(cid, [{"label": "Normal", "value": 1.1}])
+    repo.upsert_contact({"name": "Jane Doe", "email": "jane@coop.example", "role": "PM"}, contract_id=cid)
+    repo.add_source(cid, "award email", None)
+    repo.upsert_job(Job(contract_no="J-9", name="Roof", contract_value=10.0, source="jobtread", external_id="a"))
+    repo.conn.commit()
+    p = tmp_path / "x.json"
+    p.write_text(dumps(export_json(repo)))
+    conn = connect(tmp_path / "other.db")
+    migrate(conn)
+    other = Repository(conn)
+    s = import_json(other, p)
+    assert s["contracts_created"] == 1 and s["contacts"] == 1 and s["jobs"] == 1
+    prof = other.get_profile(other.get_contract_by_no("J-9")["contract_id"])
+    assert prof["coefficients"][0]["value"] == 1.1
+    assert prof["contacts"][0]["email"] == "jane@coop.example"
+    assert [j["name"] for j in prof["jobs"]] == ["Roof"]
+
+
+def test_urlless_source_is_not_duplicated_on_rerun(repo):
+    cid, _ = repo.upsert_contract(Contract(contract_title="JOC", contract_no="J-1"))
+    repo.add_source(cid, "award email", None)
+    repo.add_source(cid, "award email", None)
+    assert len(repo.list_sources(cid)) == 1
+
+
+def test_same_name_different_email_stays_two_contacts(repo):
+    cid, _ = repo.upsert_contract(Contract(contract_title="JOC", contract_no="J-2"))
+    repo.upsert_contact({"name": "Pat Lee", "email": "pat.a@example.com"}, contract_id=cid)
+    repo.upsert_contact({"name": "Pat Lee", "email": "pat.b@example.com"}, contract_id=cid)
+    assert sorted(c["email"] for c in repo.list_contacts(cid)) == ["pat.a@example.com", "pat.b@example.com"]
+    repo.upsert_contact({"name": "Pat Lee", "role": "PM"}, contract_id=cid)   # no email: fills the first
+    assert len(repo.list_contacts(cid)) == 2

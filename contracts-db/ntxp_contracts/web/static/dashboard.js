@@ -101,6 +101,8 @@ function selectCell(c, field, options, opts = {}) {
   sel.setAttribute('aria-label', (opts.blank || field) + ' — ' + (c.contract_no || c.contract_title || 'contract'));
   const blank = document.createElement('option');
   blank.value = ''; blank.textContent = opts.blank || '—'; sel.appendChild(blank);
+  // Keep a stored value selectable even if it isn't in the standard list.
+  if (c[field] && !options.includes(c[field])) options = [...options, c[field]];
   options.forEach(o => {
     const op = document.createElement('option');
     op.value = o; op.textContent = o;
@@ -228,6 +230,7 @@ function renderRows() {
     tr.appendChild(td(conoCell(c), 'num'));
     tr.appendChild(td(textCell(c, 'contract_title', { placeholder: 'Contract title', label: 'Title' }), 'para'));
     tr.appendChild(td(selectCell(c, 'contract_type', META.contract_types, { blank: 'Type' })));
+    tr.appendChild(td(selectCell(c, 'status', META.contract_statuses || [], { blank: 'Award' })));
     tr.appendChild(td(textCell(c, 'owner_entity', { placeholder: 'Owner entity', label: 'Owner entity' }), 'para'));
     tr.appendChild(td(numCell(c, 'coefficient_multiplier', { placeholder: '1.00', width: '90px', label: 'Coefficient' }), 'num'));
     tr.appendChild(td(numCell(c, 'cooperative_fee', { placeholder: '0%', width: '90px', label: 'Co-op fee' }), 'num'));
