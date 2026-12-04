@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "telo": {
+      "type": "http",
+      "url": "https://api.incubator.blynkai.app/v1/health/mcp"
+    }
+  }
+}
