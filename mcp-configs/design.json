@@ -18,6 +18,11 @@
       "type": "http",
       "url": "https://kling.ai/mcp/plugin",
       "description": "Official Kling AI (Global) OAuth 2.1 MCP server for 1080p video, keyframe image, Motion Control, and Omni-Reference generation."
+    },
+    "kling-ai-cn": {
+      "type": "http",
+      "url": "https://klingai.com/mcp/plugin",
+      "description": "Official Kling AI (China) OAuth 2.1 MCP server for image and video generation, Motion Control, and Elements using China Kling accounts and credits."
     }
   }
 }
