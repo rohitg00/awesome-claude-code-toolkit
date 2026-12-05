@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "wirevcr": {
+      "command": "wirevcr",
+      "args": ["mcp"],
+      "description": "Single-binary Go flight recorder, Plane-A/B CoW VFS sandbox replay, Needleman-Wunsch trajectory differ, 6-bucket Tokenflation & cache-bust profiler, mcp.lock firewall & CUA guard for Claude Code, Codex, OpenCode, Gemini CLI, and Antigravity."
+    }
+  }
+}
