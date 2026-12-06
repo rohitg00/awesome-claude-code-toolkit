@@ -148,6 +148,7 @@ Over 176 production-ready plugins that extend Claude Code with domain-specific c
 | [complexity-reducer](plugins/complexity-reducer/) | Reduce cyclomatic complexity and simplify functions |
 | [compliance-checker](plugins/compliance-checker/) | Regulatory compliance verification for GDPR, SOC2, and HIPAA |
 | [content-creator](plugins/content-creator/) | Technical content generation for blog posts and social media |
+| [Giky API Visual Planner](https://github.com/shisan12323/giky-api-claude-code) | Publisher-hosted plugin with 20 creative planning Skills for shot briefs, crop notes and catalog quote checks. Hosted generation needs an authorized connection and prepaid credits. |
 | [context7-docs](plugins/context7-docs/) | Fetch up-to-date library documentation via Context7 for accurate coding |
 | [contract-tester](plugins/contract-tester/) | API contract testing with Pact for microservice compatibility |
 | [cozempic](https://github.com/Ruya-AI/cozempic) | ✨ v1.2.x — Self-updating now, atomic writes, strict session guard, zero false positives on team detection. 13 pruning strategies, Agent Team protection, MCP server, JSONL doctor. Install: `/plugin marketplace add Ruya-AI/cozempic` |
