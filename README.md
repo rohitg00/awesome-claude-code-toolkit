@@ -941,6 +941,7 @@ Sixteen curated Model Context Protocol server configurations.
 | Finance | [`finance.json`](mcp-configs/finance.json) | Helium news/markets/options, Chart Library pattern intelligence, Fetch, Memory |
 | E-Commerce | [`ecommerce.json`](mcp-configs/ecommerce.json) | BuyWhere product search, price comparison, deal discovery across 1M+ products |
 | LLM Cost | [`llm-cost.json`](mcp-configs/llm-cost.json) | llm-prices: look up and compare API costs across 167 models from 23 providers before making calls |
+| Codebase Search (ACE) | [`codebase-search-ace.json`](mcp-configs/codebase-search-ace.json) | godsagent-ace: free Augment ACE-grade cloud semantic codebase search, cross-file call graph & smart token compression |
 
 ---
 
@@ -1162,6 +1163,7 @@ Notable projects, directories, and resources across the Claude Code ecosystem.
 | [voidly-mcp-server](https://github.com/voidly-ai/mcp-server) | new | 116 tools for Claude Code covering censorship intelligence (19.6M OONI measurements, 126 countries), E2E encrypted agent-to-agent messaging, and agent payments. Install: `claude mcp add voidly -- npx -y @voidly/mcp-server` |
 | [systemprompt-template](https://github.com/systempromptio/systemprompt-template) | -- | Governance infrastructure for Claude Code. Single compiled Rust binary that authenticates, authorises, rate-limits, logs, and attributes costs for every AI interaction before it reaches a tool or database. Self-hosted, air-gap capable, MCP + A2A compatible. BSL-1.1 |
 | [llm-prices](https://github.com/benbencodes/llm-prices) | new | CLI + Python library + MCP server to look up and compare LLM API costs across 167 models from 23 providers (OpenAI, Anthropic, Google, xAI, DeepSeek, Groq, and more). Ask Claude "what's the cheapest model for 10k input + 2k output?" before making API calls. Zero deps, no API key. `pipx install git+https://github.com/benbencodes/llm-prices` |
+| [godsagent-ace](https://github.com/DDG0808/godsagent-ace-mcp) | new | Free Augment ACE-grade cloud semantic codebase search, cross-file call-graph context, and smart token-saving compression MCP server (+19.4% bug-fix win rate, -41.1% prefix cache tokens vs grep in zero-leakage benchmarks). Zero-login live demo on Dify/vLLM/LobeChat/etcd/Netty at https://ace.godsagent.com/demo. Install: `claude mcp add --scope user godsagent-ace -e ACE_API_KEY=KEY -- npx -y godsagent-ace@latest` |
 
 ---
 
