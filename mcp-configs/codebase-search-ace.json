@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "godsagent-ace": {
+      "command": "npx",
+      "args": ["-y", "godsagent-ace@latest"],
+      "env": {
+        "ACE_API_KEY": "YOUR_ACE_API_KEY"
+      },
+      "description": "Free Augment ACE-grade cloud semantic codebase search, cross-file call-graph context, and smart token-saving compression (get a free API key at https://ace.godsagent.com; try zero-login live demo at https://ace.godsagent.com/demo)."
+    }
+  }
+}
