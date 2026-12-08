@@ -867,6 +867,19 @@ gateguard install
 
 See [GateGuard](https://github.com/zunoworks/gateguard) | [PyPI](https://pypi.org/project/gateguard-ai/) for details. By [ZUNO WORKS K.K.](https://github.com/zunoworks)
 
+### claude-code-guardrails — PreToolUse Destructive Command Blocker
+
+A single `PreToolUse` hook (bash, no dependencies beyond `jq` or `python3`) that uses pattern matching to block commands you likely would not have approved: `rm -rf /`, force-push to `main`/`master`/protected branches named directly (for example `git push --force origin main`; refspecs such as `HEAD:main` are not matched), `DROP DATABASE`/`TRUNCATE`/no-`WHERE` deletes, reads of `.env`/SSH/AWS credentials via selected read commands, `curl ... | sh` in common forms, writing files containing private keys or live-looking API keys, and more. As pattern-based matching, it does not catch every equivalent command form. 72-assertion test suite included; ships as a two-line plugin install or a standalone script.
+
+```bash
+git clone https://github.com/honokasoftware-ai/claude-code-guardrails
+cd claude-code-guardrails
+./test/run-tests.sh
+./install.sh /path/to/your/project
+```
+
+See [claude-code-guardrails](https://github.com/honokasoftware-ai/claude-code-guardrails) for details. MIT licensed.
+
 ---
 
 ## Rules
