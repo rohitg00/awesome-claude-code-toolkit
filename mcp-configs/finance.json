@@ -18,6 +18,11 @@
       "command": "npx",
       "args": ["-y", "@modelcontextprotocol/server-memory"],
       "description": "Track trade ideas, watchlists, and analysis findings across sessions."
+    },
+    "imba-wallet-docs": {
+      "type": "http",
+      "url": "https://imbawallet.com/mcp/docs",
+      "description": "Keyless Streamable HTTP MCP server for IMBA Wallet docs and catalog pricing (virtual Visa/Mastercard cards, 150+ country travel eSIMs, and ~20,000 gift cards). Companion Ed25519 prepaid Spend MCP at https://imbawallet.com/mcp/spend (zero crypto-withdrawal endpoints)."
     }
   }
 }
