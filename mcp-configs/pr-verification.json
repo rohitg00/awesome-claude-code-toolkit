@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "gitbills": {
+      "type": "http",
+      "url": "https://gitbills.com/mcp",
+      "description": "Zero-install remote Streamable-HTTP MCP for pull request verification: 14-rule Security X-Ray, raw control-character and policy checks, 24/7 signed adversarial peer reviews, and isolated bwrap fail-before/pass-after sandbox proofs. No API key required."
+    },
+    "gitbills-local": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "gitbills==0.11.1",
+        "gitbills",
+        "mcp"
+      ],
+      "description": "Offline 20-tool local stdio MCP server (byte-identical Python/Node, zero dependencies) for running local branch preflight, AGENTS.md policy enforcement, and clean two-worktree fail->pass proofs."
+    }
+  }
+}
