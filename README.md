@@ -941,6 +941,7 @@ Sixteen curated Model Context Protocol server configurations.
 | Finance | [`finance.json`](mcp-configs/finance.json) | Helium news/markets/options, Chart Library pattern intelligence, Fetch, Memory |
 | E-Commerce | [`ecommerce.json`](mcp-configs/ecommerce.json) | BuyWhere product search, price comparison, deal discovery across 1M+ products |
 | LLM Cost | [`llm-cost.json`](mcp-configs/llm-cost.json) | llm-prices: look up and compare API costs across 167 models from 23 providers before making calls |
+| Verification & x402 | [`oleg-x402-tools.json`](mcp-configs/oleg-x402-tools.json) | oleg-x402-tools (342 routes / 679 MCP tools: DNS/TLS, HTTP security, OpenAPI, RDAP, supply-chain audits). x402 payment-gated: some calls can return `PaymentRequired` and need a payment-capable client. |
 
 ---
 

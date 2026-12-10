@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "oleg-x402-tools": {
+      "type": "http",
+      "url": "https://x402.fored.id/mcp",
+      "description": "Remote Streamable HTTP MCP server and x402 v2 gateway with 342 routes / 679 MCP tools for DNS/TLS, HTTP security headers, OpenAPI linting, RDAP, email anti-spoofing, and npm/PyPI/GitHub supply-chain audits."
+    }
+  }
+}
