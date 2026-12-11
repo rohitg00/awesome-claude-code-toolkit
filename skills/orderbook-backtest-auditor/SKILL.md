@@ -44,23 +44,29 @@ Review copy_bot.py before we mirror Hyperliquid and Polymarket 0x whales with $1
 ```
 Finding 1 (Critical - Naive Touch-Equals-Fill Queue Bypass):
 `candle.low <= my_bid_price` credits a 100% passive fill even when zero shares traded through `my_bid_price` or when 50,000 shares sat ahead of your order in the FIFO queue (`Q_ahead`).
-Fix: Track resting depth `Q_ahead` at entry and credit fills only after cumulative sell-aggressor trade volume at `price <= my_bid_price` drains `Q_ahead`, or require trade prints strictly below `my_bid_price` (`candle.low < my_bid_price - tick_size`) as a conservative bar-level lower bound.
+Fix: Track resting depth `Q_ahead` at entry and credit cumulative sell-aggressor trade volume beyond `Q_ahead` at `price <= my_bid_price` during the order's active interval, capped at `my_size` (`filled_qty = min(my_size, max(0, V_sell_at_or_below_bid - Q_ahead))`). When only bar-level OHLCV data is available without trade timestamps covering the order's active interval, even `candle.low < my_bid_price - tick_size` cannot rule out lows reached before order placement; mark bar-only passive fills as uncertain rather than crediting a guaranteed fill.
 
 Finding 2 (High - Missing Cancel-Window Adverse Selection):
 On toxic sweeps through `my_bid_price`, bar backtests ignore cancels already in flight (`cancel_latency_ms = 90..180 ms`), understating adverse 1-second and 60-second post-fill markout.
 ```
 
 
-## Optional Local CLI & MCP Verification (`feraterra >= 1.3.9`)
+## Optional Local CLI & MCP Verification (`feraterra >= 1.4.0`)
 
-When Python `>= 3.11` or an MCP host is available, validate findings empirically against live L2 books and L3 FIFO queue replay:
+When Python `>= 3.11` is available locally, validate findings empirically against live L2 books and L3 FIFO queue replay (replace `<0xTargetWalletAddress>` with the public Hyperliquid or Polymarket `0x` wallet you want to audit):
 
 ```bash
 pip install -U feraterra
 feraterra doctor
-feraterra audit 0x1bde1b8df8c5fbc78cab7d76b5bbb5eb270cfdf9 --venue hyperliquid
-feraterra copy-sim 0x1bde1b8df8c5fbc78cab7d76b5bbb5eb270cfdf9 --venue hyperliquid --clip-usd 1000 --delay-ms 2000
+feraterra audit <0xTargetWalletAddress> --venue auto
+feraterra copy-sim <0xTargetWalletAddress> --venue auto --clip-usd 1000 --delay-ms 2000
 feraterra benchmark --pack polymarket_news_shock --bot my_bot.py --cancel-latency-ms 140
+```
+
+Or in an MCP-capable coding host (Claude Code, Cursor, Windsurf) without local Python setup, attach the remote Streamable HTTP server and invoke `feraterra_audit_wallet`, `feraterra_simulate_copy_trade`, or `feraterra_simulate_strategy`:
+
+```bash
+claude mcp add --transport http feraterra https://mcp.feraterra.app/mcp
 ```
 
 ## Tips
