@@ -51,9 +51,9 @@ On toxic sweeps through `my_bid_price`, bar backtests ignore cancels already in 
 ```
 
 
-## Optional Local CLI & MCP Verification (`feraterra >= 2.0.0`)
+## Optional Local CLI & MCP Verification (`feraterra >= 2.1.1`)
 
-When Python `>= 3.11` is available locally, validate findings empirically against live L2 books and L3 FIFO queue replay (replace `<0xTargetWalletAddress>` with the public Hyperliquid or Polymarket `0x` wallet you want to audit):
+When Python `>= 3.11` is available locally on macOS 14 or newer, Windows `x86_64`, or Linux (`x86_64` and `aarch64`) with `glibc >= 2.28`, validate findings empirically against live L2 books and L3 FIFO queue replay (replace `<0xTargetWalletAddress>` with the public Hyperliquid or Polymarket `0x` wallet you want to audit):
 
 ```bash
 pip install -U feraterra
@@ -63,7 +63,7 @@ feraterra copy-sim <0xTargetWalletAddress> --venue auto --clip-usd 1000 --delay-
 feraterra benchmark --pack polymarket_news_shock --bot my_bot.py --cancel-latency-ms 140
 ```
 
-Or in an MCP-capable coding host (Claude Code, Cursor, Windsurf) without local Python setup, attach the remote Streamable HTTP server and invoke `feraterra_audit_wallet`, `feraterra_simulate_copy_trade`, or `feraterra_simulate_strategy`:
+On other platforms (such as musl Linux, older macOS, or environments without local Python setup), attach the remote Streamable HTTP MCP server in Claude Code, Cursor, or Windsurf and invoke `feraterra_audit_wallet`, `feraterra_simulate_copy_trade`, or `feraterra_simulate_strategy`:
 
 ```bash
 claude mcp add --transport http feraterra https://mcp.feraterra.app/mcp
