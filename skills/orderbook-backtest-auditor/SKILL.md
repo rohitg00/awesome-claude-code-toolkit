@@ -15,7 +15,7 @@ Audits quantitative trading bots and backtesting loops so strategies do not lose
 
 ## What This Skill Does
 
-1. **Rejects `Touch = Fill` Queue Assumptions**: Verifies that passive limit orders at price `p` sit behind existing Price-Time (FIFO) resting depth `Q_ahead`, requiring cumulative contra-side volume at or through `p` to exceed `Q_ahead` before crediting a fill.
+1. **Rejects `Touch = Fill` Queue Assumptions**: Verifies that passive limit orders at price `p` sit behind existing Price-Time (FIFO) resting depth `Q_ahead`, subtracting ahead-of-queue cancellations `C_ahead` (`Q_eff = max(0, Q_ahead - C_ahead)`) and requiring cumulative contra-side volume at or through `p` to exceed `Q_eff` before crediting a fill.
 2. **Models Non-Zero Cancel Round-Trip Latency (`cancel_latency_ms`)**: Flags strategies that assume instant 0 ms quote cancellation instead of testing stale-quote exposure across realistic cloud (`120 to 180 ms`) and VPS (`20 ms`) cancel windows.
 3. **Detects Non-Atomic Multi-Leg Legging Risk**: Audits Polymarket `YES + NO < $1.00` complement arbitrage and spot-vs-perp basis strategies for broken-leg flatten slippage when faster snipers sweep Leg B while Leg A is in flight.
 4. **Quantifies Four `0x` Whale Copy-Trading Drag Mechanisms**: Checks follower bots for maker-to-taker fee flips (`-0.2 bps` rebate to `+4.5 bps` taker fee), fixed-clip L2 book-walk slippage on thin binary books, reaction-lag drift (`100 ms` to `60 s`), and passive limit-mirror Winner's Curse (runaway winners miss while mean-reverting losers fill 100%).
@@ -44,14 +44,14 @@ Review copy_bot.py before we mirror Hyperliquid and Polymarket 0x whales with $1
 ```
 Finding 1 (Critical - Naive Touch-Equals-Fill Queue Bypass):
 `candle.low <= my_bid_price` credits a 100% passive fill even when zero shares traded through `my_bid_price` or when 50,000 shares sat ahead of your order in the FIFO queue (`Q_ahead`).
-Fix: Track resting depth `Q_ahead` at entry and credit cumulative sell-aggressor trade volume beyond `Q_ahead` at `price <= my_bid_price` during the order's active interval, capped at `my_size` (`filled_qty = min(my_size, max(0, V_sell_at_or_below_bid - Q_ahead))`). When only bar-level OHLCV data is available without trade timestamps covering the order's active interval, even `candle.low < my_bid_price - tick_size` cannot rule out lows reached before order placement; mark bar-only passive fills as uncertain rather than crediting a guaranteed fill.
+Fix: Track resting depth `Q_ahead` at entry, subtract ahead-of-queue cancellations `C_ahead` observed while the order rests (`Q_eff = max(0, Q_ahead - C_ahead)`), and credit cumulative sell-aggressor trade volume beyond `Q_eff` at `price <= my_bid_price` during the order's active interval, capped at `my_size` (`filled_qty = min(my_size, max(0, V_sell_at_or_below_bid - Q_eff))`). When L3 or order-event cancellation data is unavailable and `V_sell_at_or_below_bid <= Q_ahead` (or when only bar-level OHLCV data is available without trade timestamps covering the order's active interval, where even `candle.low < my_bid_price - tick_size` cannot rule out lows reached before order placement), mark passive fills as uncertain rather than crediting a deterministic fill.
 
 Finding 2 (High - Missing Cancel-Window Adverse Selection):
 On toxic sweeps through `my_bid_price`, bar backtests ignore cancels already in flight (`cancel_latency_ms = 90..180 ms`), understating adverse 1-second and 60-second post-fill markout.
 ```
 
 
-## Optional Local CLI & MCP Verification (`feraterra >= 1.4.0`)
+## Optional Local CLI & MCP Verification (`feraterra >= 2.0.0`)
 
 When Python `>= 3.11` is available locally, validate findings empirically against live L2 books and L3 FIFO queue replay (replace `<0xTargetWalletAddress>` with the public Hyperliquid or Polymarket `0x` wallet you want to audit):
 
