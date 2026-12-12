@@ -37,7 +37,7 @@ clawguard --diff            # exit 1 when a change introduced a finding
 
 ## Interpret the output
 
-- `findings[]` — each has `rule` (CG001-CG016), `severity` (high|med|info),
+- `findings[]` — each has `rule` (CG001-CG023), `severity` (high|med|info),
   `harness`, `location`, `detail`.
 - `meta.counts` — totals by severity. Exit code is 1 when any HIGH finding
   exists (unless you passed `--json` in a context where you handle codes).
