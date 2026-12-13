@@ -44,6 +44,14 @@
         "SENTRY_AUTH_TOKEN": "<your-sentry-auth-token>"
       },
       "description": "Query production errors, performance issues, and release health from Sentry."
+    },
+    "hyperglove": {
+      "type": "http",
+      "url": "https://mcp.hyperglove.ai/mcp",
+      "headers": {
+        "Authorization": "Bearer ${HG_ORG_TOKEN}"
+      },
+      "description": "Deterministic pre-merge GitHub PR verification, anti-tamper test checks, and merge queue verdicts for parallel coding agents. 12 tools; public discovery and quickstart tools work without a token."
     }
   }
 }
