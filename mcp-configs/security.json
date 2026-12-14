@@ -2,11 +2,22 @@
   "mcpServers": {
     "ghidra": {
       "command": "npx",
-      "args": ["-y", "@anthropic/mcp-ghidra"]
+      "args": [
+        "-y",
+        "@anthropic/mcp-ghidra"
+      ]
     },
     "snyk": {
       "command": "npx",
-      "args": ["-y", "snyk-mcp-server"]
+      "args": [
+        "-y",
+        "snyk-mcp-server"
+      ]
+    },
+    "quorumproof": {
+      "type": "http",
+      "url": "https://quorumproof.com/mcp",
+      "description": "Free read-only Streamable HTTP MCP server (no auth required) for deterministic live domain DNS/DMARC/SPF/CAA/DNSSEC posture audits, C# vs SQL Server banker's rounding drift checks, and AWS RDS Extended Support calculators. Docs: https://quorumproof.com/docs/"
     }
   }
 }
