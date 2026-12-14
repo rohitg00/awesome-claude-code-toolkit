@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "open-backlink-kit": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "--package=open-backlink-kit",
+        "open-seo-mcp"
+      ],
+      "description": "Zero-dependency 7-tool stdio MCP server for 13-point technical SEO/GEO auditing, robots.txt/schema checks, live backlink verification, anchor-risk guard, and SHA-256 SEO drift detection. MIT licensed, no API key required."
+    }
+  }
+}
