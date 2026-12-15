@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "autotouch": {
+      "type": "http",
+      "url": "https://app.autotouch.ai/api/connected-apps/mcp",
+      "description": "Autotouch AI remote MCP server (OAuth) for B2B account research, verified email and mobile enrichment, lead/company management, and multichannel sales sequences."
+    }
+  }
+}
