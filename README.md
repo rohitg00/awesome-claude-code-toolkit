@@ -941,7 +941,6 @@ Seventeen curated Model Context Protocol server configurations.
 | Finance | [`finance.json`](mcp-configs/finance.json) | Helium news/markets/options, Chart Library pattern intelligence, Fetch, Memory |
 | E-Commerce | [`ecommerce.json`](mcp-configs/ecommerce.json) | BuyWhere product search, price comparison, deal discovery across 1M+ products |
 | LLM Cost | [`llm-cost.json`](mcp-configs/llm-cost.json) | llm-prices: look up and compare API costs across 167 models from 23 providers before making calls |
-
 | SEO Research | [`seobyagents.json`](mcp-configs/seobyagents.json) | SeoByAgents keyword, SERP and AI-visibility research; OAuth, activated account and paid credits required ([setup](https://seobyagents.com/docs)) |
 
 ---
