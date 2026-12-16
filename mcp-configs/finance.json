@@ -18,6 +18,11 @@
       "command": "npx",
       "args": ["-y", "@modelcontextprotocol/server-memory"],
       "description": "Track trade ideas, watchlists, and analysis findings across sessions."
+    },
+    "driggsby": {
+      "type": "http",
+      "url": "https://app.driggsby.com/mcp",
+      "description": "Personal finance MCP server with read-only Plaid bank access (checking, savings, credit cards, brokerages, loans). Query balances, cleaned transactions, holdings, and itemized receipts with read-only SQL, and manage Driggsby automations and transaction rules. OAuth 2.1 (zero API keys). Setup: npx driggsby@latest mcp setup claude-code"
     }
   }
 }
