@@ -6,31 +6,23 @@
     },
     "chart-library": {
       "command": "python",
-      "args": [
-        "-m",
-        "chartlibrary_mcp"
-      ],
+      "args": ["-m", "chartlibrary_mcp"],
       "description": "Historical chart pattern search engine. Search 24M+ pre-computed embeddings across 15K+ symbols and 10 years of data. 19 tools for pattern matching, forward returns, regime analysis, anomaly detection, and trading signals. Free tier: 200 calls/day, no signup. Install: pip install chartlibrary-mcp"
     },
     "fetch": {
       "command": "npx",
-      "args": [
-        "-y",
-        "@modelcontextprotocol/server-fetch"
-      ],
+      "args": ["-y", "@modelcontextprotocol/server-fetch"],
       "description": "Fetch financial news, SEC filings, and market data from web sources."
     },
     "memory": {
       "command": "npx",
-      "args": [
-        "-y",
-        "@modelcontextprotocol/server-memory"
-      ],
+      "args": ["-y", "@modelcontextprotocol/server-memory"],
       "description": "Track trade ideas, watchlists, and analysis findings across sessions."
     },
     "driggsby": {
+      "type": "http",
       "url": "https://app.driggsby.com/mcp",
-      "description": "Read-only Plaid MCP server for personal finance (checking, savings, credit cards, brokerages, loans). Query live balances, cleaned transactions, holdings, and itemized receipts with read-only SQL, scheduled automations, and transaction rules. OAuth 2.1 (zero API keys). Setup: npx driggsby@latest mcp setup claude-code"
+      "description": "Personal finance MCP server with read-only Plaid bank access (checking, savings, credit cards, brokerages, loans). Query balances, cleaned transactions, holdings, and itemized receipts with read-only SQL, and manage Driggsby automations and transaction rules. OAuth 2.1 (zero API keys). Setup: npx driggsby@latest mcp setup claude-code"
     }
   }
 }
