@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "unhidea": {
+      "type": "http",
+      "url": "https://mcp.unhidea.com/mcp",
+      "description": "Unhidea Research & Market Intelligence MCP v2.0 (OAuth 2.0 research:read) with 11 read-only tools and 8 workflow prompts covering institutional research commentary, multi-bank briefings, live market flash, calendars, U.S. Congress trades, and SPX options risk."
+    }
+  }
+}
