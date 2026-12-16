@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "zumpo-docs": {
+      "type": "http",
+      "url": "https://docs.zumpo.io/api/mcp"
+    },
+    "zumpo": {
+      "type": "http",
+      "url": "https://api.zumpo.io/mcp"
+    }
+  }
+}
