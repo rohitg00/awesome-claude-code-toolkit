@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "diting": {
+      "command": "diting",
+      "args": [
+        "mcp"
+      ],
+      "description": "Zero-Chromium, zero-Node.js single-binary Rust + V8 web and information engine (7.0 MB cold physical footprint). Exposes 15 MCP tools for JS-rendered page fetching with citation Markdown and RAG chunks, 21-engine meta-search, sitemap URL mapping, stateful browser sessions, native WebMCP, and zero-token Flow replay. Install: brew install yinnho/tap/diting"
+    }
+  }
+}
