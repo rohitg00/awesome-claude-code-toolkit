@@ -7,6 +7,13 @@
     "snyk": {
       "command": "npx",
       "args": ["-y", "snyk-mcp-server"]
+    },
+    "airgap": {
+      "command": "npx",
+      "args": ["-y", "airgap-mcp"],
+      "env": {
+        "GMI_AGENTBOX_API_KEY": "<your-gmi-agentbox-key>"
+      }
     }
   }
 }
