@@ -10,7 +10,10 @@
     },
     "airgap": {
       "command": "npx",
-      "args": ["-y", "airgap-mcp"]
+      "args": ["-y", "airgap-mcp"],
+      "env": {
+        "GMI_AGENTBOX_API_KEY": "<your-gmi-agentbox-key>"
+      }
     }
   }
 }
