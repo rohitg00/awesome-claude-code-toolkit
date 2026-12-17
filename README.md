@@ -546,6 +546,7 @@ Thirty-five curated skill modules included in this repo, with access to **400,00
 | Skill | Directory | What It Teaches |
 |-------|-----------|-----------------|
 | TDD Mastery | `skills/tdd-mastery/` | Red-green-refactor, test-first design, coverage targets |
+| [mocktrap](https://github.com/realUdachnik/mocktrap) | `skills/mocktrap/` | Block fake green tests (skips, self-mocks, weak asserts) via local Rust AST + `--mutate` Stop-Hook |
 | API Design Patterns | `skills/api-design-patterns/` | RESTful conventions, versioning, pagination, error responses |
 | Database Optimization | `skills/database-optimization/` | Query planning, indexing, N+1 prevention, connection pooling |
 | Frontend Excellence | `skills/frontend-excellence/` | Component architecture, state management, performance budgets |
