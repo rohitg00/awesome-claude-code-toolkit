@@ -1095,6 +1095,7 @@ claude-code-toolkit/               850+ files
 | [c9s](https://github.com/StefanoGuerrini/c9s) | new | Terminal dashboard for Claude Code sessions, inspired by k9s. Shows every session across every project in one view, opens each one in its own tmux window, and surfaces live status (processing / waiting / done) from Claude Code hooks. Single Go binary plus tmux, no daemon, reads `~/.claude/` directly. macOS + Linux, MIT. Homebrew: `brew install stefanoguerrini/tap/c9s`. |
 | [AI Usage Menu](https://github.com/navbuildz/ai-usage-menu) | new | Native macOS menu bar app for Claude Code and Codex plan limits (5h session, weekly, per-model). Reads the numbers from `/usage` and local Codex session logs, with no cookie, token or API key, plus a pace line and Dock gauge. MIT |
 | [Wudland](https://github.com/joexk1/wudland) | new | iPhone pixel-art village showing Claude Code, Codex, and opencode sessions as villagers: working, waiting for input, or done. End-to-end encrypted via ntfy; [MIT plugins](https://github.com/joexk1/wudland-plugins), GPL-3.0 app. iOS app in App Store review |
+| [iris](https://github.com/itzenata/iris-tui) | new | Live terminal supervisor (TUI) for every active Claude Code session -- per-session status, model, tokens, estimated cost with an aggregate counter, live activity feed, tool-usage histogram, and one-pane approve/deny of pending tool calls via a PreToolUse hook. Rust, MIT. |
 
 ---
 
