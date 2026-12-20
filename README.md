@@ -1301,6 +1301,7 @@ Notable projects, directories, and resources across the Claude Code ecosystem.
 | [Grip (gripui)](https://gripui.com) | -- | Local browser automation CLI and stdio MCP server (`com.gripui/grip`) for driving local Chrome (CDP) or Firefox (WebDriver BiDi) with structured page state (`gripui hud`), numbered refs (`gripui do <n>`), and mid-run `human-drives`/`agent-drives` handoff. Free Claude Code plugin at [DO-SAY-GO/grip-plugin](https://github.com/DO-SAY-GO/grip-plugin); paid commercial license from DOSAYGO ($129/yr Solo Dev, $499/yr Pro Runner; no free tier). |
 | [agent-hub-sync](https://github.com/zwintersea-blip/agent-hub-sync) | new | Declarative single-source-of-truth CLI (`agentsync`) to synchronize MCP configs (`~/.claude.json`, `.mcp.json`), `SKILL.md` symlinks, and `CLAUDE.md` / `AGENTS.md` across Claude Code, Codex CLI, Cursor, Windsurf, VS Code, Gemini CLI, and OpenCode. Zero runtime deps (Python 3.11+ stdlib), TOML/JSON validation, `doctor` diagnostics, and snapshot rollback. MIT |
 | [Light Cloud MCP Server](https://github.com/light-cloud-com/mcp-server) | new | Deploy apps from GitHub or a local folder, add databases and manage domains on Light Cloud from Claude Code. `claude mcp add light-cloud -- npx @light-cloud/mcp-server` |
+| [ipqc-cli](https://github.com/bozhouDev/ipqc-cli) | new | Zero-dependency CLI & Claude Code SessionStart hook for terminal egress IP purity, split-routing detection, and Anthropic/OpenAI/Gemini reachability (powered by [ipqc.cc/claude](https://ipqc.cc/claude)). MIT |
 
 
 ---
