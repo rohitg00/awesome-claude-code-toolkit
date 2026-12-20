@@ -1100,6 +1100,7 @@ claude-code-toolkit/               850+ files
 | [CC View](https://github.com/Ethanzyc/cc-view) | - | macOS menubar app that aggregates all Claude Code sessions across terminals — status overview, command palette (⌥Space), token stats, precise terminal tab focus, system notifications. Tauri 2 + Vue 3 |
 | [Yetda](https://github.com/woonmayer/yetda) | new | Native macOS menu bar app: tap ⌘ twice, select a region, and the screenshot is pasted into Claude Code (terminal or desktop app). Masks API keys and passwords on-device first; ships a /shots skill to feed several captures at once |
 | [Orchia](https://github.com/MPoulhazan/orchia) | new | Local web dashboard for running several Claude Code sessions at once, grouped by project. Shows which sessions are working, waiting on you or done, answers permission requests from the grid, splits a plan into lots queued one after another, and runs a session in its own git worktree to merge later. `npx orchia`. MIT, binds to 127.0.0.1, no telemetry |
+| [Claudette](https://github.com/Olorin-ai-git/claudette) | 3 | Native iOS/Android/Apple TV mobile control plane for local CLI coding-agent sessions over SSH — real PTY plus context/cost gauge, agent tree, voice, and Take the Wheel handoff. Companion CLI `npx claudette setup`; site [claudettemobile.com](https://claudettemobile.com). App BUSL-1.1 ([disclosure](https://claudettemobile.com/security)); CLI MIT |
 
 ---
 
