@@ -1316,6 +1316,7 @@ Notable projects, directories, and resources across the Claude Code ecosystem.
 | [SkillSignal Security & Permission Linter](https://skill-signal.org/tools/scanner) | -- | Browser-only static risk scanner for `SKILL.md` and agent rules (flags destructive shell commands, credential reads, outbound requests, and prompt injection) |
 | [Skillselion](https://skillselion.com) | new | Directory of thousands of community-vetted Claude Code skills, MCP servers & marketplaces ranked by real install counts. Its `skillselion-mcp` server lets an agent search and `load_skill` a real SKILL.md mid-task. `npx -y skillselion-mcp` |
 | [Pinthread](https://pinthread.dev/mcp-server/) | -- | Hosted website feedback MCP server for Claude Code. Reviewers pin threaded comments to page elements, and coding agents read, reply to, and resolve them. Remote endpoint: `https://pinthread.dev/mcp` |
+| [Macswarm](https://macswarm.com) | -- | Hosted macOS Pods on Apple silicon with the Latest Xcode and iOS Simulators for Claude Code and Codex agents, billed per Pod-hour. |
 
 
 ---
