@@ -1129,6 +1129,7 @@ claude-code-toolkit/               850+ files
 | [Skim](https://skim.md) | - | Free, open-source browser extension (Chrome/Firefox) that live-renders the markdown files Claude Code writes (plans, reports) right in the browser, with a Copy-for-AI button to send the rendered doc back into your next prompt. |
 | [Runnock](https://runnock.com) | - | macOS notch status island for Claude Code, Codex and 13 more agents. Approve tool calls and answer questions from the notch, live transcript, per-turn change summary, usage-limit alerts. Free for Claude Code and Codex |
 | [Presto](https://prestopanel.com) | - | Native macOS panel for Claude Code. Type a few letters to find and resume any chat, answer chats waiting on a permission without opening them, and keep several accounts in one list with each one's 5-hour and weekly limits. Paid ($29 once), 14-day free trial |
+| [Orbtile](https://orbtile.com/guides/claude-code-keypad) | - | Standalone status pad for Claude Code and Codex on a Mac or Windows PC. Drives a Logitech MX Creative Keypad over USB without Logi Options+ or an Elgato Stream Deck MK.2 over USB (other Stream Deck models are experimental), or uses an iPhone or Android phone to show live session states and answer local approvals and multiple-choice questions |
 
 ---
 
