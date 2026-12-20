@@ -1112,6 +1112,7 @@ claude-code-toolkit/               850+ files
 | [areco](https://github.com/bb4407777/areco) | new | Remote cockpit for CLI coding agents -- drive Claude Code, Codex, Reasonix and other terminal AI agents from your browser or phone. Server-side pty sessions that survive lock/sleep and device switching, chat transcript view reading agent session files, multi-agent project rooms with @mention. TypeScript/Vue, npm, Apache-2.0 |
 | [ThreadTote](https://github.com/lee259/ThreadTote) | new | Cross-platform desktop app + CLI/TUI (Rust + Tauri v2) for auto-sync with optional per-file `age` encryption and offline bundle migration of Claude Code and Codex sessions, Git workspaces, skills, memories, and configs across machines via your own Git repo, iCloud, or NAS — zero third-party cloud, preserves session IDs for direct resume. MIT |
 | [claude-session-search](https://github.com/aleducode/cc-search) | new | Local full-text search for session history. Indexes prompts, responses, thinking, and tool output into SQLite FTS5; BM25 ranking, resume-from-search, zero dependencies, fully offline. `uvx claude-session-search` |
+| [Rota](https://github.com/wiltodelta/rota) | new | Native macOS menu bar scheduler and session inbox for Claude Code, Codex, Grok Build, Antigravity, and shell commands. Supports interactive Claude Code sessions with computer use, Claude Desktop schedule import, mid-run steering, question cards, and a local `rota mcp` server. Swift + AppKit/SwiftUI, macOS 15+ (Apple silicon), Apache-2.0 |
 
 ---
 
