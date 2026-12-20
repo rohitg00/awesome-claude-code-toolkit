@@ -1469,6 +1469,7 @@ Tutorials, guides, and deep-dives on Claude Code.
 | [Awesome AI Startups](https://github.com/nowork-studio/awesome-ai-startups) | new | Curated directory of ~440 indie-built AI products (bootstrapped, pre-seed, angel-funded) across 18 categories — AI agents, coding tools, marketing, audio/voice, image/design, video, and more |
 | [Hookstack](https://github.com/steve-magne/hookstack) | ![Stars](https://img.shields.io/github/stars/steve-magne/hookstack?style=flat-square&label=) | Community catalogue of 90 production-ready Claude Code hooks covering 25 lifecycle events. Browse at hookstack.app, install with `npx hookstack-cli@latest install`. MIT. |
 | [awesome-game-skill](https://github.com/gdfsdjj145/awesome-game-skill) | new | 15 MIT-licensed game development skills (`SKILL.md`) for Claude Code, Codex, and Cursor (combat juice, shaders, AI sprite pipelines, puzzle solvers, roguelike math) paired with live browser labs at [gameskill.dev](https://gameskill.dev) |
+| [the-perfect-orchestrator](https://github.com/daman8271/the-perfect-orchestrator) | new | One lead Claude Code session commands N autonomous workers in tmux panes — spawns, briefs, monitors, then adversarially verifies results. Pure bash + tmux, zero daemons, coordination via plain files. Also installable as a plugin shipping the `/orch` skill. MIT |
 
 ---
 
