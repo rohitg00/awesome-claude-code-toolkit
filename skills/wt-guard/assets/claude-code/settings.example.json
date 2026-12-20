@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "WorktreeCreate": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node /path/to/examples/claude-code/worktree-create.mjs"
+          }
+        ]
+      }
+    ]
+  }
+}
