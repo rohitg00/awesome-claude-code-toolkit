@@ -1070,6 +1070,7 @@ claude-code-toolkit/               850+ files
 | [YYLO](https://github.com/yylo-dev/yylo) | 56 | Orchestrator that runs CLI coding agents (Claude Code, Codex, Gemini CLI) on a Kanban board, each task in an isolated git worktree behind a gated merge queue. MIT, `npm i -g @yylo/cli` |
 | [Clave](https://github.com/codika-io/clave) | 25 | Native macOS app for running multiple coding-agent CLIs (Claude Code, Gemini CLI, Codex) in parallel. Split/grid layouts, per-project session groups, a built-in git panel with one-click AI commits, and local or remote (SSH/SFTP) file editing. Fully local, MIT |
 | [CC Harness](https://github.com/lookfree/cc-harness) | new | Electron desktop workbench for Claude Code -- live subagent topology from session files, token cost breakdown by source with drill-down to the exact message, hook sandbox, configuration audit |
+| [CCT (claude-codex-taskbar)](https://github.com/chiarorosa/claude-codex-taskbar) | new | Windows 10/11 taskbar widget showing Claude Code and Codex 5-hour and weekly usage limits next to CPU, RAM, GPU and disk activity. Native Rust (Win32 + Direct2D), single exe under 1 MB |
 
 ---
 
