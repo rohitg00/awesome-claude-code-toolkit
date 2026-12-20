@@ -1294,6 +1294,7 @@ Notable projects, directories, and resources across the Claude Code ecosystem.
 | [cc-context-telemetry](https://github.com/alagiz/cc-context-telemetry) | new | Pure-shell, zero-dependency Claude Code statusLine wrapper. Prepends context-window usage, 5h and 7d rate-limit percentages with reset countdowns, and the active model to your existing statusline. Writes per-session telemetry for hooks. MIT |
 | [ThreadFox](https://github.com/amflimited/threadfox) | new | Paid MCP server + skill for Claude Code and Codex with 26 Reddit tools: reads community rules, searches, posts and replies through your own logged-in Chrome (Microsoft Playwright Extension), with a local SQLite ledger that blocks double posts, resolves lost responses and rechecks posts for removal. $49 one-time; the repo holds docs and the tool reference, the server installs after purchase. |
 | [claude-init](https://github.com/horiastanxd/claude-init) | new | One command generates AI context files -- CLAUDE.md, AGENTS.md, Cursor/Windsurf/Cline/Continue/Kilo Code/Trae rules, GEMINI.md, Copilot, Aider, Junie, Warp -- from a single repo scan. Runs as a CLI or MCP server, 100% local. `npx @horiastanxd/claude-init` |
+| [agent-handoff-kit](https://github.com/Agony13/agent-handoff-kit) | new | Offline, zero-dependency Python CLI to scan, redact, diff, and 3-way merge agent memory/handoff files (`CLAUDE.md`, `AGENTS.md`, `MEMORY.md`), plus a scan-only GitHub Action for PR checks. `pip install agent-handoff-tools` |
 
 
 ---
