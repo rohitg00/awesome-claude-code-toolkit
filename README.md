@@ -1080,6 +1080,7 @@ claude-code-toolkit/               850+ files
 | [NestMux](https://github.com/GeronimoDiClemente/raven-nest) | 32 | Cross-platform (Windows/macOS/Linux) multi-agent workspace. Runs Claude Code, Codex, Gemini, Copilot and OpenCode in one resizable pane grid, each with an isolated HOME and account. Git worktrees, diff viewer, MCP management, live terminal sharing and team presence |
 | [Muster](https://github.com/josefchen/muster) | 85 | Native Mac menu bar app for Claude Code, Codex and Cursor sessions. Inspect and answer supported Claude Code/Codex prompts without switching apps, or switch sessions from the keyboard. Free, MIT licensed, no app analytics |
 | [Moku](https://github.com/wilsen0/moku) | - | Cross-platform mobile & desktop SSH workspace built for the Vibe Coding era. Auto-resumes 12+ AI coding CLIs (Claude Code, Codex, OpenCode), Rust terminal core, Mosh roaming, Tailcat WireGuard, and Dynamic Island agent status |
+| [octomux](https://github.com/ShreyPaharia/octomux) | 14 | Local dashboard for running parallel Claude Code and Cursor agents, each in its own git worktree. Unified permission inbox, live monitor grid, in-app diff review, and human-gated PR review. Local-first, MIT |
 
 ---
 
