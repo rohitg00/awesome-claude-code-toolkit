@@ -1303,6 +1303,7 @@ Notable projects, directories, and resources across the Claude Code ecosystem.
 | [Light Cloud MCP Server](https://github.com/light-cloud-com/mcp-server) | new | Deploy apps from GitHub or a local folder, add databases and manage domains on Light Cloud from Claude Code. `claude mcp add light-cloud -- npx @light-cloud/mcp-server` |
 | [ipqc-cli](https://github.com/bozhouDev/ipqc-cli) | new | Zero-dependency CLI & Claude Code SessionStart hook for terminal egress IP purity, split-routing detection, and Anthropic/OpenAI/Gemini reachability (powered by [ipqc.cc/claude](https://ipqc.cc/claude)). MIT |
 | [claude-env-check](https://github.com/fusae/claude-env-check) | new | Zero-dependency Python 3 CLI diagnostic to verify terminal proxy routing (`HTTP_PROXY`/`HTTPS_PROXY`/`ALL_PROXY`), egress IP/ASN reputation, timezone alignment, and TLS reachability before running Claude Code. Paired with no-login browser WebRTC/IP checker at [envguard.dev](https://envguard.dev/). MIT. |
+| [deepseek-v4-1-flash-cursor-claude-code-quickstart](https://github.com/bshx2024/deepseek-v4-1-flash-cursor-claude-code-quickstart) | new | Production `.cursorrules`, Anthropic-compatible env setup, and zero-dependency Python exponential backoff client (`retry_client.py`) for running DeepSeek-V4.1 Flash in Claude Code, Cursor, and Windsurf. MIT. [Guide](https://apivale.com/blog/deepseek-v4-flash-api-guide/) |
 
 
 ---
