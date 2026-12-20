@@ -146,7 +146,9 @@ main() {
   fi
 
   if prompt_yn "Install hooks?" "y"; then
-    install_hooks user
+    if ! install_hooks user; then
+      echo "Warning: Hook installation failed; continuing with setup." >&2
+    fi
     echo ""
   fi
 
