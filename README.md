@@ -1083,6 +1083,7 @@ claude-code-toolkit/               850+ files
 | [octomux](https://github.com/ShreyPaharia/octomux) | 14 | Local dashboard for running parallel Claude Code and Cursor agents, each in its own git worktree. Unified permission inbox, live monitor grid, in-app diff review, and human-gated PR review. Local-first, MIT |
 | [Claudescope](https://github.com/vladar107/claudescope) | 16 | Local, read-only viewer for AI coding-agent transcripts. Full-text search, session reader with diffs, token/cost analytics and an MCP server, across Claude Code, Codex, opencode, Copilot CLI, Junie, pi, Antigravity and Grok CLI. |
 | [RemoDeck](https://github.com/guuguo/remodeck) | new | MIT-licensed self-hosted desktop & mobile remote console (formerly Agent Control) for Claude Code, Codex (multi-account quotas), Antigravity, Grok, and Qoder. Strictly read-only indexing, 5s QR mobile pairing (Cloudflare/Tailscale/Docker relay), hands-free voice approvals, and 3D Dream Factory visualizer. macOS/Windows/Linux |
+| [Oh My Claudian](https://github.com/lee259/oh-my-claudian) | 20 | Obsidian community plugin for running Claude Code, Codex, Cursor Agent, OpenCode, Pi, and other local coding agents inside your vault. Supports `@` note mentions, inline word-level edit diffs, collapsible tool activity, provider readiness checks, and vault-aware backlink/frontmatter actions. MIT |
 
 ---
 
