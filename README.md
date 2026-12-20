@@ -1120,7 +1120,7 @@ Seventeen curated Model Context Protocol server configurations.
 | Design | [`design.json`](mcp-configs/design.json) | Figma design context, Blender 3D automation |
 | Workflow Automation | [`workflow-automation.json`](mcp-configs/workflow-automation.json) | n8n workflow builder, Pipedream integration |
 | Mobile | [`mobile.json`](mcp-configs/mobile.json) | Android ADB automation, Xcode build tools |
-| Finance | [`finance.json`](mcp-configs/finance.json) | Helium news/markets/options, Chart Library pattern intelligence, Fetch, Memory |
+| Finance | [`finance.json`](mcp-configs/finance.json) | Helium news/markets/options, Chart Library pattern intelligence, Points & Stays travel fine-print, Fetch, Memory |
 | E-Commerce | [`ecommerce.json`](mcp-configs/ecommerce.json) | BuyWhere product search & price comparison, HitPay hosted MCP server for APAC payments & commerce |
 | LLM Cost | [`llm-cost.json`](mcp-configs/llm-cost.json) | llm-prices: look up and compare API costs across 167 models from 23 providers before making calls |
 | Agent Memory | [`lians-memory.json`](mcp-configs/lians-memory.json) | Lians: local SQLite memory with current and point-in-time recall, inspect/correct/delete tools, and memory receipts |
@@ -1505,6 +1505,7 @@ Notable projects, directories, and resources across the Claude Code ecosystem.
 | [Pinthread](https://pinthread.dev/mcp-server/) | -- | Hosted website feedback MCP server for Claude Code. Reviewers pin threaded comments to page elements, and coding agents read, reply to, and resolve them. Remote endpoint: `https://pinthread.dev/mcp` |
 | [Macswarm](https://macswarm.com) | -- | Hosted macOS Pods on Apple silicon with the Latest Xcode and iOS Simulators for Claude Code and Codex agents, billed per Pod-hour. |
 | [AI Code With](https://aicodewith.ai/en) | -- | Hosted pay-as-you-go unified API for coding agents such as Claude Code, Codex, OpenCode, and Cursor, with documented OpenAI- and Anthropic-compatible endpoints. [Docs](https://docs.aicodewith.ai/en/docs/quickstart). [Pricing](https://aicodewith.ai/en/pricing). |
+| [pointsandstays-mcp](https://github.com/DPWonder/pointsandstays-mcp) | new | Keyless Streamable HTTP MCP server (`https://pointsandstays-mcp.team-f86.workers.dev/mcp`) with 6 read-only travel fine-print and credit card points math tools: live transfer bonuses, expiring travel credits, tourist taxes, airline bag/delay refund rules, resort fee waivers, and true-cost calculations backed by CC BY 4.0 datasets at [pointsandstays.com/data](https://pointsandstays.com/data/). Install: `claude mcp add --transport http points-and-stays https://pointsandstays-mcp.team-f86.workers.dev/mcp` |
 
 
 ---
