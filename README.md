@@ -1097,6 +1097,7 @@ claude-code-toolkit/               850+ files
 | [Wudland](https://github.com/joexk1/wudland) | new | iPhone pixel-art village showing Claude Code, Codex, and opencode sessions as villagers: working, waiting for input, or done. End-to-end encrypted via ntfy; [MIT plugins](https://github.com/joexk1/wudland-plugins), GPL-3.0 app. iOS app in App Store review |
 | [iris](https://github.com/itzenata/iris-tui) | new | Live terminal supervisor (TUI) for every active Claude Code session -- per-session status, model, tokens, estimated cost with an aggregate counter, live activity feed, tool-usage histogram, and one-pane approve/deny of pending tool calls via a PreToolUse hook. Rust, MIT. |
 | [Lookout](https://github.com/nimrod-teich/lookout) | new | VS Code side-bar board of every Claude Code, Codex, and Copilot session (panel, VS Code Chat, or terminal) -- what each one needs you for, one-key jump to its tab or terminal, search across all conversations, per-agent usage limits in the status bar. Reads only what the agents write on disk; no hooks, credentials, or network. MIT |
+| [CC View](https://github.com/Ethanzyc/cc-view) | - | macOS menubar app that aggregates all Claude Code sessions across terminals — status overview, command palette (⌥Space), token stats, precise terminal tab focus, system notifications. Tauri 2 + Vue 3 |
 
 ---
 
