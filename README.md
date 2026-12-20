@@ -1443,6 +1443,7 @@ Tutorials, guides, and deep-dives on Claude Code.
 | [Auto Mode Engineering](https://www.anthropic.com/engineering/claude-code-auto-mode) | Blog | How Auto Mode's two-layer safety system works under the hood |
 | [Claude Code Guide](https://claudecodeguide.dev) | Guide | Beginner-friendly guide from first install to daily operating system, zero jargon ([GitHub](https://github.com/mshadmanrahman/claudecode-guide)) |
 | [Claude Code Hooks Mastery](https://github.com/disler/claude-code-hooks-mastery) | Tutorial | Complete mastery guide with production-ready hook scripts |
+| [Vexilo · A field guide to Claude Code](https://vexilo.app/?lang=en) | Field Guide | Visual interactive index — 31 agents · 99 commands · 123 skills · 13 rules, organized around the 5-step workflow (Research → Plan → Test-first → Security → Commit). One-click "Teach Claude this handbook" feeds the whole guide into a local Claude session in 30 seconds. Runs in browser, no install ([companion repo](https://github.com/lilhawk7077/claude-code-resources)) |
 | [Skills vs MCP vs Plugins](https://www.morphllm.com/context-engineering) | Guide | When to use which extension mechanism in Claude Code |
 | [Context Engineering 101](https://newsletter.victordibia.com/p/context-engineering-101-how-agents) | Article | Three core strategies: compaction, isolation, agentic memory |
 | [Agent Teams Explained](https://www.turingcollege.com/blog/claude-agent-teams-explained) | Guide | How multiple Claude Code instances coordinate as an AI engineering team |
