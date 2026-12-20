@@ -1119,6 +1119,7 @@ claude-code-toolkit/               850+ files
 | [Coding Lights](https://github.com/xiaoxiao-builds/coding-lights) | new | Local macOS desktop traffic light for concurrent AI coding agents (Claude Code, Codex, Grok Build, Antigravity, OpenCode). Green while working, yellow with verified read receipts and approval persistence (`HTTP 409` stale-receipt guard), honest red on monitoring degradation, zero-content privacy, bilingual EN/ZH UI, and interactive browser demo. Tauri + Rust, Apache-2.0 |
 | [SiteGoose Terminal](https://github.com/StevieC87/sitegoose-terminal) | new | Native Linux terminal (GTK + VTE) whose tabs show when Claude Code, Codex or any CLI agent is working or done, and when Claude Code needs you. Pop-up alerts, grid view, session branching. MIT |
 | [Roodof](https://github.com/roodof/roodof) | new | Windows desktop app that reads local Claude Code and Codex logs and shows tokens by day, project and model, plus 5-hour and weekly quota pace. Free, MIT, no account, no model calls |
+| [Trail](https://github.com/MikeChenWM/trail) | new | Shared work ledger for Claude Code, Codex, Cursor, Gemini CLI, and OpenCode. Launches no agents: agents record tasks, results, and SKILL.md workflows via the `trail` CLI and pause at human approval stages; decisions are recorded verbatim from chat, CLI, web, or macOS app. Self-hosted Docker/SQLite, local-only Mac app, or hosted cloud. CLI/core MIT, server/apps FSL-1.1-ALv2 |
 
 ---
 
