@@ -1288,6 +1288,7 @@ Notable projects, directories, and resources across the Claude Code ecosystem.
 | [hootlens-mcp](https://github.com/Parallel-Platforms/hootlens-mcp) | new | Session replays and click heatmaps from real website visits. Claude Code can find clicks that broke, jump to the JavaScript error and source line, fix it, and check whether the fix helped. Install: `claude mcp add --transport http hootlens https://mcp.hootlens.com/mcp` |
 | [oss-distributor](https://github.com/yarin-hochman1/oss-distributor) | 1 | A Claude Code agent that gets your open-source project listed in GitHub awesome-lists and registries, with an approval gate before anything gets submitted. `git clone https://github.com/yarin-hochman1/oss-distributor ~/.claude/agents/oss-distributor` |
 | [operating-kit](https://github.com/Sharrmavishal/operating-kit) | new | Portable, project-agnostic operating method for Claude Code and Cursor. Ships builder + strategic-vetting persona, vigilance protocol, multi-model collaboration, silent-failure field notes, incident response, 5 subagent templates (session-start/end, code-review, deploy, prod-logs), memory seeds, and Cursor `.mdc` adapter. Self-installs via one paste. MIT. |
+| [clawleak](https://github.com/tranhoangtu-it/clawleak) | new | Zero-dependency offline secret scanner and lossless JSON/JSONL redactor for Claude Code (.claude/settings.local.json, ~/.claude/projects/*.jsonl), Cursor, Codex, Gemini CLI, and MCP configs, with a PreToolUse hook. `npx clawleak`. MIT |
 
 
 ---
