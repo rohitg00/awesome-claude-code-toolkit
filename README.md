@@ -1314,6 +1314,7 @@ Notable projects, directories, and resources across the Claude Code ecosystem.
 | [opscale-setup](https://github.com/jordan23wagner-ops/opscale-setup) | new | One-command Claude Code setup — deploys 10 production hooks, 5 skills, CLAUDE.md, and settings.json tailored to your stack via a 3-question wizard. Zero deps, MIT. `npx opscale-setup` |
 | [SkillSignal Cross-Agent Converter](https://skill-signal.org/tools/converter) | -- | Free, client-side converter between `SKILL.md`, Cursor `.mdc`, Windsurf rules, `AGENTS.md`, GitHub Copilot instructions, and Cline with automatic YAML frontmatter completion |
 | [SkillSignal Security & Permission Linter](https://skill-signal.org/tools/scanner) | -- | Browser-only static risk scanner for `SKILL.md` and agent rules (flags destructive shell commands, credential reads, outbound requests, and prompt injection) |
+| [Skillselion](https://skillselion.com) | new | Directory of thousands of community-vetted Claude Code skills, MCP servers & marketplaces ranked by real install counts. Its `skillselion-mcp` server lets an agent search and `load_skill` a real SKILL.md mid-task. `npx -y skillselion-mcp` |
 
 
 ---
