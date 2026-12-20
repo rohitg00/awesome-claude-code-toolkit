@@ -49,7 +49,7 @@ After cloning, [install a skill](#installing-skills) in your project or use the 
 - [Hooks](#hooks) (20 scripts)
 - [Rules](#rules) (15)
 - [Templates](#templates) (7)
-- [MCP Configs](#mcp-configs) (14)
+- [MCP Configs](#mcp-configs) (17)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
 - [Companion Apps & GUIs](#companion-apps--guis)
@@ -916,7 +916,7 @@ cp templates/claude-md/standard.md CLAUDE.md
 
 ## MCP Configs
 
-Sixteen curated Model Context Protocol server configurations.
+Seventeen curated Model Context Protocol server configurations.
 
 | Config | File | Servers Included |
 |--------|------|-----------------|
@@ -936,6 +936,7 @@ Sixteen curated Model Context Protocol server configurations.
 | Finance | [`finance.json`](mcp-configs/finance.json) | Helium news/markets/options, Chart Library pattern intelligence, Fetch, Memory |
 | E-Commerce | [`ecommerce.json`](mcp-configs/ecommerce.json) | BuyWhere product search, price comparison, deal discovery across 1M+ products |
 | LLM Cost | [`llm-cost.json`](mcp-configs/llm-cost.json) | llm-prices: look up and compare API costs across 167 models from 23 providers before making calls |
+| Agent Memory | [`lians-memory.json`](mcp-configs/lians-memory.json) | Lians: local SQLite memory with current and point-in-time recall, inspect/correct/delete tools, and memory receipts |
 
 ---
 
@@ -998,7 +999,7 @@ claude-code-toolkit/               850+ files
     scripts/                       19 Node.js scripts
   rules/                           15 coding rules
   templates/claude-md/             7 CLAUDE.md templates
-  mcp-configs/                     8 server configurations
+  mcp-configs/                     17 server configurations
   contexts/                        5 context modes
   examples/                        3 walkthrough examples
   setup/                           Interactive installer
@@ -1251,6 +1252,7 @@ Notable projects, directories, and resources across the Claude Code ecosystem.
 | [operator-kit](https://github.com/wrg32786/operator-kit) | new | Five-agent Claude Code starter kit -- Iris (design), Lyra (build), Echo (scout), Newton (research), Hypatia (critic) -- with a context-loading hook and single-command install. MIT |
 | [Cosmosmith](https://github.com/devnomad-byte/cosmosmith) | 3+ | Multi-agent project governance initializer. Generates AGENTS.md, task.md, proposal/design templates, and adapters for Claude Code, Cursor, Copilot, OpenCode, and Trae via `npx cosmosmith@latest init --all` |
 | [tokenhabit](https://github.com/epoko77-ai/tokenhabit) | new | Scans your Claude Code logs for token-wasting *habits* and ranks them, each with a copy-paste fix, plus an A–F Waste Score. Diagnosis complement to ccusage. Offline, zero LLM calls |
+| [Lians](https://github.com/Lians-ai/Lians) | new | Local-first MCP memory for Claude Code and other agents. SQLite-backed cross-session recall, point-in-time queries, inspect/correct/delete tools. Apache-2.0. `uvx --from 'lians-sdk[mcp]' lians-mcp` |
 | [agent-shadow-brain](https://github.com/theihtisham/agent-shadow-brain) | 8+ | AI-powered background code analysis agent for Claude Code that continuously monitors your codebase and provides intelligent suggestions. npm: `@theihtisham/agent-shadow-brain` |
 | [omni-skills-forge](https://github.com/theihtisham/omni-skills-forge) | 11+ | Universal skill and slash-command manager for AI coding assistants. Create, share, and manage reusable skills across tools. npm: `omni-skills-forge` |
 | [cc-tempo](https://github.com/O0000-code/cc-tempo) | New | Claude Code statusline with wall-clock active work time, SubAgent speedup ratio, /clear-resilient PID timer, code-churn sparkline with trend arrow, and multi-instance detection. Bash + TypeScript, MIT. |
