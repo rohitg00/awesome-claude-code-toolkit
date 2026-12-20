@@ -4,9 +4,11 @@
  *
  * Hook contract:
  *   - Reads JSON on stdin (`worktree_path`, optional `cwd`).
- *   - Validates `worktree_path` belongs to a git repository.
+ *   - Validates `worktree_path` belongs to a git repository and does not contain
+ *     any nested registered descendant worktrees.
  *   - Removes the worktree safely (refuses to wipe uncommitted changes), prunes metadata,
  *     and safely deletes the `wt/<slug>` branch with `git branch -d` if merged.
+ *   - Supports bare repositories via `--git-common-dir`.
  *   - Keeps stdout empty; all diagnostics go to stderr.
  */
 import { spawnSync } from 'node:child_process';
@@ -34,12 +36,25 @@ function runGitToStderr(args, cwd) {
 
 function canonicalPath(p) {
   const resolved = path.resolve(p);
+  let normalized = resolved;
   try {
-    const real = fs.realpathSync(resolved);
-    return process.platform === 'win32' ? real.toLowerCase() : real;
+    // realpathSync.native expands Windows 8.3 short names (e.g. RUNNER~1) in addition to symlinks.
+    normalized = fs.realpathSync.native(resolved);
   } catch {
-    return process.platform === 'win32' ? resolved.toLowerCase() : resolved;
+    try {
+      normalized = fs.realpathSync(resolved);
+    } catch {
+      // Keep resolved path when target is already absent.
+    }
   }
+  const trimmed = normalized.length > 1 ? normalized.replace(/[\\/]+$/, '') : normalized;
+  return process.platform === 'win32' ? trimmed.toLowerCase() : trimmed;
+}
+
+function isStrictDescendant(childCanon, parentCanon) {
+  if (childCanon === parentCanon) return false;
+  const prefix = parentCanon.endsWith(path.sep) ? parentCanon : `${parentCanon}${path.sep}`;
+  return childCanon.startsWith(prefix);
 }
 
 const rawInput = readStdin();
@@ -78,7 +93,7 @@ if (commonDirRes.status !== 0) {
 // Run worktree removal from outside targetPath so Windows does not lock the directory.
 const wtListRes = runGit(['worktree', 'list', '--porcelain'], probeCwd);
 if (wtListRes.status !== 0) {
-  process.stderr.write(`worktree-remove: failed to list git worktrees\n`);
+  process.stderr.write('worktree-remove: failed to list git worktrees\n');
   process.exit(2);
 }
 
@@ -86,6 +101,7 @@ const canonTarget = canonicalPath(targetPath);
 let mainRepoRoot = null;
 let matchedBranch = null;
 let matchedRegistered = false;
+const nestedDescendants = [];
 
 for (const block of wtListRes.stdout.split(/\r?\n\r?\n/)) {
   let wtPath = null;
@@ -102,6 +118,9 @@ for (const block of wtListRes.stdout.split(/\r?\n\r?\n/)) {
   }
   if (!wtPath) continue;
   const canonWt = canonicalPath(wtPath);
+  if (isStrictDescendant(canonWt, canonTarget)) {
+    nestedDescendants.push(wtPath);
+  }
   if (!mainRepoRoot && !bare && canonWt !== canonTarget) {
     mainRepoRoot = path.resolve(wtPath);
   }
@@ -116,9 +135,16 @@ if (!matchedRegistered) {
   process.exit(2);
 }
 
+if (nestedDescendants.length > 0) {
+  process.stderr.write(
+    `worktree-remove: refusing to remove "${targetPath}" because it contains registered descendant worktree(s): ${nestedDescendants.join(', ')}\n`,
+  );
+  process.exit(1);
+}
+
 if (!mainRepoRoot) {
-  const commonAbs = path.resolve(probeCwd, commonDirRes.stdout.trim());
-  mainRepoRoot = path.dirname(commonAbs);
+  // In a bare repo with a single worktree, commonAbs itself is the bare git directory.
+  mainRepoRoot = path.resolve(probeCwd, commonDirRes.stdout.trim());
 }
 
 if (!matchedBranch && fs.existsSync(targetPath)) {
@@ -150,7 +176,5 @@ if (matchedBranch && matchedBranch.startsWith('wt/')) {
     process.stderr.write(`worktree-remove: deleted merged branch "${matchedBranch}"\n`);
   }
 } else if (matchedBranch) {
-  process.stderr.write(
-    `worktree-remove: leaving non-hook branch "${matchedBranch}" untouched\n`,
-  );
+  process.stderr.write(`worktree-remove: leaving non-hook branch "${matchedBranch}" untouched\n`);
 }

@@ -2,8 +2,9 @@
 set -euo pipefail
 
 # Claude Code WorktreeRemove hook wrapper (macOS / Linux / Windows Git Bash).
-# Reads JSON on stdin (`worktree_path`, optional `cwd`), safely removes the worktree
-# without wiping dirty changes, prunes metadata, and safely deletes merged `wt/*` branches.
+# Reads JSON on stdin (`worktree_path`, optional `cwd`), guards against nested descendant
+# worktrees, safely removes the worktree without wiping dirty changes, prunes metadata,
+# and safely deletes merged `wt/*` branches (supporting bare repos via --git-common-dir).
 # Keeps stdout empty; all diagnostics go to stderr.
 
 INPUT_JSON="$(cat)"
@@ -55,18 +56,23 @@ const fs = require("node:fs");
 const path = require("node:path");
 function canon(p) {
   const r = path.resolve(p);
-  try {
-    const real = fs.realpathSync(r);
-    return process.platform === "win32" ? real.toLowerCase() : real;
-  } catch {
-    return process.platform === "win32" ? r.toLowerCase() : r;
-  }
+  let norm = r;
+  try { norm = fs.realpathSync.native(r); }
+  catch { try { norm = fs.realpathSync(r); } catch {} }
+  const trimmed = norm.length > 1 ? norm.replace(/[\\/]+$/, "") : norm;
+  return process.platform === "win32" ? trimmed.toLowerCase() : trimmed;
+}
+function isStrictDescendant(child, parent) {
+  if (child === parent) return false;
+  const prefix = parent.endsWith(path.sep) ? parent : parent + path.sep;
+  return child.startsWith(prefix);
 }
 const text = fs.readFileSync(0, "utf8");
 const target = canon(process.env.TARGET_PATH);
 let mainRoot = "";
 let branch = "";
 let found = false;
+const descendants = [];
 for (const block of text.split(/\r?\n\r?\n/)) {
   let wt = "", br = "", bare = false;
   for (const line of block.split(/\r?\n/)) {
@@ -78,6 +84,7 @@ for (const block of text.split(/\r?\n\r?\n/)) {
   }
   if (!wt) continue;
   const c = canon(wt);
+  if (isStrictDescendant(c, target)) descendants.push(wt);
   if (!mainRoot && !bare && c !== target) mainRoot = wt;
   if (c === target) { found = true; branch = br; }
 }
@@ -85,8 +92,12 @@ if (!found) {
   process.stderr.write("worktree-remove: \"" + process.env.TARGET_PATH + "\" is not a registered git worktree\n");
   process.exit(2);
 }
+if (descendants.length > 0) {
+  process.stderr.write("worktree-remove: refusing to remove \"" + process.env.TARGET_PATH + "\" because it contains registered descendant worktree(s): " + descendants.join(", ") + "\n");
+  process.exit(1);
+}
 if (!mainRoot) {
-  mainRoot = path.dirname(path.resolve(process.env.PROBE_CWD, process.env.COMMON_DIR));
+  mainRoot = path.resolve(process.env.PROBE_CWD, process.env.COMMON_DIR);
 }
 process.stdout.write(mainRoot + "\n" + branch + "\n");
 ')"
@@ -105,7 +116,7 @@ if [[ "$BRANCH" == wt/* ]]; then
   if git -C "$MAIN_ROOT" branch -d "$BRANCH" 1>&2; then
     echo "worktree-remove: deleted merged branch \"${BRANCH}\"" >&2
   else
-    echo "worktree-remove: kept unmerged branch \"${BRANCH}\"; delete manually with 'git branch -D ${BRANCH}' if no longer needed" >&2
+    echo "worktree-remove: kept unmerged branch \"${BRANCH}\"; delete manually with '\''git branch -D ${BRANCH}'\'' if no longer needed" >&2
   fi
 elif [[ -n "$BRANCH" ]]; then
   echo "worktree-remove: leaving non-hook branch \"${BRANCH}\" untouched" >&2
