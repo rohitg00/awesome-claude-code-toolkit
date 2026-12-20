@@ -1074,6 +1074,7 @@ claude-code-toolkit/               850+ files
 | [AI Memory Reader](https://github.com/nvwalj/ai-memory-reader) | new | Native macOS & iOS app for browsing and editing AI agent memory files. Auto-detects directories for Claude Code (`~/.claude`), OpenClaw, Codex, Cursor, Gemini, Continue, Aider, and GitHub Copilot. SwiftUI + MarkdownUI rendering, sidebar tree, in-page find (⌘F), edit mode with auto-save (⌘E), URL scheme + CLI (`aimr`) for agent integration. GPL-3.0 |
 | [claude-threads](https://github.com/anneschuth/claude-threads) | 38 | Slack and Mattermost bot that streams Claude Code sessions into threads. Teammates reply to steer, approve tool use with emoji reactions, one session per thread with resume after restart |
 | [Belay](https://github.com/PerfectoWeb/Belay) | new | Menu bar app that keeps the Mac awake while Claude Code and other agents run, then lets it sleep when they finish. Auto-detects Claude Code, Codex, Copilot CLI, Cline. Source-available, no telemetry |
+| [aimux](https://github.com/Digital-Threads/aimux) | 11 | Local orchestrator for multiple Claude Code subscriptions. Shared agents/skills/commands with isolated auth, plus cross-profile session resume so a different subscription can continue the same conversation when you hit a rate limit. |
 
 ---
 
