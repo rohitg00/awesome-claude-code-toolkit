@@ -1120,6 +1120,7 @@ claude-code-toolkit/               850+ files
 | [SiteGoose Terminal](https://github.com/StevieC87/sitegoose-terminal) | new | Native Linux terminal (GTK + VTE) whose tabs show when Claude Code, Codex or any CLI agent is working or done, and when Claude Code needs you. Pop-up alerts, grid view, session branching. MIT |
 | [Roodof](https://github.com/roodof/roodof) | new | Windows desktop app that reads local Claude Code and Codex logs and shows tokens by day, project and model, plus 5-hour and weekly quota pace. Free, MIT, no account, no model calls |
 | [Trail](https://github.com/MikeChenWM/trail) | new | Shared work ledger for Claude Code, Codex, Cursor, Gemini CLI, and OpenCode. Launches no agents: agents record tasks, results, and SKILL.md workflows via the `trail` CLI and pause at human approval stages; decisions are recorded verbatim from chat, CLI, web, or macOS app. Self-hosted Docker/SQLite, local-only Mac app, or hosted cloud. CLI/core MIT, server/apps FSL-1.1-ALv2 |
+| [Claude Sessions Tray](https://github.com/corentin-core/claude-sessions-tray) | new | GNOME/Linux tray listing all Claude Code sessions across every folder, with a per-session status dot (working, ready, idle, stuck). Full-text history search, per-day token usage by model and folder, desktop notifications; a companion GNOME Shell extension raises the right VSCode window under Wayland. MIT |
 
 ---
 
