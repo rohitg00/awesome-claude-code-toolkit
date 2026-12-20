@@ -1311,6 +1311,7 @@ Notable projects, directories, and resources across the Claude Code ecosystem.
 | [AI Agent Safety Starter Pack](https://github.com/el-zachariah/ai-agent-safety-starter-pack) | new | Free repo preflight and command-hook starter pack for Claude Code, Codex, Cursor, and other AI coding agents. Includes a one-minute risk scorecard, red-flag-to-action matrix, handoff playbook, upgrade checklist, and copy-paste agent task prompt. |
 | [ConfigDeck](https://github.com/tepesama/configdeck-cli) | new | Marketplace and directory for Claude Code configs — search 1,200+ subagents, skills, commands, hooks and MCP and install into `.claude/` in one click or via `npx configdeck add`. Portable via agentskills.io, every listing safety-scanned. [configdeck.com](https://configdeck.com) |
 | [safedeps](https://github.com/Jeneidi/safedeps) | new | Grounds dependency choices in live OSV.dev/CVE data so Claude stops suggesting known-vulnerable package versions. Skill + `PreToolUse` hook, stdlib-only, no API key. |
+| [opscale-setup](https://github.com/jordan23wagner-ops/opscale-setup) | new | One-command Claude Code setup — deploys 10 production hooks, 5 skills, CLAUDE.md, and settings.json tailored to your stack via a 3-question wizard. Zero deps, MIT. `npx opscale-setup` |
 
 
 ---
