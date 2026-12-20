@@ -1089,6 +1089,7 @@ claude-code-toolkit/               850+ files
 | [KinetAios](https://github.com/phinn/KinetAios) | 13+ | Local-first Electron dashboard (GPL-3.0, Windows/macOS) managing Claude Code and Codex as separate desktop conversations -- each conversation resumes its own CLI session, per-session model switching, MCP client & server, skills, SQLite (FTS5) history search; also ships a built-in ReAct engine for direct provider access |
 | [Claude Pet](https://github.com/nikhilagrima/claude-pet) | new | Cross-platform desktop mascot for Claude Code. Reacts to hook events, keeps local graph memory per project injected on SessionStart, promotes patterns into SKILL.md, watches GitHub activity. Python + PySide6, MIT |
 | [Cowork MCP](https://github.com/slashman413/cowork) | 8 | Self-hosted, local-first multi-agent task queue, web dashboard, and Streamable HTTP MCP hub (`/mcp`) for Claude Code, Codex, Gemini CLI, and Hermes with async task-ID resumption (`get_task`), rate-limit fallback chains, and isolated git worktrees (v1.0.5, MIT) |
+| [AICraft](https://github.com/Easlie114514/AICraft) | — | Desktop AI capability launcher for Windows with Anthropic SDK/Claude API compatibility. Manage LLM Skills, MCP tools, and memory like Minecraft mods. One-click DeepSeek setup, built-in MCP servers, portable exe. MIT. |
 
 ---
 
