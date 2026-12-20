@@ -23,6 +23,17 @@ Thanks for your interest in contributing to Claude Code Toolkit.
 - **MCP Configs** -- Configuration files go in `mcp-configs/` as JSON.
 - **Hook Scripts** -- Scripts go in `hooks/scripts/` with an update to `hooks/hooks.json`.
 
+## Rights and attribution
+
+By submitting files or text, you confirm that you have the right to contribute
+them under the [Apache License 2.0](LICENSE), unless a separate licensing
+agreement applies. Copyright stays with the respective rights holders.
+
+For a directory listing, link to the original project and credit its authors.
+If you include third-party files, identify their source and license and retain
+all required notices. See the [disclaimer](DISCLAIMER.md) for how the toolkit
+handles community submissions and external projects.
+
 ## Guidelines
 
 - Keep files focused and single-purpose.
