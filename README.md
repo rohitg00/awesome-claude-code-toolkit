@@ -1312,6 +1312,8 @@ Notable projects, directories, and resources across the Claude Code ecosystem.
 | [ConfigDeck](https://github.com/tepesama/configdeck-cli) | new | Marketplace and directory for Claude Code configs — search 1,200+ subagents, skills, commands, hooks and MCP and install into `.claude/` in one click or via `npx configdeck add`. Portable via agentskills.io, every listing safety-scanned. [configdeck.com](https://configdeck.com) |
 | [safedeps](https://github.com/Jeneidi/safedeps) | new | Grounds dependency choices in live OSV.dev/CVE data so Claude stops suggesting known-vulnerable package versions. Skill + `PreToolUse` hook, stdlib-only, no API key. |
 | [opscale-setup](https://github.com/jordan23wagner-ops/opscale-setup) | new | One-command Claude Code setup — deploys 10 production hooks, 5 skills, CLAUDE.md, and settings.json tailored to your stack via a 3-question wizard. Zero deps, MIT. `npx opscale-setup` |
+| [SkillSignal Cross-Agent Converter](https://skill-signal.org/tools/converter) | -- | Free, client-side converter between `SKILL.md`, Cursor `.mdc`, Windsurf rules, `AGENTS.md`, GitHub Copilot instructions, and Cline with automatic YAML frontmatter completion |
+| [SkillSignal Security & Permission Linter](https://skill-signal.org/tools/scanner) | -- | Browser-only static risk scanner for `SKILL.md` and agent rules (flags destructive shell commands, credential reads, outbound requests, and prompt injection) |
 
 
 ---
