@@ -1063,6 +1063,7 @@ claude-code-toolkit/               850+ files
 | [antiburn](https://github.com/antiburn/antiburn) | 160+ | Free, local desktop app that checks Claude Code sessions for common causes of token burn: sessions too deep, overpowered subagents, broken caching, and unused MCPs, skills, and tools. Also supports Codex, Cursor, Copilot, Pi, and more. Tauri + Rust, MIT |
 | [Tempest](https://github.com/tempestai-dev/tempest) | 15 | Tauri-based ADE (Agentic Development Environment) that runs CLI coding agents (Claude Code and others) with 64% fewer tokens; embedded xterm.js terminal, token intelligence, isolated DB branches, and multi-agent session management. Apache-2.0. |
 | [Verre](https://github.com/EveningStudy/verre) | 134 | Lightweight (~14 MB) native Rust + Tauri 2 desktop and web UI (`verre serve`) for Claude Code, Codex, and 20+ stdio ACP coding CLIs. Zero prompt/MCP injection (verifiable via raw JSON wire log per thread), `/btw` side questions, side-by-side linked child sessions (`codex exec`), LAN/Tailscale mobile approvals, and local offline voice input. MIT |
+| [Helicon](https://github.com/HarjjotSinghh/helicon) | 95 | Free, MIT-licensed desktop and web client for Muse Code, Meta's terminal coding agent (unofficial, not affiliated with Meta) |
 
 ---
 
