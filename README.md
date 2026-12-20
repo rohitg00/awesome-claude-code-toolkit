@@ -1099,6 +1099,7 @@ claude-code-toolkit/               850+ files
 | [Lookout](https://github.com/nimrod-teich/lookout) | new | VS Code side-bar board of every Claude Code, Codex, and Copilot session (panel, VS Code Chat, or terminal) -- what each one needs you for, one-key jump to its tab or terminal, search across all conversations, per-agent usage limits in the status bar. Reads only what the agents write on disk; no hooks, credentials, or network. MIT |
 | [CC View](https://github.com/Ethanzyc/cc-view) | - | macOS menubar app that aggregates all Claude Code sessions across terminals — status overview, command palette (⌥Space), token stats, precise terminal tab focus, system notifications. Tauri 2 + Vue 3 |
 | [Yetda](https://github.com/woonmayer/yetda) | new | Native macOS menu bar app: tap ⌘ twice, select a region, and the screenshot is pasted into Claude Code (terminal or desktop app). Masks API keys and passwords on-device first; ships a /shots skill to feed several captures at once |
+| [Orchia](https://github.com/MPoulhazan/orchia) | new | Local web dashboard for running several Claude Code sessions at once, grouped by project. Shows which sessions are working, waiting on you or done, answers permission requests from the grid, splits a plan into lots queued one after another, and runs a session in its own git worktree to merge later. `npx orchia`. MIT, binds to 127.0.0.1, no telemetry |
 
 ---
 
