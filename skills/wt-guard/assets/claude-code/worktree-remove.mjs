@@ -1,0 +1,156 @@
+#!/usr/bin/env node
+/**
+ * Claude Code WorktreeRemove hook wrapper (cross-platform: macOS, Linux, Windows).
+ *
+ * Hook contract:
+ *   - Reads JSON on stdin (`worktree_path`, optional `cwd`).
+ *   - Validates `worktree_path` belongs to a git repository.
+ *   - Removes the worktree safely (refuses to wipe uncommitted changes), prunes metadata,
+ *     and safely deletes the `wt/<slug>` branch with `git branch -d` if merged.
+ *   - Keeps stdout empty; all diagnostics go to stderr.
+ */
+import { spawnSync } from 'node:child_process';
+import fs from 'node:fs';
+import path from 'node:path';
+
+function readStdin() {
+  return fs.readFileSync(0, 'utf8').trim();
+}
+
+function runGit(args, cwd) {
+  return spawnSync('git', args, {
+    cwd,
+    encoding: 'utf8',
+    maxBuffer: 20 * 1024 * 1024,
+  });
+}
+
+function runGitToStderr(args, cwd) {
+  const res = runGit(args, cwd);
+  if (res.stdout) process.stderr.write(res.stdout);
+  if (res.stderr) process.stderr.write(res.stderr);
+  return res.status ?? 1;
+}
+
+function canonicalPath(p) {
+  const resolved = path.resolve(p);
+  try {
+    const real = fs.realpathSync(resolved);
+    return process.platform === 'win32' ? real.toLowerCase() : real;
+  } catch {
+    return process.platform === 'win32' ? resolved.toLowerCase() : resolved;
+  }
+}
+
+const rawInput = readStdin();
+let payload = {};
+if (rawInput) {
+  try {
+    payload = JSON.parse(rawInput);
+  } catch (err) {
+    process.stderr.write(`worktree-remove: invalid stdin JSON: ${err.message}\n`);
+    process.exit(2);
+  }
+}
+
+const rawWorktreePath =
+  (typeof payload.worktree_path === 'string' && payload.worktree_path.trim()) ||
+  (typeof payload.worktreePath === 'string' && payload.worktreePath.trim()) ||
+  (typeof payload.path === 'string' && payload.path.trim()) ||
+  '';
+
+if (!rawWorktreePath) {
+  process.stderr.write('worktree-remove: missing "worktree_path" in stdin JSON\n');
+  process.exit(2);
+}
+
+const targetPath = path.resolve(rawWorktreePath);
+const probeCwd = fs.existsSync(targetPath)
+  ? targetPath
+  : path.resolve(typeof payload.cwd === 'string' && payload.cwd ? payload.cwd : process.cwd());
+
+const commonDirRes = runGit(['rev-parse', '--git-common-dir'], probeCwd);
+if (commonDirRes.status !== 0) {
+  process.stderr.write(`worktree-remove: not inside a git repository: ${probeCwd}\n`);
+  process.exit(2);
+}
+
+// Run worktree removal from outside targetPath so Windows does not lock the directory.
+const wtListRes = runGit(['worktree', 'list', '--porcelain'], probeCwd);
+if (wtListRes.status !== 0) {
+  process.stderr.write(`worktree-remove: failed to list git worktrees\n`);
+  process.exit(2);
+}
+
+const canonTarget = canonicalPath(targetPath);
+let mainRepoRoot = null;
+let matchedBranch = null;
+let matchedRegistered = false;
+
+for (const block of wtListRes.stdout.split(/\r?\n\r?\n/)) {
+  let wtPath = null;
+  let branch = null;
+  let bare = false;
+  for (const line of block.split(/\r?\n/)) {
+    if (line.startsWith('worktree ')) wtPath = line.slice('worktree '.length).trim();
+    else if (line.startsWith('branch ')) {
+      const full = line.slice('branch '.length).trim();
+      branch = full.startsWith('refs/heads/') ? full.slice('refs/heads/'.length) : full;
+    } else if (line === 'bare') {
+      bare = true;
+    }
+  }
+  if (!wtPath) continue;
+  const canonWt = canonicalPath(wtPath);
+  if (!mainRepoRoot && !bare && canonWt !== canonTarget) {
+    mainRepoRoot = path.resolve(wtPath);
+  }
+  if (canonWt === canonTarget) {
+    matchedRegistered = true;
+    matchedBranch = branch;
+  }
+}
+
+if (!matchedRegistered) {
+  process.stderr.write(`worktree-remove: "${targetPath}" is not a registered git worktree\n`);
+  process.exit(2);
+}
+
+if (!mainRepoRoot) {
+  const commonAbs = path.resolve(probeCwd, commonDirRes.stdout.trim());
+  mainRepoRoot = path.dirname(commonAbs);
+}
+
+if (!matchedBranch && fs.existsSync(targetPath)) {
+  const sym = runGit(['symbolic-ref', '--quiet', '--short', 'HEAD'], targetPath);
+  if (sym.status === 0 && sym.stdout.trim()) {
+    matchedBranch = sym.stdout.trim();
+  }
+}
+
+const removeStatus = runGitToStderr(['worktree', 'remove', targetPath], mainRepoRoot);
+if (removeStatus !== 0) {
+  process.stderr.write(
+    `worktree-remove: safe removal of "${targetPath}" failed (uncommitted changes may be present); leaving worktree and branch intact\n`,
+  );
+  process.exit(removeStatus);
+}
+
+runGitToStderr(['worktree', 'prune'], mainRepoRoot);
+
+if (matchedBranch && matchedBranch.startsWith('wt/')) {
+  const delRes = runGit(['branch', '-d', matchedBranch], mainRepoRoot);
+  if (delRes.stdout) process.stderr.write(delRes.stdout);
+  if (delRes.stderr) process.stderr.write(delRes.stderr);
+  if (delRes.status !== 0) {
+    process.stderr.write(
+      `worktree-remove: kept unmerged branch "${matchedBranch}"; delete manually with 'git branch -D ${matchedBranch}' if no longer needed\n`,
+    );
+  } else {
+    process.stderr.write(`worktree-remove: deleted merged branch "${matchedBranch}"\n`);
+  }
+} else if (matchedBranch) {
+  process.stderr.write(
+    `worktree-remove: leaving non-hook branch "${matchedBranch}" untouched\n`,
+  );
+}

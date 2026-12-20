@@ -9,6 +9,16 @@
           }
         ]
       }
+    ],
+    "WorktreeRemove": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node /path/to/examples/claude-code/worktree-remove.mjs"
+          }
+        ]
+      }
     ]
   }
 }

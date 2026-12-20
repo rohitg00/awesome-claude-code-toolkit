@@ -50,12 +50,16 @@ npx --yes wt-guard check --sarif
    - When `lockfileDiverged` is true for a pair, `wt-guard` skips `tsc` for that pair (`tscStatus: "skipped"`) and also emits a `lockfile-divergence` entry in `runtimeWarnings[]` (fails under `--strict`).
    - `wt-guard` does not parse `docker-compose.yml` port mappings, probe live OS listening sockets, or run project test suites.
 
-## Claude Code `WorktreeCreate` hook setup
+## Claude Code `WorktreeCreate` and `WorktreeRemove` hook setup
 
 Bundled hook templates live alongside this skill:
 
-- `assets/claude-code/worktree-create.mjs` (Node ESM, recommended on Windows, macOS, and Linux)
-- `assets/claude-code/worktree-create.sh` (Bash for macOS, Linux, and Windows Git Bash)
-- `assets/claude-code/settings.example.json`
+- `assets/claude-code/worktree-create.mjs` and `worktree-remove.mjs` (Node ESM, recommended on Windows, macOS, and Linux)
+- `assets/claude-code/worktree-create.sh` and `worktree-remove.sh` (Bash for macOS, Linux, and Windows Git Bash)
+- `assets/claude-code/settings.example.json` (wires both `WorktreeCreate` and `WorktreeRemove`)
 
-Claude Code's `WorktreeCreate` contract sends JSON on `stdin` and reserves `stdout` strictly for the created worktree's absolute path. The bundled wrappers create the worktree via `git worktree add`, route all `wt-guard check` output to `stderr`, and print only the worktree path on `stdout`. Set `WT_GUARD_STRICT=1` to roll back the new worktree and exit non-zero on collisions or warnings, or `WT_GUARD_NO_TSC=1` to skip `tsc` during creation.
+Behavior and overrides:
+
+- `WorktreeCreate` reads JSON on `stdin`, branches from `WT_GUARD_BASE` (default: `origin/HEAD`, `main`, `master`, or `HEAD`), refuses to overwrite existing `wt/<slug>` branches, copies gitignored regular files listed in `.worktreeinclude` before running `npx --yes wt-guard@${WT_GUARD_VERSION:-0.1.3} check --base <baseRef>` to `stderr`, and prints only the absolute worktree path on `stdout`.
+- Copied `.env` files trigger `env-db-collision` warnings if worktrees share the same DB target; set `WT_GUARD_STRICT=1` to roll back both the worktree and `wt/<slug>` branch on collisions/warnings, or `WT_GUARD_NO_TSC=1` to skip `tsc`.
+- `WorktreeRemove` safely removes clean worktrees (refusing to wipe dirty changes), prunes metadata, and runs `git branch -d` on `wt/*` branches only (preserving unmerged commits with a `stderr` note).
