@@ -1310,6 +1310,7 @@ Notable projects, directories, and resources across the Claude Code ecosystem.
 | [claude-predeploy](https://github.com/IsaacYap90/claude-predeploy) | new | Pre-deploy safety gate for Claude Code — verifies your deploy candidate is a git-descendant of what's actually live (so it can't silently drop a route or feature) and confirms the rollback path works, before you ship. Load-bearing checks are deterministic exit-code scripts; AI agents add code/security/visual/SEO judgment on top. MIT |
 | [AI Agent Safety Starter Pack](https://github.com/el-zachariah/ai-agent-safety-starter-pack) | new | Free repo preflight and command-hook starter pack for Claude Code, Codex, Cursor, and other AI coding agents. Includes a one-minute risk scorecard, red-flag-to-action matrix, handoff playbook, upgrade checklist, and copy-paste agent task prompt. |
 | [ConfigDeck](https://github.com/tepesama/configdeck-cli) | new | Marketplace and directory for Claude Code configs — search 1,200+ subagents, skills, commands, hooks and MCP and install into `.claude/` in one click or via `npx configdeck add`. Portable via agentskills.io, every listing safety-scanned. [configdeck.com](https://configdeck.com) |
+| [safedeps](https://github.com/Jeneidi/safedeps) | new | Grounds dependency choices in live OSV.dev/CVE data so Claude stops suggesting known-vulnerable package versions. Skill + `PreToolUse` hook, stdlib-only, no API key. |
 
 
 ---
