@@ -299,6 +299,7 @@ Over 177 production-ready plugins that extend Claude Code with domain-specific c
 | [web-dev](plugins/web-dev/) | Full-stack web development with app scaffolding and page generation |
 | [whatsapp-claude-plugin](https://github.com/Rich627/whatsapp-claude-plugin) | WhatsApp channel plugin for Claude Code -- connects as a linked device via Baileys v7 with bidirectional messaging, full media support, voice transcription, permission relay, and access control |
 | [ai-notify](https://github.com/Helias/ai-notify) | Sound alerts when Claude Code, Codex, or opencode finish or need attention — only when the terminal is unfocused. Linux, macOS, and Windows, hook-based, one-command install |
+| [sessionmem](https://github.com/catfish-1234/sessionmem) | Local-first MCP server that watches coding sessions and injects a compact summary at the start of each new session. 85.6% token reduction, SQLite storage, no cloud. Works with Claude Code, Cursor, Cline, Windsurf |
 | [workflow-optimizer](plugins/workflow-optimizer/) | Development workflow analysis and optimization recommendations |
 | [background-timer](https://github.com/culminationAI/background-timer) | Background timer with task notifications -- set delayed checks without blocking conversation |
 | [claude-sounds](https://github.com/culminationAI/claude-sounds) | Audio feedback for Claude Code hooks -- 10 events, 21 sounds, random rotation, customizable (macOS) |
