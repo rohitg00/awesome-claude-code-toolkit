@@ -49,7 +49,7 @@ After cloning, [install a skill](#installing-skills) in your project or use the 
 - [Hooks](#hooks) (20 scripts)
 - [Rules](#rules) (15)
 - [Templates](#templates) (7)
-- [MCP Configs](#mcp-configs) (17)
+- [MCP Configs](#mcp-configs) (18)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
 - [Companion Apps & GUIs](#companion-apps--guis)
@@ -1103,7 +1103,7 @@ cp templates/claude-md/standard.md CLAUDE.md
 
 ## MCP Configs
 
-Seventeen curated Model Context Protocol server configurations.
+Eighteen curated Model Context Protocol server configurations.
 
 | Config | File | Servers Included |
 |--------|------|-----------------|
@@ -1124,6 +1124,7 @@ Seventeen curated Model Context Protocol server configurations.
 | E-Commerce | [`ecommerce.json`](mcp-configs/ecommerce.json) | BuyWhere product search & price comparison, HitPay hosted MCP server for APAC payments & commerce |
 | LLM Cost | [`llm-cost.json`](mcp-configs/llm-cost.json) | llm-prices: look up and compare API costs across 167 models from 23 providers before making calls |
 | Agent Memory | [`lians-memory.json`](mcp-configs/lians-memory.json) | Lians: local SQLite memory with current and point-in-time recall, inspect/correct/delete tools, and memory receipts |
+| Marketing | [`marketing.json`](mcp-configs/marketing.json) | Adspy hosted MCP server for public ad and organic post research (OAuth, paid plan) |
 
 ---
 
@@ -1186,7 +1187,7 @@ claude-code-toolkit/               850+ files
     scripts/                       19 Node.js scripts
   rules/                           15 coding rules
   templates/claude-md/             7 CLAUDE.md templates
-  mcp-configs/                     17 server configurations
+  mcp-configs/                     18 server configurations
   contexts/                        5 context modes
   examples/                        3 walkthrough examples
   setup/                           Interactive installer
