@@ -1093,6 +1093,7 @@ claude-code-toolkit/               850+ files
 | [Hearwire](https://github.com/writtenonwater99/hearwire-public) | Voice / Desktop & iOS | Free, local CPU voice layer for Claude Code, Codex, and T3 Code with driverless background audio muffling |
 | [Agent Guild](https://github.com/oddessentials/agent-guild) | 3 | Your coding agents, at work on every screen and in a living world. Runs Claude Code, Codex CLI, Antigravity CLI, Grok Build, Docker Agent and your shells on your own computer, and opens them on every screen you own. Agent Guild: The Yard turns every session into a character you can watch, follow and open. Free, AGPL-3.0. [Website](https://agentguild.oddessentials.ai/) |
 | [c9s](https://github.com/StefanoGuerrini/c9s) | new | Terminal dashboard for Claude Code sessions, inspired by k9s. Shows every session across every project in one view, opens each one in its own tmux window, and surfaces live status (processing / waiting / done) from Claude Code hooks. Single Go binary plus tmux, no daemon, reads `~/.claude/` directly. macOS + Linux, MIT. Homebrew: `brew install stefanoguerrini/tap/c9s`. |
+| [AI Usage Menu](https://github.com/navbuildz/ai-usage-menu) | new | Native macOS menu bar app for Claude Code and Codex plan limits (5h session, weekly, per-model). Reads the numbers from `/usage` and local Codex session logs, with no cookie, token or API key, plus a pace line and Dock gauge. MIT |
 
 ---
 
