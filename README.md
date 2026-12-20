@@ -1086,6 +1086,7 @@ claude-code-toolkit/               850+ files
 | [Oh My Claudian](https://github.com/lee259/oh-my-claudian) | 20 | Obsidian community plugin for running Claude Code, Codex, Cursor Agent, OpenCode, Pi, and other local coding agents inside your vault. Supports `@` note mentions, inline word-level edit diffs, collapsible tool activity, provider readiness checks, and vault-aware backlink/frontmatter actions. MIT |
 | [Olympus Coder](https://github.com/martianacademy/olympus-coder) | new | Open-source (Apache-2.0) desktop workbench and zero-Electron headless VPS server for Claude Code, Codex, Antigravity, and 18+ ACP coding agents. Shared project memory, multi-agent sub-session orchestration, Git worktree chats, per-hunk diff review, 1-click fresh context carryover, embedded terminals, and phone/browser access over local LAN (HTTP) or an E2E-encrypted relay |
 | [Gold VM Manager](https://github.com/wbw20000/gold-vm-manager) | - | Free open-source macOS GUI for Apple Silicon VMs (Tart): isolated VM sandboxes for Claude Code, Codex and other coding agents, one-click templates, instant rebuilds, multi-agent task dispatch |
+| [KinetAios](https://github.com/phinn/KinetAios) | 13+ | Local-first Electron dashboard (GPL-3.0, Windows/macOS) managing Claude Code and Codex as separate desktop conversations -- each conversation resumes its own CLI session, per-session model switching, MCP client & server, skills, SQLite (FTS5) history search; also ships a built-in ReAct engine for direct provider access |
 
 ---
 
