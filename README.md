@@ -1068,6 +1068,7 @@ claude-code-toolkit/               850+ files
 | [MulmoTerminal](https://github.com/receptron/mulmoterminal) | new | Browser terminal for running several Claude Code and Codex sessions at once. Grid of live PTYs colour-coded by state (working / needs input / done), cockpit roster with AI summaries and PR phase, tmux persistence, git worktree isolation with one-click PRs, per-session cost and context readouts, and Web Push to your phone. Local-only, MIT |
 | [antiburn](https://github.com/antiburn/antiburn) | 160+ | Free, local desktop app that checks Claude Code sessions for common causes of token burn: sessions too deep, overpowered subagents, broken caching, and unused MCPs, skills, and tools. Also supports Codex, Cursor, Copilot, Pi, and more. Tauri + Rust, MIT |
 | [Tempest](https://github.com/tempestai-dev/tempest) | 15 | Tauri-based ADE (Agentic Development Environment) that runs CLI coding agents (Claude Code and others) with 64% fewer tokens; embedded xterm.js terminal, token intelligence, isolated DB branches, and multi-agent session management. Apache-2.0. |
+| [Verre](https://github.com/EveningStudy/verre) | 134 | Lightweight (~14 MB) native Rust + Tauri 2 desktop and web UI (`verre serve`) for Claude Code, Codex, and 20+ stdio ACP coding CLIs. Zero prompt/MCP injection (verifiable via raw JSON wire log per thread), `/btw` side questions, side-by-side linked child sessions (`codex exec`), LAN/Tailscale mobile approvals, and local offline voice input. MIT |
 
 ---
 
