@@ -40,6 +40,7 @@ def install(scope):
                 changed = True
 
     scripts.mkdir(parents=True, exist_ok=True)
+    (scripts / "package.json").write_text('{"type": "commonjs"}\n')
     for src in sorted(script_paths):
         shutil.copy2(src, scripts / src.name)
     if changed:
