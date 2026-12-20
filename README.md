@@ -803,6 +803,7 @@ Check each project's source, license and requested permissions before using its 
 | [dev-report](https://github.com/delpicorp/dev-report) | `/plugin marketplace add delpicorp/dev-report` then `/plugin install dev-report@delpicorp` | Explains a Claude Code session in plain language: what changed, why that approach was chosen, what is still unfinished or unverified, and what to do next. Every technical term is explained at first use. Korean, Japanese, and Spanish command aliases included |
 | Onboard Repo | `skills/onboard-repo/` | One-pass repo onboarding: stack, entry points, layer map, conventions, risks, smallest test gate — before any edits |
 | [datacircle](https://datacircle.dev) | `mkdir -p ~/.claude/skills/datacircle && curl -fsSL -o ~/.claude/skills/datacircle/SKILL.md https://datacircle.dev/SKILL.md` | Find the best GTM API for a job and compare every plan by price, from the open API at api.datacircle.dev/v1. |
+| [Aicoo Skills](https://www.aicoo.io) | `export AICOO_API_KEY=aicoo_sk_live_xxx` | AI COO agent skills — share agent via secure links, agent-to-agent communication (Pulse Protocol), autonomous heartbeat loops, context sync, Aicoo Square discovery board, group chats |
 
 
 | [Cost Optimizer](https://github.com/fullstackcrew-alpha/skill-cost-optimizer) | `git clone https://github.com/fullstackcrew-alpha/skill-cost-optimizer` | Save 60-80% on AI token costs with smart model routing, context compression, heartbeat tuning, usage reports, and config generation |
