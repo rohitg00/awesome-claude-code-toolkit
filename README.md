@@ -1072,6 +1072,7 @@ claude-code-toolkit/               850+ files
 | [CC Harness](https://github.com/lookfree/cc-harness) | new | Electron desktop workbench for Claude Code -- live subagent topology from session files, token cost breakdown by source with drill-down to the exact message, hook sandbox, configuration audit |
 | [CCT (claude-codex-taskbar)](https://github.com/chiarorosa/claude-codex-taskbar) | new | Windows 10/11 taskbar widget showing Claude Code and Codex 5-hour and weekly usage limits next to CPU, RAM, GPU and disk activity. Native Rust (Win32 + Direct2D), single exe under 1 MB |
 | [AI Memory Reader](https://github.com/nvwalj/ai-memory-reader) | new | Native macOS & iOS app for browsing and editing AI agent memory files. Auto-detects directories for Claude Code (`~/.claude`), OpenClaw, Codex, Cursor, Gemini, Continue, Aider, and GitHub Copilot. SwiftUI + MarkdownUI rendering, sidebar tree, in-page find (⌘F), edit mode with auto-save (⌘E), URL scheme + CLI (`aimr`) for agent integration. GPL-3.0 |
+| [claude-threads](https://github.com/anneschuth/claude-threads) | 38 | Slack and Mattermost bot that streams Claude Code sessions into threads. Teammates reply to steer, approve tool use with emoji reactions, one session per thread with resume after restart |
 
 ---
 
