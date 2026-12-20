@@ -1102,6 +1102,7 @@ claude-code-toolkit/               850+ files
 | [Orchia](https://github.com/MPoulhazan/orchia) | new | Local web dashboard for running several Claude Code sessions at once, grouped by project. Shows which sessions are working, waiting on you or done, answers permission requests from the grid, splits a plan into lots queued one after another, and runs a session in its own git worktree to merge later. `npx orchia`. MIT, binds to 127.0.0.1, no telemetry |
 | [Claudette](https://github.com/Olorin-ai-git/claudette) | 3 | Native iOS/Android/Apple TV mobile control plane for local CLI coding-agent sessions over SSH — real PTY plus context/cost gauge, agent tree, voice, and Take the Wheel handoff. Companion CLI `npx claudette setup`; site [claudettemobile.com](https://claudettemobile.com). App BUSL-1.1 ([disclosure](https://claudettemobile.com/security)); CLI MIT |
 | [ClaudeVoice](https://github.com/sunlinhua-dotcom/claudevoice) | new | Global voice + phone-push notifications for Claude Code. Hooks (Stop/Notification/SubagentStop) announce which session finished or needs input, across every project. macOS-first, free (Edge TTS, no API key), zero-dependency Node, MIT |
+| [Dario Paint](https://github.com/Claude-Mem/dario-paint) | new | Local web editor for Claude Code skills. Opens a SKILL.md as a notebook page; paint over a section and Claude rewrites it as a plain brief or as the principle behind it, with stamps to erase, promote and demote. Edits copies, never the installed skill. Bun, MIT |
 
 ---
 
