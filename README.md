@@ -1065,6 +1065,7 @@ claude-code-toolkit/               850+ files
 | [Verre](https://github.com/EveningStudy/verre) | 134 | Lightweight (~14 MB) native Rust + Tauri 2 desktop and web UI (`verre serve`) for Claude Code, Codex, and 20+ stdio ACP coding CLIs. Zero prompt/MCP injection (verifiable via raw JSON wire log per thread), `/btw` side questions, side-by-side linked child sessions (`codex exec`), LAN/Tailscale mobile approvals, and local offline voice input. MIT |
 | [Helicon](https://github.com/HarjjotSinghh/helicon) | 95 | Free, MIT-licensed desktop and web client for Muse Code, Meta's terminal coding agent (unofficial, not affiliated with Meta) |
 | [ctop](https://github.com/aakashadesara/ctop) | new | htop for AI coding agents. Monitor Claude Code and Codex CLI sessions with real-time CPU, memory, token usage, context window tracking, and cost estimates. Zero dependencies, pure Node.js |
+| [OneBrain Rooms](https://github.com/0xTaoZ/onebrain-rooms) | 50 | Local-first macOS desktop workspace (Tauri + Rust) where Claude Code, Codex, and Gemini collaborate in one room, review each other's diffs, and share git-tracked Markdown memory (`AGENTS.md` convention). Runs on existing CLI subscriptions (no API keys) with per-agent read cursors cutting input tokens by 80.9% versus full-history rereading in a fixed 100-turn replay. Apache-2.0 |
 
 ---
 
