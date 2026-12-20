@@ -1128,6 +1128,7 @@ claude-code-toolkit/               850+ files
 | [Tokens 4 Breakfast](https://www.tokens4breakfast.app) | new | Menu bar tracker for token usage, spend, subscriptions & Claude Code rate-limit pressure across 8 providers (Claude Code, OpenAI, Cursor, Copilot, Gemini, DeepSeek, Mistral, OpenRouter). Get Claude Code usage insights per project and per model. Local-first, private, offline, no login, no cloud, no subscriptions |
 | [Skim](https://skim.md) | - | Free, open-source browser extension (Chrome/Firefox) that live-renders the markdown files Claude Code writes (plans, reports) right in the browser, with a Copy-for-AI button to send the rendered doc back into your next prompt. |
 | [Runnock](https://runnock.com) | - | macOS notch status island for Claude Code, Codex and 13 more agents. Approve tool calls and answer questions from the notch, live transcript, per-turn change summary, usage-limit alerts. Free for Claude Code and Codex |
+| [Presto](https://prestopanel.com) | - | Native macOS panel for Claude Code. Type a few letters to find and resume any chat, answer chats waiting on a permission without opening them, and keep several accounts in one list with each one's 5-hour and weekly limits. Paid ($29 once), 14-day free trial |
 
 ---
 
