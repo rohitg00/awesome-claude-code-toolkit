@@ -1077,6 +1077,7 @@ claude-code-toolkit/               850+ files
 | [aimux](https://github.com/Digital-Threads/aimux) | 11 | Local orchestrator for multiple Claude Code subscriptions. Shared agents/skills/commands with isolated auth, plus cross-profile session resume so a different subscription can continue the same conversation when you hit a rate limit. |
 | [Superagent](https://github.com/pungme/superagent-desktop) | 24 | Open-source macOS desktop app giving Claude Code and Codex a real browser to navigate and drive, an iOS Simulator to install and screenshot apps in, and a phone companion app + relay for remote monitoring. Electron + SwiftUI, MIT |
 | [KittyClaw](https://github.com/Ekioo/KittyClaw) | new | Self-hosted kanban board where Claude Code agents are team members — per-agent roles (SKILL.md), persistent memory per agent, declarative automation engine, scheduled tickets, per-ticket token cost tracking. .NET/Blazor, MIT |
+| [NestMux](https://github.com/GeronimoDiClemente/raven-nest) | 32 | Cross-platform (Windows/macOS/Linux) multi-agent workspace. Runs Claude Code, Codex, Gemini, Copilot and OpenCode in one resizable pane grid, each with an isolated HOME and account. Git worktrees, diff viewer, MCP management, live terminal sharing and team presence |
 
 ---
 
