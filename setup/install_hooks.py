@@ -44,7 +44,13 @@ def install(scope):
                 changed = True
 
     scripts.mkdir(parents=True, exist_ok=True)
-    (scripts / "package.json").write_text('{"type": "commonjs"}\n')
+    package_file = scripts / "package.json"
+    package = json.loads(package_file.read_text()) if package_file.exists() else {}
+    if not isinstance(package, dict):
+        raise ValueError("hook package.json must contain a JSON object")
+    if package.get("type") != "commonjs":
+        package["type"] = "commonjs"
+        package_file.write_text(json.dumps(package) + "\n")
     for src in sorted(script_paths):
         shutil.copy2(src, scripts / src.name)
     if changed:
