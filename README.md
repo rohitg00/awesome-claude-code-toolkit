@@ -1291,6 +1291,7 @@ Notable projects, directories, and resources across the Claude Code ecosystem.
 | [clawleak](https://github.com/tranhoangtu-it/clawleak) | new | Zero-dependency offline secret scanner and lossless JSON/JSONL redactor for Claude Code (.claude/settings.local.json, ~/.claude/projects/*.jsonl), Cursor, Codex, Gemini CLI, and MCP configs, with a PreToolUse hook. `npx clawleak`. MIT |
 | [centsible](https://github.com/ntrieuvi97/centsible) | new | Experience-driven cost and token optimization for AI coding agents (Claude Code, Google Antigravity, OpenClaw). Ephemeral micro-skills, deterministic loop guards & verified dollar ROI telemetry. Zero dependencies. MIT |
 | [50 Dark Themes for Claude Code](https://github.com/notgabriels-sys/claude-code-50-dark-themes) | New | MIT-licensed pack of 50 native Claude Code themes with semantic status colors, a [visual gallery](https://notgabriels-sys.github.io/claude-code-50-dark-themes/), and a [stable v1.0.0 release](https://github.com/notgabriels-sys/claude-code-50-dark-themes/releases/tag/themes-plugin-v1.0.0). Install with `/plugin marketplace add notgabriels-sys/claude-code-50-dark-themes`, then `/plugin install 50-dark-themes@notgabriels-themes`. |
+| [cc-context-telemetry](https://github.com/alagiz/cc-context-telemetry) | new | Pure-shell, zero-dependency Claude Code statusLine wrapper. Prepends context-window usage, 5h and 7d rate-limit percentages with reset countdowns, and the active model to your existing statusline. Writes per-session telemetry for hooks. MIT |
 
 
 ---
