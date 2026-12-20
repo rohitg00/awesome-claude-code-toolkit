@@ -1060,6 +1060,7 @@ claude-code-toolkit/               850+ files
 | [claude-code-notifier](https://github.com/saiso/claude-code-notifier) | new | Native macOS notifier for Claude Code. Swift + UserNotifications, custom Heroicons-derived icon (SF Symbols–free), click-through to your IDE (VS Code, Cursor, Windsurf, JetBrains, iTerm2, Terminal) via bundle ID swap, per-event sound labels, hardened inputs (allowlists, length caps, control-character stripping). Universal binary (arm64 + x86_64), macOS 12+, MIT |
 | [ToutKit](https://github.com/toutkit/toutkit) | new | Desktop notebook for AI CLIs (Claude Code, Codex, Gemini). Pairs a sidebar of notes with a built-in terminal and an in-app webview that renders whatever the AI writes — each note is a self-contained folder with its own SQLite, key/value store, attached files, and scripts, so a note can grow from a static page into a sortable table, dashboard, or research tool. Local-first, AGPL-3.0 |
 | [Orkas](https://github.com/Orkas-AI/Orkas) | ![GitHub stars](https://img.shields.io/github/stars/Orkas-AI/Orkas?style=flat-square) | Open-source, local-first desktop AI workspace whose Commander coordinates specialist agents and local Claude Code sessions through one chat. |
+| [qwen-audio-agent](https://github.com/QwenAudio/qwen-audio-agent) | 1,900+ | Full-duplex voice interface for Claude Code and other ACP agents -- talk hands-free with barge-in, spoken permission prompts, async task results read back, and a local wake word (sherpa-onnx). macOS desktop app, terminal TUI, and web UI |
 
 ---
 
