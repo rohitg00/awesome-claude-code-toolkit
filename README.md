@@ -833,6 +833,7 @@ Twenty-one hook scripts covering all eight Claude Code lifecycle events. Place `
 
 If you prefer a typed, npm-installable foundation for writing hooks rather than raw scripts:
 
+- [sipcode](https://github.com/Anuj7411/sipcode) — A PreToolUse hook and CLI that caps verbose tool output and dedups same-session file re-reads to keep Claude Code's context clean. Ships 15 MCP tools and a reproducible benchmark; about 62% median tool-output savings. MIT, zero network calls in normal use.
 - [claude-code-hooks](https://github.com/Payshak/claude-code-hooks) — TypeScript SDK with `defineHook()`, typed event payloads for all 5 hook events, response builders, and unit-testable `.handle()` method. Zero dependencies.
 - [EchoCoding](https://github.com/launsion-boop/EchoCoding) — Audio layer for coding agents with hook-triggered SFX, ambient soundscape, and optional cloud TTS/ASR voice interaction. Works with Claude Code hooks and also supports Cursor/Windsurf, Codex CLI, and Gemini CLI.
 
