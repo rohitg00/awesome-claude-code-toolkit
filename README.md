@@ -1061,6 +1061,7 @@ claude-code-toolkit/               850+ files
 | [ToutKit](https://github.com/toutkit/toutkit) | new | Desktop notebook for AI CLIs (Claude Code, Codex, Gemini). Pairs a sidebar of notes with a built-in terminal and an in-app webview that renders whatever the AI writes — each note is a self-contained folder with its own SQLite, key/value store, attached files, and scripts, so a note can grow from a static page into a sortable table, dashboard, or research tool. Local-first, AGPL-3.0 |
 | [Orkas](https://github.com/Orkas-AI/Orkas) | ![GitHub stars](https://img.shields.io/github/stars/Orkas-AI/Orkas?style=flat-square) | Open-source, local-first desktop AI workspace whose Commander coordinates specialist agents and local Claude Code sessions through one chat. |
 | [qwen-audio-agent](https://github.com/QwenAudio/qwen-audio-agent) | 1,900+ | Full-duplex voice interface for Claude Code and other ACP agents -- talk hands-free with barge-in, spoken permission prompts, async task results read back, and a local wake word (sherpa-onnx). macOS desktop app, terminal TUI, and web UI |
+| [Agent Teams](https://github.com/777genius/agent-teams-ai) | 996 | Free desktop app for autonomous AI agent teams across Claude, Codex, and OpenCode. Give high-level commands; agents handle Kanban tasks, messaging, code review, and logs. Supports 200+ models and 75+ LLM providers |
 
 ---
 
