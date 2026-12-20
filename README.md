@@ -1,6 +1,6 @@
 # Claude Code Toolkit
 
-**The most comprehensive toolkit for Claude Code -- 135 agents, 35 curated skills (+400,000 via [SkillKit](https://agenstskills.com)), 42 commands, 176+ plugins, 20 hooks, 15 rules, 7 templates, 15 MCP configs, 26 companion apps, 53 ecosystem entries, and more.**
+Agents, skills, commands, plugins, hooks and configuration examples for Claude Code. Start with [one skill in your project](#installing-skills) or browse the [community collection](#community-skills).
 
 <p align="center">
   <a href="https://trendshift.io/repositories/21839" target="_blank"><img src="https://trendshift.io/api/badge/repositories/21839" alt="rohitg00%2Fawesome-claude-code-toolkit | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
@@ -36,11 +36,7 @@
 git clone https://github.com/rohitg00/awesome-claude-code-toolkit.git ~/.claude/plugins/claude-code-toolkit
 ```
 
-**One-liner:**
-
-```bash
-curl -fsSL https://raw.githubusercontent.com/rohitg00/awesome-claude-code-toolkit/main/setup/install.sh | bash
-```
+After cloning, [install a skill](#installing-skills) in your project or use the [interactive setup](#setup) for your account.
 
 ---
 
@@ -48,7 +44,7 @@ curl -fsSL https://raw.githubusercontent.com/rohitg00/awesome-claude-code-toolki
 
 - [Plugins](#plugins) (176+)
 - [Agents](#agents) (135)
-- [Skills](#skills) (35 curated + 28 community)
+- [Skills](#skills) and [Community Skills](#community-skills)
 - [Commands](#commands) (42)
 - [Hooks](#hooks) (20 scripts)
 - [Rules](#rules) (15)
@@ -542,7 +538,7 @@ Reference an agent in your `CLAUDE.md`:
 
 ## Skills
 
-Thirty-five curated skill modules included in this repo, with access to **400,000+ additional skills** via the [SkillKit marketplace](https://agenstskills.com). Each included skill teaches Claude Code domain-specific patterns with code examples, anti-patterns, and checklists.
+Browse the [skills directory](skills/) for the full set of bundled skills. Each folder contains a `SKILL.md` that you can read before installing it.
 
 | Skill | Directory | What It Teaches |
 |-------|-----------|-----------------|
@@ -583,12 +579,30 @@ Thirty-five curated skill modules included in this repo, with access to **400,00
 | Data Engineering | `skills/data-engineering/` | ETL pipelines, Spark, star schema, data quality |
 | LLM Integration | `skills/llm-integration/` | Streaming, function calling, RAG, cost optimization |
 
+### Installing Skills
+
+After the [manual clone](#quick-install), run these commands from the root of the project where you want to use [TDD Mastery](skills/tdd-mastery/SKILL.md).
+
+```bash
+toolkit="$HOME/.claude/plugins/claude-code-toolkit"
+skill=tdd-mastery
+mkdir -p .claude/skills
+dest=".claude/skills/$skill"
+if [[ ! -e "$dest" && ! -L "$dest" ]]; then
+  cp -R "$toolkit/skills/$skill" "$dest"
+fi
+```
+
+This copies the whole folder and skips an existing skill or symlink. To install another bundled skill, set `skill` to its folder name.
+
 ### Community Skills
+
+Check each project's source, license and requested permissions before using its installation instructions.
 
 | Skill | Install | What It Teaches |
 |-------|---------|------------------|
 | [deep-dive](https://github.com/kimsb2429/deep-dive-skill) | `git clone https://github.com/kimsb2429/deep-dive-skill && cp -r deep-dive-skill/deep-dive ~/.claude/skills/` | DAG-based deep research — breaks questions into a dependency graph, runs parallel subagents, identifies gaps, writes a sourced report. Single markdown file, no external APIs or MCP servers. |
-| [Reepl - LinkedIn Content Creation](https://github.com/reepl-io/skills) | `npx skillkit@latest install reepl-io/skills` | 18 tools for LinkedIn content management: drafts, publishing, scheduling, voice profiles, contacts, collections, templates, and AI image generation |
+| [Reepl - LinkedIn Content Creation](https://github.com/reepl-io/skills) | `npx skills add reepl-io/skills` | 18 tools for LinkedIn content management: drafts, publishing, scheduling, voice profiles, contacts, collections, templates, and AI image generation |
 | [avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing) | `git clone https://github.com/conorbronsdon/avoid-ai-writing ~/.claude/skills/avoid-ai-writing` | AI writing pattern detection and rewriting (21 categories, 43 replacements) |
 | [CCM](https://github.com/dr5hn/ccm) | `npx skills add dr5hn/ccm@ccm` | Multi-account management, session cleanup, health checks, environment snapshots, permissions audit for Claude Code |
 | [cc-inspect](https://github.com/howardpen9/cc-inspect) | `git clone https://github.com/howardpen9/cc-inspect ~/.claude/skills/cc-inspect` | Inspect all installed Claude Code skills, plugins, MCP servers, commands, and hooks in a browser dashboard. Scope-aware (user/project/local), zero dependencies (pure bash + python3), generates self-contained HTML |
@@ -676,26 +690,6 @@ Thirty-five curated skill modules included in this repo, with access to **400,00
 | [BlogBurst](https://github.com/shensi8312/blogburst-claude-skill) | `git clone https://github.com/shensi8312/blogburst-claude-skill ~/.claude/skills/blogburst` | Autonomous social media manager for Twitter/Bluesky/Telegram/Discord — writes posts, replies, learns what works. Replaces a $500-1,500/mo freelance SMM for $29-99/mo. Public endpoints demo content before signup. |
 | [Gear Foundation Skills](https://github.com/gear-foundation/vara-skills) | [Repo](https://github.com/gear-foundation/vara-skills) | 21 skills teaching AI coding agents to build and ship Rust smart contracts on Vara Network with Gear/Sails. Covers planning, implementation, testing, frontend, indexing, on-chain deployment, and safe program evolution. MIT. |
 | [Superpower Builder](https://github.com/redhuntlabs/superpower-builder) | `/plugin marketplace add redhuntlabs/superpower-builder` then `/plugin install superpower-builder@superpower-builder` | Interview-driven meta-builder that turns recurring tasks into reusable `SKILL.md` files. Routes by workflow/discipline/content/subagent kind, then pressure-tests baseline-without-skill vs. with-skill before saving. MIT, no telemetry. |
-
-### Installing Skills
-
-**Browse and install via SkillKit** (recommended):
-
-```bash
-npx skillkit@latest install claude-code-toolkit/tdd-mastery
-```
-
-### 15,000+ Skills via SkillKit Marketplace
-
-This toolkit includes 35 curated skills. For access to **400,000+ additional skills** across every domain, use [SkillKit](https://agenstskills.com):
-
-```bash
-npx skillkit@latest                    # Launch interactive TUI
-npx skillkit@latest search "react"     # Search 400,000+ skills
-npx skillkit@latest recommend          # AI-powered skill recommendations
-```
-
-Browse the full marketplace at [agenstskills.com](https://agenstskills.com). SkillKit supports 32+ AI coding agents including Claude Code, Cursor, Codex, Gemini CLI, and more.
 
 ---
 
@@ -973,11 +967,11 @@ Three walkthrough examples demonstrating real toolkit usage.
 
 ## Setup
 
-```bash
-bash setup/install.sh
-```
+The [interactive installer](setup/install.sh) prompts you to copy commands, hooks, rules, templates and a sample MCP configuration into `~/.claude/`. Back up any custom files first, since it can overwrite them. For project skills, follow [Installing Skills](#installing-skills).
 
-The interactive installer clones the repo, symlinks configs, and installs plugins.
+```bash
+bash "$HOME/.claude/plugins/claude-code-toolkit/setup/install.sh"
+```
 
 ---
 
@@ -997,7 +991,7 @@ claude-code-toolkit/               850+ files
     business-product/              12 agents
     orchestration/                 8 agents
     research-analysis/             11 agents
-  skills/                          35 SKILL.md files
+  skills/                          Bundled skills, each with a SKILL.md
   commands/                        42 commands across 8 categories
   hooks/
     hooks.json                     25 hook entries
@@ -1241,4 +1235,4 @@ Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines
 
 ## License
 
-[Apache-2.0](LICENSE) · [Project support](SPONSORS.md)
+[Apache-2.0](LICENSE) · [Disclaimer](DISCLAIMER.md) · [Project support](SPONSORS.md)
