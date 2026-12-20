@@ -1007,7 +1007,7 @@ toolkit="$HOME/.claude/plugins/claude-code-toolkit"
 bash "$toolkit/setup/install.sh" --hooks --project
 ```
 
-Run this from your project root to merge into `.claude/settings.json`. Use `--hooks --user` to merge into `~/.claude/settings.json` for all projects instead. The installer preserves existing settings and copies the Node.js and Python scripts into the corresponding `.claude/hooks/claude-code-toolkit/` directory.
+Run this from your project root to merge into `.claude/settings.json`. Use `--hooks --user` to merge into `settings.json` in your user config directory (`${CLAUDE_CONFIG_DIR:-$HOME/.claude}`) instead. The installer preserves existing settings and copies the Node.js and Python scripts into `hooks/claude-code-toolkit/` under the selected config directory.
 
 ### Quick Setup with cc-safe-setup
 
@@ -1154,7 +1154,7 @@ Three walkthrough examples demonstrating real toolkit usage.
 
 ## Setup
 
-The [interactive installer](setup/install.sh) prompts you to copy commands, hooks, rules, templates and a sample MCP configuration into `~/.claude/`. Hooks are merged into settings; back up any custom command, rule, or template files that share a name with the toolkit's. For project skills, follow [Installing Skills](#installing-skills).
+The [interactive installer](setup/install.sh) prompts you to copy commands, hooks, rules, templates and a sample MCP configuration into `~/.claude/` (or `CLAUDE_CONFIG_DIR` if set). Hooks are merged into settings; back up any custom command, rule, or template files that share a name with the toolkit's. For project skills, follow [Installing Skills](#installing-skills).
 
 ```bash
 bash "$HOME/.claude/plugins/claude-code-toolkit/setup/install.sh"

@@ -12,7 +12,11 @@ PLUGIN_ROOT = "${CLAUDE_PLUGIN_ROOT}"
 
 
 def install(scope):
-    config = (Path.cwd() if scope == "project" else Path.home()) / ".claude"
+    if scope == "project":
+        config = Path.cwd() / ".claude"
+    else:
+        user_config = os.environ.get("CLAUDE_CONFIG_DIR")
+        config = Path(user_config).resolve() if user_config else Path.home() / ".claude"
     scripts = config / SCRIPT_DIR
     settings = (config / "settings.json").resolve()
     original = json.loads(settings.read_text()) if settings.exists() else {}
