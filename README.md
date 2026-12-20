@@ -42,7 +42,7 @@ After cloning, [install a skill](#installing-skills) in your project or use the 
 
 ## Table of Contents
 
-- [Plugins](#plugins) (176+)
+- [Plugins](#plugins) (177+)
 - [Agents](#agents) (135)
 - [Skills](#skills) and [Community Skills](#community-skills)
 - [Commands](#commands) (42)
@@ -63,7 +63,7 @@ After cloning, [install a skill](#installing-skills) in your project or use the 
 
 ## Plugins
 
-Over 176 production-ready plugins that extend Claude Code with domain-specific capabilities.
+Over 177 production-ready plugins that extend Claude Code with domain-specific capabilities.
 
 ### Featured
 
@@ -124,6 +124,7 @@ Over 176 production-ready plugins that extend Claude Code with domain-specific c
 | [DashClaw](https://github.com/ucsandman/DashClaw) | Fail-closed approval layer for unattended Claude Code runs. PreToolUse hooks guard each tool call against org policy before it executes (exit 2 on block), with one-click remote approval from web, phone PWA, Telegram, or Discord, a signed replayable decision ledger, and prompt-injection scanning on by default. Plugin + hooks installer, MIT. |
 | [ditto](https://github.com/ohad6k/ditto) | Mines local Claude Code and Codex histories into private, evidence-backed user profiles. Native Claude Code and Codex plugins, CLI, and local MCP server. |
 | [memory-eternal](https://github.com/EternalNight996/memory-eternal) | Local-first long-term memory for Claude Code: conversations distill into knowledge cards, agents propose and humans approve, only approved cards are ever recalled. Recall runs on SQLite FTS5/BM25 with zero model calls (measured p50 2.3 ms over 2,321 cards), every status change lands in an immutable audit log; ships an MCP server, hooks and a skill, one vault shared with Codex and Cursor. |
+| [TabRetake](https://github.com/gnawbit/tabretake) | Turn editable JSON steps into repeatable web app demo GIFs and 9:16 videos — demo-as-code for READMEs, with an Agent Skill for Claude Code, Codex and Cursor. |
 | [claude-ops](https://github.com/Lifecycle-Innovations-Limited/claude-ops) | Business operating system plugin for Claude Code. Morning briefings, unified inbox, autonomous PR merge, infrastructure monitoring, and YOLO autonomous mode. |
 | [claude-scaffold](https://github.com/pyramidheadshark/claude-scaffold) | npx CLI that deploys CLAUDE.md, hooks, and 18 domain skills to any repository in one command. Skills auto-activate via hooks based on project context. Cross-repo sync via `update --all`. Install: `npx claude-scaffold init` |
 | [claude-recap](https://github.com/hatawong/claude-recap) | Per-topic session memory using Shell hooks — archives each conversation topic as a separate Markdown summary. Two hooks, bash + Node.js, 100% local |
