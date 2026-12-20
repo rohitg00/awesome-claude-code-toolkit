@@ -1275,6 +1275,7 @@ claude-code-toolkit/               850+ files
 | [Foxpit](https://foxpit.dev) | - | Desktop app (Windows, macOS, Linux) that runs Claude Code, Codex and OpenCode as one team in real terminals. A lead agent splits the task, each agent can get its own git worktree, shared project memory, live status in a 3D office, and resume after usage limits. Agent events stay on 127.0.0.1 and there is no telemetry; sign-in and update checks go online. Paid, 3 days free without a card |
 | [Cawide](https://cawide.dev) | new | Native iPhone app and open source CLI to run Claude Code on your computer and control it from your phone with a real 120 Hz terminal, one-tap approvals, and git diff review. |
 | [AgentGrid](https://agentgrid.sh) | - | Infinite zoomable canvas desktop app (Electron, macOS/Linux/Windows) for orchestrating multiple Claude Code agents in parallel. A master orchestrator pane spawns role-based workers (builder, QA, reviewer) over an MCP tool surface, each in its own git worktree. Integrated terminals and Playwright-driven browser panes live on the same canvas. Also runs the OpenAI Codex SDK. Free tier available |
+| [VibeScreen](https://screenride.net/vibescreen/) | new | iPhone, iPad and Apple Watch remote for the coding agents running in your Mac's terminal (Claude Code, Codex, Gemini CLI, opencode and more). Watch each session live, answer questions, press keys, hold to talk, and get notified when an agent finishes or needs you. Free Mac app; the iOS app is free for one Mac, with a paid Pro tier |
 
 ---
 
