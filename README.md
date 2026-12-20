@@ -1315,6 +1315,7 @@ Notable projects, directories, and resources across the Claude Code ecosystem.
 | [SkillSignal Cross-Agent Converter](https://skill-signal.org/tools/converter) | -- | Free, client-side converter between `SKILL.md`, Cursor `.mdc`, Windsurf rules, `AGENTS.md`, GitHub Copilot instructions, and Cline with automatic YAML frontmatter completion |
 | [SkillSignal Security & Permission Linter](https://skill-signal.org/tools/scanner) | -- | Browser-only static risk scanner for `SKILL.md` and agent rules (flags destructive shell commands, credential reads, outbound requests, and prompt injection) |
 | [Skillselion](https://skillselion.com) | new | Directory of thousands of community-vetted Claude Code skills, MCP servers & marketplaces ranked by real install counts. Its `skillselion-mcp` server lets an agent search and `load_skill` a real SKILL.md mid-task. `npx -y skillselion-mcp` |
+| [Pinthread](https://pinthread.dev/mcp-server/) | -- | Hosted website feedback MCP server for Claude Code. Reviewers pin threaded comments to page elements, and coding agents read, reply to, and resolve them. Remote endpoint: `https://pinthread.dev/mcp` |
 
 
 ---
