@@ -1104,6 +1104,7 @@ claude-code-toolkit/               850+ files
 | [ClaudeVoice](https://github.com/sunlinhua-dotcom/claudevoice) | new | Global voice + phone-push notifications for Claude Code. Hooks (Stop/Notification/SubagentStop) announce which session finished or needs input, across every project. macOS-first, free (Edge TTS, no API key), zero-dependency Node, MIT |
 | [Dario Paint](https://github.com/Claude-Mem/dario-paint) | new | Local web editor for Claude Code skills. Opens a SKILL.md as a notebook page; paint over a section and Claude rewrites it as a plain brief or as the principle behind it, with stamps to erase, promote and demote. Edits copies, never the installed skill. Bun, MIT |
 | [claude-speed](https://github.com/JuDaXia/claude-speed) | new | macOS menu bar app + cross-platform statusline showing Claude Code's true generation speed (tok/s) and first-token latency as separate numbers, via Theil-Sen regression over local session transcripts. Live waiting counter for pending requests, API error surfacing, prompt-cache hit rate, per-model fitting. Zero dependencies, no network access, MIT |
+| [tring](https://github.com/matogen/tring.chat) | new | Browser-based terminal deck for agentic work. Runs up to 16 Claude Code or shell sessions per project, keeps one in focus with the rest as live thumbnails, and turns a tile green when a session finishes and is waiting for input. Local Node daemon owns the PTYs, so reloads lose nothing. `npm i -g tring-chat` |
 
 ---
 
