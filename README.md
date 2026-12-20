@@ -1075,6 +1075,7 @@ claude-code-toolkit/               850+ files
 | [claude-threads](https://github.com/anneschuth/claude-threads) | 38 | Slack and Mattermost bot that streams Claude Code sessions into threads. Teammates reply to steer, approve tool use with emoji reactions, one session per thread with resume after restart |
 | [Belay](https://github.com/PerfectoWeb/Belay) | new | Menu bar app that keeps the Mac awake while Claude Code and other agents run, then lets it sleep when they finish. Auto-detects Claude Code, Codex, Copilot CLI, Cline. Source-available, no telemetry |
 | [aimux](https://github.com/Digital-Threads/aimux) | 11 | Local orchestrator for multiple Claude Code subscriptions. Shared agents/skills/commands with isolated auth, plus cross-profile session resume so a different subscription can continue the same conversation when you hit a rate limit. |
+| [Superagent](https://github.com/pungme/superagent-desktop) | 24 | Open-source macOS desktop app giving Claude Code and Codex a real browser to navigate and drive, an iOS Simulator to install and screenshot apps in, and a phone companion app + relay for remote monitoring. Electron + SwiftUI, MIT |
 
 ---
 
