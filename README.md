@@ -1091,6 +1091,7 @@ claude-code-toolkit/               850+ files
 | [Cowork MCP](https://github.com/slashman413/cowork) | 8 | Self-hosted, local-first multi-agent task queue, web dashboard, and Streamable HTTP MCP hub (`/mcp`) for Claude Code, Codex, Gemini CLI, and Hermes with async task-ID resumption (`get_task`), rate-limit fallback chains, and isolated git worktrees (v1.0.5, MIT) |
 | [AICraft](https://github.com/Easlie114514/AICraft) | — | Desktop AI capability launcher for Windows with Anthropic SDK/Claude API compatibility. Manage LLM Skills, MCP tools, and memory like Minecraft mods. One-click DeepSeek setup, built-in MCP servers, portable exe. MIT. |
 | [Hearwire](https://github.com/writtenonwater99/hearwire-public) | Voice / Desktop & iOS | Free, local CPU voice layer for Claude Code, Codex, and T3 Code with driverless background audio muffling |
+| [Agent Guild](https://github.com/oddessentials/agent-guild) | 3 | Your coding agents, at work on every screen and in a living world. Runs Claude Code, Codex CLI, Antigravity CLI, Grok Build, Docker Agent and your shells on your own computer, and opens them on every screen you own. Agent Guild: The Yard turns every session into a character you can watch, follow and open. Free, AGPL-3.0. [Website](https://agentguild.oddessentials.ai/) |
 
 ---
 
