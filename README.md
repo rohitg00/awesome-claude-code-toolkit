@@ -1478,6 +1478,7 @@ Notable projects, directories, and resources across the Claude Code ecosystem. G
 | [Pinthread](https://pinthread.dev/mcp-server/) | — | Hosted website feedback MCP server for Claude Code. Reviewers pin threaded comments to page elements, and coding agents read, reply to, and resolve them. Remote endpoint: `https://pinthread.dev/mcp` |
 | [Macswarm](https://macswarm.com) | — | Hosted macOS Pods on Apple silicon with the Latest Xcode and iOS Simulators for Claude Code and Codex agents, billed per Pod-hour. |
 | [AI Code With](https://aicodewith.ai/en) | — | Hosted pay-as-you-go unified API for coding agents such as Claude Code, Codex, OpenCode, and Cursor, with documented OpenAI- and Anthropic-compatible endpoints. [Docs](https://docs.aicodewith.ai/en/docs/quickstart). [Pricing](https://aicodewith.ai/en/pricing). |
+| [Perfloop](https://perfloop.ai) | — | Hosted MCP server and Claude Code plugin ([perfloop/plugins](https://github.com/perfloop/plugins)) that finds bugs, security flaws, and performance regressions in repositories and proves each fix with a failing-before/passing-after check or benchmark before opening a pull request. [Docs](https://perfloop.ai/coding-agent-performance). |
 
 
 ---
