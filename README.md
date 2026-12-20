@@ -1066,6 +1066,7 @@ claude-code-toolkit/               850+ files
 | [Helicon](https://github.com/HarjjotSinghh/helicon) | 95 | Free, MIT-licensed desktop and web client for Muse Code, Meta's terminal coding agent (unofficial, not affiliated with Meta) |
 | [ctop](https://github.com/aakashadesara/ctop) | new | htop for AI coding agents. Monitor Claude Code and Codex CLI sessions with real-time CPU, memory, token usage, context window tracking, and cost estimates. Zero dependencies, pure Node.js |
 | [OneBrain Rooms](https://github.com/0xTaoZ/onebrain-rooms) | 50 | Local-first macOS desktop workspace (Tauri + Rust) where Claude Code, Codex, and Gemini collaborate in one room, review each other's diffs, and share git-tracked Markdown memory (`AGENTS.md` convention). Runs on existing CLI subscriptions (no API keys) with per-agent read cursors cutting input tokens by 80.9% versus full-history rereading in a fixed 100-turn replay. Apache-2.0 |
+| [Sillage](https://github.com/MarlBurroW/sillage) | new | Self-hosted, mobile-first web UI that drives the native Claude Code and Codex CLIs on your own machine. Sessions that outlive the client, full-text search over every conversation, an IDE panel (file explorer, editor, diffs, terminal), worktrees, a board the agents read through its own MCP server, and an installable PWA with push. Single Docker container. TypeScript, MIT |
 
 ---
 
