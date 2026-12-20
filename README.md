@@ -1107,6 +1107,7 @@ claude-code-toolkit/               850+ files
 | [tring](https://github.com/matogen/tring.chat) | new | Browser-based terminal deck for agentic work. Runs up to 16 Claude Code or shell sessions per project, keeps one in focus with the rest as live thumbnails, and turns a tile green when a session finishes and is waiting for input. Local Node daemon owns the PTYs, so reloads lose nothing. `npm i -g tring-chat` |
 | [CubeLife](https://github.com/Ivy-Innovation/cubelife) | new | Give AI agents a persistent pixel-art character. MCP server (4 tools), Node/Python SDK, CLI. Characters live in rooms with emotions and creature companions. Desktop overlay, web embed, terminal renderer. `npx cubelife setup claude-code` |
 | [agent-monitor](https://github.com/danielfnfaria/agent-monitor_rust) | new | Lightweight, strictly read-only Rust TUI for watching live Claude Code, Antigravity CLI, and OpenCode sessions and sub-agent trees. Auto-detects active sessions (`--auto`), renders model-colored agent hierarchies with animated pixel-art mascots (Kitty/iTerm2 HD graphics + half-block fallback), compact boxes-only HUD or full event-log view, ~0.2% CPU overhead. Prebuilt macOS/Linux binaries, MIT |
+| [Notchi Pet Farm](https://github.com/EstebanRicom/notchi) | new | macOS notch app that gives each Claude Code session its own pixel pet. Pets wander, grow with context, show subagents as minis and can be picked up; the farm pops out into a lockable, see-through floating window. Swift, GPL-3.0 |
 
 ---
 
