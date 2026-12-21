@@ -1555,3 +1555,6 @@ Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines
 ## License
 
 [Apache-2.0](LICENSE) · [Disclaimer](DISCLAIMER.md) · [Project support](SPONSORS.md)
+- [mcp-doctor](https://github.com/chaladshop/mcp-doctor) - Zero-dependency MCP server & Agent Skill health auditor, stdio JSON-RPC latency benchmarker, and Glama/secret readiness scorer.
+- [prompt-diff](https://github.com/chaladshop/prompt-diff) - Deterministic prompt regression tester, token-cost USD diff benchmarker, and CI quality gate CLI + stdio MCP server.
+- [llms-txt-gen](https://github.com/chaladshop/llms-txt-gen) - One-command `llms.txt` & AEO (AI Search Optimization) generator, validator, and live scorer CLI + stdio MCP server.
