@@ -65,6 +65,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Contributing](#contributing)
 
 ---
+| [MCPCheck](https://github.com/mayleaf/mcpcheck) | new | Zero-dependency CLI, GitHub Action, and 100% client-side auditor for Claude Code / Cursor `mcp.json` files: flags unpinned `npx` commands, leaked tokens, excessive tool permissions, and calculates exact per-turn context-window token bloat. MIT |
 
 ## Plugins
 
