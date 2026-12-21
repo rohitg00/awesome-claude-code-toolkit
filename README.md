@@ -1118,6 +1118,7 @@ Enable only the servers you need: merge their `mcpServers` entries into your pro
 | Observability | [`observability.json`](mcp-configs/observability.json) | Iris eval & observability for agent tracing, quality evaluation, and cost tracking |
 | Security | [`security.json`](mcp-configs/security.json) | Ghidra reverse engineering, Snyk vulnerability scanning, airgap microVM sandbox |
 | Design | [`design.json`](mcp-configs/design.json) | Figma design context, Blender 3D automation |
+| Reference Image Editing | [`reference-image-editing.json`](mcp-configs/reference-image-editing.json) | FLUX reference-image edits and original-task lookup through the metered Ace Data Cloud API |
 | Workflow Automation | [`workflow-automation.json`](mcp-configs/workflow-automation.json) | n8n workflow builder, Pipedream integration |
 | Mobile | [`mobile.json`](mcp-configs/mobile.json) | Android ADB automation, Xcode build tools |
 | Finance | [`finance.json`](mcp-configs/finance.json) | Helium news/markets/options, Chart Library pattern intelligence, Points & Stays travel fine-print, Fetch, Memory |
@@ -1126,6 +1127,8 @@ Enable only the servers you need: merge their `mcpServers` entries into your pro
 | Agent Memory | [`lians-memory.json`](mcp-configs/lians-memory.json) | Lians: local SQLite memory with current and point-in-time recall, inspect/correct/delete tools, and memory receipts |
 | Motion Graphics | [`motion-graphics.json`](mcp-configs/motion-graphics.json) | [NENE Video Claude Motion](https://nene.video/claude-motion): zero-auth remote MCP (`https://mcp.nene.video/mcp`) for 60fps code motion storyboards, snippets, and MP4 / VP9 Alpha export |
 | Marketing | [`marketing.json`](mcp-configs/marketing.json) | Adspy hosted MCP server for public ad and organic post research (OAuth, paid plan) |
+
+The [FLUX MCP source](https://github.com/AceDataCloud/FluxMCP) documents the `uvx` setup and usage. Export the application API key in the environment that launches Claude Code so it can expand `${ACEDATACLOUD_API_TOKEN}` from the sample configuration.
 
 ---
 
