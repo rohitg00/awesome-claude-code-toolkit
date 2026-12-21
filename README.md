@@ -630,6 +630,7 @@ Browse the [skills directory](skills/) for all 42 bundled skills. Each folder co
 | Security Hardening | `skills/security-hardening/` | Input validation, auth patterns, secrets management, CSP |
 | [Prism Scanner](https://github.com/aidongise-cell/prism-scanner) | `pip install prism-scanner` | Agent skill/plugin/MCP security scanner — 39+ rules, AST taint tracking, A-F grading |
 | [mocktrap](https://github.com/realUdachnik/mocktrap) | `skills/mocktrap/` | Block fake green tests (skips, self-mocks, weak asserts) via local Rust AST + `--mutate` Stop-Hook |
+| [StaticBox](https://github.com/staticbox-co/staticbox) | `skills/staticbox/` | Persistent desktop Chrome on a fixed US residential IP for staging QA, authenticated workflows, and live browser handoffs via MCP or CDP |
 | DevOps Automation | `skills/devops-automation/` | Infrastructure as code, GitOps, monitoring, incident response |
 | Continuous Learning | `skills/continuous-learning/` | Session summaries, learning logs, pattern extraction |
 | React Patterns | `skills/react-patterns/` | Hooks, server components, suspense, error boundaries |
@@ -840,6 +841,7 @@ GitHub projects are ordered by repository stars; entries without a GitHub reposi
 | [datacircle](https://datacircle.dev) | `mkdir -p ~/.claude/skills/datacircle && curl -fsSL -o ~/.claude/skills/datacircle/SKILL.md https://datacircle.dev/SKILL.md` | Find the best GTM API for a job and compare every plan by price, from the open API at api.datacircle.dev/v1. |
 | [Aicoo Skills](https://www.aicoo.io) | `export AICOO_API_KEY=aicoo_sk_live_xxx` | AI COO agent skills — share agent via secure links, agent-to-agent communication (Pulse Protocol), autonomous heartbeat loops, context sync, Aicoo Square discovery board, group chats |
 | [chrome-relay](https://chrome-relay.kushalsm.com/) | `npx skills add chrome-relay` | Drive your already-open Chrome session — cookies, SSO, extensions, localhost — from a local CLI bridge. Real-Chrome counterpart to Playwright skill: no fresh Chromium, no MCP server, no remote relay. Pairs with the [Chrome Web Store extension](https://chromewebstore.google.com/detail/chrome-relay/cpdiapbifblhlcpnmlmfpgfjlacebokb) |
+| [staticbox](https://github.com/staticbox-co/staticbox) | `npx skills add staticbox-co/staticbox` | Persistent cloud Chrome on a fixed US residential IP with Remote MCP (`https://staticbox.co/mcp`), staging QA checks, Playwright CDP, and live human sign-in handoffs. MIT |
 
 
 ---
@@ -1105,6 +1107,7 @@ Seventeen curated Model Context Protocol server configurations.
 | E-Commerce | [`ecommerce.json`](mcp-configs/ecommerce.json) | BuyWhere product search & price comparison, HitPay hosted MCP server for APAC payments & commerce |
 | LLM Cost | [`llm-cost.json`](mcp-configs/llm-cost.json) | llm-prices: look up and compare API costs across 167 models from 23 providers before making calls |
 | Agent Memory | [`lians-memory.json`](mcp-configs/lians-memory.json) | Lians: local SQLite memory with current and point-in-time recall, inspect/correct/delete tools, and memory receipts |
+| Persistent Browser | [`staticbox.json`](mcp-configs/staticbox.json) | StaticBox: hosted Streamable HTTP MCP server (`https://staticbox.co/mcp`) for persistent desktop Chrome on a fixed US residential IP |
 
 ---
 
