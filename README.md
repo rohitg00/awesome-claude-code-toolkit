@@ -1478,6 +1478,7 @@ Notable projects, directories, and resources across the Claude Code ecosystem. G
 | [Pinthread](https://pinthread.dev/mcp-server/) | — | Hosted website feedback MCP server for Claude Code. Reviewers pin threaded comments to page elements, and coding agents read, reply to, and resolve them. Remote endpoint: `https://pinthread.dev/mcp` |
 | [Macswarm](https://macswarm.com) | — | Hosted macOS Pods on Apple silicon with the Latest Xcode and iOS Simulators for Claude Code and Codex agents, billed per Pod-hour. |
 | [AI Code With](https://aicodewith.ai/en) | — | Hosted pay-as-you-go unified API for coding agents such as Claude Code, Codex, OpenCode, and Cursor, with documented OpenAI- and Anthropic-compatible endpoints. [Docs](https://docs.aicodewith.ai/en/docs/quickstart). [Pricing](https://aicodewith.ai/en/pricing). |
+| [HopBase](https://hop-base.com) | — | Hosted OpenAI- and Anthropic-compatible AI API gateway unifying Claude, GPT/Codex, Gemini, DeepSeek, and Grok behind one base URL with failover, team quotas, and a read-only MCP server (`com.hop-base/mcp`). [Docs](https://hop-base.com/en/docs). [AI Agent Setup](https://hop-base.com/en/docs/getting-started/ai-agent). [Pricing](https://hop-base.com/pricing). |
 
 
 ---
