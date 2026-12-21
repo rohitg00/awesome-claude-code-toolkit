@@ -14,6 +14,9 @@
       "env": {
         "GMI_AGENTBOX_API_KEY": "<your-gmi-agentbox-key>"
       }
+    },
+    "xcelcor": {
+      "url": "https://xcelcor.com/api/mcp"
     }
   }
 }
