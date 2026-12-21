@@ -52,7 +52,7 @@ After cloning, [install a skill](#installing-skills) in your project or use the 
 - [MCP Configs](#mcp-configs) (17)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
-- [Companion Apps & GUIs](#companion-apps--guis) (122)
+- [Companion Apps & GUIs](#companion-apps--guis) (123)
 - [Ecosystem](#ecosystem) (166)
 - [Setup](#setup)
 - [Resources](#resources) (16)
@@ -1300,6 +1300,7 @@ GitHub projects are ordered by stars; entries without a GitHub repository follow
 | [Orbtile](https://orbtile.com/guides/claude-code-keypad) | — | Standalone status pad for Claude Code and Codex on a Mac or Windows PC. Drives a Logitech MX Creative Keypad over USB without Logi Options+ or an Elgato Stream Deck MK.2 over USB (other Stream Deck models are experimental), or uses an iPhone or Android phone to show live session states and answer local approvals and multiple-choice questions |
 | [NotiFerry](https://notiferry.com/claude-code-notifications-on-iphone) | — | Sandboxed macOS menu-bar app that forwards Notification Center alerts from Claude Code, Codex, Cursor, and other Mac apps to your iPhone and Apple Watch via ntfy (ntfy.sh or self-hosted). Folds five or more queued alerts from one app when delivery is at least 30 seconds behind, and drops alerts older than 10 minutes. Read-only single-folder access (no Full Disk Access), 3 privacy modes, and a 7-day trial (after confirming a test notification) + one-time €9.99 license. `brew install --cask n2ctech/tap/notiferry` |
 | [Mobile SSH](https://mobile-ssh.github.io/) | — | Android & iOS SSH/SFTP/terminal client for running remote AI coding agents from your phone. Includes agent attention alerts over active SSH sessions, a multi-server tmux session manager, Eternal Terminal transport, and multi-address LAN/VPN roaming |
+| [Layerwise](https://layerwise.app/claude-code-gui) | — | Desktop app for macOS, Windows and Linux that runs the Claude Code installed on your computer, on your Claude plan, with a live preview of the app it builds. Loads your CLAUDE.md, skills and MCP servers, gives every project a database, sign-in, email, storage and logs, and publishes it to the web in 1 click. Free plan available. |
 | [Foxpit](https://foxpit.dev) | — | Desktop app (Windows, macOS, Linux) that runs Claude Code, Codex and OpenCode as one team in real terminals. A lead agent splits the task, each agent can get its own git worktree, shared project memory, live status in a 3D office, and resume after usage limits. Agent events stay on 127.0.0.1 and there is no telemetry; sign-in and update checks go online. Paid, 3 days free without a card |
 | [Cawide](https://cawide.dev) | — | Native iPhone app and open source CLI to run Claude Code on your computer and control it from your phone with a real 120 Hz terminal, one-tap approvals, and git diff review. |
 | [AgentGrid](https://agentgrid.sh) | — | Infinite zoomable canvas desktop app (Electron, macOS/Linux/Windows) for orchestrating multiple Claude Code agents in parallel. A master orchestrator pane spawns role-based workers (builder, QA, reviewer) over an MCP tool surface, each in its own git worktree. Integrated terminals and Playwright-driven browser panes live on the same canvas. Also runs the OpenAI Codex SDK. Free tier available |
