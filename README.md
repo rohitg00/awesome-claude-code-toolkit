@@ -1478,6 +1478,7 @@ Notable projects, directories, and resources across the Claude Code ecosystem. G
 | [Pinthread](https://pinthread.dev/mcp-server/) | — | Hosted website feedback MCP server for Claude Code. Reviewers pin threaded comments to page elements, and coding agents read, reply to, and resolve them. Remote endpoint: `https://pinthread.dev/mcp` |
 | [Macswarm](https://macswarm.com) | — | Hosted macOS Pods on Apple silicon with the Latest Xcode and iOS Simulators for Claude Code and Codex agents, billed per Pod-hour. |
 | [AI Code With](https://aicodewith.ai/en) | — | Hosted pay-as-you-go unified API for coding agents such as Claude Code, Codex, OpenCode, and Cursor, with documented OpenAI- and Anthropic-compatible endpoints. [Docs](https://docs.aicodewith.ai/en/docs/quickstart). [Pricing](https://aicodewith.ai/en/pricing). |
+| [FinHot](https://finhot.wangdada8208.xyz/en/agent) | — | Free, no-auth financial news intelligence for China and global markets with AI-translated bilingual EN/ZH summaries, source-linked daily briefings, remote MCP server (`https://finhot.wangdada8208.xyz/api/mcp`, 7 read-only tools), REST API v1 ([OpenAPI](https://finhot.wangdada8208.xyz/openapi-v1.json)), and bilingual RSS feeds. [Live site](https://finhot.wangdada8208.xyz/en). [Docs/repo](https://github.com/wangdada8208/finhot-mcp). |
 
 
 ---
