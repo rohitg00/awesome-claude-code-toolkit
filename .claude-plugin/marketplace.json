@@ -1,6 +1,6 @@
 {
   "name": "claude-code-toolkit",
-  "description": "The most comprehensive toolkit for Claude Code -- 135 agents, 35 skills, 42 commands, 121 plugins, 19 hooks, 15 rules, 7 templates, and 6 MCP configs.",
+  "description": "The most comprehensive toolkit for Claude Code -- 135 agents, 35 skills, 42 commands, 122 plugins, 19 hooks, 15 rules, 7 templates, and 6 MCP configs.",
   "owner": { "name": "Rohit Ghumare" },
   "version": "1.0.0",
   "plugins": [
@@ -609,6 +609,12 @@
       "source": "./plugins/worktable",
       "description": "Shared workspace where agents and people create and revise Docs, HTML tools, drawings and Records",
       "version": "0.1.7"
+    },
+    {
+      "name": "shipvela",
+      "source": "./plugins/shipvela",
+      "description": "Publish static websites through Shipvela OAuth/MCP with explicit owner approval; hosted-service account required.",
+      "version": "0.2.0"
     }
   ]
 }

@@ -419,6 +419,7 @@ GitHub projects are ordered by repository stars; bundled plugins and entries wit
 | [web-dev](plugins/web-dev/) | Full-stack web development with app scaffolding and page generation |
 | [workflow-optimizer](plugins/workflow-optimizer/) | Development workflow analysis and optimization recommendations |
 | [worktable](plugins/worktable/) | Create shared Docs, structured Records, interactive HTML tools, and review annotations through the Worktable MCP server. |
+| [Shipvela](plugins/shipvela/README.md) | Static website publishing through OAuth/MCP with owner approval, status and logs; MIT client plugin, requires a hosted-service account (free tier available) |
 
 ### Installing a Plugin
 
