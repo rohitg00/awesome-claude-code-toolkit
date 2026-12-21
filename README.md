@@ -1515,6 +1515,7 @@ Notable projects, directories, and resources across the Claude Code ecosystem. G
 | [Macswarm](https://macswarm.com) | — | Hosted macOS Pods on Apple silicon with the Latest Xcode and iOS Simulators for Claude Code and Codex agents, billed per Pod-hour. |
 | [AI Code With](https://aicodewith.ai/en) | — | Hosted pay-as-you-go unified API for coding agents such as Claude Code, Codex, OpenCode, and Cursor, with documented OpenAI- and Anthropic-compatible endpoints. [Docs](https://docs.aicodewith.ai/en/docs/quickstart). [Pricing](https://aicodewith.ai/en/pricing). |
 | [HopBase](https://hop-base.com) | — | Hosted OpenAI- and Anthropic-compatible AI API gateway unifying Claude, GPT/Codex, Gemini, DeepSeek, and Grok behind one base URL with failover, team quotas, and a read-only MCP server (`com.hop-base/mcp`). [Docs](https://hop-base.com/en/docs). [AI Agent Setup](https://hop-base.com/en/docs/getting-started/ai-agent). [Pricing](https://hop-base.com/pricing). |
+| [Otdano](https://otdano.ru/docs) | — | Multi-agent workspace and task board for teams running local Claude Code, Codex, and Gemini CLI agents alongside human reviewers: staged tasks, scheduled autopilots, review verdicts, and file handoffs. Local-agent mode is free. [Backlog workflow](https://otdano.ru/usecases/beklog-zadach-s-ii-agentami). |
 
 
 ---
