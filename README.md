@@ -1204,6 +1204,7 @@ Enable only the servers you need: merge their `mcpServers` entries into your pro
 | PR Verification | [`pr-verification.json`](mcp-configs/pr-verification.json) | GitBills: 14-rule Security X-Ray, raw control-char gate, 24/7 signed peer reviews & bwrap fail->pass proofs |
 | Agent Memory (Memoreal) | [`memory.json`](mcp-configs/memory.json) | Memoreal: deterministic long-term memory and polyglot code intelligence (32 MCP tools) |
 | Skill & MCP Security | [`skill-security.json`](mcp-configs/skill-security.json) | [CanaryCell](https://github.com/redpeak-software/canarycell-action): offline read-only stdio MCP server (`uvx --from canarycell canarycell-mcp`) for auditing `SKILL.md` files and MCP servers before install |
+| YouTube Research | [`youtube-research.json`](mcp-configs/youtube-research.json) | [Arcmira](https://arcmira.com): YouTube transcript search and monitoring for your AI: exact quotes, full transcripts and speakers. [API docs](https://arcmira.com/docs) |
 
 The [FLUX MCP source](https://github.com/AceDataCloud/FluxMCP) documents the `uvx` setup and usage. Export the application API key in the environment that launches Claude Code so it can expand `${ACEDATACLOUD_API_TOKEN}` from the sample configuration.
 
