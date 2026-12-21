@@ -48,7 +48,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 - [Plugins](#plugins) (340 listed)
 - [Agents](#agents) (136 bundled)
-- [Skills](#skills) (44 bundled) and [Community Skills](#community-skills) (188 listed)
+- [Skills](#skills) (44 bundled) and [Community Skills](#community-skills) (186 listed)
 - [Commands](#commands) (42)
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
@@ -778,7 +778,6 @@ GitHub projects are ordered by repository stars; entries without a GitHub reposi
 | [Buddy](https://github.com/buddy/buddy-plugin) | `npm install -g bdy && claude plugin marketplace add buddy/buddy-plugin && claude plugin install buddy@buddy-plugin` | Deploy apps to cloud sandboxes, publish static sites, expose localhost through tunnels, attach domains and run pipelines on [Buddy](https://buddy.works) through the `bdy` CLI. Adds `/buddy:deploy`, `/buddy:expose`, `/buddy:status`, `/buddy:logs`, `/buddy:domain` and `/buddy:ci` commands. |
 | [ADHX](https://github.com/itsmemeworks/adhx) | `/plugin marketplace add itsmemeworks/adhx` or `curl -sL https://raw.githubusercontent.com/itsmemeworks/adhx/main/skills/adhx/SKILL.md -o ~/.claude/skills/adhx/SKILL.md` | Fetch any X/Twitter post as clean LLM-friendly JSON — no scraping, works with tweets and full X Articles |
 | [cc-inspect](https://github.com/howardpen9/cc-inspect) | `git clone https://github.com/howardpen9/cc-inspect ~/.claude/skills/cc-inspect` | Inspect all installed Claude Code skills, plugins, MCP servers, commands, and hooks in a browser dashboard. Scope-aware (user/project/local), zero dependencies (pure bash + python3), generates self-contained HTML |
-| [pumpclaw](https://github.com/chainstacklabs/pumpclaw) | `git clone https://github.com/chainstacklabs/pumpclaw ~/.claude/skills/pumpclaw` | Agent skill for pump.fun token trading on Solana — buy, sell, launch tokens, wallet management, dry-run simulation, slippage checks, and PumpSwap AMM migrations via pumpfun-cli |
 | [greenlight](https://github.com/JaviCKP/greenlight) | `/plugin marketplace add JaviCKP/greenlight` then `/plugin install greenlight@greenlight` | Profiles GitHub Actions critical paths and slow test suites (pytest, Vitest, Playwright, Go, Rust) to speed them up without weakening tests. Includes a PostToolUse guardrail hook (warns by default, blocks with `GREENLIGHT_GUARDRAIL_BLOCK=1`) and a baseline/git-diff verifier that catches deleted tests, added skips, and weakened assertions. MIT, zero dependencies. |
 | [planmysaas](https://github.com/creationskiro/planmysaas-claude-skill) | `git clone https://github.com/creationskiro/planmysaas-claude-skill ~/.claude/skills/planmysaas` | Turns idea to a complete 8-stage SaaS blueprint — idea, research, analysis, architecture, features, frontend, phases, build playbook. Stage 8 ships a decision-grade, rubric-graded build playbook with dependency-ordered steps. Plain markdown, MIT, v1.0.0. |
 | [Gear Foundation Skills](https://github.com/gear-foundation/vara-skills) | [Repo](https://github.com/gear-foundation/vara-skills) | 21 skills teaching AI coding agents to build and ship Rust smart contracts on Vara Network with Gear/Sails. Covers planning, implementation, testing, frontend, indexing, on-chain deployment, and safe program evolution. MIT. |
@@ -863,7 +862,6 @@ GitHub projects are ordered by repository stars; entries without a GitHub reposi
 | [redock-mobile-workflow](https://github.com/ZhangShangyu/redock-skill) | `npx skills add ZhangShangyu/redock-skill --skill redock-mobile-workflow` | Hand off a coding task to a phone over SSH, find the running pane, and catch wrong-project previews even when HTTP returns 200. |
 | [mannerly-agent](https://github.com/lumpenop/mannerly-agent) | `/plugin marketplace add lumpenop/mannerly-agent` then `/plugin install mannerly-agent@mannerly-agent` | AI open-source contribution harness: reads a repo's CONTRIBUTING, AGENTS.md and AI policy before any code is written, checks for duplicate work, and discloses AI use in the form the project asks for |
 | [geminilaunch-publish](https://github.com/FlicLabs/agent-skills) | `npx skills add FlicLabs/agent-skills` | Publish HTML, React (JSX), and static ZIP sites to live HTTPS URLs from Claude Code via GeminiLaunch's OAuth 2.1 MCP server (`https://www.geminilaunch.com/api/mcp`). Free tier: 3 sites, 20 publishes/day, free SSL. MIT |
-| [ADDER](https://github.com/youngnamcpa/adder-en) | `/plugin marketplace add youngnamcpa/adder-en` then `/plugin install adder@adder-en` | U.S. stock DCF valuation kit by a practicing CPA: pulls SEC EDGAR 10-K/10-Q/8-K filings and XBRL `companyfacts`, U.S. Treasury yields, BLS wages, and Damodaran datasets into an auditable 18-sheet Excel DCF and Reverse DCF workbook with 154 integrity, completeness, and review check rules (PolyForm Noncommercial 1.0.0) |
 | [kintsugi-harness](https://github.com/tunguyen1993/kintsugi-harness) | `pip install --force-reinstall git+https://github.com/tunguyen1993/kintsugi-harness.git@b62c9ec && kintsugi install-hooks && kintsugi integrate --discover` | PreToolUse guardrail engine (~28ms zero-dependency Python AST/regex path installed via pip; optional ~16.2µs/call native Rust engine built separately with `cargo build --release` and verified via `kintsugi-rs bench`), drop-in `.cursorrules` / `CLAUDE.md` integrator with SAT+DL conflict solver (`kintsugi integrate`), 9-tool stdio MCP server (`kintsugi mcp`), `@OPENMONTAGE_CINEMA/1` video QA extension (`kintsugi cinema`), and `KMI/1` skill compiler (`93.8%` global / `97.79%` domain-routed starter reduction, or `94.0%` global / `99.96%` domain-routed full-corpus reduction in skill-context tokens via `kintsugi token-report`). Uniformly licensed under Apache-2.0 (`LICENSE`, `pyproject.toml`, `Cargo.toml`). |
 | [Adlicio](https://github.com/daniel-ddtech/adlicio-plugin) | `/plugin marketplace add daniel-ddtech/adlicio-plugin` then `/plugin install adlicio@adlicio` | Official Claude Directory plugin with 9 voice-of-customer research, competitor Meta Ad Library, and creative brief skills backed by a hosted OAuth MCP server (`https://mcp.tryadlicio.com/mcp`) covering 30+ review, Reddit, YouTube, and TikTok sources. Free tier included. [Overview](https://tryadlicio.com/claude-plugin) |
 | [tivrin-job-search](https://github.com/Tivrin/tivrin-claude-cursor-skills) | `rm -rf /tmp/tivrin-skills && git clone --depth 1 https://github.com/Tivrin/tivrin-claude-cursor-skills /tmp/tivrin-skills && mkdir -p ~/.claude/skills && cp -r /tmp/tivrin-skills/skills/tivrin-job-search ~/.claude/skills/ && rm -rf /tmp/tivrin-skills` | Direct-employer job search across 500,000+ open roles across 34,000+ employers in 28 global markets, native-currency employer-stated salary benchmarks, and ATS resume-vs-JD audits via zero-auth public MCP (`https://tivrin.com/mcp/public`) |
@@ -1617,12 +1615,6 @@ Notable projects, directories, and resources across the Claude Code ecosystem. G
 
 ---
 
-## XVARY Stock Research
-
-- [XVARY Stock Research](https://github.com/xvary-research/claude-code-stock-analysis-skill) — Claude Code skill for public SEC EDGAR + market data: `/analyze`, `/score`, `/compare`. MIT.
-
----
-
 ## Resources
 
 Tutorials, guides, and deep-dives on Claude Code.
@@ -1666,21 +1658,6 @@ GitHub projects are ordered by stars. Star counts are from December 20, 2026.
 | [Hookstack](https://github.com/steve-magne/hookstack) | 7 | Community catalogue of 90 production-ready Claude Code hooks covering 25 lifecycle events. Browse at hookstack.app, install with `npx hookstack-cli@latest install`. MIT. |
 | [awesome-game-skill](https://github.com/gdfsdjj145/awesome-game-skill) | 6 | 15 MIT-licensed game development skills (`SKILL.md`) for Claude Code, Codex, and Cursor (combat juice, shaders, AI sprite pipelines, puzzle solvers, roguelike math) paired with live browser labs at [gameskill.dev](https://gameskill.dev) |
 | [the-perfect-orchestrator](https://github.com/daman8271/the-perfect-orchestrator) | 1 | One lead Claude Code session commands N autonomous workers in tmux panes — spawns, briefs, monitors, then adversarially verifies results. Pure bash + tmux, zero daemons, coordination via plain files. Also installable as a plugin shipping the `/orch` skill. MIT |
-
----
-
-## SKY-lv Skills
-
-30+ battle-tested OpenClaw skills for agent development. MIT Licensed.
-
-- [skylv-agent-evaluator](https://github.com/SKY-lv/agent-evaluator) - Score agent behavior
-- [skylv-metacognition-engine](https://github.com/SKY-lv/metacognition-engine) - Self-reflection
-- [skylv-self-healing-agent](https://github.com/SKY-lv/self-healing-agent) - Auto-repair errors
-- [skylv-cost-guard](https://github.com/SKY-lv/cost-guard) - API cost optimization
-- [skylv-browser-automation-agent](https://github.com/SKY-lv/browser-automation-agent) - Browser automation
-- [skylv-diff-viewer](https://github.com/SKY-lv/diff-viewer) - Diff comparison
-
-[Landing](https://sky-lv.github.io/awesome-openclaw-skills)
 
 ---
 
