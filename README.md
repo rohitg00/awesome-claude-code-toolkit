@@ -415,6 +415,7 @@ GitHub projects are ordered by repository stars; bundled plugins and entries wit
 | [visual-regression](plugins/visual-regression/) | Visual regression testing with screenshot comparison |
 | [web-dev](plugins/web-dev/) | Full-stack web development with app scaffolding and page generation |
 | [workflow-optimizer](plugins/workflow-optimizer/) | Development workflow analysis and optimization recommendations |
+| [worktable](plugins/worktable/) | Create shared Docs, structured Records, interactive HTML tools, and review annotations through the Worktable MCP server. |
 
 ### Installing a Plugin
 
