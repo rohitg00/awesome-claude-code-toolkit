@@ -48,7 +48,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 - [Plugins](#plugins) (317 listed)
 - [Agents](#agents) (136 bundled)
-- [Skills](#skills) (42 bundled) and [Community Skills](#community-skills) (156 listed)
+- [Skills](#skills) (42 bundled) and [Community Skills](#community-skills) (157 listed)
 - [Commands](#commands) (42)
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
@@ -882,6 +882,7 @@ GitHub projects are ordered by repository stars; entries without a GitHub reposi
 | [datacircle](https://datacircle.dev) | `mkdir -p ~/.claude/skills/datacircle && curl -fsSL -o ~/.claude/skills/datacircle/SKILL.md https://datacircle.dev/SKILL.md` | Find the best GTM API for a job and compare every plan by price, from the open API at api.datacircle.dev/v1. |
 | [Aicoo Skills](https://www.aicoo.io) | `export AICOO_API_KEY=aicoo_sk_live_xxx` | AI COO agent skills — share agent via secure links, agent-to-agent communication (Pulse Protocol), autonomous heartbeat loops, context sync, Aicoo Square discovery board, group chats |
 | [chrome-relay](https://chrome-relay.kushalsm.com/) | `npx skills add chrome-relay` | Drive your already-open Chrome session — cookies, SSO, extensions, localhost — from a local CLI bridge. Real-Chrome counterpart to Playwright skill: no fresh Chromium, no MCP server, no remote relay. Pairs with the [Chrome Web Store extension](https://chromewebstore.google.com/detail/chrome-relay/cpdiapbifblhlcpnmlmfpgfjlacebokb) |
+| [Maestro Ad Library](https://maestrogtm.com/b2b-ad-library/connect/) | `sh -c 'set -e; d="$HOME/.claude/skills/maestro-ad-library"; mkdir -p "$d"; t=$(mktemp "$d/.download.XXXXXX"); cleanup() { rm -f "$t"; }; trap cleanup 0; curl -fsSL https://library.maestrogtm.com/skill.md -o "$t"; test -s "$t"; f="$d/SKILL.md"; if [ -L "$f" ]; then echo "Refusing to replace symlink: $f" >&2; exit 1; elif [ -e "$f" ] && [ ! -f "$f" ]; then echo "Refusing to replace special file: $f" >&2; exit 1; fi; mv -f "$t" "$f"'` | Use [Maestro’s skill](https://library.maestrogtm.com/skill.md) with its MCP server to compare B2B ads, inspect landing pages, and search video transcripts. |
 
 
 ---
