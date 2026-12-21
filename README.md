@@ -1055,6 +1055,7 @@ Twenty bundled hook scripts cover the eight events configured in [`hooks/hooks.j
 If you prefer a typed, npm-installable foundation for writing hooks rather than raw scripts:
 
 - [sipcode](https://github.com/Anuj7411/sipcode) — A PreToolUse hook and CLI that caps verbose tool output and dedups same-session file re-reads to keep Claude Code's context clean. Ships 15 MCP tools and a reproducible benchmark; about 62% median tool-output savings. MIT, zero network calls in normal use.
+- [voight-sdk](https://github.com/Voightxyz/voight-sdk) — Real-time observability SDK that hooks Claude Code's lifecycle events to capture prompts, tool calls, tokens, cost, latency, and errors into a hosted dashboard. Also supports Cursor via the same hook adapter.
 - [agent-guardrails](https://github.com/greggreg488/agent-guardrails) — Ready-to-use cross-agent guardrail hooks (Claude Code + Codex) from one shared rule engine, plus a Codex safe-full-auto layer that hard-blocks destructive commands (rm -rf, force-push, destructive SQL, payments) even under danger-full-access, with a kill-switch and append-only audit log. Fail-open, MIT.
 - [claude-code-hooks](https://github.com/Payshak/claude-code-hooks) — TypeScript SDK with `defineHook()`, typed event payloads for all 5 hook events, response builders, and unit-testable `.handle()` method. Zero dependencies.
 
