@@ -74,8 +74,8 @@ The catalog lists 340 bundled and community plugins. The Claude Code marketplace
 
 | Plugin | Stars | Description |
 |--------|-------|-------------|
-| [pro-workflow](https://github.com/rohitg00/pro-workflow) | 1,800+ | Battle-tested Claude Code workflows from power users. Self-correcting memory, parallel worktrees, wrap-up rituals, 8 hook types, 5 agents, and the 80/20 AI coding ratio. Install: `/plugin marketplace add rohitg00/pro-workflow` |
-| [gstack](https://github.com/garrytan/gstack) | 68,200+ | Garry Tan's exact Claude Code setup: 6 opinionated tools that serve as CEO, Eng Manager, Release Manager, and QA Engineer. |
+| [pro-workflow](https://github.com/rohitg00/pro-workflow) | 3,000+ | Battle-tested Claude Code workflows from power users. Self-correcting memory, parallel worktrees, wrap-up rituals, 8 hook types, 5 agents, and the 80/20 AI coding ratio. Install: `/plugin marketplace add rohitg00/pro-workflow` |
+| [gstack](https://github.com/garrytan/gstack) | 100,000+ | Garry Tan's exact Claude Code setup: 6 opinionated tools that serve as CEO, Eng Manager, Release Manager, and QA Engineer. |
 
 ### All Plugins
 
