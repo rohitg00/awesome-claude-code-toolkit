@@ -840,6 +840,7 @@ GitHub projects are ordered by repository stars; entries without a GitHub reposi
 | [datacircle](https://datacircle.dev) | `mkdir -p ~/.claude/skills/datacircle && curl -fsSL -o ~/.claude/skills/datacircle/SKILL.md https://datacircle.dev/SKILL.md` | Find the best GTM API for a job and compare every plan by price, from the open API at api.datacircle.dev/v1. |
 | [Aicoo Skills](https://www.aicoo.io) | `export AICOO_API_KEY=aicoo_sk_live_xxx` | AI COO agent skills — share agent via secure links, agent-to-agent communication (Pulse Protocol), autonomous heartbeat loops, context sync, Aicoo Square discovery board, group chats |
 | [chrome-relay](https://chrome-relay.kushalsm.com/) | `npx skills add chrome-relay` | Drive your already-open Chrome session — cookies, SSO, extensions, localhost — from a local CLI bridge. Real-Chrome counterpart to Playwright skill: no fresh Chromium, no MCP server, no remote relay. Pairs with the [Chrome Web Store extension](https://chromewebstore.google.com/detail/chrome-relay/cpdiapbifblhlcpnmlmfpgfjlacebokb) |
+| [hardenship](https://github.com/TranHoaiPhu/hardenship) | `npx skills add TranHoaiPhu/hardenship` or `/plugin marketplace add TranHoaiPhu/hardenship` | Defensive SAST, UTF-8/UTF-16-LE secret scanner (matched values redacted), `dist/` release-artifact gate (sourcemaps, `.pyc`, `.pdb`, backups, signatures), STRIDE threat modeler, and 5-layer hardening skills with SARIF 2.1.0 output (zero dependencies, CLI + MCP + GitHub Action + pre-commit). MIT |
 
 
 ---
