@@ -2,14 +2,21 @@
 set -euo pipefail
 
 # Claude Code WorktreeRemove hook wrapper (macOS / Linux / Windows Git Bash).
-# Reads JSON on stdin (`worktree_path`, optional `cwd`), guards against nested descendant
+# Reads JSON on stdin (NUL-delimited parsing), guards against nested descendant
 # worktrees, safely removes the worktree without wiping dirty changes, prunes metadata,
 # and safely deletes merged `wt/*` branches (supporting bare repos via --git-common-dir).
 # Keeps stdout empty; all diagnostics go to stderr.
 
 INPUT_JSON="$(cat)"
 
-PARSED="$(INPUT_JSON="$INPUT_JSON" node -e '
+PARSE_STATUS=""
+TARGET_PATH=""
+FALLBACK_CWD=""
+{
+  IFS= read -r -d '' PARSE_STATUS || true
+  IFS= read -r -d '' TARGET_PATH || true
+  IFS= read -r -d '' FALLBACK_CWD || true
+} < <(INPUT_JSON="$INPUT_JSON" node -e '
 const raw = (process.env.INPUT_JSON || "").trim();
 let data = {};
 if (raw) {
@@ -17,7 +24,8 @@ if (raw) {
     data = JSON.parse(raw);
   } catch (err) {
     process.stderr.write("worktree-remove: invalid stdin JSON: " + err.message + "\n");
-    process.exit(2);
+    process.stdout.write("ERR\0" + "2\0\0");
+    process.exit(0);
   }
 }
 const wt = (typeof data.worktree_path === "string" && data.worktree_path.trim())
@@ -26,14 +34,16 @@ const wt = (typeof data.worktree_path === "string" && data.worktree_path.trim())
   || "";
 if (!wt) {
   process.stderr.write("worktree-remove: missing \"worktree_path\" in stdin JSON\n");
-  process.exit(2);
+  process.stdout.write("ERR\0" + "2\0\0");
+  process.exit(0);
 }
 const cwd = (typeof data.cwd === "string" && data.cwd) ? data.cwd : process.cwd();
-process.stdout.write(wt + "\n" + cwd + "\n");
-')"
+process.stdout.write("OK\0" + wt + "\0" + cwd + "\0");
+')
 
-TARGET_PATH="$(printf '%s\n' "$PARSED" | sed -n '1p')"
-FALLBACK_CWD="$(printf '%s\n' "$PARSED" | sed -n '2p')"
+if [[ "$PARSE_STATUS" != "OK" ]]; then
+  exit "${TARGET_PATH:-2}"
+fi
 
 if command -v cygpath >/dev/null 2>&1; then
   TARGET_PATH="$(cygpath -m "$TARGET_PATH")"
@@ -51,7 +61,14 @@ if ! COMMON_DIR="$(git -C "$PROBE_CWD" rev-parse --git-common-dir 2>/dev/null)";
   exit 2
 fi
 
-META="$(git -C "$PROBE_CWD" worktree list --porcelain | TARGET_PATH="$TARGET_PATH" PROBE_CWD="$PROBE_CWD" COMMON_DIR="$COMMON_DIR" node -e '
+META_STATUS=""
+MAIN_ROOT=""
+BRANCH=""
+{
+  IFS= read -r -d '' META_STATUS || true
+  IFS= read -r -d '' MAIN_ROOT || true
+  IFS= read -r -d '' BRANCH || true
+} < <(git -C "$PROBE_CWD" worktree list --porcelain -z | TARGET_PATH="$TARGET_PATH" PROBE_CWD="$PROBE_CWD" COMMON_DIR="$COMMON_DIR" node -e '
 const fs = require("node:fs");
 const path = require("node:path");
 function canon(p) {
@@ -59,8 +76,12 @@ function canon(p) {
   let norm = r;
   try { norm = fs.realpathSync.native(r); }
   catch { try { norm = fs.realpathSync(r); } catch {} }
-  const trimmed = norm.length > 1 ? norm.replace(/[\\/]+$/, "") : norm;
-  return process.platform === "win32" ? trimmed.toLowerCase() : trimmed;
+  if (process.platform === "win32") {
+    const root = path.parse(norm).root;
+    const trimmed = norm.length > root.length ? norm.replace(/[\\/]+$/, "") : norm;
+    return trimmed.toLowerCase();
+  }
+  return norm.length > 1 ? (norm.replace(/\/+$/, "") || "/") : norm;
 }
 function isStrictDescendant(child, parent) {
   if (child === parent) return false;
@@ -73,12 +94,13 @@ let mainRoot = "";
 let branch = "";
 let found = false;
 const descendants = [];
-for (const block of text.split(/\r?\n\r?\n/)) {
+for (const block of text.split("\0\0")) {
+  if (!block) continue;
   let wt = "", br = "", bare = false;
-  for (const line of block.split(/\r?\n/)) {
-    if (line.startsWith("worktree ")) wt = line.slice(9).trim();
+  for (const line of block.split("\0")) {
+    if (line.startsWith("worktree ")) wt = line.slice(9);
     else if (line.startsWith("branch ")) {
-      const full = line.slice(7).trim();
+      const full = line.slice(7);
       br = full.startsWith("refs/heads/") ? full.slice(11) : full;
     } else if (line === "bare") bare = true;
   }
@@ -90,20 +112,23 @@ for (const block of text.split(/\r?\n\r?\n/)) {
 }
 if (!found) {
   process.stderr.write("worktree-remove: \"" + process.env.TARGET_PATH + "\" is not a registered git worktree\n");
-  process.exit(2);
+  process.stdout.write("ERR\0" + "2\0\0");
+  process.exit(0);
 }
 if (descendants.length > 0) {
   process.stderr.write("worktree-remove: refusing to remove \"" + process.env.TARGET_PATH + "\" because it contains registered descendant worktree(s): " + descendants.join(", ") + "\n");
-  process.exit(1);
+  process.stdout.write("ERR\0" + "1\0\0");
+  process.exit(0);
 }
 if (!mainRoot) {
   mainRoot = path.resolve(process.env.PROBE_CWD, process.env.COMMON_DIR);
 }
-process.stdout.write(mainRoot + "\n" + branch + "\n");
-')"
+process.stdout.write("OK\0" + mainRoot + "\0" + branch + "\0");
+')
 
-MAIN_ROOT="$(printf '%s\n' "$META" | sed -n '1p')"
-BRANCH="$(printf '%s\n' "$META" | sed -n '2p')"
+if [[ "$META_STATUS" != "OK" ]]; then
+  exit "${MAIN_ROOT:-2}"
+fi
 
 if ! git -C "$MAIN_ROOT" worktree remove "$TARGET_PATH" 1>&2; then
   echo "worktree-remove: safe removal of \"${TARGET_PATH}\" failed (uncommitted changes may be present); leaving worktree and branch intact" >&2

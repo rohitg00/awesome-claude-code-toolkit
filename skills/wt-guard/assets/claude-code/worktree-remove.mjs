@@ -20,17 +20,22 @@ function readStdin() {
 }
 
 function runGit(args, cwd) {
-  return spawnSync('git', args, {
+  const res = spawnSync('git', args, {
     cwd,
     encoding: 'utf8',
     maxBuffer: 20 * 1024 * 1024,
   });
+  if (res.error) {
+    process.stderr.write(`worktree-remove: failed to execute git: ${res.error.message}\n`);
+  }
+  return res;
 }
 
 function runGitToStderr(args, cwd) {
   const res = runGit(args, cwd);
   if (res.stdout) process.stderr.write(res.stdout);
   if (res.stderr) process.stderr.write(res.stderr);
+  if (res.error) return 1;
   return res.status ?? 1;
 }
 
@@ -47,8 +52,14 @@ function canonicalPath(p) {
       // Keep resolved path when target is already absent.
     }
   }
-  const trimmed = normalized.length > 1 ? normalized.replace(/[\\/]+$/, '') : normalized;
-  return process.platform === 'win32' ? trimmed.toLowerCase() : trimmed;
+  if (process.platform === 'win32') {
+    const root = path.parse(normalized).root;
+    const trimmed =
+      normalized.length > root.length ? normalized.replace(/[\\/]+$/, '') : normalized;
+    return trimmed.toLowerCase();
+  }
+  // On POSIX, backslash is a literal filename character; only trim trailing '/'.
+  return normalized.length > 1 ? normalized.replace(/\/+$/, '') || '/' : normalized;
 }
 
 function isStrictDescendant(childCanon, parentCanon) {
@@ -86,14 +97,18 @@ const probeCwd = fs.existsSync(targetPath)
 
 const commonDirRes = runGit(['rev-parse', '--git-common-dir'], probeCwd);
 if (commonDirRes.status !== 0) {
-  process.stderr.write(`worktree-remove: not inside a git repository: ${probeCwd}\n`);
+  if (!commonDirRes.error) {
+    process.stderr.write(`worktree-remove: not inside a git repository: ${probeCwd}\n`);
+  }
   process.exit(2);
 }
 
 // Run worktree removal from outside targetPath so Windows does not lock the directory.
-const wtListRes = runGit(['worktree', 'list', '--porcelain'], probeCwd);
+const wtListRes = runGit(['worktree', 'list', '--porcelain', '-z'], probeCwd);
 if (wtListRes.status !== 0) {
-  process.stderr.write('worktree-remove: failed to list git worktrees\n');
+  if (!wtListRes.error) {
+    process.stderr.write('worktree-remove: failed to list git worktrees\n');
+  }
   process.exit(2);
 }
 
@@ -103,14 +118,15 @@ let matchedBranch = null;
 let matchedRegistered = false;
 const nestedDescendants = [];
 
-for (const block of wtListRes.stdout.split(/\r?\n\r?\n/)) {
+for (const block of wtListRes.stdout.split('\0\0')) {
+  if (!block) continue;
   let wtPath = null;
   let branch = null;
   let bare = false;
-  for (const line of block.split(/\r?\n/)) {
-    if (line.startsWith('worktree ')) wtPath = line.slice('worktree '.length).trim();
+  for (const line of block.split('\0')) {
+    if (line.startsWith('worktree ')) wtPath = line.slice('worktree '.length);
     else if (line.startsWith('branch ')) {
-      const full = line.slice('branch '.length).trim();
+      const full = line.slice('branch '.length);
       branch = full.startsWith('refs/heads/') ? full.slice('refs/heads/'.length) : full;
     } else if (line === 'bare') {
       bare = true;

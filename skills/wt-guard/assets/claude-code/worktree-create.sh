@@ -2,12 +2,14 @@
 set -euo pipefail
 
 # Claude Code WorktreeCreate hook wrapper (macOS / Linux / Windows Git Bash).
-# Reads JSON on stdin, resolves a clean base ref, checks for stale wt/<slug> branches,
-# creates the git worktree, safely copies .worktreeinclude gitignored files (rolling back
-# on failure), runs wt-guard with diagnostics redirected to stderr, and prints ONLY the
-# absolute worktree path on stdout.
+# Reads JSON on stdin (NUL-delimited parsing), resolves a clean base ref preferring
+# origin/<default>, checks for stale wt/<slug> branches, creates the git worktree
+# (rolling back any orphan branch if worktree add fails), safely copies .worktreeinclude
+# gitignored files (skipping dangling symlinks/FIFOs; rolling back on failure), runs
+# wt-guard with diagnostics redirected to stderr, verifies worktree registration, and
+# prints ONLY the absolute worktree path on stdout.
 
-WT_GUARD_VERSION="${WT_GUARD_VERSION:-0.1.4}"
+WT_GUARD_VERSION="${WT_GUARD_VERSION:-0.1.5}"
 if [[ ! "$WT_GUARD_VERSION" =~ ^[0-9A-Za-z._-]+$ ]]; then
   echo "worktree-create: invalid WT_GUARD_VERSION \"${WT_GUARD_VERSION}\"; expected semver or dist-tag matching ^[0-9A-Za-z._-]+$" >&2
   exit 2
@@ -15,7 +17,14 @@ fi
 
 INPUT_JSON="$(cat)"
 
-PARSED="$(INPUT_JSON="$INPUT_JSON" node -e '
+PARSE_STATUS=""
+BASE_CWD=""
+SLUG=""
+{
+  IFS= read -r -d '' PARSE_STATUS || true
+  IFS= read -r -d '' BASE_CWD || true
+  IFS= read -r -d '' SLUG || true
+} < <(INPUT_JSON="$INPUT_JSON" node -e '
 const raw = (process.env.INPUT_JSON || "").trim();
 let data = {};
 if (raw) {
@@ -23,24 +32,26 @@ if (raw) {
     data = JSON.parse(raw);
   } catch (err) {
     process.stderr.write("worktree-create: invalid stdin JSON: " + err.message + "\n");
-    process.exit(2);
+    process.stdout.write("ERR\0" + "2\0\0");
+    process.exit(0);
   }
 }
 const cwd = (typeof data.cwd === "string" && data.cwd) ? data.cwd : process.cwd();
 const rawName = (typeof data.name === "string" && data.name.trim()) ? data.name.trim() : ("wt-" + Date.now());
 const name = rawName.replace(/[^a-zA-Z0-9._-]+/g, "-").replace(/^-+|-+$/g, "") || ("wt-" + Date.now());
-process.stdout.write(cwd + "\n" + name + "\n");
-')"
+process.stdout.write("OK\0" + cwd + "\0" + name + "\0");
+')
 
-BASE_CWD="$(printf '%s\n' "$PARSED" | sed -n '1p')"
-SLUG="$(printf '%s\n' "$PARSED" | sed -n '2p')"
+if [[ "$PARSE_STATUS" != "OK" ]]; then
+  exit "${BASE_CWD:-2}"
+fi
 
 REPO_ROOT="$(git -C "$BASE_CWD" rev-parse --show-toplevel)"
 WT_BASE="${REPO_ROOT}/.claude/worktrees"
 WT_PATH="${WT_BASE}/${SLUG}"
 BRANCH="wt/${SLUG}"
 
-# Resolve base ref: WT_GUARD_BASE -> origin/HEAD (only if valid commit) -> main -> master -> HEAD.
+# Resolve base ref: WT_GUARD_BASE -> origin/<default> (only if valid commit) -> main -> master -> HEAD.
 BASE_REF=""
 if [[ -n "${WT_GUARD_BASE:-}" ]]; then
   if ! git -C "$REPO_ROOT" rev-parse --verify --quiet "${WT_GUARD_BASE}^{commit}" >/dev/null 2>&1; then
@@ -52,9 +63,9 @@ fi
 
 if [[ -z "$BASE_REF" ]]; then
   if ORIGIN_TARGET="$(git -C "$REPO_ROOT" symbolic-ref --quiet refs/remotes/origin/HEAD 2>/dev/null)"; then
-    SHORT_ORIGIN="${ORIGIN_TARGET#refs/remotes/origin/}"
-    if git -C "$REPO_ROOT" rev-parse --verify --quiet "${SHORT_ORIGIN}^{commit}" >/dev/null 2>&1; then
-      BASE_REF="$SHORT_ORIGIN"
+    REMOTE_REF="${ORIGIN_TARGET#refs/remotes/}"
+    if git -C "$REPO_ROOT" rev-parse --verify --quiet "${REMOTE_REF}^{commit}" >/dev/null 2>&1; then
+      BASE_REF="$REMOTE_REF"
     elif git -C "$REPO_ROOT" rev-parse --verify --quiet "${ORIGIN_TARGET}^{commit}" >/dev/null 2>&1; then
       BASE_REF="$ORIGIN_TARGET"
     fi
@@ -71,7 +82,7 @@ if [[ -z "$BASE_REF" ]]; then
   fi
 fi
 
-# Determine whether a Windows batch wrapper could be invoked and guard baseRef before touching git.
+# Determine whether a Windows batch wrapper could be invoked and guard baseRef/WT_GUARD_BIN before touching git.
 IS_WIN_BASH=0
 case "$(uname -s 2>/dev/null || true)" in
   MINGW*|MSYS*|CYGWIN*) IS_WIN_BASH=1 ;;
@@ -91,6 +102,12 @@ USES_WIN_BATCH=0
 if [[ "$IS_WIN_BASH" -eq 1 ]]; then
   if [[ -n "${WT_GUARD_BIN:-}" && "${WT_GUARD_BIN,,}" =~ \.(cmd|bat)$ ]]; then
     USES_WIN_BATCH=1
+    if ! WT_GUARD_BIN="$WT_GUARD_BIN" node -e '
+      if (/["\r\n%!&|<>^]/.test(process.env.WT_GUARD_BIN || "")) process.exit(1);
+    '; then
+      echo "worktree-create: invalid WT_GUARD_BIN \"${WT_GUARD_BIN}\": contains unsafe cmd.exe characters" >&2
+      exit 2
+    fi
   elif [[ -z "${WT_GUARD_BIN:-}" && -z "$NPX_CLI_JS" ]]; then
     USES_WIN_BATCH=1
   fi
@@ -107,21 +124,26 @@ fi
 
 echo "worktree-create: branching from base ref \"${BASE_REF}\"" >&2
 
-# Refuse to overwrite an existing branch; distinguish active worktree vs. stale branch.
-if git -C "$REPO_ROOT" show-ref --verify --quiet "refs/heads/${BRANCH}"; then
-  ATTACHED_PATH="$(git -C "$REPO_ROOT" worktree list --porcelain | BRANCH="$BRANCH" node -e '
+find_attached_worktree() {
+  git -C "$REPO_ROOT" worktree list --porcelain -z | BRANCH="$BRANCH" node -e '
     const fs = require("node:fs");
     const text = fs.readFileSync(0, "utf8");
     const target = "refs/heads/" + process.env.BRANCH;
-    for (const block of text.split(/\r?\n\r?\n/)) {
+    for (const block of text.split("\0\0")) {
+      if (!block) continue;
       let wt = "", br = "";
-      for (const line of block.split(/\r?\n/)) {
-        if (line.startsWith("worktree ")) wt = line.slice(9).trim();
-        else if (line.startsWith("branch ")) br = line.slice(7).trim();
+      for (const line of block.split("\0")) {
+        if (line.startsWith("worktree ")) wt = line.slice(9);
+        else if (line.startsWith("branch ")) br = line.slice(7);
       }
       if (br === target && wt) { process.stdout.write(wt); break; }
     }
-  ')"
+  '
+}
+
+# Refuse to overwrite an existing branch; distinguish active worktree vs. stale branch.
+if git -C "$REPO_ROOT" show-ref --verify --quiet "refs/heads/${BRANCH}"; then
+  ATTACHED_PATH="$(find_attached_worktree)"
   if [[ -n "$ATTACHED_PATH" ]]; then
     echo "worktree-create: branch \"${BRANCH}\" is already checked out in active worktree \"${ATTACHED_PATH}\". Choose a different name or remove that worktree first." >&2
   else
@@ -132,11 +154,27 @@ fi
 
 rollback_created() {
   git -C "$REPO_ROOT" worktree remove --force "$WT_PATH" 1>&2 || true
+  git -C "$REPO_ROOT" worktree prune 1>&2 || true
   git -C "$REPO_ROOT" branch -D "$BRANCH" 1>&2 || true
 }
 
 mkdir -p "$WT_BASE"
+set +e
 git -C "$REPO_ROOT" worktree add -b "$BRANCH" "$WT_PATH" "$BASE_REF" 1>&2
+ADD_STATUS=$?
+set -e
+
+if [[ "$ADD_STATUS" -ne 0 ]]; then
+  echo "worktree-create: git worktree add failed for ${WT_PATH}" >&2
+  if git -C "$REPO_ROOT" show-ref --verify --quiet "refs/heads/${BRANCH}"; then
+    ATTACHED_AFTER="$(find_attached_worktree)"
+    if [[ -z "$ATTACHED_AFTER" ]]; then
+      git -C "$REPO_ROOT" worktree prune 1>&2 || true
+      git -C "$REPO_ROOT" branch -D "$BRANCH" 1>&2 || true
+    fi
+  fi
+  exit "$ADD_STATUS"
+fi
 
 # Safely copy gitignored regular files matching .worktreeinclude; roll back on failure.
 set +e
@@ -162,6 +200,7 @@ const cands = inc.stdout.split("\0").filter((r) => r && igSet.has(r)).sort((a, b
 const realRoot = fs.realpathSync.native(repoRoot);
 const realPrefix = realRoot.endsWith(path.sep) ? realRoot : realRoot + path.sep;
 const noFollow = typeof fs.constants.O_NOFOLLOW === "number" ? fs.constants.O_NOFOLLOW : 0;
+const nonBlock = typeof fs.constants.O_NONBLOCK === "number" ? fs.constants.O_NONBLOCK : 0;
 const wtStat = fs.lstatSync(wtPath);
 if (wtStat.isSymbolicLink() || !wtStat.isDirectory()) {
   process.stderr.write("worktree-create: worktree root is not a real directory\n");
@@ -184,7 +223,15 @@ for (const rel of cands) {
   if (!isSym && !lst.isFile()) continue;
   let realSrc = src;
   if (isSym) {
-    realSrc = fs.realpathSync.native(src);
+    try {
+      realSrc = fs.realpathSync.native(src);
+    } catch (e) {
+      if (e && e.code === "ENOENT") {
+        process.stderr.write("worktree-create: skipped dangling source symlink: " + posix + "\n");
+        continue;
+      }
+      throw e;
+    }
     const ok = process.platform === "win32"
       ? realSrc.toLowerCase().startsWith(realPrefix.toLowerCase())
       : realSrc.startsWith(realPrefix);
@@ -217,12 +264,24 @@ for (const rel of cands) {
   } catch (e) {
     if (!e || e.code !== "ENOENT") throw e;
   }
-  const srcFd = fs.openSync(realSrc, fs.constants.O_RDONLY | (isSym ? 0 : noFollow));
+  let srcFd;
+  try {
+    srcFd = fs.openSync(realSrc, fs.constants.O_RDONLY | nonBlock | (isSym ? 0 : noFollow));
+  } catch (e) {
+    if (e && e.code === "ENOENT") {
+      process.stderr.write("worktree-create: skipped missing source entry: " + posix + "\n");
+      continue;
+    }
+    throw e;
+  }
   let buf;
   let mode = 0o600;
   try {
     const sStat = fs.fstatSync(srcFd);
-    if (!sStat.isFile()) continue;
+    if (!sStat.isFile()) {
+      process.stderr.write("worktree-create: skipped non-regular source file: " + posix + "\n");
+      continue;
+    }
     mode = sStat.mode & 0o777;
     buf = fs.readFileSync(srcFd);
   } finally {
@@ -293,6 +352,41 @@ if [[ "$GUARD_STATUS" -ne 0 && "${WT_GUARD_STRICT:-0}" == "1" ]]; then
   echo "worktree-create: blocked by wt-guard (exit ${GUARD_STATUS}); rolling back ${WT_PATH} and branch ${BRANCH}" >&2
   rollback_created
   exit "$GUARD_STATUS"
+fi
+
+# Pre-publish ownership check: verify WT_PATH is still registered on wt/<slug>.
+if ! git -C "$REPO_ROOT" worktree list --porcelain -z | WT_PATH="$WT_PATH" BRANCH="$BRANCH" node -e '
+  const fs = require("node:fs");
+  const path = require("node:path");
+  function canon(p) {
+    const r = path.resolve(p);
+    let norm = r;
+    try { norm = fs.realpathSync.native(r); }
+    catch { try { norm = fs.realpathSync(r); } catch {} }
+    if (process.platform === "win32") {
+      const root = path.parse(norm).root;
+      const trimmed = norm.length > root.length ? norm.replace(/[\\/]+$/, "") : norm;
+      return trimmed.toLowerCase();
+    }
+    return norm.length > 1 ? (norm.replace(/\/+$/, "") || "/") : norm;
+  }
+  const text = fs.readFileSync(0, "utf8");
+  const wantPath = canon(process.env.WT_PATH);
+  const wantRef = "refs/heads/" + process.env.BRANCH;
+  let matched = false;
+  for (const block of text.split("\0\0")) {
+    if (!block) continue;
+    let wt = "", br = "";
+    for (const line of block.split("\0")) {
+      if (line.startsWith("worktree ")) wt = line.slice(9);
+      else if (line.startsWith("branch ")) br = line.slice(7);
+    }
+    if (wt && canon(wt) === wantPath && br === wantRef) { matched = true; break; }
+  }
+  if (!matched) process.exit(1);
+'; then
+  echo "worktree-create: worktree \"${WT_PATH}\" is no longer registered on branch \"${BRANCH}\"" >&2
+  exit 1
 fi
 
 # Print ONLY the absolute worktree path on stdout.

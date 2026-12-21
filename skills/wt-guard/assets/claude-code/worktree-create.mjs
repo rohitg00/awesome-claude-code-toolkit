@@ -4,17 +4,19 @@
  *
  * Hook contract:
  *   - Reads JSON on stdin (expects at least `name`; uses `cwd` or process.cwd()).
- *   - Resolves base ref (WT_GUARD_BASE -> origin/HEAD -> main -> master -> HEAD).
+ *   - Resolves base ref (WT_GUARD_BASE -> origin/<default> -> main -> master -> HEAD).
  *   - Refuses to overwrite an existing `wt/<slug>` branch.
- *   - Creates the git worktree via `git worktree add -b wt/<slug> <path> <baseRef>`.
- *   - Safely copies gitignored regular files matching `.worktreeinclude` using exclusive
- *     destination opens and symlink/parent-dir checks (rolls back worktree + branch on failure).
+ *   - Creates the git worktree via `git worktree add -b wt/<slug> <path> <baseRef>`
+ *     (cleaning up any orphan branch ref if `git worktree add` fails).
+ *   - Safely copies gitignored regular files matching `.worktreeinclude` using non-blocking
+ *     source opens, exclusive destination opens, and symlink/parent-dir checks (rolling back
+ *     the new worktree + branch on failure; skipping dangling source symlinks and FIFOs).
  *   - Runs `wt-guard check --base <baseRef>` with ALL diagnostics sent to stderr.
- *   - Writes ONLY the absolute path of the created worktree to stdout.
+ *   - Verifies worktree ownership right before writing ONLY the absolute path to stdout.
  *
  * Environment overrides:
- *   - WT_GUARD_BASE     Base ref to branch from (default: origin/HEAD, main, master, or HEAD).
- *   - WT_GUARD_VERSION  Pinned npm version/tag for npx (default: "0.1.4").
+ *   - WT_GUARD_BASE     Base ref to branch from (default: origin/<default>, main, master, or HEAD).
+ *   - WT_GUARD_VERSION  Pinned npm version/tag for npx (default: "0.1.5").
  *   - WT_GUARD_BIN      Path to a local CLI JS entrypoint (overrides npx).
  *   - WT_GUARD_STRICT   Set to "1" to roll back worktree + branch on collisions/warnings.
  *   - WT_GUARD_NO_TSC   Set to "1" to skip TypeScript checks during hook creation.
@@ -23,20 +25,46 @@ import { spawnSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
 
-const DEFAULT_WT_GUARD_VERSION = '0.1.4';
+const DEFAULT_WT_GUARD_VERSION = '0.1.5';
 const SAFE_VERSION_RE = /^[0-9A-Za-z._-]+$/;
 const SHELL_META_RE = /[&|<>^%"'()!;`\r\n\0]/;
+const UNSAFE_WIN_BATCH_PATH_RE = /["\r\n%!&|<>^]/;
 
 function readStdin() {
   return fs.readFileSync(0, 'utf8').trim();
 }
 
+function canonicalPath(p) {
+  const resolved = path.resolve(p);
+  let normalized = resolved;
+  try {
+    normalized = fs.realpathSync.native(resolved);
+  } catch {
+    try {
+      normalized = fs.realpathSync(resolved);
+    } catch {
+      // Keep resolved path when target does not exist.
+    }
+  }
+  if (process.platform === 'win32') {
+    const root = path.parse(normalized).root;
+    const trimmed =
+      normalized.length > root.length ? normalized.replace(/[\\/]+$/, '') : normalized;
+    return trimmed.toLowerCase();
+  }
+  return normalized.length > 1 ? normalized.replace(/\/+$/, '') || '/' : normalized;
+}
+
 function runGit(args, cwd) {
-  return spawnSync('git', args, {
+  const res = spawnSync('git', args, {
     cwd,
     encoding: 'utf8',
     maxBuffer: 20 * 1024 * 1024,
   });
+  if (res.error) {
+    process.stderr.write(`worktree-create: failed to execute git: ${res.error.message}\n`);
+  }
+  return res;
 }
 
 function runToStderr(cmd, args, cwd, useShell = false) {
@@ -48,6 +76,10 @@ function runToStderr(cmd, args, cwd, useShell = false) {
   });
   if (res.stdout) process.stderr.write(res.stdout);
   if (res.stderr) process.stderr.write(res.stderr);
+  if (res.error) {
+    process.stderr.write(`worktree-create: failed to execute "${cmd}": ${res.error.message}\n`);
+    return 1;
+  }
   return res.status ?? 1;
 }
 
@@ -68,8 +100,11 @@ function resolveBaseRef(repoRoot) {
   const originHead = runGit(['symbolic-ref', '--quiet', 'refs/remotes/origin/HEAD'], repoRoot);
   if (originHead.status === 0) {
     const target = originHead.stdout.trim();
-    const shortName = target.replace(/^refs\/remotes\/origin\//, '');
-    if (refExists(repoRoot, shortName)) return shortName;
+    const remoteRef = target.startsWith('refs/remotes/')
+      ? target.slice('refs/remotes/'.length)
+      : target;
+    // Prefer verified remote target (e.g. origin/main) over a potentially behind local branch.
+    if (refExists(repoRoot, remoteRef)) return remoteRef;
     if (refExists(repoRoot, target)) return target;
   }
 
@@ -82,20 +117,40 @@ function resolveBaseRef(repoRoot) {
   return 'HEAD';
 }
 
-function findAttachedWorktreeForBranch(repoRoot, branchName) {
-  const res = runGit(['worktree', 'list', '--porcelain'], repoRoot);
-  if (res.status !== 0) return null;
-  const targetRef = `refs/heads/${branchName}`;
-  for (const block of res.stdout.split(/\r?\n\r?\n/)) {
+function listRegisteredWorktrees(repoRoot) {
+  const res = runGit(['worktree', 'list', '--porcelain', '-z'], repoRoot);
+  if (res.status !== 0) return [];
+  const entries = [];
+  for (const block of res.stdout.split('\0\0')) {
+    if (!block) continue;
     let wtPath = null;
-    let branch = null;
-    for (const line of block.split(/\r?\n/)) {
-      if (line.startsWith('worktree ')) wtPath = line.slice('worktree '.length).trim();
-      else if (line.startsWith('branch ')) branch = line.slice('branch '.length).trim();
+    let branchRef = null;
+    for (const line of block.split('\0')) {
+      if (line.startsWith('worktree ')) wtPath = line.slice('worktree '.length);
+      else if (line.startsWith('branch ')) branchRef = line.slice('branch '.length);
     }
-    if (branch === targetRef && wtPath) return wtPath;
+    if (wtPath) entries.push({ wtPath, branchRef });
+  }
+  return entries;
+}
+
+function findAttachedWorktreeForBranch(repoRoot, branchName) {
+  const targetRef = `refs/heads/${branchName}`;
+  for (const entry of listRegisteredWorktrees(repoRoot)) {
+    if (entry.branchRef === targetRef) return entry.wtPath;
   }
   return null;
+}
+
+function isWorktreeRegisteredOnBranch(repoRoot, worktreePath, branchName) {
+  const canonTarget = canonicalPath(worktreePath);
+  const targetRef = `refs/heads/${branchName}`;
+  for (const entry of listRegisteredWorktrees(repoRoot)) {
+    if (canonicalPath(entry.wtPath) === canonTarget && entry.branchRef === targetRef) {
+      return true;
+    }
+  }
+  return false;
 }
 
 function isSafeRelativePath(rel) {
@@ -129,17 +184,28 @@ function ensureSafeDestinationParents(worktreePath, relPosix) {
       throw err;
     }
     if (segStat.isSymbolicLink() || !segStat.isDirectory()) {
-      throw new Error(`refusing to traverse symlink or non-directory parent in destination: ${parts.slice(0, i + 1).join('/')}`);
+      throw new Error(
+        `refusing to traverse symlink or non-directory parent in destination: ${parts.slice(0, i + 1).join('/')}`,
+      );
     }
   }
 }
 
 function copyFileExclusive(srcPath, destPath, relPosix, realRootPrefix, isSourceSymlink) {
   const noFollow = typeof fs.constants.O_NOFOLLOW === 'number' ? fs.constants.O_NOFOLLOW : 0;
+  const nonBlock = typeof fs.constants.O_NONBLOCK === 'number' ? fs.constants.O_NONBLOCK : 0;
 
   let realSrc = srcPath;
   if (isSourceSymlink) {
-    realSrc = fs.realpathSync.native(srcPath);
+    try {
+      realSrc = fs.realpathSync.native(srcPath);
+    } catch (err) {
+      if (err && err.code === 'ENOENT') {
+        process.stderr.write(`worktree-create: skipped dangling source symlink: ${relPosix}\n`);
+        return false;
+      }
+      throw err;
+    }
     const insideRepo =
       process.platform === 'win32'
         ? realSrc.toLowerCase().startsWith(realRootPrefix.toLowerCase())
@@ -156,7 +222,6 @@ function copyFileExclusive(srcPath, destPath, relPosix, realRootPrefix, isSource
     if (destStat.isSymbolicLink()) {
       throw new Error(`refusing to copy onto destination symlink: ${relPosix}`);
     }
-    // Pre-existing regular file or directory in the worktree: never overwrite tracked files.
     return false;
   } catch (err) {
     if (!err || err.code !== 'ENOENT') {
@@ -164,13 +229,25 @@ function copyFileExclusive(srcPath, destPath, relPosix, realRootPrefix, isSource
     }
   }
 
-  const srcFlags = fs.constants.O_RDONLY | (isSourceSymlink ? 0 : noFollow);
-  const srcFd = fs.openSync(realSrc, srcFlags);
+  // Use O_NONBLOCK so an ignored symlink to a FIFO without a writer cannot hang openSync.
+  const srcFlags = fs.constants.O_RDONLY | nonBlock | (isSourceSymlink ? 0 : noFollow);
+  let srcFd;
+  try {
+    srcFd = fs.openSync(realSrc, srcFlags);
+  } catch (err) {
+    if (err && err.code === 'ENOENT') {
+      process.stderr.write(`worktree-create: skipped missing source entry: ${relPosix}\n`);
+      return false;
+    }
+    throw err;
+  }
+
   let srcBuf;
   let srcMode = 0o600;
   try {
     const srcStat = fs.fstatSync(srcFd);
     if (!srcStat.isFile()) {
+      process.stderr.write(`worktree-create: skipped non-regular source file: ${relPosix}\n`);
       return false;
     }
     srcMode = srcStat.mode & 0o777;
@@ -284,7 +361,14 @@ function resolveGuardInvocation(wtGuardVersion, checkArgs) {
   if (customBin) {
     const isWinBatch = process.platform === 'win32' && /\.(cmd|bat)$/i.test(customBin);
     if (isWinBatch) {
-      return { cmd: customBin, args: checkArgs, useShell: true };
+      if (UNSAFE_WIN_BATCH_PATH_RE.test(customBin)) {
+        process.stderr.write(
+          `worktree-create: invalid WT_GUARD_BIN "${customBin}": contains unsafe cmd.exe characters\n`,
+        );
+        process.exit(2);
+      }
+      const quotedArgs = checkArgs.map((arg) => (/\s/.test(arg) ? `"${arg}"` : arg));
+      return { cmd: `"${customBin}"`, args: quotedArgs, useShell: true };
     }
     return { cmd: process.execPath, args: [customBin, ...checkArgs], useShell: false };
   }
@@ -316,6 +400,7 @@ function resolveGuardInvocation(wtGuardVersion, checkArgs) {
 
 function rollbackCreatedWorktree(repoRoot, worktreePath, branchName) {
   runToStderr('git', ['worktree', 'remove', '--force', worktreePath], repoRoot);
+  runToStderr('git', ['worktree', 'prune'], repoRoot);
   runToStderr('git', ['branch', '-D', branchName], repoRoot);
 }
 
@@ -350,7 +435,9 @@ const safeSlug = rawName.replace(/[^a-zA-Z0-9._-]+/g, '-').replace(/^-+|-+$/g, '
 
 const topLevel = runGit(['rev-parse', '--show-toplevel'], baseCwd);
 if (topLevel.status !== 0) {
-  process.stderr.write(`worktree-create: not a git repository: ${baseCwd}\n`);
+  if (!topLevel.error) {
+    process.stderr.write(`worktree-create: not a git repository: ${baseCwd}\n`);
+  }
   process.exit(2);
 }
 
@@ -395,6 +482,14 @@ fs.mkdirSync(worktreeBase, { recursive: true });
 const addStatus = runToStderr('git', ['worktree', 'add', '-b', branchName, worktreePath, baseRef], repoRoot);
 if (addStatus !== 0) {
   process.stderr.write(`worktree-create: git worktree add failed for ${worktreePath}\n`);
+  // Clean up any orphan branch created by the failed `git worktree add -b` attempt.
+  if (
+    runGit(['show-ref', '--verify', '--quiet', `refs/heads/${branchName}`], repoRoot).status === 0 &&
+    !findAttachedWorktreeForBranch(repoRoot, branchName)
+  ) {
+    runToStderr('git', ['worktree', 'prune'], repoRoot);
+    runToStderr('git', ['branch', '-D', branchName], repoRoot);
+  }
   process.exit(addStatus);
 }
 
@@ -417,6 +512,14 @@ if (guardStatus !== 0 && process.env.WT_GUARD_STRICT === '1') {
   );
   rollbackCreatedWorktree(repoRoot, worktreePath, branchName);
   process.exit(guardStatus);
+}
+
+// Pre-publish ownership check: verify worktreePath is still registered on wt/<slug>.
+if (!isWorktreeRegisteredOnBranch(repoRoot, worktreePath, branchName)) {
+  process.stderr.write(
+    `worktree-create: worktree "${worktreePath}" is no longer registered on branch "${branchName}"\n`,
+  );
+  process.exit(1);
 }
 
 // Claude Code WorktreeCreate contract: stdout must contain ONLY the absolute worktree path.
