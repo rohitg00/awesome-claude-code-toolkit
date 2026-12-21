@@ -692,6 +692,7 @@ Browse the [skills directory](skills/) for all 42 bundled skills. Each folder co
 | LLM Integration | `skills/llm-integration/` | Streaming, function calling, RAG, cost optimization |
 | Onboard Repo | `skills/onboard-repo/` | One-pass repo onboarding: stack, entry points, layer map, conventions, risks, smallest test gate — before any edits |
 | anywrite | `skills/anywrite/` | Drive Anytype from the CLI — objects, properties, tags, types, lists, files, chat, search across all 52 local-API endpoints |
+| url-to-markdown | `skills/url-to-markdown/` | Read public webpages as clean Markdown for LLM context through the ReplyNodes read-only endpoint. |
 
 ### Installing Skills
 
