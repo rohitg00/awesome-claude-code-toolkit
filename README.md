@@ -632,7 +632,7 @@ Use `~/.claude/agents/` instead to make it available across your projects. [Suba
 
 ## Skills
 
-Browse the [skills directory](skills/) for all 42 bundled skills. Each folder contains a `SKILL.md` that you can read before installing it.
+Browse the [skills directory](skills/) for all 43 bundled skills. Each folder contains a `SKILL.md` that you can read before installing it.
 
 | Skill | Directory | What It Teaches |
 |-------|-----------|-----------------|
@@ -662,6 +662,7 @@ Browse the [skills directory](skills/) for all 42 bundled skills. Each folder co
 | Rust Systems | `skills/rust-systems/` | Ownership, traits, async patterns, error handling |
 | Prompt Engineering | `skills/prompt-engineering/` | Chain-of-thought, few-shot, structured outputs |
 | MCP Development | `skills/mcp-development/` | MCP server tools, resources, transport setup |
+| OpenAPI to MCP | `skills/openapi-to-mcp/` | Auditing an OpenAPI spec for MCP readiness and context cost, curating about 20 tools, and generating a curated MCP server (by ShipOfficial, MIT) |
 | PostgreSQL Optimization | `skills/postgres-optimization/` | EXPLAIN ANALYZE, indexes, partitioning, JSONB |
 | Redis Patterns | `skills/redis-patterns/` | Caching, rate limiting, pub/sub, streams, Lua scripts |
 | Monitoring & Observability | `skills/monitoring-observability/` | OpenTelemetry, Prometheus, structured logging |
@@ -876,6 +877,7 @@ GitHub projects are ordered by repository stars; entries without a GitHub reposi
 | [store-asset-skills](https://github.com/mrazam110/store-asset-skills) | `git clone https://github.com/mrazam110/store-asset-skills` | Two skills that build Google Play and App Store screenshots, feature graphics, icons and promo videos from an emulator or simulator and check them against the stores' rules. MIT |
 | [PressPlot](https://github.com/tony-sha/pressplot) | `npx skills add tony-sha/pressplot` or `/plugin marketplace add tony-sha/pressplot && /plugin install pressplot@pressplot` | Zero-dependency deterministic publication-grade SVG charts and multi-chart HTML reports: 17 chart types (8 core + 9 bespoke infographics), 9 art-directed design systems + auto dark mode, Anti-Slop linter, CLI, MCP server, and Pi extension. MIT |
 | [Libretto CMS Skills](https://github.com/InnestiDigital/libretto-agent-skills) | `npx skills add InnestiDigital/libretto-agent-skills` or `claude mcp add --transport http libretto https://librettocms.com/api/mcp` | Seven portable skills and OAuth 2.1 MCP workflow for planning, editing, visually verifying (1440px/390px), and publishing versioned Libretto CMS web and CMYK PDF/X-4 print sites with per-leaf `baseRevisions` concurrency and human-gated publish |
+| [ShipOfficial skills](https://github.com/shipofficial/skills) | `npx skills add shipofficial/skills` or `/plugin marketplace add shipofficial/skills` then `/plugin install shipofficial@shipofficial` | Agent skills for OpenAPI-to-MCP auditing and curated MCP server generation, plus skills for seven unofficial demo MCP servers. MIT |
 | [ClawSec](https://clawsec.cc) | Visit [clawsec.cc](https://clawsec.cc) | Security audit platform for AI agent skills — automated 5-tier assessments, vulnerability detection, and configuration auditing for 33,000+ skills |
 | [ClawSearch](https://clawsearch.cc) | `npm install -g clawsearch` | Security-first skill discovery engine with Trust Score ratings, knowledge graph, and pre-install guard (`clawsearch-guard`) to vet skills before installation |
 | [Claudify](https://claudify.tech) | `npx create-claudify` | Complete operating system for Claude Code with 1,727 skills across 31 categories, 9 specialist agents with persistent memory, 21 slash commands, and automated quality checks |
@@ -1218,7 +1220,7 @@ claude-code-toolkit/               645 tracked files
     business-product/              12 agents
     orchestration/                 8 agents
     research-analysis/             11 agents
-  skills/                          42 bundled skills, each with a SKILL.md
+  skills/                          43 bundled skills, each with a SKILL.md
   commands/                        42 commands across 8 categories
   hooks/
     hooks.json                     25 hook entries
