@@ -1,42 +1,46 @@
-# Claude Code Toolkit
-
-Agents, skills, commands, plugins, hooks and configuration examples for Claude Code. Start with [one skill in your project](#installing-skills) or browse the [community collection](#community-skills).
-
-<p align="center">
-  <a href="https://trendshift.io/repositories/21839" target="_blank"><img src="https://trendshift.io/api/badge/repositories/21839" alt="rohitg00%2Fawesome-claude-code-toolkit | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
-</p>
-
-[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)
-[![License: Apache-2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-[![Last Updated](https://img.shields.io/badge/Last%20Updated-Dec%202026-orange.svg)](https://github.com/rohitg00/awesome-claude-code-toolkit/commits/main/README.md)
-[![Files](https://img.shields.io/badge/Files-642-blueviolet.svg)](#project-structure)
-
-<a href="https://star-history.com/#rohitg00/awesome-claude-code-toolkit&Date">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=rohitg00/awesome-claude-code-toolkit&type=Date&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=rohitg00/awesome-claude-code-toolkit&type=Date" />
-    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=rohitg00/awesome-claude-code-toolkit&type=Date" width="600" />
-  </picture>
-</a>
+<div align="center">
+  <h1>Claude Code Toolkit</h1>
+  <p><strong>Installable plugins, agents, and skills for Claude Code.</strong><br>
+  Start with one tool, or explore the community catalog.</p>
+  <p>
+    <a href="https://trendshift.io/repositories/21839"><img src="https://trendshift.io/api/badge/repositories/21839" alt="GitHub Trending: #1 Repository of the Day" width="250" height="55"></a>
+  </p>
+  <p>
+    <a href="https://github.com/sindresorhus/awesome"><img src="https://img.shields.io/badge/Awesome-list-8a63d2?style=flat-square" alt="Awesome list"></a>
+    <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-2563eb?style=flat-square" alt="Apache 2.0 license"></a>
+    <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-15803d?style=flat-square" alt="Pull requests welcome"></a>
+    <a href="https://github.com/rohitg00/awesome-claude-code-toolkit/commits/main/README.md"><img src="https://img.shields.io/badge/Updated-Dec%202026-2563eb?style=flat-square" alt="Updated December 2026"></a>
+    <a href="#project-structure"><img src="https://img.shields.io/badge/Files-645-8a63d2?style=flat-square" alt="645 tracked files"></a>
+  </p>
+  <p>
+    <a href="#quick-install">Quick Install</a> ·
+    <a href="#plugins">Plugins</a> ·
+    <a href="#agents">Agents</a> ·
+    <a href="#skills">Skills</a> ·
+    <a href="#mcp-configs">MCP Configs</a> ·
+    <a href="#hooks">Hooks</a>
+  </p>
+</div>
 
 ---
 
 ## Quick Install
 
-**Plugin marketplace** (recommended):
+**Install a plugin** — run these in Claude Code:
 
 ```bash
 /plugin marketplace add rohitg00/awesome-claude-code-toolkit
+/plugin install smart-commit@claude-code-toolkit
 ```
 
-**Manual clone:**
+**Use individual toolkit files** — clone the repository:
 
 ```bash
-git clone https://github.com/rohitg00/awesome-claude-code-toolkit.git ~/.claude/plugins/claude-code-toolkit
+git clone https://github.com/rohitg00/awesome-claude-code-toolkit.git \
+  "$HOME/.claude/plugins/claude-code-toolkit"
 ```
 
-After cloning, [install a skill](#installing-skills) in your project or use the [interactive setup](#setup) for your account.
+Then [install a skill](#installing-skills) in your project or run the [interactive setup](#setup) for your account.
 
 ---
 
@@ -57,13 +61,14 @@ After cloning, [install a skill](#installing-skills) in your project or use the 
 - [Setup](#setup)
 - [Resources](#resources) (16)
 - [Related Awesome Lists](#related-awesome-lists) (13)
+- [Star History](#star-history)
 - [Contributing](#contributing)
 
 ---
 
 ## Plugins
 
-The catalog lists 317 bundled and community plugins that extend Claude Code with domain-specific capabilities.
+The catalog lists 317 bundled and community plugins. The Claude Code marketplace registers 120 installable plugins; community listings can have their own installation instructions.
 
 ### Featured
 
@@ -605,14 +610,15 @@ There are 136 bundled agents organized into ten categories. Each agent defines a
 
 ### Using Agents
 
-Reference an agent in your `CLAUDE.md`:
+After cloning, copy the subagent you want into your project's `.claude/agents/`:
 
-```markdown
-## Agents
-- Use `agents/core-development/fullstack-engineer.md` for feature development
-- Use `agents/quality-assurance/code-reviewer.md` for PR reviews
-- Use `agents/data-ai/prompt-engineer.md` for prompt optimization
+```bash
+toolkit="$HOME/.claude/plugins/claude-code-toolkit"
+mkdir -p .claude/agents
+cp -n "$toolkit/agents/quality-assurance/code-reviewer.md" .claude/agents/
 ```
+
+Use `~/.claude/agents/` instead to make it available across your projects. [Subagents](https://code.claude.com/docs/en/sub-agents) are registered separately from project instructions in `AGENTS.md` or `CLAUDE.md`.
 
 ---
 
@@ -677,6 +683,10 @@ fi
 ```
 
 This copies the whole folder and skips an existing skill or symlink. To install another bundled skill, set `skill` to its folder name.
+
+For new portable skills, follow the [Agent Skills specification](https://agentskills.io/specification): start `SKILL.md` with YAML frontmatter containing `name` (matching the folder) and `description` (what it does and when to use it). Keep core instructions in `SKILL.md` and link to supporting material under `references/` so it loads only when needed.
+
+The toolkit distributes local and plugin skills. [Skills over MCP](https://modelcontextprotocol.io/extensions/skills/overview) is an optional delivery method that requires support from both the server and the client.
 
 ### Community Skills
 
@@ -951,7 +961,7 @@ Then invoke in Claude Code:
 
 ## Hooks
 
-Twenty bundled hook scripts cover the eight events configured in `hooks.json`. The table also lists two community scripts. Place `hooks.json` in your `.claude/` directory.
+Twenty bundled hook scripts cover the eight events configured in [`hooks/hooks.json`](hooks/hooks.json). The table also lists two community scripts.
 
 ### Hook Scripts
 
@@ -990,10 +1000,14 @@ If you prefer a typed, npm-installable foundation for writing hooks rather than 
 
 ### Installing Hooks
 
+Review the preset and scripts before enabling hooks. The installer requires Node.js and Python 3.8+.
+
 ```bash
-cp hooks/hooks.json .claude/hooks.json
-cp -r hooks/scripts/ .claude/hooks/scripts/
+toolkit="$HOME/.claude/plugins/claude-code-toolkit"
+bash "$toolkit/setup/install.sh" --hooks --project
 ```
+
+Run this from your project root to merge into `.claude/settings.json`. Use `--hooks --user` to merge into `settings.json` in your user config directory (`${CLAUDE_CONFIG_DIR:-$HOME/.claude}`) instead. The installer preserves existing settings and copies the Node.js and Python scripts into `hooks/claude-code-toolkit/` under the selected config directory.
 
 ### Quick Setup with cc-safe-setup
 
@@ -1066,6 +1080,8 @@ Fifteen coding rules that enforce consistent patterns. Add to `.claude/rules/` o
 
 Seven CLAUDE.md templates for different project types.
 
+For cross-agent project instructions, copy the [AGENTS.md starter](templates/agents-md/minimal.md) to your project root as `AGENTS.md`. If your project keeps a `CLAUDE.md`, add `@AGENTS.md` there to share the instructions without duplicating them.
+
 | Template | File | Use Case |
 |----------|------|----------|
 | Minimal | [`minimal.md`](templates/claude-md/minimal.md) | Small projects, scripts, quick prototypes |
@@ -1085,6 +1101,8 @@ cp templates/claude-md/standard.md CLAUDE.md
 ## MCP Configs
 
 Seventeen curated Model Context Protocol server configurations.
+
+Enable only the servers you need: merge their `mcpServers` entries into your project's `.mcp.json`, or use `claude mcp add --scope user` with the provider's transport and connection details to make a server available across projects. Prefer Streamable HTTP for remote servers where offered; use stdio for local processes. Set credentials through environment variables or complete OAuth when the provider requires it. See the [Claude Code MCP guide](https://code.claude.com/docs/en/mcp).
 
 | Config | File | Servers Included |
 |--------|------|-----------------|
@@ -1136,7 +1154,7 @@ Three walkthrough examples demonstrating real toolkit usage.
 
 ## Setup
 
-The [interactive installer](setup/install.sh) prompts you to copy commands, hooks, rules, templates and a sample MCP configuration into `~/.claude/`. Back up any custom files first, since it can overwrite them. For project skills, follow [Installing Skills](#installing-skills).
+The [interactive installer](setup/install.sh) prompts you to copy commands, hooks, rules, templates and a sample MCP configuration into `~/.claude/` (or `CLAUDE_CONFIG_DIR` if set). Hooks are merged into settings; back up any custom command, rule, or template files that share a name with the toolkit's. For project skills, follow [Installing Skills](#installing-skills).
 
 ```bash
 bash "$HOME/.claude/plugins/claude-code-toolkit/setup/install.sh"
@@ -1147,7 +1165,8 @@ bash "$HOME/.claude/plugins/claude-code-toolkit/setup/install.sh"
 ## Project Structure
 
 ```
-claude-code-toolkit/               642 tracked files
+claude-code-toolkit/               645 tracked files
+  AGENTS.md                        Repository instructions
   plugins/                         121 plugin directories (220 command files)
   agents/                          136 agents across 10 categories
     core-development/              13 agents
@@ -1167,6 +1186,7 @@ claude-code-toolkit/               642 tracked files
     scripts/                       20 scripts (19 Node.js, 1 Python)
   rules/                           15 coding rules
   templates/claude-md/             7 CLAUDE.md templates
+  templates/agents-md/             1 AGENTS.md starter
   mcp-configs/                     17 server configurations
   contexts/                        5 context modes
   examples/                        3 walkthrough examples
@@ -1547,6 +1567,16 @@ GitHub projects are ordered by stars. Star counts are from December 20, 2026.
 [Landing](https://sky-lv.github.io/awesome-openclaw-skills)
 
 ---
+
+## Star History
+
+<a href="https://star-history.com/#rohitg00/awesome-claude-code-toolkit&Date">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=rohitg00/awesome-claude-code-toolkit&type=Date&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=rohitg00/awesome-claude-code-toolkit&type=Date" />
+    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=rohitg00/awesome-claude-code-toolkit&type=Date" width="600" />
+  </picture>
+</a>
 
 ## Contributing
 

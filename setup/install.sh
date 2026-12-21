@@ -2,9 +2,8 @@
 set -euo pipefail
 
 TOOLKIT_DIR="$(cd "$(dirname "$0")/.." && pwd)"
-CLAUDE_DIR="$HOME/.claude"
+CLAUDE_DIR="${CLAUDE_CONFIG_DIR:-$HOME/.claude}"
 CLAUDE_COMMANDS="$CLAUDE_DIR/commands"
-CLAUDE_HOOKS="$CLAUDE_DIR"
 
 detect_os() {
   case "$(uname -s)" in
@@ -67,33 +66,13 @@ install_commands() {
 }
 
 install_hooks() {
+  local scope="$1"
   echo "--- Installing Hooks ---"
-  local hooks_src="$TOOLKIT_DIR/hooks"
-
-  if [[ ! -f "$hooks_src/hooks.json" ]]; then
-    echo "No hooks.json found. Skipping."
-    return
+  if ! command -v python3 >/dev/null || ! command -v node >/dev/null; then
+    echo "Hook installation requires Python 3.8+ and Node.js on PATH." >&2
+    return 1
   fi
-
-  local scripts_dest="$CLAUDE_DIR/hooks/scripts"
-  mkdir -p "$scripts_dest"
-
-  cp "$hooks_src/hooks.json" "$CLAUDE_DIR/hooks.json"
-  echo "Installed hooks.json"
-
-  if [[ -d "$hooks_src/scripts" ]]; then
-    local script_count=0
-    for script in "$hooks_src/scripts"/*.js; do
-      [[ -f "$script" ]] || continue
-      cp "$script" "$scripts_dest/"
-      script_count=$((script_count + 1))
-    done
-    echo "Installed $script_count hook scripts."
-  fi
-
-  echo ""
-  echo "NOTE: Update hook script paths in hooks.json to use absolute paths"
-  echo "      pointing to $CLAUDE_DIR/hooks/scripts/ for production use."
+  python3 "$TOOLKIT_DIR/setup/install_hooks.py" "$scope"
 }
 
 install_rules() {
@@ -124,6 +103,9 @@ install_templates() {
     count=$((count + 1))
   done
   echo "Installed $count CLAUDE.md templates."
+  mkdir -p "$tpl_dest/agents-md"
+  cp "$TOOLKIT_DIR/templates/agents-md/minimal.md" "$tpl_dest/agents-md/minimal.md"
+  echo "Installed the AGENTS.md starter template."
 }
 
 install_mcp_config() {
@@ -140,12 +122,20 @@ install_mcp_config() {
   cp "$mcp_src" "$mcp_dest/recommended.json"
   echo "Copied recommended MCP config to $mcp_dest/"
   echo ""
-  echo "To use: copy the servers you need from recommended.json"
-  echo "into your project's .mcp.json or ~/.claude/mcp.json"
-  echo "and replace placeholder values with your actual credentials."
+  echo "For one project, merge selected mcpServers into the project's .mcp.json."
+  echo "For all projects, use claude mcp add --scope user with the server's transport and connection details."
+  echo "Set credentials in your environment, or complete OAuth if the provider requires it."
 }
 
 main() {
+  if (( $# )); then
+    case "$*" in
+      "--hooks"|"--hooks --user") install_hooks user ;;
+      "--hooks --project") install_hooks project ;;
+      *) echo "Usage: $0 [--hooks [--user | --project]]" >&2; return 2 ;;
+    esac
+    return
+  fi
   print_header
 
   mkdir -p "$CLAUDE_DIR"
@@ -156,7 +146,9 @@ main() {
   fi
 
   if prompt_yn "Install hooks?" "y"; then
-    install_hooks
+    if ! install_hooks user; then
+      echo "Warning: Hook installation failed; continuing with setup." >&2
+    fi
     echo ""
   fi
 
@@ -165,7 +157,7 @@ main() {
     echo ""
   fi
 
-  if prompt_yn "Install CLAUDE.md templates?" "y"; then
+  if prompt_yn "Install project instruction templates?" "y"; then
     install_templates
     echo ""
   fi
@@ -189,4 +181,4 @@ main() {
   echo ""
 }
 
-main
+main "$@"
