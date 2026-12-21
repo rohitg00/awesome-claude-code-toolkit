@@ -1200,6 +1200,7 @@ Enable only the servers you need: merge their `mcpServers` entries into your pro
 | Marketing | [`marketing.json`](mcp-configs/marketing.json) | Adspy hosted MCP server for public ad and organic post research (OAuth, paid plan) |
 | GoodMemory | [`goodmemory.json`](mcp-configs/goodmemory.json) | [GoodMemory](https://github.com/hjqcan/GoodMemory) — local-first scoped memory with provenance, recall traces, read-only MCP by default, and opt-in governed writeback |
 | Agent Primitives | [`ap.json`](mcp-configs/ap.json) | ap: Rust CLI and MCP server for Tree-sitter AST code maps, symbol-level edits, log filtering, SQLite notes, and session handoff |
+| Website Traffic & SEO | [`vaneform.json`](mcp-configs/vaneform.json) | Vaneform hosted MCP (`https://vaneform.com/mcp`): monthly visits, traffic sources, top countries, RDAP/WHOIS, bulk domain compares ([API docs](https://vaneform.com/docs/api)) |
 
 The [FLUX MCP source](https://github.com/AceDataCloud/FluxMCP) documents the `uvx` setup and usage. Export the application API key in the environment that launches Claude Code so it can expand `${ACEDATACLOUD_API_TOKEN}` from the sample configuration.
 
