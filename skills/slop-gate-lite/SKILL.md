@@ -9,13 +9,17 @@ Use this skill after writing or editing code and before committing, opening a pu
 
 ## Setup
 
-Install via skills.sh or clone the standalone Python script (Python 3.8+, standard library only, offline, read-only):
+The scanner is a single Python script (Python 3.8+, standard library only, offline, read-only). Get it one of two ways:
+
+1. Install the upstream skill. Since commit `2f44c87` the scanner is bundled inside the skill folder, so the installed skill is self-contained:
 
 ```bash
 npx skills add NorthlineSystems/slop-gate-lite
 ```
 
-Or clone directly:
+   The scanner is then at `<skill-dir>/scripts/slopgate_lite.py`, where `<skill-dir>` is the installed skill directory (for example `.claude/skills/slop-gate-lite`).
+
+2. Or clone the repository; the scanner is at `slop-gate-lite/scripts/slopgate_lite.py`:
 
 ```bash
 git clone https://github.com/NorthlineSystems/slop-gate-lite.git
@@ -23,12 +27,12 @@ git clone https://github.com/NorthlineSystems/slop-gate-lite.git
 
 ## Usage
 
-Run against working-tree changes, staged changes, or a base branch:
+Run from the root of the project you want to check (the `.` argument is the project root). Replace `<scanner>` with the path from Setup:
 
 ```bash
-python3 /path/to/slop-gate-lite/scripts/slopgate_lite.py .
-python3 /path/to/slop-gate-lite/scripts/slopgate_lite.py . --staged
-python3 /path/to/slop-gate-lite/scripts/slopgate_lite.py . --base main
+python3 <scanner> .
+python3 <scanner> . --staged
+python3 <scanner> . --base main
 ```
 
 ## Checks
@@ -39,6 +43,8 @@ python3 /path/to/slop-gate-lite/scripts/slopgate_lite.py . --base main
 | SG02 | FAIL / WARN | Debug leftovers: `debugger`, `breakpoint()`, `pdb` (FAIL); `console.log`, `print()` (WARN) |
 | SG03 | FAIL / WARN | Truncation and placeholder slop: `// ... rest of the code unchanged` (FAIL); new `TODO`/`FIXME` or stubs (WARN) |
 | SG05 | WARN / FAIL | Oversized diffs exceeding review limits (`--max-lines`, `--max-files`) |
+
+SG01 scope: imports are checked only in Python files and JS/TS-family files. Python imports are verified against `requirements*.txt`/`pyproject.toml` and JS/TS imports against `package.json`; if Python files change without a Python manifest, or JS/TS files change without a `package.json`, SG01 reports an INFO note that those imports were not verified instead of a FAIL. Imports in Go, Ruby, Java, Rust and other languages are not checked, so review those manually.
 
 ## Exit Codes
 
