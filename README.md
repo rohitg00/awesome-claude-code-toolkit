@@ -393,6 +393,7 @@ GitHub projects are ordered by repository stars; bundled plugins and entries wit
 | [visual-regression](plugins/visual-regression/) | Visual regression testing with screenshot comparison |
 | [web-dev](plugins/web-dev/) | Full-stack web development with app scaffolding and page generation |
 | [workflow-optimizer](plugins/workflow-optimizer/) | Development workflow analysis and optimization recommendations |
+| [liteOdyssey](https://github.com/minhha0510/liteOdyssey-public) | Open-source AI agent plugin for rare disease diagnosis (Claude Code & Codex): readable clinician-gated reasoning policy with five HPO and genetics tools (Monarch, OMIM, ClinGen, gnomAD constraint, PubMed) and 873 public benchmark cases. [liteodyssey.org](https://liteodyssey.org) |
 
 ### Installing a Plugin
 
