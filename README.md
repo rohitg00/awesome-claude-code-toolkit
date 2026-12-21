@@ -53,7 +53,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
 - [Templates](#templates) (7)
-- [MCP Configs](#mcp-configs) (17)
+- [MCP Configs](#mcp-configs) (18)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
 - [Companion Apps & GUIs](#companion-apps--guis) (123)
@@ -1101,7 +1101,7 @@ cp templates/claude-md/standard.md CLAUDE.md
 
 ## MCP Configs
 
-Seventeen curated Model Context Protocol server configurations.
+Eighteen curated Model Context Protocol server configurations.
 
 Enable only the servers you need: merge their `mcpServers` entries into your project's `.mcp.json`, or use `claude mcp add --scope user` with the provider's transport and connection details to make a server available across projects. Prefer Streamable HTTP for remote servers where offered; use stdio for local processes. Set credentials through environment variables or complete OAuth when the provider requires it. See the [Claude Code MCP guide](https://code.claude.com/docs/en/mcp).
 
@@ -1124,6 +1124,7 @@ Enable only the servers you need: merge their `mcpServers` entries into your pro
 | E-Commerce | [`ecommerce.json`](mcp-configs/ecommerce.json) | BuyWhere product search & price comparison, HitPay hosted MCP server for APAC payments & commerce |
 | LLM Cost | [`llm-cost.json`](mcp-configs/llm-cost.json) | llm-prices: look up and compare API costs across 167 models from 23 providers before making calls |
 | Agent Memory | [`lians-memory.json`](mcp-configs/lians-memory.json) | Lians: local SQLite memory with current and point-in-time recall, inspect/correct/delete tools, and memory receipts |
+| Marketing | [`marketing.json`](mcp-configs/marketing.json) | Adspy hosted MCP server for public ad and organic post research (OAuth, paid plan) |
 
 ---
 
@@ -1188,7 +1189,7 @@ claude-code-toolkit/               645 tracked files
   rules/                           15 coding rules
   templates/claude-md/             7 CLAUDE.md templates
   templates/agents-md/             1 AGENTS.md starter
-  mcp-configs/                     17 server configurations
+  mcp-configs/                     18 server configurations
   contexts/                        5 context modes
   examples/                        3 walkthrough examples
   setup/                           Interactive installer
