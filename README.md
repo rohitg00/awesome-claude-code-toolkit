@@ -10,7 +10,7 @@
     <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-2563eb?style=flat-square" alt="Apache 2.0 license"></a>
     <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-15803d?style=flat-square" alt="Pull requests welcome"></a>
     <a href="https://github.com/rohitg00/awesome-claude-code-toolkit/commits/main/README.md"><img src="https://img.shields.io/badge/Updated-Dec%202026-2563eb?style=flat-square" alt="Updated December 2026"></a>
-    <a href="#project-structure"><img src="https://img.shields.io/badge/Files-645-8a63d2?style=flat-square" alt="645 tracked files"></a>
+    <a href="#project-structure"><img src="https://img.shields.io/badge/Files-648-8a63d2?style=flat-square" alt="648 tracked files"></a>
   </p>
   <p>
     <a href="#quick-install">Quick Install</a> ·
@@ -46,18 +46,18 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Table of Contents
 
-- [Plugins](#plugins) (317 listed)
+- [Plugins](#plugins) (324 listed)
 - [Agents](#agents) (136 bundled)
-- [Skills](#skills) (42 bundled) and [Community Skills](#community-skills) (157 listed)
+- [Skills](#skills) (42 bundled) and [Community Skills](#community-skills) (181 listed)
 - [Commands](#commands) (42)
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
 - [Templates](#templates) (7)
-- [MCP Configs](#mcp-configs) (18)
+- [MCP Configs](#mcp-configs) (20)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
-- [Companion Apps & GUIs](#companion-apps--guis) (123)
-- [Ecosystem](#ecosystem) (167)
+- [Companion Apps & GUIs](#companion-apps--guis) (130)
+- [Ecosystem](#ecosystem) (178)
 - [Setup](#setup)
 - [Resources](#resources) (16)
 - [Related Awesome Lists](#related-awesome-lists) (13)
@@ -68,7 +68,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Plugins
 
-The catalog lists 317 bundled and community plugins. The Claude Code marketplace registers 120 installable plugins; community listings can have their own installation instructions.
+The catalog lists 324 bundled and community plugins. The Claude Code marketplace registers 120 installable plugins; community listings can have their own installation instructions.
 
 ### Featured
 
@@ -994,7 +994,7 @@ Then invoke in Claude Code:
 
 ## Hooks
 
-Twenty bundled hook scripts cover the eight events configured in [`hooks/hooks.json`](hooks/hooks.json). The table also lists two community scripts.
+Twenty bundled hook scripts cover the eight events configured in [`hooks/hooks.json`](hooks/hooks.json). The table also lists three community scripts.
 
 ### Hook Scripts
 
@@ -1134,7 +1134,7 @@ cp templates/claude-md/standard.md CLAUDE.md
 
 ## MCP Configs
 
-Eighteen curated Model Context Protocol server configurations.
+Twenty curated Model Context Protocol server configurations.
 
 Enable only the servers you need: merge their `mcpServers` entries into your project's `.mcp.json`, or use `claude mcp add --scope user` with the provider's transport and connection details to make a server available across projects. Prefer Streamable HTTP for remote servers where offered; use stdio for local processes. Set credentials through environment variables or complete OAuth when the provider requires it. See the [Claude Code MCP guide](https://code.claude.com/docs/en/mcp).
 
@@ -1204,7 +1204,7 @@ bash "$HOME/.claude/plugins/claude-code-toolkit/setup/install.sh"
 ## Project Structure
 
 ```
-claude-code-toolkit/               645 tracked files
+claude-code-toolkit/               648 tracked files
   AGENTS.md                        Repository instructions
   plugins/                         121 plugin directories (220 command files)
   agents/                          136 agents across 10 categories
@@ -1226,7 +1226,7 @@ claude-code-toolkit/               645 tracked files
   rules/                           15 coding rules
   templates/claude-md/             7 CLAUDE.md templates
   templates/agents-md/             1 AGENTS.md starter
-  mcp-configs/                     18 server configurations
+  mcp-configs/                     20 server configurations
   contexts/                        5 context modes
   examples/                        3 walkthrough examples
   setup/                           Interactive installer
@@ -1496,7 +1496,7 @@ Notable projects, directories, and resources across the Claude Code ecosystem. G
 | [claude-code-kickstart](https://github.com/ypollak2/claude-code-kickstart) | 2 | Opinionated starter kit — one command to install curated MCP servers, hooks, agents, and profiles. Includes auto-detect, 12 agents, 10 profiles, and 20+ shell commands |
 | [claude-code-power-stack](https://github.com/bluzername/claude-code-power-stack) | 2 | Ghost memory, conversation search, session naming, and Manus-style planning in a single install with cheat sheet PDF |
 | [clooks](https://github.com/mauribadnights/clooks) | 2 | Persistent hook daemon that replaces per-invocation spawning -- 112x faster hooks with batching, dependency resolution, metrics |
-| [cognitropy-lab](https://github.com/DaxxSec/cognitropy-lab) | 2 | Autonomous workspace factory powered by a date-seeded entropy engine (363 domains, 22 categories, 18.8M unique outcomes). Builds one new Agent Workspace Model-compliant workspace daily — from firmware RE to aquaponics to satellite comms — with full slash commands, workflows, and secrets scanning. Zero human intervention.
+| [cognitropy-lab](https://github.com/DaxxSec/cognitropy-lab) | 2 | Autonomous workspace factory powered by a date-seeded entropy engine (363 domains, 22 categories, 18.8M unique outcomes). Builds one new Agent Workspace Model-compliant workspace daily — from firmware RE to aquaponics to satellite comms — with full slash commands, workflows, and secrets scanning. Zero human intervention. |
 | [claude-code-memory-guide](https://github.com/Acteq1391gp/claude-code-memory-guide) | 2 | Zero-to-production memory setup: CLAUDE.md + MEMORY.md + MemPalace semantic search + session hooks + warm-model daemon + nightly Karpathy compile with free-LLM key rotation. Three guides — linear tutorial, memory format reference, automation reference. Runnable scripts, secrets-in-git precommit guard, end-to-end verification checklist. MIT |
 | [AgentMemory](https://github.com/emirhannavdar/AgentMemory) | 2 | Local-first SQLite/FTS5 project memory and Git Intelligence stdio MCP server (16 tools) for Claude Code, Codex, Cursor, and VS Code — SHA-256-verified decisions, Error Memory, checkpoints, Decision Guardrails, and read-only Git diff preflight checks. MIT, zero cloud/API keys. `uv tool install agentmemory-local` |
 | [llm-prices](https://github.com/benbencodes/llm-prices) | 2 | CLI + Python library + MCP server to look up and compare LLM API costs across 167 models from 23 providers (OpenAI, Anthropic, Google, xAI, DeepSeek, Groq, and more). Ask Claude "what's the cheapest model for 10k input + 2k output?" before making API calls. Zero deps, no API key. `pipx install git+https://github.com/benbencodes/llm-prices` |
@@ -1535,10 +1535,10 @@ Notable projects, directories, and resources across the Claude Code ecosystem. G
 | [ConfigDeck](https://github.com/tepesama/configdeck-cli) | 0 | Marketplace and directory for Claude Code configs — search 1,200+ subagents, skills, commands, hooks and MCP and install into `.claude/` in one click or via `npx configdeck add`. Portable via agentskills.io, every listing safety-scanned. [configdeck.com](https://configdeck.com) |
 | [safedeps](https://github.com/Jeneidi/safedeps) | 0 | Grounds dependency choices in live OSV.dev/CVE data so Claude stops suggesting known-vulnerable package versions. Skill + `PreToolUse` hook, stdlib-only, no API key. |
 | [opscale-setup](https://github.com/jordan23wagner-ops/opscale-setup) | 0 | One-command Claude Code setup — deploys 10 production hooks, 5 skills, CLAUDE.md, and settings.json tailored to your stack via a 3-question wizard. Zero deps, MIT. `npx opscale-setup` |
-| [pointsandstays-mcp](https://github.com/DPWonder/pointsandstays-mcp) | new | Keyless Streamable HTTP MCP server (`https://pointsandstays-mcp.team-f86.workers.dev/mcp`) with 6 read-only travel fine-print and credit card points math tools: live transfer bonuses, expiring travel credits, tourist taxes, airline bag/delay refund rules, resort fee waivers, and true-cost calculations backed by CC BY 4.0 datasets at [pointsandstays.com/data](https://pointsandstays.com/data/). Install: `claude mcp add --transport http points-and-stays https://pointsandstays-mcp.team-f86.workers.dev/mcp` |
+| [pointsandstays-mcp](https://github.com/DPWonder/pointsandstays-mcp) | 0 | Keyless Streamable HTTP MCP server (`https://pointsandstays-mcp.team-f86.workers.dev/mcp`) with 6 read-only travel fine-print and credit card points math tools: live transfer bonuses, expiring travel credits, tourist taxes, airline bag/delay refund rules, resort fee waivers, and true-cost calculations backed by CC BY 4.0 datasets at [pointsandstays.com/data](https://pointsandstays.com/data/). Install: `claude mcp add --transport http points-and-stays https://pointsandstays-mcp.team-f86.workers.dev/mcp` |
 | [agentdiet](https://github.com/rktdev/agentdiet) | 0 | Local CLI (`npx agentdiet`) that audits startup context across Claude Code, Codex CLI, Cursor, Gemini CLI and OpenCode, flags unused MCP servers and skills from session logs, and trims them with SHA-256 backups for byte-for-byte restore. MIT |
-| [Perfloop](https://perfloop.ai) | — | Hosted MCP server and Claude Code plugin ([perfloop/plugins](https://github.com/perfloop/plugins)) that finds bugs, security flaws, and performance regressions in repositories and proves each fix with a failing-before/passing-after check or benchmark before opening a pull request. [Docs](https://perfloop.ai/coding-agent-performance). |
-| [FinHot](https://finhot.wangdada8208.xyz/en/agent) | — | Free, no-auth financial news intelligence for China and global markets with AI-translated bilingual EN/ZH summaries, source-linked daily briefings, remote MCP server (`https://finhot.wangdada8208.xyz/api/mcp`, 7 read-only tools), REST API v1 ([OpenAPI](https://finhot.wangdada8208.xyz/openapi-v1.json)), and bilingual RSS feeds. [Live site](https://finhot.wangdada8208.xyz/en). [Docs/repo](https://github.com/wangdada8208/finhot-mcp). |
+| [Perfloop](https://perfloop.ai) | 0 | Hosted MCP server and Claude Code plugin ([perfloop/plugins](https://github.com/perfloop/plugins)) that finds bugs, security flaws, and performance regressions in repositories and proves each fix with a failing-before/passing-after check or benchmark before opening a pull request. [Docs](https://perfloop.ai/coding-agent-performance). |
+| [FinHot](https://finhot.wangdada8208.xyz/en/agent) | 0 | Free, no-auth financial news intelligence for China and global markets with AI-translated bilingual EN/ZH summaries, source-linked daily briefings, remote MCP server (`https://finhot.wangdada8208.xyz/api/mcp`, 7 read-only tools), REST API v1 ([OpenAPI](https://finhot.wangdada8208.xyz/openapi-v1.json)), and bilingual RSS feeds. [Live site](https://finhot.wangdada8208.xyz/en). [Docs/repo](https://github.com/wangdada8208/finhot-mcp). |
 | [veselo-ai](https://github.com/KOLAYDER69/veselo-ai) | 0 | OpenAI-compatible AI API gateway & remote Streamable HTTP MCP server (`https://veselo.ai/mcp`) giving Claude Code, Cursor, and Cline access to 205 text, image, video, TTS, STT, and music models under one pay-as-you-go balance. Zero-dep CLI & Python SDK, MIT. Docs: [veselo.ai/docs/mcp](https://veselo.ai/docs/mcp) |
 | [claude-code-cheat-sheet](https://cc.storyfox.cz/) | — | Complete one-page printable reference — all shortcuts, commands, CLI flags, MCP config, memory, skills, agents. Auto-updated daily from official docs. [EN](https://cc.storyfox.cz/) · [ZH](https://cc.storyfox.cz/zh/) · [JA](https://cc.storyfox.cz/jp/) · [KO](https://cc.storyfox.cz/kr/) |
 | [Not Human Search MCP](https://nothumansearch.ai/) | — | Agent-first search engine for AI-accessible tools — 9,000+ sites indexed. Search by category, check agentic scores, verify MCP endpoints. MCP server at `nothumansearch.ai/mcp`, REST API at `/api/v1/search`. Go. |
