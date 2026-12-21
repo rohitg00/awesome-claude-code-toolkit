@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "canarycell": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "canarycell==1.1.0",
+        "canarycell-mcp"
+      ],
+      "description": "Offline pre-install security scanner and Skill Guard for SKILL.md files, AI agent skill directories, and MCP servers over read-only stdio. Detects prompt injection, credential exfiltration, trojanized packages, and wildcard binds with no API key or network calls."
+    }
+  }
+}
