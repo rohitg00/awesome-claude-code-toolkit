@@ -14,6 +14,19 @@
     "hitpay": {
       "url": "https://mcp.hit-pay.com/",
       "description": "Official hosted HitPay MCP server (OAuth 2.0, 63 tools) for APAC commerce: create payment links, invoices, products, and recurring plans; inspect transactions, payouts, webhook deliveries, and sales analytics across SG, MY, PH, AU, and HK."
+    },
+    "remove-ac": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "-p",
+        "remove-ac",
+        "remove-ac-mcp"
+      ],
+      "env": {
+        "REMOVE_AC_API_KEY": "<your-remove-ac-api-key>"
+      },
+      "description": "Official zero-dependency stdio MCP server for remove.ac, an independent dual-engine AI background removal platform for product catalog photography (up to 50 MP / 25 MB stateless in-memory Cloud GPU streaming). Tools: remove_background_file, remove_background_url, get_account_balance."
     }
   }
 }
