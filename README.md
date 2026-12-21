@@ -52,7 +52,7 @@ After cloning, [install a skill](#installing-skills) in your project or use the 
 - [MCP Configs](#mcp-configs) (17)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
-- [Companion Apps & GUIs](#companion-apps--guis) (122)
+- [Companion Apps & GUIs](#companion-apps--guis) (123)
 - [Ecosystem](#ecosystem) (166)
 - [Setup](#setup)
 - [Resources](#resources) (16)
@@ -1290,6 +1290,7 @@ GitHub projects are ordered by stars; entries without a GitHub repository follow
 | [presence-for-claude](https://github.com/goncalooliveira03/presence-for-claude) | 0 | Discord Rich Presence for Claude Code on Windows. Shows the session's repo, branch, current activity and model. Async hooks, background daemon, zero dependencies. MIT |
 | [Sum-Usage-Claude](https://github.com/ArcticFox2029/Sum-Usage-Claude) | 0 | Offline dashboard for what your Claude Code usage would have cost at API list prices, against what you actually paid. Reads the transcripts Claude Code already writes — no install, no package, no server: the build inlines the data so `index.html` opens straight from `file://`. Real billing cycles rather than calendar months, so the multiple is against the invoice you were sent. Deduplicates by `requestId` (48% of records were repeats), prices cache reads at 0.1× input separately, and buckets by local day instead of UTC. Thai and English. Python 3 stdlib only, MIT |
 | [quota-dashboard-mcp](https://github.com/ryan-knowone/quota-dashboard-mcp) | 0 | MCP server + local web dashboard for real-time Claude Code Max, Kimi, and Z.ai subscription quota. Provider tokens are read from environment variables only and never persisted or transmitted anywhere except the provider APIs. Zero telemetry. Install: `npx -y quota-dashboard-mcp@latest` |
+| [Abacat](https://github.com/koven2049/abacat) | 0 | Local-first token usage and cost tracking dashboard for Claude Code and Codex. Multi-device ledger, cache hit-rate analytics, MCP retry and output-size inspection, and mobile widgets. No telemetry, MIT. |
 | [ctrl](https://ctrl.bulletproof.sh) | — | Pixel-art office that visualizes AI coding agents (Claude Code, Codex, Gemini) working in real time. Standalone web app + daemon, relay sharing for remote access, multi-agent support |
 | [Onepilot](https://onepilotapp.com) | — | iOS app for running Claude Code, Codex, and other coding agents on remote servers via SSH from your phone. Full terminal emulator with SwiftTerm, agent session management, mobile access to dev machines |
 | [Valo](https://getvalo.dev) | — | Desktop workspace for Claude Code, Codex, Gemini, Cursor and GLM on Windows/macOS/Linux. Encrypted vault the agent uses without seeing keys, per-tool permissions and Guards, cross-chat orchestration, ValoLink across machines, phone access via Telegram. Closed source, free plan |
