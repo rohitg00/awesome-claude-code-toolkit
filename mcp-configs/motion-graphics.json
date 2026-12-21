@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "nene-video": {
+      "type": "http",
+      "url": "https://mcp.nene.video/mcp",
+      "description": "Zero-auth remote MCP server for 60fps HTML/CSS/JS motion graphics snippets, storyboards, and free keyframe previews exported as 1080p MP4 or VP9 Alpha WebM."
+    }
+  }
+}

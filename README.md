@@ -1124,6 +1124,7 @@ Enable only the servers you need: merge their `mcpServers` entries into your pro
 | E-Commerce | [`ecommerce.json`](mcp-configs/ecommerce.json) | BuyWhere product search & price comparison, HitPay hosted MCP server for APAC payments & commerce |
 | LLM Cost | [`llm-cost.json`](mcp-configs/llm-cost.json) | llm-prices: look up and compare API costs across 167 models from 23 providers before making calls |
 | Agent Memory | [`lians-memory.json`](mcp-configs/lians-memory.json) | Lians: local SQLite memory with current and point-in-time recall, inspect/correct/delete tools, and memory receipts |
+| Motion Graphics | [`motion-graphics.json`](mcp-configs/motion-graphics.json) | [NENE Video Claude Motion](https://nene.video/claude-motion): zero-auth remote MCP (`https://mcp.nene.video/mcp`) for 60fps code motion storyboards, snippets, and MP4 / VP9 Alpha export |
 | Marketing | [`marketing.json`](mcp-configs/marketing.json) | Adspy hosted MCP server for public ad and organic post research (OAuth, paid plan) |
 
 ---
