@@ -46,7 +46,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Table of Contents
 
-- [Plugins](#plugins) (324 listed)
+- [Plugins](#plugins) (325 listed)
 - [Agents](#agents) (136 bundled)
 - [Skills](#skills) (42 bundled) and [Community Skills](#community-skills) (181 listed)
 - [Commands](#commands) (42)
@@ -68,7 +68,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Plugins
 
-The catalog lists 324 bundled and community plugins. The Claude Code marketplace registers 120 installable plugins; community listings can have their own installation instructions.
+The catalog lists 325 bundled and community plugins. The Claude Code marketplace registers 120 installable plugins; community listings can have their own installation instructions.
 
 ### Featured
 
