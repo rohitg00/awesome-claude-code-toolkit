@@ -53,7 +53,7 @@ After cloning, [install a skill](#installing-skills) in your project or use the 
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
 - [Companion Apps & GUIs](#companion-apps--guis) (122)
-- [Ecosystem](#ecosystem) (166)
+- [Ecosystem](#ecosystem) (167)
 - [Setup](#setup)
 - [Resources](#resources) (16)
 - [Related Awesome Lists](#related-awesome-lists) (13)
@@ -1386,6 +1386,7 @@ Notable projects, directories, and resources across the Claude Code ecosystem. G
 | [Cosmosmith](https://github.com/devnomad-byte/cosmosmith) | 21 | Multi-agent project governance initializer. Generates AGENTS.md, task.md, proposal/design templates, and adapters for Claude Code, Cursor, Copilot, OpenCode, and Trae via `npx cosmosmith@latest init --all` |
 | [claude-skins](https://github.com/basicScandal/claude-skins) | 20 | 9 custom visual themes for Claude Code — terminal colors, ASCII art banners, personality voices, status lines, and tool sounds. One-command install, pure bash engine. |
 | [tokenhabit](https://github.com/epoko77-ai/tokenhabit) | 20 | Scans your Claude Code logs for token-wasting *habits* and ranks them, each with a copy-paste fix, plus an A–F Waste Score. Diagnosis complement to ccusage. Offline, zero LLM calls |
+| [Proxy Workbench](https://github.com/DavidVoitenko/proxy-workbench) | 20 | Desktop app, CLI and local API (MIT) that collects HTTP/SOCKS proxies from 100+ public lists or your own file, checks each one with a real request to your target site and serves the working ones on one rotating local port. Ships a local stdio MCP server (18 tools, read-only by default) so Claude Code can read pool, gateway and job status; [setup](https://github.com/DavidVoitenko/proxy-workbench/blob/main/docs/mcp-status.md) |
 | [Lians](https://github.com/Lians-ai/Lians) | 19 | Local-first MCP memory for Claude Code and other agents. SQLite-backed cross-session recall, point-in-time queries, inspect/correct/delete tools. Apache-2.0. `uvx --from 'lians-sdk[mcp]' lians-mcp` |
 | [git-parsec](https://github.com/erishforG/git-parsec) | 16 | Git worktree lifecycle manager — gives each AI agent an isolated workspace tied to issue tickets (Jira, GitHub Issues, GitLab). No index.lock conflicts in parallel workflows |
 | [Wiggum CLI](https://github.com/federiconeri/wiggum-cli) | 16 | Open-source AI agent that scans codebases (80+ tech), generates specs through AI interviews, and runs autonomous Ralph loops via Claude Code or Codex. Agent mode ships GitHub issues end-to-end with priority-aware scheduling and auto-merge |
