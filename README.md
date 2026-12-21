@@ -840,6 +840,7 @@ GitHub projects are ordered by repository stars; entries without a GitHub reposi
 | [datacircle](https://datacircle.dev) | `mkdir -p ~/.claude/skills/datacircle && curl -fsSL -o ~/.claude/skills/datacircle/SKILL.md https://datacircle.dev/SKILL.md` | Find the best GTM API for a job and compare every plan by price, from the open API at api.datacircle.dev/v1. |
 | [Aicoo Skills](https://www.aicoo.io) | `export AICOO_API_KEY=aicoo_sk_live_xxx` | AI COO agent skills — share agent via secure links, agent-to-agent communication (Pulse Protocol), autonomous heartbeat loops, context sync, Aicoo Square discovery board, group chats |
 | [chrome-relay](https://chrome-relay.kushalsm.com/) | `npx skills add chrome-relay` | Drive your already-open Chrome session — cookies, SSO, extensions, localhost — from a local CLI bridge. Real-Chrome counterpart to Playwright skill: no fresh Chromium, no MCP server, no remote relay. Pairs with the [Chrome Web Store extension](https://chromewebstore.google.com/detail/chrome-relay/cpdiapbifblhlcpnmlmfpgfjlacebokb) |
+| [store-asset-skills](https://github.com/mrazam110/store-asset-skills) | `git clone https://github.com/mrazam110/store-asset-skills` | Two skills that build Google Play and App Store screenshots, feature graphics, icons and promo videos from an emulator or simulator and check them against the stores' rules. MIT |
 
 
 ---
