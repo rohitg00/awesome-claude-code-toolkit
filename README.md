@@ -56,7 +56,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [MCP Configs](#mcp-configs) (30)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
-- [Companion Apps & GUIs](#companion-apps--guis) (133)
+- [Companion Apps & GUIs](#companion-apps--guis) (134)
 - [Ecosystem](#ecosystem) (184)
 - [Setup](#setup)
 - [Resources](#resources) (17)
@@ -1345,6 +1345,7 @@ GitHub projects are ordered by stars; entries without a GitHub repository follow
 | [ClaudeCode Launchpad CLI](https://github.com/noambrand/kivun-terminal) | 26 | Windows & macOS 2-minute installer for Claude Code — auto-installs Node.js, Git & Claude Code; two-line live status bar (model, context %, usage limits with reset timers); desktop shortcut with folder picker; right-click "Open with ClaudeCode Launchpad CLI" on any Windows folder; optional light-blue theme; Claude flags support |
 | [Claudescope](https://github.com/vladar107/claudescope) | 26 | Local, read-only viewer for AI coding-agent transcripts. Full-text search, session reader with diffs, token/cost analytics and an MCP server, across Claude Code, Codex, opencode, Copilot CLI, Junie, pi, Antigravity and Grok CLI. |
 | [RemoDeck](https://github.com/guuguo/remodeck) | 23 | MIT-licensed self-hosted desktop & mobile remote console (formerly Agent Control) for Claude Code, Codex (multi-account quotas), Antigravity, Grok, and Qoder. Strictly read-only indexing, 5s QR mobile pairing (Cloudflare/Tailscale/Docker relay), hands-free voice approvals, and 3D Dream Factory visualizer. macOS/Windows/Linux |
+| [AgentBar](https://github.com/michalstrnadel/AgentBar) | 21 | Native macOS menu bar and notch app for Claude Code, Codex, Copilot, Cursor, Gemini and OpenCode -- see every session, allow or deny from the island, stop all agents at once, and rewind their file changes, shell commands included, from a local snapshot repo. Local-first, no telemetry. MIT |
 | [Oh My Claudian](https://github.com/lee259/oh-my-claudian) | 21 | Obsidian community plugin for running Claude Code, Codex, Cursor Agent, OpenCode, Pi, and other local coding agents inside your vault. Supports `@` note mentions, inline word-level edit diffs, collapsible tool activity, provider readiness checks, and vault-aware backlink/frontmatter actions. MIT |
 | [Tintpad](https://github.com/sorkila/tintpad) | 20 | Native macOS menu-bar launcher for coding agents -- global hotkey opens a palette, fuzzy-find a git repo (frecency-ranked), pick agent (Claude Code, Codex, Gemini CLI) and run mode, and your own terminal opens at that repo with the agent running. Swift/SwiftUI, MIT, local-only |
 | [telegram-ai-bridge](https://github.com/AliceLJY/telegram-ai-bridge) | 19 | Run N parallel Claude Code sessions from your phone via Telegram. War Room mode, per-bot personas, A2A multi-agent collaboration, tool approval from phone. Supports Claude Code, Codex, and Gemini backends |
