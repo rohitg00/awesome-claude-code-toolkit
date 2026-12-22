@@ -56,7 +56,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [MCP Configs](#mcp-configs) (30)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
-- [Companion Apps & GUIs](#companion-apps--guis) (133)
+- [Companion Apps & GUIs](#companion-apps--guis) (134)
 - [Ecosystem](#ecosystem) (184)
 - [Setup](#setup)
 - [Resources](#resources) (17)
@@ -1336,6 +1336,7 @@ GitHub projects are ordered by stars; entries without a GitHub repository follow
 | [Belay](https://github.com/PerfectoWeb/Belay) | 42 | Menu bar app that keeps the Mac awake while Claude Code and other agents run, then lets it sleep when they finish. Auto-detects Claude Code, Codex, Copilot CLI, Cline. Source-available, no telemetry |
 | [aimux](https://github.com/Digital-Threads/aimux) | 41 | Local orchestrator for multiple Claude Code subscriptions. Shared agents/skills/commands with isolated auth, plus cross-profile session resume so a different subscription can continue the same conversation when you hit a rate limit. |
 | [Superagent](https://github.com/pungme/superagent-desktop) | 41 | Open-source macOS desktop app giving Claude Code and Codex a real browser to navigate and drive, an iOS Simulator to install and screenshot apps in, and a phone companion app + relay for remote monitoring. Electron + SwiftUI, MIT |
+| [Pax Connect](https://github.com/Moore-developers/pax-connect-app) | 41 | Native macOS (Pure AppKit, 22.8 MB) sing-box proxy client and local read-only AI usage workbench for Claude Code, Codex, DeepSeek Harness, and Antigravity. Per-app/CLI TUN routing with fail-closed pinned routes, 2-hop proxy chains, offline token cost tracking, and a 10-tool 0.12 ms local MCP server (`pax-mcp`). GPL-3.0 |
 | [KittyClaw](https://github.com/Ekioo/KittyClaw) | 35 | Self-hosted kanban board where Claude Code agents are team members — per-agent roles (SKILL.md), persistent memory per agent, declarative automation engine, scheduled tickets, per-ticket token cost tracking. .NET/Blazor, MIT |
 | [Agent Tree](https://github.com/MikeGT4/agent-tree) | 34 | Terminal side pane for Claude Code that shows your sub-agents as a live tree across all open terminals, with tokens and cost per agent. Stop or redirect running agents, switch model and effort, and hand simple tasks to a local model (Ollama, LM Studio). |
 | [NestMux](https://github.com/GeronimoDiClemente/raven-nest) | 33 | Cross-platform (Windows/macOS/Linux) multi-agent workspace. Runs Claude Code, Codex, Gemini, Copilot and OpenCode in one resizable pane grid, each with an isolated HOME and account. Git worktrees, diff viewer, MCP management, live terminal sharing and team presence |
