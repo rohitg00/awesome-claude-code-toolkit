@@ -56,7 +56,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [MCP Configs](#mcp-configs) (30)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
-- [Companion Apps & GUIs](#companion-apps--guis) (133)
+- [Companion Apps & GUIs](#companion-apps--guis) (134)
 - [Ecosystem](#ecosystem) (184)
 - [Setup](#setup)
 - [Resources](#resources) (17)
@@ -1320,6 +1320,7 @@ GitHub projects are ordered by stars; entries without a GitHub repository follow
 | [Helicon](https://github.com/HarjjotSinghh/helicon) | 123 | Free, MIT-licensed desktop and web client for Muse Code, Meta's terminal coding agent (unofficial, not affiliated with Meta) |
 | [Claw](https://github.com/jamesrochabrun/Claw) | 106 | Native macOS app wrapping Claude Code SDK in Swift. Plan Mode, MCP Integration, Custom System Prompts |
 | [OctoAlly](https://github.com/ai-genius-automations/octoally) | 104 | AI coding session orchestration dashboard -- multi-agent hive-mind via RuFlo, Whisper voice dictation, tmux session persistence, built-in git source control, Electron desktop app |
+| [Claude Account Switcher](https://github.com/SnlperStripes/claude-account-switcher) | 102 | Tray app for the Claude desktop app on Windows, macOS and Linux (beta). Shows 5-hour and weekly usage with reset times, and swaps between saved accounts in one click without a new email code, carrying Claude Code chats across. Restarts Claude on each switch. Sign-ins are stored locally and sent only to Anthropic. Unofficial, Apache-2.0 |
 | [ctop](https://github.com/aakashadesara/ctop) | 96 | htop for AI coding agents. Monitor Claude Code and Codex CLI sessions with real-time CPU, memory, token usage, context window tracking, and cost estimates. Zero dependencies, pure Node.js |
 | [OneBrain Rooms](https://github.com/0xTaoZ/onebrain-rooms) | 95 | Local-first macOS desktop workspace (Tauri + Rust) where Claude Code, Codex, and Gemini collaborate in one room, review each other's diffs, and share git-tracked Markdown memory (`AGENTS.md` convention). Runs on existing CLI subscriptions (no API keys) with per-agent read cursors cutting input tokens by 80.9% versus full-history rereading in a fixed 100-turn replay. Apache-2.0 |
 | [WhereMyTokens](https://github.com/jeongwookie/WhereMyTokens) | 91 | Windows system tray app for monitoring Claude Code token usage in real time. Per-session token counts, costs, context window progress, rate limit bars (5h/1w), activity heatmaps, and model breakdowns. Registers as a Claude Code statusLine plugin for live data without polling. Windows only |
