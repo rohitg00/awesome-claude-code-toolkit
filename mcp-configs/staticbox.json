@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "staticbox": {
+      "type": "http",
+      "url": "https://staticbox.co/mcp"
+    }
+  }
+}

@@ -48,12 +48,12 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 - [Plugins](#plugins) (340 listed)
 - [Agents](#agents) (136 bundled)
-- [Skills](#skills) (44 bundled) and [Community Skills](#community-skills) (186 listed)
+- [Skills](#skills) (45 bundled) and [Community Skills](#community-skills) (187 listed)
 - [Commands](#commands) (42)
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
 - [Templates](#templates) (7)
-- [MCP Configs](#mcp-configs) (30)
+- [MCP Configs](#mcp-configs) (31)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
 - [Companion Apps & GUIs](#companion-apps--guis) (133)
@@ -648,7 +648,7 @@ Use `~/.claude/agents/` instead to make it available across your projects. [Suba
 
 ## Skills
 
-Browse the [skills directory](skills/) for all 44 bundled skills. Each folder contains a `SKILL.md` that you can read before installing it.
+Browse the [skills directory](skills/) for all 45 bundled skills. Each folder contains a `SKILL.md` that you can read before installing it.
 
 | Skill | Directory | What It Teaches |
 |-------|-----------|-----------------|
@@ -660,6 +660,7 @@ Browse the [skills directory](skills/) for all 44 bundled skills. Each folder co
 | Security Hardening | `skills/security-hardening/` | Input validation, auth patterns, secrets management, CSP |
 | [Prism Scanner](https://github.com/aidongise-cell/prism-scanner) | `pip install prism-scanner` | Agent skill/plugin/MCP security scanner — 39+ rules, AST taint tracking, A-F grading |
 | [mocktrap](https://github.com/realUdachnik/mocktrap) | `skills/mocktrap/` | Block fake green tests (skips, self-mocks, weak asserts) via local Rust AST + `--mutate` Stop-Hook |
+| [StaticBox](https://github.com/staticbox-co/staticbox) | `skills/staticbox/` | Persistent desktop Chrome on a fixed US residential IP for staging QA, authenticated workflows, and live browser handoffs via MCP or CDP |
 | DevOps Automation | `skills/devops-automation/` | Infrastructure as code, GitOps, monitoring, incident response |
 | Continuous Learning | `skills/continuous-learning/` | Session summaries, learning logs, pattern extraction |
 | React Patterns | `skills/react-patterns/` | Hooks, server components, suspense, error boundaries |
@@ -906,6 +907,7 @@ GitHub projects are ordered by repository stars; entries without a GitHub reposi
 | [Aicoo Skills](https://www.aicoo.io) | `export AICOO_API_KEY=aicoo_sk_live_xxx` | AI COO agent skills — share agent via secure links, agent-to-agent communication (Pulse Protocol), autonomous heartbeat loops, context sync, Aicoo Square discovery board, group chats |
 | [chrome-relay](https://chrome-relay.kushalsm.com/) | `npx skills add chrome-relay` | Drive your already-open Chrome session — cookies, SSO, extensions, localhost — from a local CLI bridge. Real-Chrome counterpart to Playwright skill: no fresh Chromium, no MCP server, no remote relay. Pairs with the [Chrome Web Store extension](https://chromewebstore.google.com/detail/chrome-relay/cpdiapbifblhlcpnmlmfpgfjlacebokb) |
 | [Maestro Ad Library](https://maestrogtm.com/b2b-ad-library/connect/) | `sh -c 'set -e; d="$HOME/.claude/skills/maestro-ad-library"; mkdir -p "$d"; t=$(mktemp "$d/.download.XXXXXX"); cleanup() { rm -f "$t"; }; trap cleanup 0; curl -fsSL https://library.maestrogtm.com/skill.md -o "$t"; test -s "$t"; f="$d/SKILL.md"; if [ -L "$f" ]; then echo "Refusing to replace symlink: $f" >&2; exit 1; elif [ -e "$f" ] && [ ! -f "$f" ]; then echo "Refusing to replace special file: $f" >&2; exit 1; fi; mv -f "$t" "$f"'` | Use [Maestro’s skill](https://library.maestrogtm.com/skill.md) with its MCP server to compare B2B ads, inspect landing pages, and search video transcripts. |
+| [staticbox](https://github.com/staticbox-co/staticbox) | `npx skills add staticbox-co/staticbox` | Persistent cloud Chrome on a fixed US residential IP with Remote MCP (`https://staticbox.co/mcp`), staging QA checks, Playwright CDP, and live human sign-in handoffs. MIT |
 
 
 ---
@@ -1207,6 +1209,7 @@ Enable only the servers you need: merge their `mcpServers` entries into your pro
 | 3D Rendering | [`3d-rendering.json`](mcp-configs/3d-rendering.json) | BlenderAPI remote Cycles GPU rendering that uploads .blend scenes with quotes and hard spend caps |
 
 The [FLUX MCP source](https://github.com/AceDataCloud/FluxMCP) documents the `uvx` setup and usage. Export the application API key in the environment that launches Claude Code so it can expand `${ACEDATACLOUD_API_TOKEN}` from the sample configuration.
+| Persistent Browser | [`staticbox.json`](mcp-configs/staticbox.json) | StaticBox: hosted Streamable HTTP MCP server (`https://staticbox.co/mcp`) for persistent desktop Chrome on a fixed US residential IP |
 
 ---
 
@@ -1263,7 +1266,7 @@ claude-code-toolkit/               698 tracked files
     business-product/              12 agents
     orchestration/                 8 agents
     research-analysis/             11 agents
-  skills/                          44 bundled skills, each with a SKILL.md
+  skills/                          45 bundled skills, each with a SKILL.md
   commands/                        42 commands across 8 categories
   hooks/
     hooks.json                     25 hook entries
@@ -1271,7 +1274,7 @@ claude-code-toolkit/               698 tracked files
   rules/                           15 coding rules
   templates/claude-md/             7 CLAUDE.md templates
   templates/agents-md/             1 AGENTS.md starter
-  mcp-configs/                     30 server configurations
+  mcp-configs/                     31 server configurations
   contexts/                        5 context modes
   examples/                        3 walkthrough examples
   setup/                           Interactive installer
