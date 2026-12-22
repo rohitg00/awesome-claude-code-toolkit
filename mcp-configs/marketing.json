@@ -8,7 +8,7 @@
     "improvado": {
       "type": "http",
       "url": "https://ai.improvado.io/experimental/agent/api/mcp-customer/v1/invoke/",
-      "description": "Hosted Improvado MCP server for querying connected advertising, web analytics and CRM data to compare campaign performance across channels. Requires an Improvado account and OAuth sign-in."
+      "description": "Hosted Improvado MCP server for querying connected advertising, web analytics and CRM data to compare campaign performance across channels. Requires an Improvado account and OAuth sign-in. If you use a different Improvado sign-in domain, replace ai.improvado.io with that domain and keep the path."
     }
   }
 }
