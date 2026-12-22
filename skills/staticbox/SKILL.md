@@ -39,5 +39,5 @@ This skill does not add those tools by itself.
 
 1. Open a public or user-authorized page with `browser_navigate` and verify the final resolved URL and page title.
 2. Read visible content with `browser_read`, inspect errors and layout with `browser_check_page`, or capture visual proof with `browser_screenshot`.
-3. When a page requires interactive sign-in or 2FA, call `browser_handoff` to generate a private live-view link so passwords and codes remain in the browser. Poll `browser_handoff_status` and resume once the user finishes.
+3. When a page requires interactive sign-in or 2FA, call `browser_handoff` to generate a private live-view link and send it only to the user, so passwords and codes remain in the browser. Then poll `browser_handoff_status` and resume once the user finishes.
 4. For scripted Playwright checks, request a CDP ticket via the StaticBox API and reconnect with `connectOverCDP` against the same live session.
