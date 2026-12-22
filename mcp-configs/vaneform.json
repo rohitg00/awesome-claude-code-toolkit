@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "vaneform": {
+      "type": "http",
+      "url": "https://vaneform.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${VANEFORM_API_KEY}"
+      }
+    }
+  }
+}

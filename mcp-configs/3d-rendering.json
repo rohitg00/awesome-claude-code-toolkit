@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "blenderapi": {
+      "type": "http",
+      "url": "https://blenderapi.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${BLENDERAPI_KEY}"
+      },
+      "description": "Render Blender .blend scenes with Cycles on cloud NVIDIA GPUs: signed upload, preflight, a cent-level quote with a hard spend cap, then SHA-256 verified PNG or ZIP output. 11 tools. Free API key, preflight and quotes; renders are prepaid from $5. Pairs with design.json for building scenes in a local Blender."
+    }
+  }
+}

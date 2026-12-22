@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "memoreal": {
+      "command": "npx",
+      "args": ["-y", "@kolivri/memoreal-mcp@1.1.1"],
+      "env": {
+        "MEMOREAL_API_KEY": "<your-memoreal-api-key>",
+        "MEMOREAL_NAMESPACE": "<your-project-namespace>"
+      },
+      "description": "Deterministic long-term memory and polyglot code intelligence across sessions (32 MCP tools: cross-session recall, call trees, blast-radius impact, dead code, test gaps, and multi-agent handoffs). Replace <your-memoreal-api-key> with a key from memoreal.kolivri.com."
+    }
+  }
+}
