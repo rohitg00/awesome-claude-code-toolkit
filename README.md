@@ -57,7 +57,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
 - [Companion Apps & GUIs](#companion-apps--guis) (133)
-- [Ecosystem](#ecosystem) (184)
+- [Ecosystem](#ecosystem) (185)
 - [Setup](#setup)
 - [Resources](#resources) (17)
 - [Related Awesome Lists](#related-awesome-lists) (13)
@@ -1544,6 +1544,7 @@ Notable projects, directories, and resources across the Claude Code ecosystem. G
 | [Nox](https://github.com/sehynn/nox) | 3 | Overnight batch skill for Claude Code and Codex: works a queue of independent tickets unattended (design → adversarial review by a separate agent → implement → test → draft PR), capped hard at draft-PR creation — never promotes to ready, never merges, never writes to prod. Every README claim links to a real issue/PR in a live demo repo, including two real prompt-injection tickets it refused. MIT |
 | [Weaver](https://github.com/sean35mm/weaver) | 3 | Local coordination CLI for multiple coding agents in one repo. Agents announce tasks, claim paths/globs, check overlaps, and leave shared notes through a repo-local SQLite store. Works across Claude Code, Codex, OpenCode, and Pi. MIT. |
 | [claude46](https://github.com/sparklingneuronics/claude-code-helpers) | 3 | Pin Claude Code to Opus 4.6 + version 2.1.110 for reproducible workflows. Separate `claude46` launcher with auto-updates blocked, while normal `claude` keeps updating. macOS, Linux, WSL, Windows. MIT |
+| [Beacon Firewall](https://github.com/Beaconfirewall/beacon) | 2 | Local deterministic Rust firewall for AI agents and MCP tool calls. Sits between the agent and its tools, checks each proposed action against the user's own request, and returns allow, flag, hold or block in about 1 ms, with no cloud calls. Protects Claude Desktop, VS Code and local MCP clients. Early access. |
 | [claude-code-kickstart](https://github.com/ypollak2/claude-code-kickstart) | 2 | Opinionated starter kit — one command to install curated MCP servers, hooks, agents, and profiles. Includes auto-detect, 12 agents, 10 profiles, and 20+ shell commands |
 | [claude-code-power-stack](https://github.com/bluzername/claude-code-power-stack) | 2 | Ghost memory, conversation search, session naming, and Manus-style planning in a single install with cheat sheet PDF |
 | [clooks](https://github.com/mauribadnights/clooks) | 2 | Persistent hook daemon that replaces per-invocation spawning -- 112x faster hooks with batching, dependency resolution, metrics |
