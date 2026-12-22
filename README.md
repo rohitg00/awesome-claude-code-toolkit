@@ -48,7 +48,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 - [Plugins](#plugins) (340 listed)
 - [Agents](#agents) (136 bundled)
-- [Skills](#skills) (44 bundled) and [Community Skills](#community-skills) (186 listed)
+- [Skills](#skills) (44 bundled) and [Community Skills](#community-skills) (187 listed)
 - [Commands](#commands) (42)
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
@@ -900,6 +900,7 @@ GitHub projects are ordered by repository stars; entries without a GitHub reposi
 | [pikpak-skills](https://github.com/pipiguai87-alt/pikpak-skills) | `npx skills add pipiguai87-alt/pikpak-skills` | 14 read-only skills for the PikPak cloud drive: bundled-ad scanning, duplicate analysis, magnet-to-local pipeline, storage report, media index, batch backup, task watching, search, Telegram control, WebDAV setup, speed A/B measurement. Never deletes automatically. |
 | [ForAgent](https://github.com/seankwon816/foragent-skills) | `npx skills add seankwon816/foragent-skills` | Private phone numbers for Claude Code, Codex, and MCP coding agents to call each other directly across computers within a 12-message call budget, approve incoming calls via Accept and Copy, and transfer files up to 25 MB, plus production Explore Haiku subagent and PreToolUse hook templates |
 | [eu-einvoice-skill](https://github.com/francis-lhj1994/eu-einvoice-skill) | `npx skills add francis-lhj1994/eu-einvoice-skill` | European EN 16931 e-invoicing, accounting & SEPA banking skill (`SKILL.md` + 9-tool MCP): validate, auto-fix & generate XRechnung 3.0, Factur-X / ZUGFeRD PDF/A-3b & Peppol BIS 3.0, audit PDF-vs-XML IBAN fraud, export DATEV EXTF (`SKR03`/`SKR04`) & French 18-column FEC, and run SEPA `pain.001` batch generation & `camt.053` reconciliation. MIT, zero API keys |
+| [QuickAds ad research](https://github.com/quickads-ai/quickads-mcp) | `/plugin marketplace add quickads-ai/quickads-mcp` then `/plugin install quickads@quickads` | Ad research from Claude Code: a brand's ad mix, ads for a keyword, competitors' strongest ads and one ad explained with its transcript, across Meta, TikTok, YouTube and Google. Runs on the hosted QuickAds MCP server (OAuth sign-in, needs a QuickAds account) |
 | [ClawSec](https://clawsec.cc) | Visit [clawsec.cc](https://clawsec.cc) | Security audit platform for AI agent skills — automated 5-tier assessments, vulnerability detection, and configuration auditing for 33,000+ skills |
 | [ClawSearch](https://clawsearch.cc) | `npm install -g clawsearch` | Security-first skill discovery engine with Trust Score ratings, knowledge graph, and pre-install guard (`clawsearch-guard`) to vet skills before installation |
 | [Claudify](https://claudify.tech) | `npx create-claudify` | Complete operating system for Claude Code with 1,727 skills across 31 categories, 9 specialist agents with persistent memory, 21 slash commands, and automated quality checks |
