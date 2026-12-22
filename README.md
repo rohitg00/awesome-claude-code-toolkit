@@ -53,7 +53,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
 - [Templates](#templates) (7)
-- [MCP Configs](#mcp-configs) (30)
+- [MCP Configs](#mcp-configs) (31)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
 - [Companion Apps & GUIs](#companion-apps--guis) (133)
@@ -1169,7 +1169,7 @@ cp templates/claude-md/standard.md CLAUDE.md
 
 ## MCP Configs
 
-Thirty curated Model Context Protocol server configurations.
+Thirty-one curated Model Context Protocol server configurations.
 
 Enable only the servers you need: merge their `mcpServers` entries into your project's `.mcp.json`, or use `claude mcp add --scope user` with the provider's transport and connection details to make a server available across projects. Prefer Streamable HTTP for remote servers where offered; use stdio for local processes. Set credentials through environment variables or complete OAuth when the provider requires it. See the [Claude Code MCP guide](https://code.claude.com/docs/en/mcp).
 
@@ -1197,6 +1197,7 @@ Enable only the servers you need: merge their `mcpServers` entries into your pro
 | Marketing | [`marketing.json`](mcp-configs/marketing.json) | Adspy hosted MCP server for public ad and organic post research (OAuth, paid plan) |
 | GoodMemory | [`goodmemory.json`](mcp-configs/goodmemory.json) | [GoodMemory](https://github.com/hjqcan/GoodMemory) — local-first scoped memory with provenance, recall traces, read-only MCP by default, and opt-in governed writeback |
 | Agent Primitives | [`ap.json`](mcp-configs/ap.json) | ap: Rust CLI and MCP server for Tree-sitter AST code maps, symbol-level edits, log filtering, SQLite notes, and session handoff |
+| Code Recon | [`code-recon.json`](mcp-configs/code-recon.json) | [Crawler](https://gitlab.com/YKupriyanov/Crawler): read-only native binary for macOS that maps a folder, returns a symbol with its call sites, or reads a line range (GPLv3, install with Homebrew) |
 | Website Traffic & SEO | [`vaneform.json`](mcp-configs/vaneform.json) | Vaneform hosted MCP (`https://vaneform.com/mcp`): monthly visits, traffic sources, top countries, RDAP/WHOIS, bulk domain compares ([API docs](https://vaneform.com/docs/api)) |
 | PR Verification | [`pr-verification.json`](mcp-configs/pr-verification.json) | GitBills: 14-rule Security X-Ray, raw control-char gate, 24/7 signed peer reviews & bwrap fail->pass proofs |
 | Agent Memory (Memoreal) | [`memory.json`](mcp-configs/memory.json) | Memoreal: deterministic long-term memory and polyglot code intelligence (32 MCP tools) |
