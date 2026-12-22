@@ -4,6 +4,11 @@
       "type": "http",
       "url": "https://www.adspy.sh/mcp",
       "description": "Hosted Adspy MCP server (adspy.sh) for researching brands' public Meta and Google ads and their organic TikTok, YouTube and Instagram posts from Claude Code, Codex or another MCP client. OAuth sign-in in the browser; a paid Adspy plan is needed (from $19 a month, 3-day trial with a card). Not affiliated with AdSpy (adspy.com)."
+    },
+    "hyper-ads": {
+      "type": "http",
+      "url": "https://backend.hyperfx.ai/mcp/",
+      "description": "Hosted Hyper Ads MCP server (hyperfx.ai/mcp, Official MCP Registry ai.hyperfx/hyper-ads): Create, launch and optimize ads across 10+ ad platforms with AI agents in Hyper, Claude, ChatGPT or Codex via MCP, CLI and API. Includes 200+ integrations, built-in tools and marketing skills to research competitors, manage creatives and automate media buying. Browser OAuth or API key; free 7-day trial, then Pro from $99/month (0% of ad spend). Companion skills: https://github.com/hyperfx-ai/marketing-skills"
     }
   }
 }
