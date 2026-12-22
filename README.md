@@ -1205,7 +1205,7 @@ Enable only the servers you need: merge their `mcpServers` entries into your pro
 | SEO Research | [`seobyagents.json`](mcp-configs/seobyagents.json) | SeoByAgents keyword, SERP and AI-visibility research; OAuth, activated account and paid credits required ([setup](https://seobyagents.com/docs)) |
 | Social Publishing | [`social-publishing.json`](mcp-configs/social-publishing.json) | [Zumpo](https://zumpo.io/mcp) public API docs and OAuth 2.1 workspace with browser approval for changes |
 | 3D Rendering | [`3d-rendering.json`](mcp-configs/3d-rendering.json) | BlenderAPI remote Cycles GPU rendering that uploads .blend scenes with quotes and hard spend caps |
-| Business Process Mapping | [`process-scout.json`](mcp-configs/process-scout.json) | [Process Scout](https://github.com/gamilab-ai/process-scout) by Gami Lab: zero-auth read-only remote MCP (`https://mcp.gamilab.ai/mcp`) and plugin mapping 102 business processes across 8 areas locally without uploading files ([docs](https://gamilab.ai/process-scout/)) |
+| Business Process Mapping | [`process-scout.json`](mcp-configs/process-scout.json) | [Process Scout](https://github.com/gamilab-ai/process-scout) by Gami Lab: zero-auth read-only remote MCP (`https://mcp.gamilab.ai/mcp`) and plugin mapping 102 business processes across 8 areas. Folder scans run in the user's Claude account and send no folder contents to the connector; 5-question mode sends typed answers to the endpoint and uploads no files ([docs](https://gamilab.ai/process-scout/)) |
 
 The [FLUX MCP source](https://github.com/AceDataCloud/FluxMCP) documents the `uvx` setup and usage. Export the application API key in the environment that launches Claude Code so it can expand `${ACEDATACLOUD_API_TOKEN}` from the sample configuration.
 
