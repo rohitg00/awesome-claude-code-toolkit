@@ -14,13 +14,13 @@ Persistent desktop Chrome browser on a fixed US residential ISP IP for Claude Co
 
 ## Quick Setup
 
-Add the Streamable HTTP MCP server (`https://staticbox.co/mcp`) or install the skill directly:
+The workflow below uses the `browser_*` tools, so connect the StaticBox MCP server first. In Claude Code, run:
 
 ```bash
-npx skills add staticbox-co/staticbox
+claude mcp add --transport http staticbox https://staticbox.co/mcp
 ```
 
-Or connect via Claude Code MCP config (`mcp-configs/staticbox.json`):
+Then run `/mcp` and approve the connection. The same server is available as a config file in `mcp-configs/staticbox.json`:
 
 ```json
 {
@@ -32,6 +32,8 @@ Or connect via Claude Code MCP config (`mcp-configs/staticbox.json`):
   }
 }
 ```
+
+This skill does not add those tools by itself.
 
 ## Core Workflow
 

@@ -1,6 +1,7 @@
 {
   "mcpServers": {
     "helium": {
+      "type": "http",
       "url": "https://heliumtrades.com/mcp",
       "description": "Real-time news with bias scoring across 5,000+ sources, live stock/ETF/crypto data with AI bull/bear cases and price forecasts, ML options pricing with probability ITM, balanced news synthesis, and meme search. 9 tools, free tier (50 queries), no API key needed."
     },
@@ -8,6 +9,11 @@
       "command": "python",
       "args": ["-m", "chartlibrary_mcp"],
       "description": "Historical chart pattern search engine. Search 24M+ pre-computed embeddings across 15K+ symbols and 10 years of data. 19 tools for pattern matching, forward returns, regime analysis, anomaly detection, and trading signals. Free tier: 200 calls/day, no signup. Install: pip install chartlibrary-mcp"
+    },
+    "points-and-stays": {
+      "type": "streamable-http",
+      "url": "https://pointsandstays-mcp.team-f86.workers.dev/mcp",
+      "description": "Read-only travel fine-print and credit card points math MCP server (6 tools): live transfer bonuses, expiring travel credits, Mexico/Caribbean tourist taxes, airline bag/delay refund rules, resort fee waivers, and Q1 resort rate windows. Keyless, backed by CC BY 4.0 datasets."
     },
     "fetch": {
       "command": "npx",

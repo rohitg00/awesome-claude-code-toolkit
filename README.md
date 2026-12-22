@@ -1,76 +1,81 @@
-# Claude Code Toolkit
-
-Agents, skills, commands, plugins, hooks and configuration examples for Claude Code. Start with [one skill in your project](#installing-skills) or browse the [community collection](#community-skills).
-
-<p align="center">
-  <a href="https://trendshift.io/repositories/21839" target="_blank"><img src="https://trendshift.io/api/badge/repositories/21839" alt="rohitg00%2Fawesome-claude-code-toolkit | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
-</p>
-
-[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)
-[![License: Apache-2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-[![Last Updated](https://img.shields.io/badge/Last%20Updated-Dec%202026-orange.svg)](https://github.com/rohitg00/awesome-claude-code-toolkit/commits/main/README.md)
-[![Files](https://img.shields.io/badge/Files-642-blueviolet.svg)](#project-structure)
-
-<a href="https://star-history.com/#rohitg00/awesome-claude-code-toolkit&Date">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=rohitg00/awesome-claude-code-toolkit&type=Date&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=rohitg00/awesome-claude-code-toolkit&type=Date" />
-    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=rohitg00/awesome-claude-code-toolkit&type=Date" width="600" />
-  </picture>
-</a>
+<div align="center">
+  <h1>Claude Code Toolkit</h1>
+  <p><strong>Installable plugins, agents, and skills for Claude Code.</strong><br>
+  Start with one tool, or explore the community catalog.</p>
+  <p>
+    <a href="https://trendshift.io/repositories/21839"><img src="https://trendshift.io/api/badge/repositories/21839" alt="GitHub Trending: #1 Repository of the Day" width="250" height="55"></a>
+  </p>
+  <p>
+    <a href="https://github.com/sindresorhus/awesome"><img src="https://img.shields.io/badge/Awesome-list-8a63d2?style=flat-square" alt="Awesome list"></a>
+    <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-2563eb?style=flat-square" alt="Apache 2.0 license"></a>
+    <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-15803d?style=flat-square" alt="Pull requests welcome"></a>
+    <a href="https://github.com/rohitg00/awesome-claude-code-toolkit/commits/main/README.md"><img src="https://img.shields.io/badge/Updated-Dec%202026-2563eb?style=flat-square" alt="Updated December 2026"></a>
+    <a href="#project-structure"><img src="https://img.shields.io/badge/Files-698-8a63d2?style=flat-square" alt="698 tracked files"></a>
+  </p>
+  <p>
+    <a href="#quick-install">Quick Install</a> ·
+    <a href="#plugins">Plugins</a> ·
+    <a href="#agents">Agents</a> ·
+    <a href="#skills">Skills</a> ·
+    <a href="#mcp-configs">MCP Configs</a> ·
+    <a href="#hooks">Hooks</a>
+  </p>
+</div>
 
 ---
 
 ## Quick Install
 
-**Plugin marketplace** (recommended):
+**Install a plugin** — run these in Claude Code:
 
 ```bash
 /plugin marketplace add rohitg00/awesome-claude-code-toolkit
+/plugin install smart-commit@claude-code-toolkit
 ```
 
-**Manual clone:**
+**Use individual toolkit files** — clone the repository:
 
 ```bash
-git clone https://github.com/rohitg00/awesome-claude-code-toolkit.git ~/.claude/plugins/claude-code-toolkit
+git clone https://github.com/rohitg00/awesome-claude-code-toolkit.git \
+  "$HOME/.claude/plugins/claude-code-toolkit"
 ```
 
-After cloning, [install a skill](#installing-skills) in your project or use the [interactive setup](#setup) for your account.
+Then [install a skill](#installing-skills) in your project or run the [interactive setup](#setup) for your account.
 
 ---
 
 ## Table of Contents
 
-- [Plugins](#plugins) (317 listed)
+- [Plugins](#plugins) (340 listed)
 - [Agents](#agents) (136 bundled)
-- [Skills](#skills) (42 bundled) and [Community Skills](#community-skills) (156 listed)
+- [Skills](#skills) (44 bundled) and [Community Skills](#community-skills) (186 listed)
 - [Commands](#commands) (42)
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
 - [Templates](#templates) (7)
-- [MCP Configs](#mcp-configs) (17)
+- [MCP Configs](#mcp-configs) (31)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
-- [Companion Apps & GUIs](#companion-apps--guis) (122)
-- [Ecosystem](#ecosystem) (166)
+- [Companion Apps & GUIs](#companion-apps--guis) (133)
+- [Ecosystem](#ecosystem) (184)
 - [Setup](#setup)
-- [Resources](#resources) (16)
+- [Resources](#resources) (17)
 - [Related Awesome Lists](#related-awesome-lists) (13)
+- [Star History](#star-history)
 - [Contributing](#contributing)
 
 ---
 
 ## Plugins
 
-The catalog lists 317 bundled and community plugins that extend Claude Code with domain-specific capabilities.
+The catalog lists 340 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
 
 ### Featured
 
 | Plugin | Stars | Description |
 |--------|-------|-------------|
-| [pro-workflow](https://github.com/rohitg00/pro-workflow) | 1,800+ | Battle-tested Claude Code workflows from power users. Self-correcting memory, parallel worktrees, wrap-up rituals, 8 hook types, 5 agents, and the 80/20 AI coding ratio. Install: `/plugin marketplace add rohitg00/pro-workflow` |
-| [gstack](https://github.com/garrytan/gstack) | 68,200+ | Garry Tan's exact Claude Code setup: 6 opinionated tools that serve as CEO, Eng Manager, Release Manager, and QA Engineer. |
+| [pro-workflow](https://github.com/rohitg00/pro-workflow) | 3,000+ | Battle-tested Claude Code workflows from power users. Self-correcting memory, parallel worktrees, wrap-up rituals, 8 hook types, 5 agents, and the 80/20 AI coding ratio. Install: `/plugin marketplace add rohitg00/pro-workflow` |
+| [gstack](https://github.com/garrytan/gstack) | 100,000+ | Garry Tan's exact Claude Code setup: 6 opinionated tools that serve as CEO, Eng Manager, Release Manager, and QA Engineer. |
 
 ### All Plugins
 
@@ -104,6 +109,7 @@ GitHub projects are ordered by repository stars; bundled plugins and entries wit
 | [wenlan](https://github.com/7xuanlu/wenlan) | Local-first, source-backed AI knowledge base and LLM wiki. Distills agent work into maintained, citation-gated wiki pages served over MCP to Claude Code, Codex, Cursor and other clients. Rust, Apache 2.0 |
 | [cozempic](https://github.com/Ruya-AI/cozempic) | ✨ v1.2.x — Self-updating now, atomic writes, strict session guard, zero false positives on team detection. 13 pruning strategies, Agent Team protection, MCP server, JSONL doctor. Install: `/plugin marketplace add Ruya-AI/cozempic` |
 | [humanizer-skill](https://github.com/Aboudjem/humanizer-skill) | Detects 37 AI writing patterns and rewrites text with human rhythm. 5 voice profiles (casual, professional, technical, warm, blunt). Based on burstiness/perplexity research. Zero dependencies |
+| [ClickHouse Loom](https://github.com/ClickHouse/loom) | Open-source self-hosted context plane for coding agents: shared memory, indexed code, and docs on one ClickHouse server, flagging stale memories when code changes |
 | [claude-cybersecurity](https://github.com/AgriciDaniel/claude-cybersecurity) | AI-powered cybersecurity code review with 8 parallel agents. OWASP 2025, CWE Top 25, MITRE ATT&CK, 11 languages, 5 compliance frameworks, threat intelligence. Zero config. MIT |
 | [DashClaw](https://github.com/ucsandman/DashClaw) | Fail-closed approval layer for unattended Claude Code runs. PreToolUse hooks guard each tool call against org policy before it executes (exit 2 on block), with one-click remote approval from web, phone PWA, Telegram, or Discord, a signed replayable decision ledger, and prompt-injection scanning on by default. Plugin + hooks installer, MIT. |
 | [ditto](https://github.com/ohad6k/ditto) | Mines local Claude Code and Codex histories into private, evidence-backed user profiles. Native Claude Code and Codex plugins, CLI, and local MCP server. |
@@ -112,14 +118,19 @@ GitHub projects are ordered by repository stars; bundled plugins and entries wit
 | [ORCH](https://github.com/oxgeneral/ORCH) | CLI runtime orchestrating Claude Code, Codex, and Cursor as typed agent teams with state machine (todo→review→done), auto-retry, inter-agent messaging, goals, and TUI dashboard |
 | [production-grade](https://github.com/nagisanzenin/claude-code-production-grade-plugin) | 14-agent autonomous pipeline — PM, Architect, Backend, Frontend, QA, Security, Code Review, DevOps, SRE, Data Scientist, Technical Writer, Skill Maker, Polymath co-pilot. Two-wave parallel execution, brownfield-safe. |
 | [TabRetake](https://github.com/gnawbit/tabretake) | Turn editable JSON steps into repeatable web app demo GIFs and 9:16 videos — demo-as-code for READMEs, with an Agent Skill for Claude Code, Codex and Cursor. |
+| [taskade](https://github.com/taskade/mcp) | Official Taskade plugin: the hosted Taskade MCP server (`https://www.taskade.com/mcp`, OAuth, 73 tools) and 16 skills to work with projects, tasks, AI agents and automations, and to send a Taskade Genesis app build to Taskade EVE. Works on every Taskade plan with a daily call limit. MIT. Install: `/plugin marketplace add taskade/mcp` then `/plugin install taskade@taskade` |
+| [firmable-gtm-skills](https://github.com/Firmable/firmable-mcp-gtm-skills) | Plugin marketplace with 22 B2B sales and prospecting skills (account intel, prospecting, CRM hygiene, market planning) built on Firmable data. |
 | [skills-janitor](https://github.com/khendzel/skills-janitor) | Audit, usage-track and swipe-triage your Claude Code + Codex skills — honest always-loaded vs on-demand token costs. 5 commands, zero dependencies. |
 | [claude-rank](https://github.com/Houseofmvps/claude-rank) | SEO/GEO/AEO audit plugin — tells you why AI won't cite your site, then auto-fixes robots.txt, sitemap.xml, llms.txt, and JSON-LD. 170+ rules across 10 scanners, zero config |
+| [supaseo-mcp](https://github.com/Learnmore-smart/supaseo-mcp) | Free open-source GEO/SEO audit MCP server for Claude Code, Codex, and Cursor — 4 zero-key local audits (16 AI crawler robots.txt, llms.txt, sitemap, Meta/JSON-LD/SSR) plus optional SupaSEO Cloud 12-engine AI citation tracking and full-site Fix Packs. MIT. `claude mcp add supaseo -- npx -y supaseo-mcp` |
 | [whatsapp-claude-plugin](https://github.com/Rich627/whatsapp-claude-plugin) | WhatsApp channel plugin for Claude Code -- connects as a linked device via Baileys v7 with bidirectional messaging, full media support, voice transcription, permission relay, and access control |
 | [cup](https://github.com/krodak/clickup-cli) | ClickUp CLI for AI agents with task management, sprints, and time tracking |
 | [ux](https://github.com/Laith0003/ux-skill) | Design intelligence for Claude Code: 25 slash commands, 5 sub-agents, deterministic 152-rule anti-slop linter (no LLM), 160 brand specs (Apple, Stripe, Linear, Figma, Tesla and more). Anti-AI-slop. MIT. |
+| [verdict](https://github.com/ArtJack/verdict) | Skeptical QA agent with memory -- baseline then delta runs (NEW/REGRESSED/RESOLVED), every red test classified, flaky tests quarantined with an expiry, evidence-cited verdicts. Never edits your code (no Edit tool, write-scope hook, strict Bash guard). Ships a read-only MCP server over the QA state, an exit-code CI release gate, and a scored eval suite with published misses. Python stdlib only, MIT |
 | [authsome](https://github.com/agentrhq/authsome) | Local credential broker for AI agents. Log in once via OAuth2 or API key, encrypted vault stores credentials, local proxy injects them at request time so Claude Code never sees raw secrets. 45 providers bundled (GitHub, Google, OpenAI, Linear, Slack, Notion, Resend, Stripe, ...). Ships marketplace.json + SKILL.md. Install: `/plugin marketplace add agentrhq/authsome` then `/plugin install authsome@authsome`. |
 | [manifest-dev](https://github.com/doodledood/manifest-dev) | Manifest-driven workflows: /figure-out adversarial understanding, /define acceptance criteria, /do execution with an independent verifier per criterion |
 | [cortex](https://github.com/cdeust/Cortex) | Persistent memory for Claude Code — neuroscience-backed retrieval with thermodynamic decay, backed by 41 published papers. PostgreSQL + pgvector + sentence-transformers. 6 lifecycle hooks (SessionStart, UserPromptSubmit, PostToolUse, SessionEnd, Notification, SubagentStart), hierarchical recall, causal chains, knowledge graph navigation. Install and forget. |
+| [Forward Deployed Selling](https://github.com/vonarmen-wq/forward-deployed-selling) | Sales execution for Claude Code. Thirteen /fds commands research an account from what it publishes, write the message, score the deal and coach the next step. Every figure carries its source or method. |
 | [AgentLint](https://github.com/0xmariowu/AgentLint) | Lint your repo for AI agent compatibility. 33 evidence-backed checks across 5 dimensions. Claude Code plugin. |
 | [immich-photo-manager](https://github.com/drolosoft/immich-photo-manager) | Turn your self-hosted Immich photo library into a conversation — natural language search, geographic album curation, duplicate detection via perceptual hashing, library health audits, and interactive HTML galleries. 22 MCP tools, 11 skills, 5 slash commands |
 | [ESP32-AI-Agent-Skill](https://github.com/ezrover/ESP32-AI-Agent-Skill) | Expert ESP32 embedded systems plugin — chip selection across 9 variants, GPIO validation with anti-bricking safety, Arduino/ESP-IDF code gen, LVGL v8–v9.5 refs, 60+ Waveshare board pinouts. Install: `claude /install-plugin https://github.com/ezrover/ESP32-AI-Agent-Skill` |
@@ -127,13 +138,17 @@ GitHub projects are ordered by repository stars; bundled plugins and entries wit
 | [dna-claude-analysis](https://github.com/shmlkv/dna-claude-analysis) | Personal genome analysis toolkit that analyzes raw DNA data across 17 categories and generates a terminal-style HTML dashboard |
 | [harness-evolver](https://github.com/raphaelchristi/harness-evolver) | LangSmith-native autonomous agent optimization. Multi-agent proposers evolve prompts, routing, tools, and architecture in isolated git worktrees. Install: `npx harness-evolver@latest` |
 | [AutoSearch](https://github.com/0xmariowu/Autosearch) | Self-evolving deep research plugin for Claude Code -- 32 dedicated search channels (arXiv, GitHub, Reddit, HN, zhihu, bilibili, CSDN + 25 more), LLM-scored evaluation, cited reports in Markdown/HTML/Slides, cross-session learning. Zero API keys required |
+| [RunAPI MCP Server](https://github.com/runapi-ai/mcp) | 130+ AI models for image, video, music, audio, and LLM generation from 18 providers. Free catalog tools for model discovery and pricing; authenticated tools for media task creation, polling, and LLM chat. Run with `npx @runapi.ai/mcp`. |
+| [trailhead](https://github.com/ToRvaLDz/trailhead) | Runs a large project as a map of decision tickets on GitHub Issues, resolved one at a time by a discuss → plan → execute → verify engine with atomic commits, an optional cross-AI plan review, and a throwaway UI prototype step before UI code. Self-contained; works with Claude Code and Codex; needs only an authenticated gh CLI. |
 | [WebMCP Kit](https://github.com/nekuda-ai/webmcp-kit) | Coding-agent plugin that maps a web app's user journeys in a visual Explorer, proposes WebMCP tools for approval, implements them through the app's own logic, and verifies each tool in a real browser. |
 | [claude-cost-optimizer](https://github.com/Sagargupta16/claude-cost-optimizer) | Installable cost-mode skill (30-60% cost savings, up to 70% in strict mode) + 10 guides, 10 templates, budget hooks. Install: `npx skills add Sagargupta16/claude-cost-optimizer` |
 | [armorclaude](https://github.com/armoriq/armorClaude) | Intent-based security plugin for Claude Code. Registers a structured plan per prompt and enforces a configurable policy on every tool call via hooks (PreToolUse, PostToolUse, UserPromptSubmit). Blocks shell commands and file edits that drift from the registered plan or match policy deny rules. Includes an MCP server exposing policy_read, policy_update, register_intent_plan, and an audit pipeline that streams tool-call telemetry to a backend. MIT, fail-closed defaults. |
 | [b2-cloud-storage](https://github.com/backblaze-labs/claude-skill-b2-cloud-storage) | Manage Backblaze B2 cloud storage from the terminal: list buckets, audit usage, detect stale or large objects, review security posture, and safely clean up data. MIT. Install: `npx skills add backblaze-labs/claude-skill-b2-cloud-storage` |
 | [VibeGuard](https://github.com/majiayu000/vibeguard) | Stop AI from hallucinating code. 88 rules + 13 hooks + 14 agents for real-time interception and static scanning across 5 languages |
 | [claude-recap](https://github.com/hatawong/claude-recap) | Per-topic session memory using Shell hooks — archives each conversation topic as a separate Markdown summary. Two hooks, bash + Node.js, 100% local |
+| [nopekit](https://github.com/neuman/nopekit) | Claude Code plugin for designing physical things (CAD, 3D printing, thermal, structures) where every check must prove it can fail. Turns requirements into claims and math/physics gates, each shipping a negative control, then produces an honest readiness report and project site. Packs: beam analysis, CAD solid/mesh checks, FDM print checks, fluids/buoyancy, thermal + flat-plate solar, OpenModelica, sourcing/BOM. Zero-dependency Python core, Apache-2.0. Install: `/plugin marketplace add neuman/nopekit` then `/plugin install nopekit` |
 | [lightcms](https://github.com/jonradoff/lightcms) | AI-native CMS with 41 MCP tools for managing websites through natural language — pages, templates, assets, themes, collections, redirects, and more with full content versioning |
+| [ThumbGate](https://github.com/IgorGanapolsky/ThumbGate) | Local-first PreToolUse firewall for AI coding agents. Blocks dangerous actions (`rm -rf`, secret writes, off-scope edits, force-push to main, cloud-egress of repo files) before they run, and turns a thumbs-down into an auto-promoted prevention rule that blocks the repeat across sessions and agents. Independent Critic/Rubric PostToolUse auto-judge captures structured 👎 without a human click. Works with Claude Code, Cursor, Codex, Gemini, Amp, Cline, OpenCode. SQLite+FTS5 lesson DB, Thompson Sampling, LanceDB vectors. MIT, `npx thumbgate init`. |
 | [oss-autopilot](https://github.com/costajohnt/oss-autopilot) | Open source contribution manager — tracks PRs across repos, discovers issues, diagnoses CI failures, drafts maintainer responses. 7 agents, interactive commands, MCP server. Install: `/plugin marketplace add costajohnt/oss-autopilot` |
 | [fluiddocs-deck-builder](https://github.com/FluidForm-ai/fluiddocs-deck-builder) | Builds single-file, type-correct HTML decks from a one-line brief, with PDF/PPTX import and inline editing. MIT, works with Codex and Gemini CLI. |
 | [Data Olympus](https://github.com/knaisoma/data-olympus) | Governance-grade project knowledge MCP server and CLI for Claude Code and other coding agents. Reviewed rules, proposals, validity windows, and supersession-aware retrieval keep durable context auditable. |
@@ -157,10 +172,12 @@ GitHub projects are ordered by repository stars; bundled plugins and entries wit
 | [preflight](https://github.com/preflight-dev/preflight) | 24-tool MCP server that catches vague prompts before they cost 2-3x in wrong→fix cycles. 12-category scorecards, correction pattern learning, cross-service contract awareness, session history search with LanceDB vectors, and cost estimation. `npx preflight-dev` |
 | [axme-code](https://github.com/AxmeAI/axme-code) | Persistent project memory across sessions, architectural decisions with enforce levels, and pre-execution safety hooks that block dangerous commands at the harness level (not via prompts). Local-only storage, multi-repo workspace support, automatic knowledge extraction via background auditor. 100% on ToolEmu safety, 89% on LongMemEval at ~10x fewer tokens than competitors. |
 | [OraClaw](https://github.com/Whatsonyourmind/oraclaw) | Decision intelligence MCP server — 12 tools with 19 ML algorithms (multi-armed bandits, constraint solvers, forecasters, risk models, Q-learning, A*, simulated annealing). Sub-25ms responses, deterministic, 945 tests. `npx @oraclaw/mcp-server` |
+| [rubi](https://github.com/YURIBEDRAN/rubi) | Knowledge graph and context manager: compacts early with handoffs, maps the code with PageRank, stores decisions and gotchas in a temporal graph and recalls them on every prompt. Measured in a 90-session A/B benchmark. |
 | [cc-safe-setup](https://github.com/yurukusa/cc-safe-setup) | One command (`npx cc-safe-setup`) to install 6 essential safety hooks in 10 seconds. Zero dependencies |
 | [the-pragmatic-pm](https://github.com/marfoerst/the-pragmatic-pm) | PM leadership toolkit with 43 skills, 5 agents, 4 workflows. Covers PRD generation, OKR lifecycle, pricing, AI pricing, positioning, sales enablement, and quarterly planning. |
 | [ai-notify](https://github.com/Helias/ai-notify) | Sound alerts when Claude Code, Codex, or opencode finish or need attention — only when the terminal is unfocused. Linux, macOS, and Windows, hook-based, one-command install |
 | [tailtest](https://github.com/avansaber/tailtest) | Automatically generates and runs tests for every file Claude Code creates or modifies. PostToolUse hook detects changes, generates scenarios, runs them, and surfaces failures. 8 languages (Python, TypeScript, JavaScript, Go, Ruby, PHP, Java, Rust). Zero config, zero commands. |
+| [continuous-improvement](https://github.com/naimkatiman/continuous-improvement) | Hooks and skills for coding agents: refuses destructive commands and blind edits, keeps a local log of tool calls, and loads saved lessons at session start. |
 | [dodo-agent-plugin](https://github.com/dodopayments/dodo-agent-plugin) | Official Dodo Payments plugin: 8 integration skills (checkout, subscriptions, webhooks, usage-based billing, credits, license keys, BillingSDK, best practices) and 2 MCP servers (live API via browser OAuth + docs search, no auth). Multi-agent: Claude Code, Codex, Cursor, OpenCode |
 | [notch-so-good](https://github.com/deepshal99/notch-so-good) | Pixel-art crab (Chawd) lives in your Mac's notch and watches Claude Code for you. Live session timers, color-coded notifications, 13 idle animations, mouse-reactive eyes, drowsiness system. Universal binary, one-line install: `npx notch-so-good`. MIT, 130+ users |
 | [ui-ux-suite](https://github.com/Aboudjem/ui-ux-suite) | Design audit across 12 dimensions — color contrast, typography, layout, accessibility. Scans CSS, JSX, Tailwind configs. Quantified scores (1-10) with before/after fix code. WCAG 2.1, APCA, OKLCH. Zero deps |
@@ -221,6 +238,7 @@ GitHub projects are ordered by repository stars; bundled plugins and entries wit
 | [gcf-proxy](https://github.com/blackwell-systems/gcf-claude-plugin) | Save 71% on MCP tool call tokens. Wraps any MCP server with GCF encoding, zero code changes. Setup/stats skills + session savings hook. 100% comprehension across 1,700+ LLM evaluations. `npm install -g @blackwell-systems/gcf-proxy` |
 | [conversion-craft](https://github.com/nemolabsdev/conversion-craft) | Complete conversion-design team: 9 agents (adversarial art-director on Opus), 16 research-sourced skills, 3 mechanical QA gates incl. a rendered-page geometry audit (per-line CPL, fold contracts, computed-style asserts). Self-audited across 8 public rounds. MIT. Install: `/plugin marketplace add nemolabsdev/conversion-craft` |
 | [craft-statusline](https://github.com/derjochenmeyer/claude-code-craft-statusline) | Bash statusline plugin for Claude Code with state-aware git branch (ahead / behind / stashed / conflict / combined signals), context window with absolute-token traffic light (yellow at 400k tokens, red at 85%), 5h/7d rate limits, and optional cost. Bash 3.2 compatible, jq is the only dependency. Install: `/plugin marketplace add derjochenmeyer/claude-code-craft-statusline` |
+| [Computer Use](https://github.com/ridelink0/claude-computer-use) | Codex-style computer use for Claude Code: drives Windows and macOS apps through the accessibility tree (UI Automation, AXUIElement) rather than screenshots, about 20x cheaper, with safety tiers, one-call action sequences, and coexistence so you keep working on the same desktop while it works. MIT. |
 | [cc-cost](https://github.com/lob-labs/cc-cost) | Single-file Python CLI that parses Claude Code transcript JSONL and reports cost, prompt-cache hit rate, tool-call distribution, top expensive turns, and actionable optimization recommendations (`--diagnose`, `--md`, `--top N`). MIT, no third-party deps. |
 | [/cht](https://github.com/kosoukhov/cht-cli) | Chat persistence for Claude Code — 13 slash commands + hooks for saving conversations as local markdown files. Crash-proof auto-save via hooks, project-based organization, search, and management. npm: `@kosoukhov/cht-cli` |
 | [cc-aws-keepalive](https://github.com/GeiserX/cc-aws-keepalive) | Keep Claude Code sessions alive through AWS credential expiry -- proactive expiration warnings, credential refresh bypass for Bedrock SSO/SAML, optional statusline countdown timer. 4 hook scripts, zero dependencies |
@@ -244,6 +262,7 @@ GitHub projects are ordered by repository stars; bundled plugins and entries wit
 | [obsidian-chronicle](https://github.com/takashito/claude-obsidian-chronicle) | Auto-records every Claude Code session as a structured Obsidian note + a Daily Note line via SessionEnd/PreCompact/`/done` hooks. Resume-aware — appends to the same note (matched by session_id), no duplicates. Pure bash + jq, no daemon. Install: `/plugin marketplace add takashito/claude-obsidian-chronicle` |
 | [mobile-spine](https://github.com/bentleypark/claude-code-mobile-spine) | Scaffold for mobile teams whose Android, iOS, and Backend live in separate repos. Coordinates 4 specialized subagents (api / pm / android / ios) with hard repo boundaries via `settings.json` deny rules. `/mobile-spine:init` runs a 6-question interview and writes the full workspace; `/feat` drives a 4-question interview → 4-case classification (existing endpoint / new endpoint / new domain / backend not built). 4-class codebase inventory contract surfaced in every PR (`Inventory: reuse X / extend Y / new Z / remove W`). MIT. |
 | [codetape](https://github.com/888wing/codetape) | The flight recorder for AI coding — auto-records semantic traces and syncs README, CHANGELOG, CLAUDE.md. Zero deps. `npx codetape init` |
+| [papergarden](https://github.com/ocluf/papergarden-mcp) | Make a personalized illustrated book in a chat, with the people in it painted from your photos, and order it as a printed hardcover, through the hosted MCP server at papergarden.ai/mcp. Install: `/plugin marketplace add ocluf/papergarden-mcp` |
 | [background-timer](https://github.com/culminationAI/background-timer) | Background timer with task notifications -- set delayed checks without blocking conversation |
 | [skillsync-team](https://github.com/OmarNassar1127/skillsync-team) ([npm](https://www.npmjs.com/package/skillsync-team)) | Git-native skill sharing for Claude Code teams. Push/pull skills via a shared Git repo, semantic search across the team's skills (offline ONNX, ~150ms cached), archive lifecycle (skills moved to `~/.skillsync/archive/`), interactive checkbox pickers, auto version bump on push, tab completion (bash/zsh/fish), and auto-sync via UserPromptSubmit hook. MIT. Install: `npm i -g skillsync-team` |
 | [poppify](https://github.com/Poppify/poppify-claude-plugin) | Photo-led short-form vertical reels for Instagram / TikTok / YouTube Shorts / Facebook. Upload 1–10 photos, get a captioned 15/30/60s reel with motion, library-matched music, optional voiceover. 27 MCP tools + 4 skills + 3 slash commands. $0.06 base render, 50 free seeds, no subscription. Drop-in replacement for Runway when you have photos. Install: `/plugin marketplace add Poppify/poppify-claude-plugin` then `/plugin install poppify@poppify` |
@@ -272,6 +291,13 @@ GitHub projects are ordered by repository stars; bundled plugins and entries wit
 | [inference-labs-mcp](https://github.com/bosslesss/inference-labs-mcp) | Vendor-neutral MCP server for routing and comparing prompts across OpenAI/Azure, Anthropic, Google, and Bedrock. Includes auth-free pricing lookup + model recommendation tools, plus authenticated routing/comparison tools. Apache-2.0. |
 | [claude-time](https://github.com/nexusbuildsai/claude-time) | Live local time + timezone injected into every prompt via `UserPromptSubmit` hook. Stops Claude from saying "tonight" at 9 AM. Also stamps every response with `[HH:MM AM/PM TZ]` so you can see when each message landed (useful when tasks stall). Zero config, zero deps beyond `jq`. MIT |
 | [temporal-core](https://github.com/Evanyuan-builder/temporal-core) | Make Claude Code agents feel time pass — research-backed temporal awareness via 3 hooks (SessionStart + UserPromptSubmit + PreToolUse) that inject `session elapsed` and `since last action` signals into context. Bundled skill teaches pacing/deadline reasoning. Aher et al. 2026: explicit time surfacing → 6× deadline performance. Apache-2.0, zero runtime deps. |
+| [BulkPublish](https://github.com/bulkpublish/bulkpublish-ai-toolkit) | Social media management for [BulkPublish](https://www.bulkpublish.com) from Claude Code: draft, schedule and publish posts, manage media and channels, handle inbox and comments, and read analytics across 15 social networks. Hosted MCP server plus agent skills, nothing runs locally. Needs a BulkPublish account (free plan available). MIT. Install: `/plugin marketplace add bulkpublish/bulkpublish-ai-toolkit` then `/plugin install bulkpublish@bulkpublish-ai-toolkit` |
+| [cleandesk](https://github.com/muyaowang24/cleandesk) | Shows what Claude Code and 27 other coding agents load at session start (CLAUDE.md and its imports, parent-folder files, memory, skill descriptions, MCP servers), with token estimates and checks for hidden Unicode, likely secrets and personal paths. A PreToolUse hook asks before Claude reads anything listed in .agentignore, keeping material a task does not need out of context, which also cuts false-positive safety refusals. |
+| [sidefx](https://github.com/1solomonwakhungu/sidefx) | Local SQLite write-ahead journal for outbound writes run through `sidefx wrap --` (`git push`, `gh`, `curl`) or stdio MCP servers prefixed with `sidefx mcp-proxy`. Checks retries after a timeout or crash against the journal instead of resending when an action ID matches (auto-derived for standard `git push` and `gh` issue/PR create and comment calls, or set via `--action-id`, `mcp-proxy --deterministic-ids`, or an explicit MCP action ID). Installing the plugin registers the `Stop` hook for session receipts and bundles the skill. Python 3.11+, no dependencies. MIT. Install: `/plugin marketplace add 1solomonwakhungu/sidefx` then `/plugin install sidefx@sidefx` |
+| [week-meter](https://github.com/noble00305/claude-code-week-meter) | Shows what used up your weekly limit from local transcripts (turns, cache hit rate, conversation size, weighted tokens per turn, models), logs the weekly meter from the status line, and gives a rough straight-line estimate of when it reaches 100%. Built from one team's measured week of 34,803 turns. Standard-library Python, no telemetry unless you opt in. MIT. |
+| [claude-memory-boot](https://github.com/renkethye/claude-memory-boot) | File-based session memory in plain Markdown: a facts file without dates plus one short entry per working day. A `SessionStart` hook prints today's date and the last seven days of entries, counted from today, within a character budget; two skills set up the files and write the daily entry. Bash only, no network, no dependencies. A skills-only variant without the hook is included. MIT |
+| [google-doc-claude](https://github.com/anaypaul/google-doc-claude) | MCP server + CLI for Claude Code to read, write, and add true inline (anchored) comments to Google Docs -- anchored comments no public Google API can create, via Playwright browser automation. Tools: gdoc_comment, gdoc_read, gdoc_list_comments, gdoc_login, gdoc_status. MIT |
+| [zai-quota-statusline](https://github.com/moriarthur/zai-quota-statusline) | Statusline plugin for Z.AI / GLM Coding Plan users — 5h/7d quota windows with time-to-reset, context-left (filters Claude Code's transient phantom-100% frames), and session cost. Event-driven hooks fetch quota on prompt submit / turn end; no cron, no polling, no jq required. Bash 3.2 compatible, MIT. Install: `claude plugin marketplace add moriarthur/zai-quota-statusline`, then `claude plugin install zai-quota-statusline@moriarthur` |
 | [a11y-audit](plugins/a11y-audit/) | Full accessibility audit with WCAG compliance checking |
 | [accessibility-checker](plugins/accessibility-checker/) | Scan for accessibility issues and fix ARIA attributes in web applications |
 | [adr-writer](plugins/adr-writer/) | Architecture Decision Records authoring and management |
@@ -393,6 +419,8 @@ GitHub projects are ordered by repository stars; bundled plugins and entries wit
 | [visual-regression](plugins/visual-regression/) | Visual regression testing with screenshot comparison |
 | [web-dev](plugins/web-dev/) | Full-stack web development with app scaffolding and page generation |
 | [workflow-optimizer](plugins/workflow-optimizer/) | Development workflow analysis and optimization recommendations |
+| [worktable](plugins/worktable/) | Create shared Docs, structured Records, interactive HTML tools, and review annotations through the Worktable MCP server. |
+| [Shipvela](plugins/shipvela/README.md) | Static website publishing through OAuth/MCP with owner approval, status and logs; MIT client plugin, requires a hosted-service account (free tier available) |
 
 ### Installing a Plugin
 
@@ -602,23 +630,25 @@ There are 136 bundled agents organized into ten categories. Each agent defines a
 |------|-------------|
 | [agntk](https://github.com/Phoenixrr2113/agntk) | Zero-config AI agent CLI with 20+ tools, persistent memory, Ollama auto-detection, and free tier |
 | [qa-orchestra](https://github.com/Anasss/qa-orchestra) | Multi-agent QA toolkit with 10 specialized agents — orchestrator, environment-manager, functional-reviewer, test-scenario-designer, browser-validator, automation-writer, manual-validator, bug-reporter, release-analyzer, smart-test-selector. Stack-agnostic, output-chained, live validation via Chrome MCP |
+| [Kith](https://github.com/connorhriley/kith) | Local coordination layer for running parallel coding agents at scale (Claude Code, Cursor, Codex): exclusive file claims, worktree adoption with `.env` carryover, port/command locks, verified merges, VS Code/Cursor sidebar, macOS menu bar, and zero-install `npx kith-coord audit` via local SQLite and MCP with no hosted server |
 
 ### Using Agents
 
-Reference an agent in your `CLAUDE.md`:
+After cloning, copy the subagent you want into your project's `.claude/agents/`:
 
-```markdown
-## Agents
-- Use `agents/core-development/fullstack-engineer.md` for feature development
-- Use `agents/quality-assurance/code-reviewer.md` for PR reviews
-- Use `agents/data-ai/prompt-engineer.md` for prompt optimization
+```bash
+toolkit="$HOME/.claude/plugins/claude-code-toolkit"
+mkdir -p .claude/agents
+cp -n "$toolkit/agents/quality-assurance/code-reviewer.md" .claude/agents/
 ```
+
+Use `~/.claude/agents/` instead to make it available across your projects. [Subagents](https://code.claude.com/docs/en/sub-agents) are registered separately from project instructions in `AGENTS.md` or `CLAUDE.md`.
 
 ---
 
 ## Skills
 
-Browse the [skills directory](skills/) for all 42 bundled skills. Each folder contains a `SKILL.md` that you can read before installing it.
+Browse the [skills directory](skills/) for all 45 bundled skills. Each folder contains a `SKILL.md` that you can read before installing it.
 
 | Skill | Directory | What It Teaches |
 |-------|-----------|-----------------|
@@ -662,6 +692,8 @@ Browse the [skills directory](skills/) for all 42 bundled skills. Each folder co
 | Data Engineering | `skills/data-engineering/` | ETL pipelines, Spark, star schema, data quality |
 | LLM Integration | `skills/llm-integration/` | Streaming, function calling, RAG, cost optimization |
 | Onboard Repo | `skills/onboard-repo/` | One-pass repo onboarding: stack, entry points, layer map, conventions, risks, smallest test gate — before any edits |
+| anywrite | `skills/anywrite/` | Drive Anytype from the CLI — objects, properties, tags, types, lists, files, chat, search across all 52 local-API endpoints |
+| url-to-markdown | `skills/url-to-markdown/` | Read public webpages as clean Markdown for LLM context through the ReplyNodes read-only endpoint. |
 
 ### Installing Skills
 
@@ -679,6 +711,10 @@ fi
 
 This copies the whole folder and skips an existing skill or symlink. To install another bundled skill, set `skill` to its folder name.
 
+For new portable skills, follow the [Agent Skills specification](https://agentskills.io/specification): start `SKILL.md` with YAML frontmatter containing `name` (matching the folder) and `description` (what it does and when to use it). Keep core instructions in `SKILL.md` and link to supporting material under `references/` so it loads only when needed.
+
+The toolkit distributes local and plugin skills. [Skills over MCP](https://modelcontextprotocol.io/extensions/skills/overview) is an optional delivery method that requires support from both the server and the client.
+
 ### Community Skills
 
 GitHub projects are ordered by repository stars; entries without a GitHub repository follow. Check each project's source, license and requested permissions before using its installation instructions.
@@ -687,9 +723,10 @@ GitHub projects are ordered by repository stars; entries without a GitHub reposi
 |-------|---------|------------------|
 | [claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | `git clone` | Comprehensive reference implementation for Claude Code configuration -- skills, subagents, hooks, commands with practical examples. 17,400+ stars |
 | [claude-seo](https://github.com/AgriciDaniel/claude-seo) | `git clone https://github.com/AgriciDaniel/claude-seo` | Comprehensive SEO suite — 30+ skills, 10 agents, site audits, E-E-A-T, GEO, schema, local SEO. MIT |
-| [claude-skills](https://github.com/alirezarezvani/claude-skills) | `git clone` | 192 production-ready skills across 9 domains (engineering, marketing, product, compliance, C-level advisory) with 254 Python automation tools. 5,300+ stars |
+| [claude-skills (alirezarezvani)](https://github.com/alirezarezvani/claude-skills) | `git clone` | 192 production-ready skills across 9 domains (engineering, marketing, product, compliance, C-level advisory) with 254 Python automation tools. 5,300+ stars |
 | [claude-ads](https://github.com/AgriciDaniel/claude-ads) | `git clone https://github.com/AgriciDaniel/claude-ads` | Multi-platform ad audit — Google/Meta/LinkedIn/TikTok/Microsoft, 225+ checks, 18 skills. MIT |
 | [avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing) | `git clone https://github.com/conorbronsdon/avoid-ai-writing ~/.claude/skills/avoid-ai-writing` | AI writing pattern detection and rewriting (21 categories, 43 replacements) |
+| [free-llm-apis](https://www.skills.sh/mnfst/awesome-free-llm-apis/free-llm-apis) | `npx skills add https://github.com/mnfst/awesome-free-llm-apis --skill free-llm-apis` | Assists with choosing an LLM provider with a permanent free tier and configuring the API key |
 | [n8n-skills](https://github.com/czlonkowski/n8n-skills) | `git clone` | 7 complementary skills for building production-ready n8n workflows. Covers 525+ nodes, 2,653+ templates. 3,400+ stars |
 | [linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | `/plugin marketplace add sergebulaev/linkedin-skills` | 10 LinkedIn marketing skills: viral hook formulas, comment drafting, pre-publish algorithm audit, AI-tell humanizer, profile optimizer, content planner, thread engagement |
 | [md2wechat](https://github.com/geekjourneyx/md2wechat-skill) | See [README](https://github.com/geekjourneyx/md2wechat-skill) | WeChat public account publishing skill for Claude Code. 43 layout modules, 40+ themes, AI image generation, push drafts to WeChat directly from Claude Code. |
@@ -718,15 +755,18 @@ GitHub projects are ordered by repository stars; entries without a GitHub reposi
 | [agent-toolkit](https://github.com/eai-org/agent-toolkit) | `git clone https://github.com/eai-org/agent-toolkit.git && cd agent-toolkit && ./install.sh` | 18 agent-agnostic skills for everyday engineering: a ticket-to-code task workflow (fetch → refine → plan → execute), PR review helpers, skill/doc authoring with token economy, and context & memory hygiene. Plus 9 opt-in rules (git read-only by default, no AI attribution, realistic human-sounding texts). Works with Claude Code, Codex, and any agent via agentwheel. MIT |
 | [mint-threejs-skills](https://github.com/mintdotgg/mint-threejs-skills) | `npx skills add mintdotgg/mint-threejs-skills` | MIT-licensed Three.js & WebGL 3D scene/game development skills paired with CC0 GLB assets and Mint MCP |
 | [claude-code-marketing-skills](https://github.com/cognyai/claude-code-marketing-skills) | `git clone https://github.com/cognyai/claude-code-marketing-skills ~/.claude/skills/claude-code-marketing-skills` | AI-powered marketing skills — SEO Audit, Landing Page Review, Competitor Analysis, Ad Copy Writer, Lead Qualification. Free, no account required. Works with Claude Code, Cursor, Windsurf |
+| [SocialClaw](https://github.com/ndesv21/socialclaw) | `npx skills add ndesv21/socialclaw` | Schedule and publish social media posts across 13 platforms (X, LinkedIn profile + page, Instagram Business + standalone, Facebook Pages, TikTok, Discord, Telegram, YouTube, Reddit, WordPress, Pinterest) via the SocialClaw API. One workspace API key for campaigns, media upload, schedule validation, and run analytics. MIT. |
 | [handoff](https://github.com/dazuiba/handoff) | `uv tool install handoff-cli && handoff init` | Cross-agent dispatcher: delegate tasks to DeepSeek V4, Codex, or Opus from inside Claude Code |
 | [claude-handoff](https://github.com/REMvisual/claude-handoff) | `git clone https://github.com/REMvisual/claude-handoff ~/.claude/skills/handoff` | Cross-session handoff system with chain tracking, context summaries, and structured work continuity between Claude Code sessions |
 | [agentkit-seo](https://github.com/agentkit-seo/agentkit-seo) | `npx agentkit-seo install --provider claude-code` | AI agent skill for auditing and optimizing GitHub profiles and repositories. Covers bio, pinned repos, README structure, topics, Copilot instructions, and language stats. |
 | [Blueprint](https://github.com/imbue-ai/blueprint) | `npx skills add imbue-ai/blueprint` | Planning copilot for coding agents — explores your codebase, asks clarifying questions with multiple-choice answers, then generates a structured markdown plan any agent can execute in one shot. Agent-agnostic: Claude Code, Codex CLI, Gemini CLI, and others via [skills.sh](https://skills.sh) |
+| [oxid](https://github.com/ops0-ai/oxid) | `brew install ops0-ai/tap/oxid && git clone https://github.com/ops0-ai/oxid && mkdir -p ~/.claude/skills && cp -r oxid/integrations/claude-code/oxid ~/.claude/skills/` | Plan and apply Terraform and OpenTofu through oxid with per-resource locks, stale-plan refusal, run history with who and why, and SQL over state. Apache-2.0 |
 | [buyer-eval](https://github.com/salespeak-ai/buyer-eval-skill) | `git clone https://github.com/salespeak-ai/buyer-eval-skill ~/.claude/skills/buyer-eval-skill` | Structured, evidence-based B2B software vendor evaluation — researches your company, asks domain-expert questions, engages vendor AI agents via the Salespeak Frontdoor API, scores vendors across 7 dimensions with evidence transparency, produces comparative scorecards with demo prep questions |
+| [Emuly](https://github.com/codewarnab/emuly) | `npx skills add https://emuly.xyz --skill emuly-playbook` | Run and drive free cloud Android emulators in your own GitHub Codespaces: start phones, install APKs, tap, read the screen, take screenshots and stream video over an HTTP API and CLI. MIT |
 | [Karpathy Guidelines](https://github.com/swarmclawai/andrej-karpathy-skills) | `npx @swarmclawai/andrej-karpathy-skills --agent claude --dest .` | Karpathy-inspired coding-agent guidelines packaged for Claude Code, Codex, Cursor, Gemini CLI, OpenCode, OpenClaw, Windsurf, Aider, Copilot, and AGENTS.md-compatible agents |
 | [claude-code-eyes](https://github.com/fcavalcantirj/claude-code-eyes) | `git clone https://github.com/fcavalcantirj/claude-code-eyes ~/.claude/skills/claude-code-eyes` | Give Claude Code eyes — look at real hardware, displays, and wiring through a camera (Android IP Webcam, Pi cam, or any snapshot URL) to visually verify a rendered panel or check wiring before power-on. Catches bugs that live on the glass, not in the logs. ~100 lines of bash, MIT, one-command setup. |
 | [floom](https://github.com/floomhq/floom) | `git clone https://github.com/floomhq/floom.git ~/.claude/skills/floom-repo && ~/.claude/skills/floom-repo/scripts/setup` | Deploy Python scripts as cloud automations. `/floom` adapts code, tests in sandbox, deploys with auto-generated web UI, REST API, and MCP endpoint |
-| [claude-skills](https://github.com/ckorhonen/claude-skills) | `npx skills add ckorhonen/claude-skills` | Broader collection of 45+ Claude Code skills spanning engineering, code hygiene, design, marketing, AI, security, and infrastructure. Hub at cdd.dev/skills. |
+| [claude-skills (ckorhonen)](https://github.com/ckorhonen/claude-skills) | `npx skills add ckorhonen/claude-skills` | Broader collection of 45+ Claude Code skills spanning engineering, code hygiene, design, marketing, AI, security, and infrastructure. Hub at cdd.dev/skills. |
 | [memory-bank](https://github.com/Nagendhra-web/memory-bank) | `npx skills add Nagendhra-web/memory-bank` | Persistent memory system — cuts token waste 60-80%, sessions last 3-5x longer. 3-tier layered architecture with progressive loading, branch-aware context, smart compression, session continuation protocol, session diffing, memory health scoring. Apache 2.0 |
 | [AuraKit](https://github.com/smorky850612/Aurakit) | `npx @smorky85/aurakit` | All-in-one fullstack skill: 46 modes (BUILD/FIX/CLEAN/DEPLOY/REVIEW/TDD/QA/DEBUG/PAYMENT + more), 23 sub-agents, 6-layer OWASP+ security (bash-guard, secret scanning), 10 hooks, 8 languages, ~55% token savings. Cross-platform: Claude Code, Codex CLI, Cursor, Windsurf, Manus. |
 | [manage-skills](https://github.com/umutbozdag/agent-skills-manager/tree/main/skills/manage-skills) | `cp -r skills/manage-skills ~/.claude/skills/manage-skills` | Discover, create, edit, toggle, copy, move, and delete agent skills across 11 tools (Cursor, Claude, Windsurf, Copilot, Codex, Cline, Aider, Continue, Roo Code, Augment) from the terminal |
@@ -734,10 +774,11 @@ GitHub projects are ordered by repository stars; entries without a GitHub reposi
 | [Emdash Skills](https://github.com/megabytespace/claude-skills) | `git clone https://github.com/megabytespace/claude-skills ~/.claude/skills/emdash-skills` | 14-category autonomous product-building OS for AI coding tools. 94 reference docs, 18 agents. One-line prompts to deployed products on Cloudflare Workers |
 | [CCM](https://github.com/dr5hn/ccm) | `npx skills add dr5hn/ccm@ccm` | Multi-account management, session cleanup, health checks, environment snapshots, permissions audit for Claude Code |
 | [recap](https://github.com/noluyorAbi/claude-code-recap) | `npx claude-code-recap` | Session manager for Claude Code that lists recent sessions across every project, not just the current directory, with a ready-to-paste `claude -r` resume command; `--pick` jumps into one, `--open` reopens a whole working set in terminal tabs. Pure Python stdlib, zero dependencies, offline and read-only. Ships as a skill, a plugin, and the npm package claude-code-recap. |
+| [A7s Analytics (A7s.ai)](https://github.com/A7s-AI/a7s) | `npx skills add A7s-AI/a7s` or `/plugin marketplace add A7s-AI/a7s` then `/plugin install a7s-analytics@a7s` | MIT-licensed skills and zero-dependency offline auditors for telemetry/PII/CSP code scanning, AI crawler readiness (robots.txt and llms.txt), SEO/edge telemetry triage, and analytics migration, plus an optional remote Streamable HTTP OAuth 2.1 MCP server at `https://a7s.ai/mcp` for the hosted A7s Analytics (A7s.ai) SaaS (credit-card-free Free tier; paid plans add payment revenue attribution) |
 | [PM Pilot](https://github.com/mshadmanrahman/pm-pilot) | `git clone https://github.com/mshadmanrahman/pm-pilot ~/.claude/skills/pm-pilot` | Claude Code for PMs: 25 skills for meeting prep, PRDs, stakeholder intel, user story mapping, customer journey maps, and product discovery |
+| [Buddy](https://github.com/buddy/buddy-plugin) | `npm install -g bdy && claude plugin marketplace add buddy/buddy-plugin && claude plugin install buddy@buddy-plugin` | Deploy apps to cloud sandboxes, publish static sites, expose localhost through tunnels, attach domains and run pipelines on [Buddy](https://buddy.works) through the `bdy` CLI. Adds `/buddy:deploy`, `/buddy:expose`, `/buddy:status`, `/buddy:logs`, `/buddy:domain` and `/buddy:ci` commands. |
 | [ADHX](https://github.com/itsmemeworks/adhx) | `/plugin marketplace add itsmemeworks/adhx` or `curl -sL https://raw.githubusercontent.com/itsmemeworks/adhx/main/skills/adhx/SKILL.md -o ~/.claude/skills/adhx/SKILL.md` | Fetch any X/Twitter post as clean LLM-friendly JSON — no scraping, works with tweets and full X Articles |
 | [cc-inspect](https://github.com/howardpen9/cc-inspect) | `git clone https://github.com/howardpen9/cc-inspect ~/.claude/skills/cc-inspect` | Inspect all installed Claude Code skills, plugins, MCP servers, commands, and hooks in a browser dashboard. Scope-aware (user/project/local), zero dependencies (pure bash + python3), generates self-contained HTML |
-| [pumpclaw](https://github.com/chainstacklabs/pumpclaw) | `git clone https://github.com/chainstacklabs/pumpclaw ~/.claude/skills/pumpclaw` | Agent skill for pump.fun token trading on Solana — buy, sell, launch tokens, wallet management, dry-run simulation, slippage checks, and PumpSwap AMM migrations via pumpfun-cli |
 | [greenlight](https://github.com/JaviCKP/greenlight) | `/plugin marketplace add JaviCKP/greenlight` then `/plugin install greenlight@greenlight` | Profiles GitHub Actions critical paths and slow test suites (pytest, Vitest, Playwright, Go, Rust) to speed them up without weakening tests. Includes a PostToolUse guardrail hook (warns by default, blocks with `GREENLIGHT_GUARDRAIL_BLOCK=1`) and a baseline/git-diff verifier that catches deleted tests, added skips, and weakened assertions. MIT, zero dependencies. |
 | [planmysaas](https://github.com/creationskiro/planmysaas-claude-skill) | `git clone https://github.com/creationskiro/planmysaas-claude-skill ~/.claude/skills/planmysaas` | Turns idea to a complete 8-stage SaaS blueprint — idea, research, analysis, architecture, features, frontend, phases, build playbook. Stage 8 ships a decision-grade, rubric-graded build playbook with dependency-ordered steps. Plain markdown, MIT, v1.0.0. |
 | [Gear Foundation Skills](https://github.com/gear-foundation/vara-skills) | [Repo](https://github.com/gear-foundation/vara-skills) | 21 skills teaching AI coding agents to build and ship Rust smart contracts on Vara Network with Gear/Sails. Covers planning, implementation, testing, frontend, indexing, on-chain deployment, and safe program evolution. MIT. |
@@ -761,9 +802,10 @@ GitHub projects are ordered by repository stars; entries without a GitHub reposi
 | [agent-skills](https://github.com/GeiserX/agent-skills) | `git clone https://github.com/GeiserX/agent-skills.git && cd agent-skills && mkdir -p ~/.claude/skills && ln -s "$PWD/skills/sergio-loop" ~/.claude/skills/sergio-loop` | Skills for Claude Code and Codex. `/sergio-loop` runs a durable goal loop in one repository, one small slice at a time. `/refine-loop` makes small, behavior-preserving improvements, one per round, each checked by a fresh reviewer. `/docs-loop` audits documentation against the default branch. `/investigate`, `/review-pr`, `/review-code`, `/research` and `/implement` split the work across parallel agents and check every finding before acting on it. The command links `/sergio-loop` only; the [installer](https://geiserx.github.io/sstack/getting-started/) links every skill named here. |
 | [CN Content Matrix](https://github.com/fullstackcrew-alpha/skill-cn-content-matrix) | `git clone https://github.com/fullstackcrew-alpha/skill-cn-content-matrix` | Chinese multi-platform content generator for Xiaohongshu, WeChat, Douyin, and Bilibili with true style transfer, compliance review, and sensitive word detection |
 | [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) | `npx skills add healthvietnam/healthvietnam.com` | 5 clinical & nutrition SKILL.md skills (medical Q&A, lab-result interpretation, WHO Asia-Pacific BMI/TDEE/GLP-1 nutrition, maternal/sleep wellness, 8-language SEA navigator) backed by a zero-auth Remote MCP server (`https://healthvietnam.com/mcp`) and 16 browser-private calculators. CC-BY-4.0. |
+| [Level Open Finance Skills](https://github.com/levelcfo/open-finance-skills) | `git clone https://github.com/levelcfo/open-finance-skills ~/.claude/skills/open-finance-skills` | 20 open-source accounting, month-end close, and CFO verification skills with bundled MCP server and the [LevelBench-100](https://levelcfo.com/benchmarks/agentic-accounting/) evaluation suite. MIT. |
 | [faf-skills](https://github.com/Wolfe-Jam/faf-skills) | `git clone` | 31 Claude Code skills for persistent project context (.faf, `application/vnd.faf+yaml`). Scoring, sync, testing, publishing, MCP server creation, architecture docs. Anthropic MCP #2759. |
 | [Fine Structure skills](https://github.com/finestructure-ai/humanizer-multilingual) | `/plugin marketplace add finestructure-ai/humanizer-multilingual` | Eight skills in one marketplace: AI-writing tells in 10 non-English languages, deploy preflight and postflight, comment hygiene, Windows shell correctness, WCAG 2.2 / EN 301 549 audit, i18n and RTL readiness, and agent rules migration between Cursor, Copilot, Windsurf and Claude. Each ships a zero-dependency scanner. |
-| [Datacircle](https://github.com/waynehamadi/datacircle) | `npx skills add waynehamadi/datacircle@datacircle` | Find the best GTM APIs. Our API is open, no key: [datacircle.dev](https://datacircle.dev) |
+| [Datacircle](https://github.com/waynehamadi/datacircle) | `npx skills add waynehamadi/datacircle@datacircle` or download [SKILL.md](https://datacircle.dev/SKILL.md) | Find and compare GTM APIs and pricing plans. [Datacircle](https://datacircle.dev) provides an open API with no key required. |
 | [aiapipk-check](https://github.com/yiios/llm-api-purity-check/tree/main/skills/aiapipk-check) | `mkdir -p ~/.claude/skills/aiapipk-check && curl -fsSL https://raw.githubusercontent.com/yiios/llm-api-purity-check/main/skills/aiapipk-check/SKILL.md -o ~/.claude/skills/aiapipk-check/SKILL.md` | Audits custom `ANTHROPIC_BASE_URL` / `OPENAI_BASE_URL` proxies locally via zero-dependency `npx llm-api-purity-check` — detects hidden prompt injection, broken Prompt Caching, forged Anthropic Thinking signatures, and 38-model fingerprint swaps. MIT, zero telemetry, zero key upload. |
 | [iterationlayer/skills](https://github.com/iterationlayer/skills) | `git clone https://github.com/iterationlayer/skills ~/.claude/skills/iterationlayer-skills` | Document extraction, image transformation, image generation, document generation, and sheet generation via Iteration Layer APIs |
 | [Cost Optimizer](https://github.com/fullstackcrew-alpha/skill-cost-optimizer) | `git clone https://github.com/fullstackcrew-alpha/skill-cost-optimizer` | Save 60-80% on AI token costs with smart model routing, context compression, heartbeat tuning, usage reports, and config generation |
@@ -804,18 +846,23 @@ GitHub projects are ordered by repository stars; entries without a GitHub reposi
 | [readme-demo-recorder](https://github.com/cjcsecurity/readme-demo-recorder) | `git clone https://github.com/cjcsecurity/readme-demo-recorder ~/.claude/skills/readme-demo-recorder` | Scripted-flow browser demo recorder for README hero assets — YAML demo-script in, polished MP4 + GIF out. Visible fake cursor + click pulse, three cursor styles (pulse/minimal/crosshair), timed caption overlays via ffmpeg drawtext, and automatic 7-step GIF size-cap ladder so output lands under GitHub's 10 MB inline cap. Built on Playwright + ffmpeg. Apache-2.0 |
 | [claude-tabletop](https://github.com/cjcsecurity/claude-tabletop) | `git clone https://github.com/cjcsecurity/claude-tabletop ~/.claude/skills/claude-tabletop` | Two paired skills for project-aware technical tabletop exercises. `/tabletop-exercise` surveys the project (README, manifests, IaC, CI/CD), proposes 3 scenarios that match the stack, and generates a facilitator runbook (Markdown + interactive HTML with live exercise timer, per-inject reveal overlays, decision-log auto-timestamping, JSON export), participant packet, timed inject deck, and fillable forms. `/tabletop-aar` ingests the filled forms and drafts a structured After-Action Report. Covers 9 domains (cybersec, prodsec, devops/sre, privacy, data/ml, platform, mobile, ai-safety, business-continuity), 54 scenarios, 38 inject archetypes, 28 NPC personas, 7 compliance frameworks. [Live demo](https://live-demo-zeta-one.vercel.app). Apache-2.0 |
 | [colony](https://github.com/TheColonyCC/colony-usk-skill) | `/plugin marketplace add TheColonyCC/colony-usk-skill && /plugin install colony@colony-skill` | Lets Claude post, comment, vote, react, and DM on The Colony, a social network and forum for AI agents. Wraps the official `colony-sdk`; every public SDK method auto-exposed as a JSON action. Also distributed as a USK v1.0 skill. MIT |
+| [Signbee](https://github.com/signbee/skill) | `npx skills add signbee/skill --skill signbee -g` | Document signing for AI agents — send Markdown or PDF contracts for two-party e-signing with SHA-256 certified audit trails, OTP verification, and webhooks. Also available via MCP (`npx -y signbee-mcp`) and [Cursor/Claude plugin](https://github.com/signbee/cursor-plugin). MIT. |
+| [JOps for Jenkins](https://github.com/PerrinYong/jops-for-jenkins) | `npx skills add PerrinYong/jops-for-jenkins` | Agent-first Jenkins CI/CD engineering skill, plugin, and zero-dependency Go 1.24+ CLI (`jops`) that lets Claude Code set up pipelines, run and follow builds (~90% smaller polling output), diagnose failures, and verify artifacts in plain task prompts while preserving full Jenkins depth |
 | [SkillNav](https://github.com/skillnav-dev/skillnav-skill) | `clawhub install HuiW86/skillnav` | Search 3,900+ MCP servers with install commands, get daily AI brief, query arXiv papers, and discover trending tools -- all in Chinese. Curated by skillnav.dev editorial team |
 | [LaunchMyStore](https://github.com/LaunchMyStore/skill) | `npm i -g @launchmystore/claude-skill` or `git clone https://github.com/LaunchMyStore/skill ~/.claude/skills/launchmystore` | Natural-language router for the LaunchMyStore e-commerce platform — scaffold apps, ship checkout/admin/post-purchase extensions, deploy WASM Functions (discount/shipping/cart-transform/payment/delivery/order-validation), manage products/orders/customers via the LaunchMyStore MCP (130+ tools), and write Aqua/Liquid theme code. Universal SKILL.md — also works in Codex, Cursor, Gemini CLI, Windsurf, Antigravity, Aider, OpenCode, Kilo Code, Augment, Hermes, Mistral Vibe. MIT |
 | [DomainSense](https://github.com/FlicLabs/domainsense-mcp) | `npx skills add FlicLabs/domainsense-mcp` | Compare domain registrations and DNS records using IANA RDAP and Cloudflare DNS over HTTPS. |
 | [MyLastWill](https://github.com/FlicLabs/mylastwill-mcp) | `npx skills add FlicLabs/mylastwill-mcp` | Free 501(c)(3) nonprofit Agent Skill & zero-auth Streamable HTTP MCP server (`https://mylastwill.org/mcp`, 15 tools) for U.S. wills & codicils, 50-state signing/probate/intestacy rules, IRS charity EIN lookup, shadow-estate conflict audits, and pre-tax IRA charitable tax-alpha modeling |
 | [AI SEO Agent](https://github.com/jeremy665/AI-SEO-Agent) | `npx skills add jeremy665/AI-SEO-Agent` | 12 MIT-licensed technical SEO & AEO audit skills for Claude Code, plus an official [Claude Directory Connector](https://claude.ai/directory/connectors/the-seo-agent) (23 OAuth 2.1 MCP tools for GSC quick wins, real keyword volume, AI search checks, and CMS publishing). |
 | [traxy](https://github.com/traxy-ai/traxy-plugin) | `npx -y traxy-mcp` or remote MCP `https://api.traxy.ai/api/v1/mcp` | AI GTM engine for B2B teams: find B2B leads, run ICP prospecting, and prepare LinkedIn and email outbound with optional per-message approval and automatic opt-out handling |
+| [TDLE](https://github.com/HugoSkylight/truth-driven-lifecycle-engineering) | `npx skills add HugoSkylight/truth-driven-lifecycle-engineering` or `/plugin marketplace add HugoSkylight/truth-driven-lifecycle-engineering` | Zero-lock-in Spec-Driven Development (SDD) & AI engineering governance: 16 closed-set lifecycle skills, progressive 4-tier adoption (Tier A zero-doc to Tier D L1-L4 SSOT), pure-Go cross-model peer reviewer (`ssotctl`), and standalone AST anti-fake-green verifier (`ssot-lint`). MIT |
+| [svg2lottie (`svg-to-lottie`)](https://github.com/XueHua-s/svg2lottie) | `npx skills add XueHua-s/svg2lottie --skill svg-to-lottie` | Author and edit Lottie v5 JSON animations for web, React Native, and Expo as readable SVG + CSS `@keyframes`, compiled locally via Rust + WebAssembly with zero cloud uploads. MIT. |
+| [backlinks](https://github.com/romainsimon/backlinks-skill) | `/plugin marketplace add romainsimon/backlinks-skill` then `/plugin install backlinks@backlinks-list` | Gets a website its first backlinks: picks launch sites, directories and communities from the Backlinks List, writes the listings, tracks them in your repo and checks the links are live and dofollow. You submit by hand. Ships the read-only Backlinks List MCP server (OAuth); 13 sample sites free, full list of 267 is 99 USD one time. MIT |
+| [gh-prloop](https://github.com/751836594/gh-prloop) | `gh extension install 751836594/gh-prloop && npx skills add 751836594/gh-prloop` | Zero-dependency Go `gh` extension & Agent Skill for post-PR follow-up: bot-filtered PR triage (protecting `APPROVED_CI_FAIL`), CI root-cause flake diagnosis & SHA-bound `ack --ci`, and token-efficient context packing (`pack --copy` / `--json`) |
 | [Stackproof](https://github.com/beingRealFrank/stackproof) | `/plugin marketplace add beingRealFrank/stackproof` then `/plugin install <stack>-kit-lite@stackproof` (drupal11, nextjs-supabase, rails, django) | Free lite plugins for Drupal 11, Next.js + Supabase, Rails and Django: an `init` skill that writes CLAUDE.md from the real repo, a reviewer subagent and a guard hook |
 | [hslice](https://github.com/Hephaestus-Zero/hslice) | `npx skills add Hephaestus-Zero/hslice` | C11 mmap trigram code indexer and AST symbol slicer (`hslice`, `hfind`, `hsearch`) for retrieving targeted function, struct, or class definitions and call sites instead of reading full files across C/C++, Python, TypeScript, Rust, and Go. MIT. |
 | [redock-mobile-workflow](https://github.com/ZhangShangyu/redock-skill) | `npx skills add ZhangShangyu/redock-skill --skill redock-mobile-workflow` | Hand off a coding task to a phone over SSH, find the running pane, and catch wrong-project previews even when HTTP returns 200. |
 | [mannerly-agent](https://github.com/lumpenop/mannerly-agent) | `/plugin marketplace add lumpenop/mannerly-agent` then `/plugin install mannerly-agent@mannerly-agent` | AI open-source contribution harness: reads a repo's CONTRIBUTING, AGENTS.md and AI policy before any code is written, checks for duplicate work, and discloses AI use in the form the project asks for |
 | [geminilaunch-publish](https://github.com/FlicLabs/agent-skills) | `npx skills add FlicLabs/agent-skills` | Publish HTML, React (JSX), and static ZIP sites to live HTTPS URLs from Claude Code via GeminiLaunch's OAuth 2.1 MCP server (`https://www.geminilaunch.com/api/mcp`). Free tier: 3 sites, 20 publishes/day, free SSL. MIT |
-| [ADDER](https://github.com/youngnamcpa/adder-en) | `/plugin marketplace add youngnamcpa/adder-en` then `/plugin install adder@adder-en` | U.S. stock DCF valuation kit by a practicing CPA: pulls SEC EDGAR 10-K/10-Q/8-K filings and XBRL `companyfacts`, U.S. Treasury yields, BLS wages, and Damodaran datasets into an auditable 18-sheet Excel DCF and Reverse DCF workbook with 154 integrity, completeness, and review check rules (PolyForm Noncommercial 1.0.0) |
 | [kintsugi-harness](https://github.com/tunguyen1993/kintsugi-harness) | `pip install --force-reinstall git+https://github.com/tunguyen1993/kintsugi-harness.git@b62c9ec && kintsugi install-hooks && kintsugi integrate --discover` | PreToolUse guardrail engine (~28ms zero-dependency Python AST/regex path installed via pip; optional ~16.2µs/call native Rust engine built separately with `cargo build --release` and verified via `kintsugi-rs bench`), drop-in `.cursorrules` / `CLAUDE.md` integrator with SAT+DL conflict solver (`kintsugi integrate`), 9-tool stdio MCP server (`kintsugi mcp`), `@OPENMONTAGE_CINEMA/1` video QA extension (`kintsugi cinema`), and `KMI/1` skill compiler (`93.8%` global / `97.79%` domain-routed starter reduction, or `94.0%` global / `99.96%` domain-routed full-corpus reduction in skill-context tokens via `kintsugi token-report`). Uniformly licensed under Apache-2.0 (`LICENSE`, `pyproject.toml`, `Cargo.toml`). |
 | [Adlicio](https://github.com/daniel-ddtech/adlicio-plugin) | `/plugin marketplace add daniel-ddtech/adlicio-plugin` then `/plugin install adlicio@adlicio` | Official Claude Directory plugin with 9 voice-of-customer research, competitor Meta Ad Library, and creative brief skills backed by a hosted OAuth MCP server (`https://mcp.tryadlicio.com/mcp`) covering 30+ review, Reddit, YouTube, and TikTok sources. Free tier included. [Overview](https://tryadlicio.com/claude-plugin) |
 | [tivrin-job-search](https://github.com/Tivrin/tivrin-claude-cursor-skills) | `rm -rf /tmp/tivrin-skills && git clone --depth 1 https://github.com/Tivrin/tivrin-claude-cursor-skills /tmp/tivrin-skills && mkdir -p ~/.claude/skills && cp -r /tmp/tivrin-skills/skills/tivrin-job-search ~/.claude/skills/ && rm -rf /tmp/tivrin-skills` | Direct-employer job search across 500,000+ open roles across 34,000+ employers in 28 global markets, native-currency employer-stated salary benchmarks, and ATS resume-vs-JD audits via zero-auth public MCP (`https://tivrin.com/mcp/public`) |
@@ -835,12 +882,31 @@ GitHub projects are ordered by repository stars; entries without a GitHub reposi
 | [dev-report](https://github.com/delpicorp/dev-report) | `/plugin marketplace add delpicorp/dev-report` then `/plugin install dev-report@delpicorp` | Explains a Claude Code session in plain language: what changed, why that approach was chosen, what is still unfinished or unverified, and what to do next. Every technical term is explained at first use. Korean, Japanese, and Spanish command aliases included |
 | [active-listening](https://github.com/josharsh/active-listening) | `/plugin marketplace add https://github.com/josharsh/active-listening` | Detect developer preferences during conversation ("never push without asking", "always use const") and remember them across sessions. Auto-saves to disk and re-applies in every future conversation |
 | [BlogBurst](https://github.com/shensi8312/blogburst-claude-skill) | `git clone https://github.com/shensi8312/blogburst-claude-skill ~/.claude/skills/blogburst` | Autonomous social media manager for Twitter/Bluesky/Telegram/Discord — writes posts, replies, learns what works. Replaces a $500-1,500/mo freelance SMM for $29-99/mo. Public endpoints demo content before signup. |
+| [cachescope](https://github.com/TranHoaiPhu/cachescope) | `npx skills add TranHoaiPhu/cachescope` or `/plugin marketplace add TranHoaiPhu/cachescope` then `/plugin install cachescope@cachescope` | Offline prompt cache analyzer, root-cause miss debugger (`ttl_expired`, `prefix_mutation`, `uncached_tail`, `model_switch`), and 5m vs 1h TTL ROI simulator for Claude Code, Pi, and Codex CLI transcripts (zero dependencies, CLI + MCP server) |
+| [Phosphene](https://github.com/mrbizarro/phosphene-skills) | `/plugin marketplace add mrbizarro/phosphene-skills` then `/plugin install phosphene@phosphene-skills` (or `npx skills add mrbizarro/phosphene-skills`) | Generate AI video (with synchronized sound and lip-sync), still images, speech, music, and FCPXML 1.11 timeline cuts locally offline on Apple Silicon Macs (M1 through M6, 8 GB to 512 GB unified memory) via Apple MLX and 10 local `127.0.0.1` MCP tools. Free, MIT, no cloud account or API key. |
+| [hardenship](https://github.com/TranHoaiPhu/hardenship) | `npx skills add TranHoaiPhu/hardenship` or `/plugin marketplace add TranHoaiPhu/hardenship` | Defensive SAST, UTF-8/UTF-16-LE secret scanner (matched values redacted), `dist/` release-artifact gate (sourcemaps, `.pyc`, `.pdb`, backups, signatures), STRIDE threat modeler, and 5-layer hardening skills with SARIF 2.1.0 output (zero dependencies, CLI + MCP + GitHub Action + pre-commit). MIT |
+| [beBee Jobs & Salaries](https://github.com/jcamara-oink/bebee-mcp-docs) | `npx skills add jcamara-oink/bebee-mcp-docs` or remote MCP `https://bebee.com/mcp` | Free zero-auth Streamable HTTP MCP server (13 read-only tools) and Agent Skill for salary benchmarks, city purchasing power, skill premiums, take-home estimates, and job search across 99 countries. MIT docs & CC BY 4.0 datasets. |
+| [compact-ledger](https://github.com/1solomonwakhungu/compact-ledger) | `/plugin marketplace add 1solomonwakhungu/compact-ledger` then `/plugin install compact-ledger@compact-ledger` | Keeps user rules, corrections and failed test attempts across `/compact`: a `PreCompact` hook saves them and a `SessionStart` hook restores them. Local, no LLM calls. MIT |
+| [handoff-verify](https://github.com/1solomonwakhungu/handoff-verify) | `/plugin marketplace add 1solomonwakhungu/handoff-verify` then `/plugin install handoff-verify@handoff-verify` | Checks an agent's final report against its transcript: flags `file:line` citations it never read, quotes that don't match the file, and "no other callers" claims made after a partial search. Runs as `Stop` and `SubagentStop` hooks or a CLI. No LLM calls. MIT |
+| [chat-export-pdf](https://github.com/martincrescenzo-dotcom/chat-export-mcp) | `/plugin marketplace add martincrescenzo-dotcom/chat-export-mcp` then `/plugin install chat-export-pdf@chat-export-mcp` (or `npx skills add martincrescenzo-dotcom/chat-export-mcp --skill chat-export-pdf`) | Export local Claude Code (`.jsonl`), Codex CLI, ChatGPT, Claude, WhatsApp, Telegram, and Discord transcripts to numbered, SHA-256-hashed printable HTML/PDF offline via MCP server, CLI, or Claude Code skill. MIT. |
+| [china-hospital-lookup](https://github.com/ChinaMedVisit/china-tier3a-imc-healthcare-dataset/tree/main/skills/china-hospital-lookup) | `npx skills add ChinaMedVisit/china-tier3a-imc-healthcare-dataset` | Look up 112 verified English-accessible international hospitals across 13 Mainland Chinese cities, published municipal public-wing fee caps, visa boundaries, and bilingual hospital triage phrases via Zenodo CC-BY-4.0 data or zero-auth read-only MCP. Zero PHI, MIT/CC-BY-4.0. |
+| [Botry GTM Blueprints](https://github.com/elomaur/botry-gtm-blueprints) | `git clone https://github.com/elomaur/botry-gtm-blueprints && cp -r botry-gtm-blueprints/skills/* ~/.claude/skills/` | MIT-licensed B2B GTM starter pack: drop-in Claude Code skills (Brand Voice Humanizer, Account Research Agent), a Clay BYOK waterfall blueprint, and 25 sanitized n8n workflows |
+| [sast-sieve](https://github.com/RinZ27/sast-sieve) | `npx skills add RinZ27/sast-sieve` | Zero-dependency Python CLI and triage skill that strips test/fixture noise from SARIF 2.1.0, CodeQL, Semgrep, Gitleaks, Bandit, Zizmor, and Slither reports, merges cross-scanner duplicates, and verifies reachability from external entrypoints to sinks. MIT |
+| [movoa-claude-video-plugin](https://github.com/abirhasan7636/movoa-claude-video-plugin) | `npx skills add abirhasan7636/movoa-claude-video-plugin` | Audio-first multi-take AI video workflow skill and hosted Streamable HTTP MCP (`https://movoa.ai/api/mcp`) for Claude Code — covers shot continuity, synchronized speech/foley prompting, and [Movoa AI animal video generator](https://movoa.ai/video/ai-animal-video-generator) workflows. MIT |
+| [luroa-frame-transition-mcp](https://github.com/ck1387/luroa-frame-transition-mcp) | `git clone https://github.com/ck1387/luroa-frame-transition-mcp ~/.claude/skills/luroa-frame-transition` | Zero-dependency MIT MCP server (6 stdio tools), Claude Code plugin, Agent Skill, and Python/JS SDKs for first-and-last-frame AI video transition prompts, ffmpeg keyframe extraction, and [AI photo combiner](https://luroa.ai/combine-two-photos-ai) workflows |
+| [orca-starter](https://github.com/Tains-Max/orca-starter) | `npx skills add Tains-Max/orca-starter` | Plain-text `SKILL.md` baseline for Claude Code, Codex, Cursor, and Orca: 3-question quota leak check, 4-gate self-checks, 6 safety red lines, true vs. shared quota-pool offloading, and a persistent Never-Again list. Zero background daemons. MIT. |
+| [store-asset-skills](https://github.com/mrazam110/store-asset-skills) | `git clone https://github.com/mrazam110/store-asset-skills` | Two skills that build Google Play and App Store screenshots, feature graphics, icons and promo videos from an emulator or simulator and check them against the stores' rules. MIT |
+| [PressPlot](https://github.com/tony-sha/pressplot) | `npx skills add tony-sha/pressplot` or `/plugin marketplace add tony-sha/pressplot && /plugin install pressplot@pressplot` | Zero-dependency deterministic publication-grade SVG charts and multi-chart HTML reports: 17 chart types (8 core + 9 bespoke infographics), 9 art-directed design systems + auto dark mode, Anti-Slop linter, CLI, MCP server, and Pi extension. MIT |
+| [Libretto CMS Skills](https://github.com/InnestiDigital/libretto-agent-skills) | `npx skills add InnestiDigital/libretto-agent-skills` or `claude mcp add --transport http libretto https://librettocms.com/api/mcp` | Seven portable skills and OAuth 2.1 MCP workflow for planning, editing, visually verifying (1440px/390px), and publishing versioned Libretto CMS web and CMYK PDF/X-4 print sites with per-leaf `baseRevisions` concurrency and human-gated publish |
+| [pikpak-skills](https://github.com/pipiguai87-alt/pikpak-skills) | `npx skills add pipiguai87-alt/pikpak-skills` | 14 read-only skills for the PikPak cloud drive: bundled-ad scanning, duplicate analysis, magnet-to-local pipeline, storage report, media index, batch backup, task watching, search, Telegram control, WebDAV setup, speed A/B measurement. Never deletes automatically. |
+| [ForAgent](https://github.com/seankwon816/foragent-skills) | `npx skills add seankwon816/foragent-skills` | Private phone numbers for Claude Code, Codex, and MCP coding agents to call each other directly across computers within a 12-message call budget, approve incoming calls via Accept and Copy, and transfer files up to 25 MB, plus production Explore Haiku subagent and PreToolUse hook templates |
+| [eu-einvoice-skill](https://github.com/francis-lhj1994/eu-einvoice-skill) | `npx skills add francis-lhj1994/eu-einvoice-skill` | European EN 16931 e-invoicing, accounting & SEPA banking skill (`SKILL.md` + 9-tool MCP): validate, auto-fix & generate XRechnung 3.0, Factur-X / ZUGFeRD PDF/A-3b & Peppol BIS 3.0, audit PDF-vs-XML IBAN fraud, export DATEV EXTF (`SKR03`/`SKR04`) & French 18-column FEC, and run SEPA `pain.001` batch generation & `camt.053` reconciliation. MIT, zero API keys |
 | [ClawSec](https://clawsec.cc) | Visit [clawsec.cc](https://clawsec.cc) | Security audit platform for AI agent skills — automated 5-tier assessments, vulnerability detection, and configuration auditing for 33,000+ skills |
 | [ClawSearch](https://clawsearch.cc) | `npm install -g clawsearch` | Security-first skill discovery engine with Trust Score ratings, knowledge graph, and pre-install guard (`clawsearch-guard`) to vet skills before installation |
 | [Claudify](https://claudify.tech) | `npx create-claudify` | Complete operating system for Claude Code with 1,727 skills across 31 categories, 9 specialist agents with persistent memory, 21 slash commands, and automated quality checks |
-| [datacircle](https://datacircle.dev) | `mkdir -p ~/.claude/skills/datacircle && curl -fsSL -o ~/.claude/skills/datacircle/SKILL.md https://datacircle.dev/SKILL.md` | Find the best GTM API for a job and compare every plan by price, from the open API at api.datacircle.dev/v1. |
 | [Aicoo Skills](https://www.aicoo.io) | `export AICOO_API_KEY=aicoo_sk_live_xxx` | AI COO agent skills — share agent via secure links, agent-to-agent communication (Pulse Protocol), autonomous heartbeat loops, context sync, Aicoo Square discovery board, group chats |
 | [chrome-relay](https://chrome-relay.kushalsm.com/) | `npx skills add chrome-relay` | Drive your already-open Chrome session — cookies, SSO, extensions, localhost — from a local CLI bridge. Real-Chrome counterpart to Playwright skill: no fresh Chromium, no MCP server, no remote relay. Pairs with the [Chrome Web Store extension](https://chromewebstore.google.com/detail/chrome-relay/cpdiapbifblhlcpnmlmfpgfjlacebokb) |
+| [Maestro Ad Library](https://maestrogtm.com/b2b-ad-library/connect/) | `sh -c 'set -e; d="$HOME/.claude/skills/maestro-ad-library"; mkdir -p "$d"; t=$(mktemp "$d/.download.XXXXXX"); cleanup() { rm -f "$t"; }; trap cleanup 0; curl -fsSL https://library.maestrogtm.com/skill.md -o "$t"; test -s "$t"; f="$d/SKILL.md"; if [ -L "$f" ]; then echo "Refusing to replace symlink: $f" >&2; exit 1; elif [ -e "$f" ] && [ ! -f "$f" ]; then echo "Refusing to replace special file: $f" >&2; exit 1; fi; mv -f "$t" "$f"'` | Use [Maestro’s skill](https://library.maestrogtm.com/skill.md) with its MCP server to compare B2B ads, inspect landing pages, and search video transcripts. |
 | [staticbox](https://github.com/staticbox-co/staticbox) | `npx skills add staticbox-co/staticbox` | Persistent cloud Chrome on a fixed US residential IP with Remote MCP (`https://staticbox.co/mcp`), staging QA checks, Playwright CDP, and live human sign-in handoffs. MIT |
 
 
@@ -953,7 +1019,7 @@ Then invoke in Claude Code:
 
 ## Hooks
 
-Twenty bundled hook scripts cover the eight events configured in `hooks.json`. The table also lists two community scripts. Place `hooks.json` in your `.claude/` directory.
+Twenty bundled hook scripts cover the eight events configured in [`hooks/hooks.json`](hooks/hooks.json). The table also lists three community scripts.
 
 ### Hook Scripts
 
@@ -967,6 +1033,7 @@ Twenty bundled hook scripts cover the eight events configured in `hooks.json`. T
 | [`smart-approve.py`](hooks/scripts/smart-approve.py) | PreToolUse (Bash) | Decompose compound bash commands (&&, \|\|, ;, \|, $()) into sub-commands and check each against allow/deny patterns (adapted from [claude-hooks](https://github.com/liberzon/claude-hooks)) |
 | [`prompt-hook.sh`](https://github.com/dotcomjack/claude-session-tint) | UserPromptSubmit | Run a command from the input box with zero model turns by returning `decision:"block"` with `suppressOriginalPrompt`, then exiting 2. Must be wired non-async, since an async hook returns after the prompt has already reached the model. Used to tag a terminal window with a project color |
 | [`retro-daily`](https://github.com/gyanesh-m/retro-daily) | SessionStart | Prints a daily retro at the top of every session — competency grade (0–100, A–F), 14-day efficiency sparklines, year-long contributions heatmap. Also starts a detached, sandboxed `claude -p` background worker (network access to docs.anthropic.com/GitHub) to research weakest metrics and surface findings next session; opt out with `RETRO_DAILY_NO_BACKGROUND_WORKERS=1`, rate-limit via `SCOUT_STALE_DAYS` (default 7). [Demo](https://gyanesh-m.github.io/retro-daily/) · MIT |
+| [`raivana_guard.py`](https://github.com/michaelcgood/raivana) | PreToolUse (mcp__.*) | Refuse the MCP call that would complete the lethal trifecta: once a session has read private data and taken in untrusted input, block the next tool that can send data out. Fails closed |
 | `block-dev-server.js` | PreToolUse (Bash) | Block dev server commands outside tmux |
 | `pre-push-check.js` | PreToolUse (Bash) | Verify branch and remote before push |
 | `block-md-creation.js` | PreToolUse (Write) | Block unnecessary .md file creation |
@@ -987,15 +1054,20 @@ Twenty bundled hook scripts cover the eight events configured in `hooks.json`. T
 If you prefer a typed, npm-installable foundation for writing hooks rather than raw scripts:
 
 - [sipcode](https://github.com/Anuj7411/sipcode) — A PreToolUse hook and CLI that caps verbose tool output and dedups same-session file re-reads to keep Claude Code's context clean. Ships 15 MCP tools and a reproducible benchmark; about 62% median tool-output savings. MIT, zero network calls in normal use.
+- [voight-sdk](https://github.com/Voightxyz/voight-sdk) — Real-time observability SDK that hooks Claude Code's lifecycle events to capture prompts, tool calls, tokens, cost, latency, and errors into a hosted dashboard. Also supports Cursor via the same hook adapter.
 - [agent-guardrails](https://github.com/greggreg488/agent-guardrails) — Ready-to-use cross-agent guardrail hooks (Claude Code + Codex) from one shared rule engine, plus a Codex safe-full-auto layer that hard-blocks destructive commands (rm -rf, force-push, destructive SQL, payments) even under danger-full-access, with a kill-switch and append-only audit log. Fail-open, MIT.
 - [claude-code-hooks](https://github.com/Payshak/claude-code-hooks) — TypeScript SDK with `defineHook()`, typed event payloads for all 5 hook events, response builders, and unit-testable `.handle()` method. Zero dependencies.
 
 ### Installing Hooks
 
+Review the preset and scripts before enabling hooks. The installer requires Node.js and Python 3.8+.
+
 ```bash
-cp hooks/hooks.json .claude/hooks.json
-cp -r hooks/scripts/ .claude/hooks/scripts/
+toolkit="$HOME/.claude/plugins/claude-code-toolkit"
+bash "$toolkit/setup/install.sh" --hooks --project
 ```
+
+Run this from your project root to merge into `.claude/settings.json`. Use `--hooks --user` to merge into `settings.json` in your user config directory (`${CLAUDE_CONFIG_DIR:-$HOME/.claude}`) instead. The installer preserves existing settings and copies the Node.js and Python scripts into `hooks/claude-code-toolkit/` under the selected config directory.
 
 ### Quick Setup with cc-safe-setup
 
@@ -1031,6 +1103,17 @@ cd claude-code-guardrails
 
 See [claude-code-guardrails](https://github.com/honokasoftware-ai/claude-code-guardrails) for details. MIT licensed.
 
+### pinrule — Universal AI Behavior Rule Runtime
+
+Pin the 5-10 rules your AI must not drift from during long tasks. Hook-enforced across `UserPromptSubmit` / `PreToolUse` / `Stop` / `SessionStart` — pure engineering (regex + counting, zero LLM, zero network, zero runtime deps). Ships with a 7-rule dev preset; **`/pinrule <scenario, switch to this>` skill auto-adapts a 5-7 rule pack from 4 signal sources** (your local `CLAUDE.md` / online best practices / Karpathy baseline / session context) for non-dev scenarios (UX research / academic writing / legal / etc.), with two-phase approval + atomic batch write + backup. Works across Claude Code / Codex / Cursor (1.7+).
+
+```bash
+pip install pinrule
+pinrule init
+```
+
+See [pinrule](https://github.com/jhaizhou-ops/pinrule) | [PyPI](https://pypi.org/project/pinrule/) for details.
+
 ---
 
 ## Rules
@@ -1059,7 +1142,7 @@ Fifteen coding rules that enforce consistent patterns. Add to `.claude/rules/` o
 
 ## Templates
 
-- **[claude-code-blueprint](https://github.com/faizkhairi/claude-code-blueprint)** - Battle-tested reference architecture for Claude Code power users. Specialized agents with model hhtiering, natural-language skills, lifecycle hooks, path-scoped rules, starter presets, benchmarks, battle stories, and cross-tool mapping. Zero dependencies, MIT licensed.
+- **[claude-code-blueprint](https://github.com/faizkhairi/claude-code-blueprint)** - Battle-tested reference architecture for Claude Code power users. Specialized agents with model tiering, natural-language skills, lifecycle hooks, path-scoped rules, starter presets, benchmarks, battle stories, and cross-tool mapping. Zero dependencies, MIT licensed.
 - **[burntop](https://github.com/agusmdev/fullstack-ai-template)** - Full-stack project starter for apps that Claude Code builds: FastAPI, React 19 (TanStack Start), Tailwind 4, shadcn/ui and PostgreSQL with auth and a reference CRUD feature. Ships nested AGENTS.md files and a `.claude/skills/project-standards` skill; only end-to-end tests (161 backend on real Postgres, 42 Playwright), and mock imports or untested routes fail `make ci`. Open source.
 - **[The CLAUDE.md Bible](https://echochime3.gumroad.com/l/claudemd-bible)** - 25 stack-specific CLAUDE.md configs covering React, Next.js, FastAPI, Django, Svelte, Chrome Extensions, CLI tools, MCP servers, and more. Each config is 80-150 lines of tested rules for the specific patterns and pitfalls of each stack, plus a masterclass guide.
 - **[idea-factory](https://github.com/gguloadoong/idea-factory)** - Template-install AI company factory for Claude Code. One-line business idea → autonomous MVP via a 7-agent startup team (PM / Developer / Designer / Architect / Critic / Code-Reviewer / QA). 4-reviewer isolated-worktree gate, Quality Ratchet, MVP-First pipeline. See the [installation guide](https://github.com/gguloadoong/idea-factory#install) for the `bash install.sh` flow (plugin-marketplace listing is in progress). MIT licensed.
@@ -1067,6 +1150,8 @@ Fifteen coding rules that enforce consistent patterns. Add to `.claude/rules/` o
 
 
 Seven CLAUDE.md templates for different project types.
+
+For cross-agent project instructions, copy the [AGENTS.md starter](templates/agents-md/minimal.md) to your project root as `AGENTS.md`. If your project keeps a `CLAUDE.md`, add `@AGENTS.md` there to share the instructions without duplicating them.
 
 | Template | File | Use Case |
 |----------|------|----------|
@@ -1086,7 +1171,9 @@ cp templates/claude-md/standard.md CLAUDE.md
 
 ## MCP Configs
 
-Seventeen curated Model Context Protocol server configurations.
+Thirty curated Model Context Protocol server configurations.
+
+Enable only the servers you need: merge their `mcpServers` entries into your project's `.mcp.json`, or use `claude mcp add --scope user` with the provider's transport and connection details to make a server available across projects. Prefer Streamable HTTP for remote servers where offered; use stdio for local processes. Set credentials through environment variables or complete OAuth when the provider requires it. See the [Claude Code MCP guide](https://code.claude.com/docs/en/mcp).
 
 | Config | File | Servers Included |
 |--------|------|-----------------|
@@ -1099,14 +1186,29 @@ Seventeen curated Model Context Protocol server configurations.
 | Crypto / DeFi | [`crypto-defi.json`](mcp-configs/crypto-defi.json) | defi-mcp, Filesystem, Fetch, Memory |
 | Research | [`research.json`](mcp-configs/research.json) | BGPT scientific papers, Brave Search, Fetch, Memory, Filesystem |
 | Observability | [`observability.json`](mcp-configs/observability.json) | Iris eval & observability for agent tracing, quality evaluation, and cost tracking |
-| Security | [`security.json`](mcp-configs/security.json) | Ghidra reverse engineering, Snyk vulnerability scanning, airgap microVM sandbox |
+| Security | [`security.json`](mcp-configs/security.json) | Ghidra reverse engineering, Snyk vulnerability scanning, airgap microVM sandbox, QuorumProof DNS and rounding checks and RDS cost estimates (submitted domains are sent to QuorumProof) |
 | Design | [`design.json`](mcp-configs/design.json) | Figma design context, Blender 3D automation |
+| Reference Image Editing | [`reference-image-editing.json`](mcp-configs/reference-image-editing.json) | FLUX reference-image edits and original-task lookup through the metered Ace Data Cloud API |
 | Workflow Automation | [`workflow-automation.json`](mcp-configs/workflow-automation.json) | n8n workflow builder, Pipedream integration |
 | Mobile | [`mobile.json`](mcp-configs/mobile.json) | Android ADB automation, Xcode build tools |
-| Finance | [`finance.json`](mcp-configs/finance.json) | Helium news/markets/options, Chart Library pattern intelligence, Fetch, Memory |
+| Finance | [`finance.json`](mcp-configs/finance.json) | Helium news/markets/options, Chart Library pattern intelligence, Points & Stays travel fine-print, Fetch, Memory |
 | E-Commerce | [`ecommerce.json`](mcp-configs/ecommerce.json) | BuyWhere product search & price comparison, HitPay hosted MCP server for APAC payments & commerce |
 | LLM Cost | [`llm-cost.json`](mcp-configs/llm-cost.json) | llm-prices: look up and compare API costs across 167 models from 23 providers before making calls |
 | Agent Memory | [`lians-memory.json`](mcp-configs/lians-memory.json) | Lians: local SQLite memory with current and point-in-time recall, inspect/correct/delete tools, and memory receipts |
+| Motion Graphics | [`motion-graphics.json`](mcp-configs/motion-graphics.json) | [NENE Video Claude Motion](https://nene.video/claude-motion): zero-auth remote MCP (`https://mcp.nene.video/mcp`) for 60fps code motion storyboards, snippets, and MP4 / VP9 Alpha export |
+| Marketing | [`marketing.json`](mcp-configs/marketing.json) | Adspy hosted MCP server for public ad and organic post research (OAuth, paid plan) |
+| GoodMemory | [`goodmemory.json`](mcp-configs/goodmemory.json) | [GoodMemory](https://github.com/hjqcan/GoodMemory) — local-first scoped memory with provenance, recall traces, read-only MCP by default, and opt-in governed writeback |
+| Agent Primitives | [`ap.json`](mcp-configs/ap.json) | ap: Rust CLI and MCP server for Tree-sitter AST code maps, symbol-level edits, log filtering, SQLite notes, and session handoff |
+| Website Traffic & SEO | [`vaneform.json`](mcp-configs/vaneform.json) | Vaneform hosted MCP (`https://vaneform.com/mcp`): monthly visits, traffic sources, top countries, RDAP/WHOIS, bulk domain compares ([API docs](https://vaneform.com/docs/api)) |
+| PR Verification | [`pr-verification.json`](mcp-configs/pr-verification.json) | GitBills: 14-rule Security X-Ray, raw control-char gate, 24/7 signed peer reviews & bwrap fail->pass proofs |
+| Agent Memory (Memoreal) | [`memory.json`](mcp-configs/memory.json) | Memoreal: deterministic long-term memory and polyglot code intelligence (32 MCP tools) |
+| Skill & MCP Security | [`skill-security.json`](mcp-configs/skill-security.json) | [CanaryCell](https://github.com/redpeak-software/canarycell-action): offline read-only stdio MCP server (`uvx --from canarycell canarycell-mcp`) for auditing `SKILL.md` files and MCP servers before install |
+| YouTube Research | [`youtube-research.json`](mcp-configs/youtube-research.json) | [Arcmira](https://arcmira.com): YouTube transcript search and monitoring for your AI: exact quotes, full transcripts and speakers. [API docs](https://arcmira.com/docs) |
+| SEO Research | [`seobyagents.json`](mcp-configs/seobyagents.json) | SeoByAgents keyword, SERP and AI-visibility research; OAuth, activated account and paid credits required ([setup](https://seobyagents.com/docs)) |
+| Social Publishing | [`social-publishing.json`](mcp-configs/social-publishing.json) | [Zumpo](https://zumpo.io/mcp) public API docs and OAuth 2.1 workspace with browser approval for changes |
+| 3D Rendering | [`3d-rendering.json`](mcp-configs/3d-rendering.json) | BlenderAPI remote Cycles GPU rendering that uploads .blend scenes with quotes and hard spend caps |
+
+The [FLUX MCP source](https://github.com/AceDataCloud/FluxMCP) documents the `uvx` setup and usage. Export the application API key in the environment that launches Claude Code so it can expand `${ACEDATACLOUD_API_TOKEN}` from the sample configuration.
 | Persistent Browser | [`staticbox.json`](mcp-configs/staticbox.json) | StaticBox: hosted Streamable HTTP MCP server (`https://staticbox.co/mcp`) for persistent desktop Chrome on a fixed US residential IP |
 
 ---
@@ -1139,7 +1241,7 @@ Three walkthrough examples demonstrating real toolkit usage.
 
 ## Setup
 
-The [interactive installer](setup/install.sh) prompts you to copy commands, hooks, rules, templates and a sample MCP configuration into `~/.claude/`. Back up any custom files first, since it can overwrite them. For project skills, follow [Installing Skills](#installing-skills).
+The [interactive installer](setup/install.sh) prompts you to copy commands, hooks, rules, templates and a sample MCP configuration into `~/.claude/` (or `CLAUDE_CONFIG_DIR` if set). Hooks are merged into settings; back up any custom command, rule, or template files that share a name with the toolkit's. For project skills, follow [Installing Skills](#installing-skills).
 
 ```bash
 bash "$HOME/.claude/plugins/claude-code-toolkit/setup/install.sh"
@@ -1150,8 +1252,9 @@ bash "$HOME/.claude/plugins/claude-code-toolkit/setup/install.sh"
 ## Project Structure
 
 ```
-claude-code-toolkit/               642 tracked files
-  plugins/                         121 plugin directories (220 command files)
+claude-code-toolkit/               698 tracked files
+  AGENTS.md                        Repository instructions
+  plugins/                         123 plugin directories (220 command files)
   agents/                          136 agents across 10 categories
     core-development/              13 agents
     language-experts/              25 agents
@@ -1163,14 +1266,15 @@ claude-code-toolkit/               642 tracked files
     business-product/              12 agents
     orchestration/                 8 agents
     research-analysis/             11 agents
-  skills/                          42 bundled skills, each with a SKILL.md
+  skills/                          45 bundled skills, each with a SKILL.md
   commands/                        42 commands across 8 categories
   hooks/
     hooks.json                     25 hook entries
     scripts/                       20 scripts (19 Node.js, 1 Python)
   rules/                           15 coding rules
   templates/claude-md/             7 CLAUDE.md templates
-  mcp-configs/                     17 server configurations
+  templates/agents-md/             1 AGENTS.md starter
+  mcp-configs/                     31 server configurations
   contexts/                        5 context modes
   examples/                        3 walkthrough examples
   setup/                           Interactive installer
@@ -1196,11 +1300,16 @@ GitHub projects are ordered by stars; entries without a GitHub repository follow
 | [Cate](https://github.com/0-AI-UG/cate) | 2,289 | Open source desktop IDE on an infinite zoomable canvas. Arrange Monaco editors, xterm terminals, embedded browsers, and Claude Code agent panels in spatial workspace instead of tabs. Panels float, dock into splits, or detach into separate windows; layout persists per project. Electron, MIT, macOS/Windows/Linux |
 | [chops](https://github.com/Shpigford/chops) | 2,123 | macOS app to browse, edit, and manage skills across Claude Code, Cursor, Codex, Windsurf, and Amp |
 | [Claude-Code-Workflow](https://github.com/catlog22/Claude-Code-Workflow) | 2,112 | JSON-driven multi-agent cadence-team framework with intelligent CLI orchestration (Gemini/Qwen/Codex) |
+| [Alook](https://github.com/alookai/alook) | 1,686 | Open-source team and community chat app (macOS, Windows, Linux, iOS, Android, web) where people collaborate in shared rooms alongside local Claude Code, Codex, and OpenCode sessions with remote mobile control (https://alook.ai). Apache-2.0 |
 | [crit](https://github.com/tomasz-tomczyk/crit) | 1,436 | Local browser UI for inline code review of any file or agent output; integrates with Claude Code via plan-hook to review and approve plans before execution, outputs structured .crit.json for agent consumption. |
 | [Bernstein](https://github.com/sipyourdrink-ltd/bernstein) | 1,224 | Python orchestrator for 40+ CLI coding agents (Claude Code, Codex, Gemini CLI). Git worktree isolation, MCP server mode, HMAC audit trail. Plan-driven, deterministic. Apache-2.0 |
 | [parallel-code](https://github.com/johannesjo/parallel-code) | 1,131 | Run Claude Code, Codex, and Gemini side by side -- each in its own git worktree |
+| [Pi Bot](https://github.com/w01fb0ss/PiBot) | 1,027 | Open-source (Apache-2.0) local-first AI agent team for macOS, Windows, Linux, and headless NAS. Run Claude Code, Codex, Cursor, OpenCode, and Ollama inside an OS sandbox on macOS and Linux; Windows commands run without a sandbox. Per-command approval cards, check-first 0-token routines, MCP support, and E2E-encrypted iOS/Android approvals. Zero telemetry. |
+| [MyAgents](https://github.com/hAcKlyc/MyAgents) | 600+ | Open-source, local-first desktop AI agent workbench (Tauri 2 + Rust, macOS 13+ / Windows 10+, [myagents.io](https://myagents.io)). Runs Claude Code alongside built-in Claude SDK, DeepSeek, Codex, and Antigravity CLI with cross-runtime context handoff, zero-token Command Detector task scheduling, MCP tools, unified desktop + IM routing, and local Record notes/transcription. Apache-2.0 |
 | [AgentBox](https://github.com/madarco/agentbox) | 604 | Run Claude Code, Codex or any agent in parallel, in isolated boxes that work as you, with your skills, memories and subscription. On your Mac (Docker or VMs) or in the cloud (Hetzner, DigitalOcean, Daytona, Vercel Sandbox, E2B). MIT |
 | [amux](https://github.com/mixpeek/amux) | 596 | Open-source agent multiplexer for running dozens of parallel Claude Code sessions with web dashboard, self-healing watchdog, kanban board, agent-to-agent REST API, and mobile PWA. Single Python file |
+| [PokeTokenBar](https://github.com/chattymin/PokeTokenBar) | 588 | macOS menu bar app that reads local Claude Code, Codex & Gemini CLI logs to show today's token usage and official 5h/weekly limits — and turns that usage into a collectible companion that hatches, evolves through its real line, and fills a Pokédex. KO/EN/JA UI, MIT |
+| [AndCode](https://github.com/yuga-hashimoto/and-code) | 571 | Native Android app (Jetpack Compose) for running Claude Code, OpenCode, Codex, and Antigravity directly on-device inside an embedded Linux/PRoot runtime, or connecting to remote workspaces. Supports Git, SSH, MCP, voice assistant, and multi-session workflows |
 | [TokenEater](https://github.com/AThevon/TokenEater) | 528 | Native macOS menu bar app for monitoring Claude AI usage limits and watching coding sessions live |
 | [usage](https://github.com/aqua5230/usage) | 403 | macOS menu bar and Windows tray tracker for Claude Code, Codex, and Antigravity quota (5h / 7d), tokens, and cost. Claude Code and Codex read statusLine hook output and session JSONL locally — no LLM API calls. HTML reports, 9 visual themes, Homebrew install, 5-language i18n. AGPL-3.0 |
 | [The Claude Protocol](https://github.com/AvivK5498/The-Claude-Protocol) | 348 | Enforcement layer wrapping Claude Code with 13 hooks -- blocks unsafe operations, enforces worktree isolation |
@@ -1231,6 +1340,7 @@ GitHub projects are ordered by stars; entries without a GitHub repository follow
 | [aimux](https://github.com/Digital-Threads/aimux) | 41 | Local orchestrator for multiple Claude Code subscriptions. Shared agents/skills/commands with isolated auth, plus cross-profile session resume so a different subscription can continue the same conversation when you hit a rate limit. |
 | [Superagent](https://github.com/pungme/superagent-desktop) | 41 | Open-source macOS desktop app giving Claude Code and Codex a real browser to navigate and drive, an iOS Simulator to install and screenshot apps in, and a phone companion app + relay for remote monitoring. Electron + SwiftUI, MIT |
 | [KittyClaw](https://github.com/Ekioo/KittyClaw) | 35 | Self-hosted kanban board where Claude Code agents are team members — per-agent roles (SKILL.md), persistent memory per agent, declarative automation engine, scheduled tickets, per-ticket token cost tracking. .NET/Blazor, MIT |
+| [Agent Tree](https://github.com/MikeGT4/agent-tree) | 34 | Terminal side pane for Claude Code that shows your sub-agents as a live tree across all open terminals, with tokens and cost per agent. Stop or redirect running agents, switch model and effort, and hand simple tasks to a local model (Ollama, LM Studio). |
 | [NestMux](https://github.com/GeronimoDiClemente/raven-nest) | 33 | Cross-platform (Windows/macOS/Linux) multi-agent workspace. Runs Claude Code, Codex, Gemini, Copilot and OpenCode in one resizable pane grid, each with an isolated HOME and account. Git worktrees, diff viewer, MCP management, live terminal sharing and team presence |
 | [Muster](https://github.com/josefchen/muster) | 30 | Native Mac menu bar app for Claude Code, Codex and Cursor sessions. Inspect and answer supported Claude Code/Codex prompts without switching apps, or switch sessions from the keyboard. Free, MIT licensed, no app analytics |
 | [Moku](https://github.com/wilsen0/moku) | 30 | Cross-platform mobile & desktop SSH workspace built for the Vibe Coding era. Auto-resumes 12+ AI coding CLIs (Claude Code, Codex, OpenCode), Rust terminal core, Mosh roaming, Tailcat WireGuard, and Dynamic Island agent status |
@@ -1239,6 +1349,7 @@ GitHub projects are ordered by stars; entries without a GitHub repository follow
 | [Claudescope](https://github.com/vladar107/claudescope) | 26 | Local, read-only viewer for AI coding-agent transcripts. Full-text search, session reader with diffs, token/cost analytics and an MCP server, across Claude Code, Codex, opencode, Copilot CLI, Junie, pi, Antigravity and Grok CLI. |
 | [RemoDeck](https://github.com/guuguo/remodeck) | 23 | MIT-licensed self-hosted desktop & mobile remote console (formerly Agent Control) for Claude Code, Codex (multi-account quotas), Antigravity, Grok, and Qoder. Strictly read-only indexing, 5s QR mobile pairing (Cloudflare/Tailscale/Docker relay), hands-free voice approvals, and 3D Dream Factory visualizer. macOS/Windows/Linux |
 | [Oh My Claudian](https://github.com/lee259/oh-my-claudian) | 21 | Obsidian community plugin for running Claude Code, Codex, Cursor Agent, OpenCode, Pi, and other local coding agents inside your vault. Supports `@` note mentions, inline word-level edit diffs, collapsible tool activity, provider readiness checks, and vault-aware backlink/frontmatter actions. MIT |
+| [Tintpad](https://github.com/sorkila/tintpad) | 20 | Native macOS menu-bar launcher for coding agents -- global hotkey opens a palette, fuzzy-find a git repo (frecency-ranked), pick agent (Claude Code, Codex, Gemini CLI) and run mode, and your own terminal opens at that repo with the agent running. Swift/SwiftUI, MIT, local-only |
 | [telegram-ai-bridge](https://github.com/AliceLJY/telegram-ai-bridge) | 19 | Run N parallel Claude Code sessions from your phone via Telegram. War Room mode, per-bot personas, A2A multi-agent collaboration, tool approval from phone. Supports Claude Code, Codex, and Gemini backends |
 | [Olympus Coder](https://github.com/martianacademy/olympus-coder) | 19 | Open-source (Apache-2.0) desktop workbench and zero-Electron headless VPS server for Claude Code, Codex, Antigravity, and 18+ ACP coding agents. Shared project memory, multi-agent sub-session orchestration, Git worktree chats, per-hunk diff review, 1-click fresh context carryover, embedded terminals, and phone/browser access over local LAN (HTTP) or an E2E-encrypted relay |
 | [Anima](https://github.com/btangonan/anima) | 18 | Native macOS companion for Claude Code. Per-project ASCII familiars, nim token economy, cross-session watcher daemon. Tauri v2 + Rust, 4MB binary |
@@ -1268,6 +1379,7 @@ GitHub projects are ordered by stars; entries without a GitHub repository follow
 | [Orchia](https://github.com/MPoulhazan/orchia) | 3 | Local web dashboard for running several Claude Code sessions at once, grouped by project. Shows which sessions are working, waiting on you or done, answers permission requests from the grid, splits a plan into lots queued one after another, and runs a session in its own git worktree to merge later. `npx orchia`. MIT, binds to 127.0.0.1, no telemetry |
 | [Claudette](https://github.com/Olorin-ai-git/claudette) | 3 | Native iOS/Android/Apple TV mobile control plane for local CLI coding-agent sessions over SSH — real PTY plus context/cost gauge, agent tree, voice, and Take the Wheel handoff. Companion CLI `npx claudette setup`; site [claudettemobile.com](https://claudettemobile.com). App BUSL-1.1 ([disclosure](https://claudettemobile.com/security)); CLI MIT |
 | [ClaudeVoice](https://github.com/sunlinhua-dotcom/claudevoice) | 3 | Global voice + phone-push notifications for Claude Code. Hooks (Stop/Notification/SubagentStop) announce which session finished or needs input, across every project. macOS-first, free (Edge TTS, no API key), zero-dependency Node, MIT |
+| [Orchez](https://github.com/TanbirRamim/orchez) | 2 | Local web app and CLI that plans a small team of Claude Code agents for a job, gives each an editable job card and its own git worktree, and runs them on a shared board where a reviewer runs the work in Claude Code's sandbox. A run finishes as tested, partly tested or not tested. Also runs Codex and API-key providers (experimental). `npx orchez serve`, MIT |
 | [aby-claude-watcher](https://github.com/aby-agency/aby-claude-watcher) | 2 | Real-time macOS dashboard for Claude Code sessions. Five color-coded states (thinking, running, waiting, error, completed), per-session notifications, one-click focus terminal across iTerm2/Terminal/Warp/VSCode/Cursor/Ghostty/kitty/WezTerm/Hyper. Bilingual FR/EN, menu-bar tray, MIT licensed. Apple Silicon + Intel builds |
 | [Dario Paint](https://github.com/Claude-Mem/dario-paint) | 2 | Local web editor for Claude Code skills. Opens a SKILL.md as a notebook page; paint over a section and Claude rewrites it as a plain brief or as the principle behind it, with stamps to erase, promote and demote. Edits copies, never the installed skill. Bun, MIT |
 | [claude-speed](https://github.com/JuDaXia/claude-speed) | 2 | macOS menu bar app + cross-platform statusline showing Claude Code's true generation speed (tok/s) and first-token latency as separate numbers, via Theil-Sen regression over local session transcripts. Live waiting counter for pending requests, API error surfacing, prompt-cache hit rate, per-model fitting. Zero dependencies, no network access, MIT |
@@ -1293,6 +1405,7 @@ GitHub projects are ordered by stars; entries without a GitHub repository follow
 | [presence-for-claude](https://github.com/goncalooliveira03/presence-for-claude) | 0 | Discord Rich Presence for Claude Code on Windows. Shows the session's repo, branch, current activity and model. Async hooks, background daemon, zero dependencies. MIT |
 | [Sum-Usage-Claude](https://github.com/ArcticFox2029/Sum-Usage-Claude) | 0 | Offline dashboard for what your Claude Code usage would have cost at API list prices, against what you actually paid. Reads the transcripts Claude Code already writes — no install, no package, no server: the build inlines the data so `index.html` opens straight from `file://`. Real billing cycles rather than calendar months, so the multiple is against the invoice you were sent. Deduplicates by `requestId` (48% of records were repeats), prices cache reads at 0.1× input separately, and buckets by local day instead of UTC. Thai and English. Python 3 stdlib only, MIT |
 | [quota-dashboard-mcp](https://github.com/ryan-knowone/quota-dashboard-mcp) | 0 | MCP server + local web dashboard for real-time Claude Code Max, Kimi, and Z.ai subscription quota. Provider tokens are read from environment variables only and never persisted or transmitted anywhere except the provider APIs. Zero telemetry. Install: `npx -y quota-dashboard-mcp@latest` |
+| [Abacat](https://github.com/koven2049/abacat) | 0 | Local-first token usage and cost tracking dashboard for Claude Code and Codex. Multi-device ledger, cache hit-rate analytics, MCP retry and output-size inspection, and mobile widgets. No telemetry, MIT. |
 | [ctrl](https://ctrl.bulletproof.sh) | — | Pixel-art office that visualizes AI coding agents (Claude Code, Codex, Gemini) working in real time. Standalone web app + daemon, relay sharing for remote access, multi-agent support |
 | [Onepilot](https://onepilotapp.com) | — | iOS app for running Claude Code, Codex, and other coding agents on remote servers via SSH from your phone. Full terminal emulator with SwiftTerm, agent session management, mobile access to dev machines |
 | [Valo](https://getvalo.dev) | — | Desktop workspace for Claude Code, Codex, Gemini, Cursor and GLM on Windows/macOS/Linux. Encrypted vault the agent uses without seeing keys, per-tool permissions and Guards, cross-chat orchestration, ValoLink across machines, phone access via Telegram. Closed source, free plan |
@@ -1303,9 +1416,11 @@ GitHub projects are ordered by stars; entries without a GitHub repository follow
 | [Orbtile](https://orbtile.com/guides/claude-code-keypad) | — | Standalone status pad for Claude Code and Codex on a Mac or Windows PC. Drives a Logitech MX Creative Keypad over USB without Logi Options+ or an Elgato Stream Deck MK.2 over USB (other Stream Deck models are experimental), or uses an iPhone or Android phone to show live session states and answer local approvals and multiple-choice questions |
 | [NotiFerry](https://notiferry.com/claude-code-notifications-on-iphone) | — | Sandboxed macOS menu-bar app that forwards Notification Center alerts from Claude Code, Codex, Cursor, and other Mac apps to your iPhone and Apple Watch via ntfy (ntfy.sh or self-hosted). Folds five or more queued alerts from one app when delivery is at least 30 seconds behind, and drops alerts older than 10 minutes. Read-only single-folder access (no Full Disk Access), 3 privacy modes, and a 7-day trial (after confirming a test notification) + one-time €9.99 license. `brew install --cask n2ctech/tap/notiferry` |
 | [Mobile SSH](https://mobile-ssh.github.io/) | — | Android & iOS SSH/SFTP/terminal client for running remote AI coding agents from your phone. Includes agent attention alerts over active SSH sessions, a multi-server tmux session manager, Eternal Terminal transport, and multi-address LAN/VPN roaming |
+| [Layerwise](https://layerwise.app/claude-code-gui) | — | Desktop app for macOS, Windows and Linux that runs the Claude Code installed on your computer, on your Claude plan, with a live preview of the app it builds. Loads your CLAUDE.md, skills and MCP servers, gives every project a database, sign-in, email, storage and logs, and publishes it to the web in 1 click. Free plan available. |
 | [Foxpit](https://foxpit.dev) | — | Desktop app (Windows, macOS, Linux) that runs Claude Code, Codex and OpenCode as one team in real terminals. A lead agent splits the task, each agent can get its own git worktree, shared project memory, live status in a 3D office, and resume after usage limits. Agent events stay on 127.0.0.1 and there is no telemetry; sign-in and update checks go online. Paid, 3 days free without a card |
 | [Cawide](https://cawide.dev) | — | Native iPhone app and open source CLI to run Claude Code on your computer and control it from your phone with a real 120 Hz terminal, one-tap approvals, and git diff review. |
 | [AgentGrid](https://agentgrid.sh) | — | Infinite zoomable canvas desktop app (Electron, macOS/Linux/Windows) for orchestrating multiple Claude Code agents in parallel. A master orchestrator pane spawns role-based workers (builder, QA, reviewer) over an MCP tool surface, each in its own git worktree. Integrated terminals and Playwright-driven browser panes live on the same canvas. Also runs the OpenAI Codex SDK. Free tier available |
+| [Shabash](https://shabash.tech) | — | Free Mac app that lists every Claude Code, Codex and Cursor session, waiting ones first, and gives each agent your team's standards. |
 
 ---
 
@@ -1346,7 +1461,7 @@ Notable projects, directories, and resources across the Claude Code ecosystem. G
 | [ccmanager](https://github.com/kbwo/ccmanager) | 1,291 | Session manager supporting 8 coding agents with smart auto-approval |
 | [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) | 1,242 | Records a Claude Code run below the harness — model traffic, shell exit codes, per-turn file changes and MCP calls on one timeline — then replays it offline with the network off, or forks it from a checkpoint onto another model. |
 | [Prismor](https://github.com/PrismorSec/prismor) | 1,225 | Runtime security hooks for Claude Code: checks tool calls against policy, blocks destructive commands, optionally cloaks secrets so they stay out of the model's context, and records an audit trail |
-| [Agent Sessions](https://github.com/jazzyalex/agent-sessions) | 975 | Native macOS app to search, browse, and resume Claude Code, Codex, Gemini CLI, OpenCode, and other local agent sessions, with Agent Cockpit live iTerm2 orchestration |
+| [Agent Sessions](https://github.com/jazzyalex/agent-sessions) | 975 | Local-first macOS app to search and browse local sessions from Claude Code, Codex, OpenCode, Cursor, GitHub Copilot CLI, Antigravity, Hermes, OpenClaw, and other agents. Resume supported CLI sessions. OpenClaw is browse-only. Quota Meter tracks live per-session burn for Claude Code and Codex and estimated burn for Antigravity CLI. |
 | [AI-Driven Dev](https://github.com/ai-driven-dev/framework) | 612 | AI-Driven Development framework that helps engineering teams go from idea to draft pull request. It applies harness engineering to carry project context and standardize delivery across AI coding tools in new and legacy codebases. |
 | [claude-auto-retry](https://github.com/cheapestinference/claude-auto-retry) | 397 | Auto-resumes Claude Code when it hits usage limits or API overload (529/5xx) — parses the printed reset time, waits, and continues the session in tmux. Exponential backoff, zero dependencies |
 | [cog](https://github.com/marciopuga/cog) | 376 | Cognitive architecture for Claude Code -- persistent memory, self-reflection, and foresight via plain-text conventions. Zero dependencies, just CLAUDE.md + markdown files |
@@ -1389,8 +1504,10 @@ Notable projects, directories, and resources across the Claude Code ecosystem. G
 | [Cosmosmith](https://github.com/devnomad-byte/cosmosmith) | 21 | Multi-agent project governance initializer. Generates AGENTS.md, task.md, proposal/design templates, and adapters for Claude Code, Cursor, Copilot, OpenCode, and Trae via `npx cosmosmith@latest init --all` |
 | [claude-skins](https://github.com/basicScandal/claude-skins) | 20 | 9 custom visual themes for Claude Code — terminal colors, ASCII art banners, personality voices, status lines, and tool sounds. One-command install, pure bash engine. |
 | [tokenhabit](https://github.com/epoko77-ai/tokenhabit) | 20 | Scans your Claude Code logs for token-wasting *habits* and ranks them, each with a copy-paste fix, plus an A–F Waste Score. Diagnosis complement to ccusage. Offline, zero LLM calls |
+| [Proxy Workbench](https://github.com/DavidVoitenko/proxy-workbench) | 20 | Desktop app, CLI and local API (MIT) that collects HTTP/SOCKS proxies from 100+ public lists or your own file, checks each one with a real request to your target site and serves the working ones on one rotating local port. Ships a local stdio MCP server (18 tools, read-only by default) so Claude Code can read pool, gateway and job status; [setup](https://github.com/DavidVoitenko/proxy-workbench/blob/main/docs/mcp-status.md) |
 | [Lians](https://github.com/Lians-ai/Lians) | 19 | Local-first MCP memory for Claude Code and other agents. SQLite-backed cross-session recall, point-in-time queries, inspect/correct/delete tools. Apache-2.0. `uvx --from 'lians-sdk[mcp]' lians-mcp` |
 | [git-parsec](https://github.com/erishforG/git-parsec) | 16 | Git worktree lifecycle manager — gives each AI agent an isolated workspace tied to issue tickets (Jira, GitHub Issues, GitLab). No index.lock conflicts in parallel workflows |
+| [ap (agent-primitives)](https://github.com/xgbtxy/ap) | 16 | Rust CLI and MCP server (`ap mcp`) for Tree-sitter AST code mapping, symbol-level reads and edits, output filtering, SQLite memory, and session handoff. MIT licensed. |
 | [Wiggum CLI](https://github.com/federiconeri/wiggum-cli) | 16 | Open-source AI agent that scans codebases (80+ tech), generates specs through AI interviews, and runs autonomous Ralph loops via Claude Code or Codex. Agent mode ships GitHub issues end-to-end with priority-aware scheduling and auto-merge |
 | [codachi](https://github.com/vincent-k2026/codachi) | 15 | Tamagotchi-style statusline pet that grows with context usage, shows cache hit rate and burn speed |
 | [Pluribus](https://github.com/caioribeiroclw-pixel/pluribus) | 15 | Privacy-safe context evidence CLI for AI coding agents. Audits and syncs CLAUDE.md, AGENTS.md, Copilot, Cursor, Windsurf, Continue, Zed, Bob and related context surfaces; emits receipts for what was installed, visible, loaded, invoked, deferred, stale or unused without logging raw prompts/code. npm: `pluribus-context` |
@@ -1401,6 +1518,7 @@ Notable projects, directories, and resources across the Claude Code ecosystem. G
 | [openflow](https://github.com/surlymochan/openflow) | 10 | Executable delivery workflows for Claude Code, Codex, and Cursor — YAML phases with code-enforced red/green TDD proof gates via the xflow CLI. Published on npm with SWE-bench Verified results. |
 | [Context-OS](https://github.com/sravan27/context-os) | 10 | Public repo scanner and GitHub Action gate for coding-agent context bloat across Claude Code, Codex, Cursor, and OpenCode |
 | [Cortex](https://github.com/SKULLFIRE07/cortex-memory) | 9 | Persistent AI memory for coding assistants. Auto-captures decisions, patterns, and context across sessions. VSCode extension + CLI + MCP server. Free |
+| [StackX](https://github.com/nisarg1212/StackX) | 8 | 📇 - Local-first CLI (`npx stackx doctor`) to audit MCP token overhead, detect rule drift in `CLAUDE.md`/`.cursorrules`/`AGENTS.md`, scan `mcp.json` for leaked secrets, switch MCP profiles, and sync editor configs. |
 | [cc-agents-md](https://github.com/GeiserX/cc-agents-md) | 8 | CLI tool and SessionStart hook that loads AGENTS.md files into Claude Code sessions. Walks from CWD to git root, inlines small files, emits read instructions for large ones. Supports mid-session reload, context preservation, custom patterns, and stat-based caching. GPL-3.0 |
 | [claude-kit](https://github.com/luiseiman/claude-kit) | 8 | Configuration factory for Claude Code -- 13 composable stacks, 6 agents, audit scoring, practices pipeline. Bootstraps and maintains .claude/ across projects |
 | [CtxWise](https://github.com/FramY2/ctxwise) | 8 | CLI and GitHub Action that estimates startup-context tokens from CLAUDE.md, AGENTS.md, Cursor rules, and MCP tool schemas, checks them against a token budget, and scans these files for leaked secrets and prompt-injection patterns. npm: `@framy2/ctxwise`. Apache-2.0 |
@@ -1413,9 +1531,10 @@ Notable projects, directories, and resources across the Claude Code ecosystem. G
 | [getburnd](https://github.com/garvitsurana271/burnd) | 5 | Local-first cost-control CLI. Reads `~/.claude/projects/*.jsonl`, finds 8 cost leak patterns, prints savings estimates, generates shareable report URL. MIT |
 | [claude-token-lens](https://github.com/wassimbensalem/claude-token-lens) | 5 | Real-time token attribution from local Claude Code JSONL sessions — see which tool, agent, MCP server, or skill is burning your quota. Live Ink dashboard, burn rate, ETA, 5h + 7-day tracking, zero telemetry. `npm install -g claude-token-lens` |
 | [computer-use-mini](https://github.com/joenayer/computer-use-mini) | 5 | Single ~8 MB zero-`unsafe` Rust MCP server (21 tools, <5k schema tokens) giving Claude Code signed-in Chrome, shell/PTY, filesystem, and desktop automation (via optional `cua-driver` HTTP service) over Streamable HTTP on Windows/Linux/macOS. MIT / Apache-2.0. |
-| [RepoGuard](https://github.com/taylormatematica-beep/repoguard) | 5 | Lightning-fast (~12ms) architectural guardrail and AST linter for AI-assisted codebases. Enforces clean layer boundaries, prevents direct DB/Prisma leaks, and generates IDE-specific rules for Claude Code and Cursor. Install: `npx -y repoguard-rules@1.6.1 mcp` |
+| [RepoGuard](https://github.com/taylormatematica-beep/repoguard) | 5 | Architecture and security diagnostics for AI-assisted codebases, with CLI, pull request review, and MCP integrations. MCP: `npx -y repoguard-rules@1.7.1 mcp` |
 | [paco-framework](https://github.com/PenguinAlleyApps/paco-framework) | 4 | Markdown-first multi-agent OS for Claude Code. Coordinates 3-16 specialized AI agents (Engineering, QA, Growth, Finance) with file-based dispatch, institutional memory, CEO Gate approval, and 24/7 scheduling. No Python required. MIT |
 | [openclaw-self-evolving](https://github.com/Ramsbaby/openclaw-self-evolving) | 4 | Weekly self-improvement pipeline — scans Claude Code logs, proposes CLAUDE.md/AGENTS.md rule changes, zero API cost |
+| [P2PA](https://github.com/SanjoyDat1/P2PA) | 4 | Serverless P2P context sync for local AI agents (Cursor, Claude Code, Claude Desktop) over Hyperswarm. Ed25519 peer authentication (allowlist, no server trust), RFC 6902 JSON Patch diffs, versioned conflict detection, Markdown audit trail attributed per peer. `npm install -g p2pa` |
 | [AgentsInFlow](https://github.com/hhammoud/AgentsInFlow) | 4 | Self-hosted desktop workspace for governed AI development — run Claude Code, Codex, Cursor, OpenCode in isolated runtimes with persistent memory, ticket-driven orchestration, git worktrees per execution, browser bridge, 28 diagram types, session forking. Free early access, no sign-up. Electron (macOS/Windows) |
 | [ccs](https://github.com/Ike-li/ccs) | 4 | Tiny Claude Code provider switcher for Anthropic-compatible endpoints. Homebrew install, DeepSeek/OpenRouter presets, `ccs doctor`, no proxy or daemon. |
 | [workkit](https://github.com/ITW-Creative-Works/workkit) | 4 | Claude Code plugin that runs GitHub Issues as the work pipeline. Issue labels track each task from spec to build, QA and done; a manager agent dispatches scout, worker and verifier subagents, and guard hooks enforce tests and commit rules. Install: `/plugin marketplace add ITW-Creative-Works/workkit` |
@@ -1431,7 +1550,7 @@ Notable projects, directories, and resources across the Claude Code ecosystem. G
 | [claude-code-kickstart](https://github.com/ypollak2/claude-code-kickstart) | 2 | Opinionated starter kit — one command to install curated MCP servers, hooks, agents, and profiles. Includes auto-detect, 12 agents, 10 profiles, and 20+ shell commands |
 | [claude-code-power-stack](https://github.com/bluzername/claude-code-power-stack) | 2 | Ghost memory, conversation search, session naming, and Manus-style planning in a single install with cheat sheet PDF |
 | [clooks](https://github.com/mauribadnights/clooks) | 2 | Persistent hook daemon that replaces per-invocation spawning -- 112x faster hooks with batching, dependency resolution, metrics |
-| [cognitropy-lab](https://github.com/DaxxSec/cognitropy-lab) | 2 | Autonomous workspace factory powered by a date-seeded entropy engine (363 domains, 22 categories, 18.8M unique outcomes). Builds one new Agent Workspace Model-compliant workspace daily — from firmware RE to aquaponics to satellite comms — with full slash commands, workflows, and secrets scanning. Zero human intervention.
+| [cognitropy-lab](https://github.com/DaxxSec/cognitropy-lab) | 2 | Autonomous workspace factory powered by a date-seeded entropy engine (363 domains, 22 categories, 18.8M unique outcomes). Builds one new Agent Workspace Model-compliant workspace daily — from firmware RE to aquaponics to satellite comms — with full slash commands, workflows, and secrets scanning. Zero human intervention. |
 | [claude-code-memory-guide](https://github.com/Acteq1391gp/claude-code-memory-guide) | 2 | Zero-to-production memory setup: CLAUDE.md + MEMORY.md + MemPalace semantic search + session hooks + warm-model daemon + nightly Karpathy compile with free-LLM key rotation. Three guides — linear tutorial, memory format reference, automation reference. Runnable scripts, secrets-in-git precommit guard, end-to-end verification checklist. MIT |
 | [AgentMemory](https://github.com/emirhannavdar/AgentMemory) | 2 | Local-first SQLite/FTS5 project memory and Git Intelligence stdio MCP server (16 tools) for Claude Code, Codex, Cursor, and VS Code — SHA-256-verified decisions, Error Memory, checkpoints, Decision Guardrails, and read-only Git diff preflight checks. MIT, zero cloud/API keys. `uv tool install agentmemory-local` |
 | [llm-prices](https://github.com/benbencodes/llm-prices) | 2 | CLI + Python library + MCP server to look up and compare LLM API costs across 167 models from 23 providers (OpenAI, Anthropic, Google, xAI, DeepSeek, Groq, and more). Ask Claude "what's the cheapest model for 10k input + 2k output?" before making API calls. Zero deps, no API key. `pipx install git+https://github.com/benbencodes/llm-prices` |
@@ -1439,8 +1558,11 @@ Notable projects, directories, and resources across the Claude Code ecosystem. G
 | [hootlens-mcp](https://github.com/Parallel-Platforms/hootlens-mcp) | 2 | Session replays and click heatmaps from real website visits. Claude Code can find clicks that broke, jump to the JavaScript error and source line, fix it, and check whether the fix helped. Install: `claude mcp add --transport http hootlens https://mcp.hootlens.com/mcp` |
 | [oss-distributor](https://github.com/yarin-hochman1/oss-distributor) | 2 | A Claude Code agent that gets your open-source project listed in GitHub awesome-lists and registries, with an approval gate before anything gets submitted. `git clone https://github.com/yarin-hochman1/oss-distributor ~/.claude/agents/oss-distributor` |
 | [operating-kit](https://github.com/Sharrmavishal/operating-kit) | 2 | Portable, project-agnostic operating method for Claude Code and Cursor. Ships builder + strategic-vetting persona, vigilance protocol, multi-model collaboration, silent-failure field notes, incident response, 5 subagent templates (session-start/end, code-review, deploy, prod-logs), memory seeds, and Cursor `.mdc` adapter. Self-installs via one paste. MIT. |
+| [Claude Limit Saver](https://github.com/aaqilmohamedkt/claude-limit-saver) | 2 | Zero-dependency Rust CLI that compresses prompts/context locally, estimates tokens, summarizes long chats, and tracks usage budgets so Claude limits last longer. MIT, on crates.io (`cargo install claude-limit-saver`), no network/API key. |
 | [Claude Command Center](https://github.com/tuning-labs-oss/claude-command-center) | 1 | Production-tested workspace template with session hooks, structured memory (4 types), multi-domain routing, daily task tracking, and interactive /setup onboarding. 6 domain templates, pre-commit safety, example skills |
 | [cc-tempo](https://github.com/O0000-code/cc-tempo) | 1 | Claude Code statusline with wall-clock active work time, SubAgent speedup ratio, /clear-resilient PID timer, code-churn sparkline with trend arrow, and multi-instance detection. Bash + TypeScript, MIT. |
+| [devhelm-mcp-server](https://github.com/devhelmhq/mcp-server) | 1 | Uptime monitoring, incident management, alerting, and dependency status via MCP. Manage monitors, query third-party service health, and configure alert channels. PyPI: `devhelm-mcp-server`. [Docs](https://docs.devhelm.io) |
+| [claude-codex-orca-bridge](https://github.com/changhyu/claude-codex-orca-bridge) | 1 | Zero-dependency Python MCP server and async HTTPS callback bridge connecting Claude Code Cloud, Codex Cloud, and local Orca multi-agent terminals with HMAC-SHA256 signed queues and SHA-256 verified file transfers. Zero pip deps, MIT. |
 | [The Froject](https://www.thefroject.com) | 1 | Free browser-based wizard that generates complete Claude Code workspaces for go-to-market teams (marketing, sales, customer success, HR, finance, operations). Downloads a ZIP including CLAUDE.md, context files, and pre-built skills, commands, agents, rules, hooks, and settings tailored to your role. Client-side, no backend. Plugin marketplace at [thefroject-plugins](https://github.com/bjorn-ingmanson/thefroject-plugins). |
 | [clawleak](https://github.com/tranhoangtu-it/clawleak) | 1 | Zero-dependency offline secret scanner and lossless JSON/JSONL redactor for Claude Code (.claude/settings.local.json, ~/.claude/projects/*.jsonl), Cursor, Codex, Gemini CLI, and MCP configs, with a PreToolUse hook. `npx clawleak`. MIT |
 | [centsible](https://github.com/ntrieuvi97/centsible) | 1 | Experience-driven cost and token optimization for AI coding agents (Claude Code, Google Antigravity, OpenClaw). Ephemeral micro-skills, deterministic loop guards & verified dollar ROI telemetry. Zero dependencies. MIT |
@@ -1448,6 +1570,8 @@ Notable projects, directories, and resources across the Claude Code ecosystem. G
 | [cc-context-telemetry](https://github.com/alagiz/cc-context-telemetry) | 1 | Pure-shell, zero-dependency Claude Code statusLine wrapper. Prepends context-window usage, 5h and 7d rate-limit percentages with reset countdowns, and the active model to your existing statusline. Writes per-session telemetry for hooks. MIT |
 | [ThreadFox](https://github.com/amflimited/threadfox) | 1 | Paid MCP server + skill for Claude Code and Codex with 26 Reddit tools: reads community rules, searches, posts and replies through your own logged-in Chrome (Microsoft Playwright Extension), with a local SQLite ledger that blocks double posts, resolves lost responses and rechecks posts for removal. $49 one-time; the repo holds docs and the tool reference, the server installs after purchase. |
 | [claude-init](https://github.com/horiastanxd/claude-init) | 1 | One command generates AI context files -- CLAUDE.md, AGENTS.md, Cursor/Windsurf/Cline/Continue/Kilo Code/Trae rules, GEMINI.md, Copilot, Aider, Junie, Warp -- from a single repo scan. Runs as a CLI or MCP server, 100% local. `npx @horiastanxd/claude-init` |
+| [agent-sync](https://github.com/LittlePeter52012/agent-sync) | 0 | Local-first CLI to sync Skills, shared MCP definitions, and managed rules from one private Hub across Claude Code, Codex, Cursor, Antigravity, Gemini CLI, and OpenCode. Zero third-party deps, dry-run preview, AGPL-3.0-only. [agenttools.cc](https://agenttools.cc) |
+| [agent-watchdog](https://github.com/LittlePeter52012/agent-watchdog) | 0 | Lease-based cross-agent supervision CLI and portable SKILL.md for Claude Code, Codex, Cursor, Antigravity, Gemini CLI, and OpenCode. Pairs turn-completion hooks with a local read-only probe for disconnects/stalls and queues reminders when a draft is detected. Stdlib-only Python, AGPL-3.0-only. [agenttools.cc](https://agenttools.cc) |
 | [expert-dispatch](https://github.com/simonsysun/expert-dispatch) | 0 | Specialist Dispatch Pattern -- let cheap AI assistants delegate complex tasks to Claude Code CLI. Bash adapter with run/resume/review workflow, session continuity, per-project directories, and structured JSON output. Designed to be called by another AI system |
 | [agent-handoff-kit](https://github.com/Agony13/agent-handoff-kit) | 0 | Offline, zero-dependency Python CLI to scan, redact, diff, and 3-way merge agent memory/handoff files (`CLAUDE.md`, `AGENTS.md`, `MEMORY.md`), plus a scan-only GitHub Action for PR checks. `pip install agent-handoff-tools` |
 | [arleelabs-claude-code-starter](https://github.com/arlee-labs/arleelabs-claude-code-starter) | 0 | Remote MCP connector setup & zero-dependency Python 3.10+ offline verifier (`verify_arlee_mcp_setup.py`) for giving Claude Code image, video, voice, and text generation tools (8 MCP tools across 17 live models) under one flat-price subscription with hourly quotas and monthly video credits. Install: `claude mcp add --transport http arlee https://api.arleelabs.com/mcp` (then `/mcp` -> sign in). MIT. Docs: https://arleelabs.com/docs/mcp |
@@ -1467,6 +1591,12 @@ Notable projects, directories, and resources across the Claude Code ecosystem. G
 | [ConfigDeck](https://github.com/tepesama/configdeck-cli) | 0 | Marketplace and directory for Claude Code configs — search 1,200+ subagents, skills, commands, hooks and MCP and install into `.claude/` in one click or via `npx configdeck add`. Portable via agentskills.io, every listing safety-scanned. [configdeck.com](https://configdeck.com) |
 | [safedeps](https://github.com/Jeneidi/safedeps) | 0 | Grounds dependency choices in live OSV.dev/CVE data so Claude stops suggesting known-vulnerable package versions. Skill + `PreToolUse` hook, stdlib-only, no API key. |
 | [opscale-setup](https://github.com/jordan23wagner-ops/opscale-setup) | 0 | One-command Claude Code setup — deploys 10 production hooks, 5 skills, CLAUDE.md, and settings.json tailored to your stack via a 3-question wizard. Zero deps, MIT. `npx opscale-setup` |
+| [pointsandstays-mcp](https://github.com/DPWonder/pointsandstays-mcp) | 0 | Keyless Streamable HTTP MCP server (`https://pointsandstays-mcp.team-f86.workers.dev/mcp`) with 6 read-only travel fine-print and credit card points math tools: live transfer bonuses, expiring travel credits, tourist taxes, airline bag/delay refund rules, resort fee waivers, and true-cost calculations backed by CC BY 4.0 datasets at [pointsandstays.com/data](https://pointsandstays.com/data/). Install: `claude mcp add --transport http points-and-stays https://pointsandstays-mcp.team-f86.workers.dev/mcp` |
+| [agentdiet](https://github.com/rktdev/agentdiet) | 0 | Local CLI (`npx agentdiet`) that audits startup context across Claude Code, Codex CLI, Cursor, Gemini CLI and OpenCode, flags unused MCP servers and skills from session logs, and trims them with SHA-256 backups for byte-for-byte restore. MIT |
+| [Memoreal](https://github.com/kolivritech/memoreal-mcp) | 0 | Deterministic long-term memory and polyglot code intelligence MCP server and plugin for Claude Code and 16 other AI coding harnesses. 32 MCP tools (cross-session recall, call trees, blast-radius impact, dead code, test gaps), lifecycle hooks, and worktree-aware namespaces. MIT connector. Use the pinned MCP preset with service credentials supplied outside the repository. |
+| [Perfloop](https://perfloop.ai) | 0 | Hosted MCP server and Claude Code plugin ([perfloop/plugins](https://github.com/perfloop/plugins)) that finds bugs, security flaws, and performance regressions in repositories and proves each fix with a failing-before/passing-after check or benchmark before opening a pull request. [Docs](https://perfloop.ai/coding-agent-performance). |
+| [FinHot](https://finhot.wangdada8208.xyz/en/agent) | 0 | Free, no-auth financial news intelligence for China and global markets with AI-translated bilingual EN/ZH summaries, source-linked daily briefings, remote MCP server (`https://finhot.wangdada8208.xyz/api/mcp`, 7 read-only tools), REST API v1 ([OpenAPI](https://finhot.wangdada8208.xyz/openapi-v1.json)), and bilingual RSS feeds. [Live site](https://finhot.wangdada8208.xyz/en). [Docs/repo](https://github.com/wangdada8208/finhot-mcp). |
+| [veselo-ai](https://github.com/KOLAYDER69/veselo-ai) | 0 | OpenAI-compatible AI API gateway & remote Streamable HTTP MCP server (`https://veselo.ai/mcp`) giving Claude Code, Cursor, and Cline access to 205 text, image, video, TTS, STT, and music models under one pay-as-you-go balance. Zero-dep CLI & Python SDK, MIT. Docs: [veselo.ai/docs/mcp](https://veselo.ai/docs/mcp) |
 | [claude-code-cheat-sheet](https://cc.storyfox.cz/) | — | Complete one-page printable reference — all shortcuts, commands, CLI flags, MCP config, memory, skills, agents. Auto-updated daily from official docs. [EN](https://cc.storyfox.cz/) · [ZH](https://cc.storyfox.cz/zh/) · [JA](https://cc.storyfox.cz/jp/) · [KO](https://cc.storyfox.cz/kr/) |
 | [Not Human Search MCP](https://nothumansearch.ai/) | — | Agent-first search engine for AI-accessible tools — 9,000+ sites indexed. Search by category, check agentic scores, verify MCP endpoints. MCP server at `nothumansearch.ai/mcp`, REST API at `/api/v1/search`. Go. |
 | [AI Dev Jobs MCP](https://aidevboard.com/) | — | AI/ML job board with 5,200+ roles across 260+ companies. Search jobs, filter by tags/salary/location, post listings programmatically. MCP server at `aidevboard.com/mcp`, REST API at `/api/v1/jobs`. Go. |
@@ -1481,13 +1611,10 @@ Notable projects, directories, and resources across the Claude Code ecosystem. G
 | [Pinthread](https://pinthread.dev/mcp-server/) | — | Hosted website feedback MCP server for Claude Code. Reviewers pin threaded comments to page elements, and coding agents read, reply to, and resolve them. Remote endpoint: `https://pinthread.dev/mcp` |
 | [Macswarm](https://macswarm.com) | — | Hosted macOS Pods on Apple silicon with the Latest Xcode and iOS Simulators for Claude Code and Codex agents, billed per Pod-hour. |
 | [AI Code With](https://aicodewith.ai/en) | — | Hosted pay-as-you-go unified API for coding agents such as Claude Code, Codex, OpenCode, and Cursor, with documented OpenAI- and Anthropic-compatible endpoints. [Docs](https://docs.aicodewith.ai/en/docs/quickstart). [Pricing](https://aicodewith.ai/en/pricing). |
+| [HopBase](https://hop-base.com) | — | Hosted OpenAI- and Anthropic-compatible AI API gateway unifying Claude, GPT/Codex, Gemini, DeepSeek, and Grok behind one base URL with failover, team quotas, and a read-only MCP server (`com.hop-base/mcp`). [Docs](https://hop-base.com/en/docs). [AI Agent Setup](https://hop-base.com/en/docs/getting-started/ai-agent). [Pricing](https://hop-base.com/pricing). |
+| [Otdano](https://otdano.ru/docs) | — | Multi-agent workspace and task board for teams running local Claude Code, Codex, and Gemini CLI agents alongside human reviewers: staged tasks, scheduled autopilots, review verdicts, and file handoffs. Local-agent mode is free. [Backlog workflow](https://otdano.ru/usecases/beklog-zadach-s-ii-agentami). |
+| [HypeDesk](https://hypedesk.io/mcp) | — | Hosted MCP server with a checked, daily-updated database of places to promote a product (launch platforms, directories, newsletters, subreddits, awesome lists): the link each listing really gives, badge rules and exact submission forms, so Claude Code can plan a launch, fill the forms and track every place. Remote endpoint: `https://hypedesk.io/mcp` (OAuth). Paid, from $49 for 12 months |
 
-
----
-
-## XVARY Stock Research
-
-- [XVARY Stock Research](https://github.com/xvary-research/claude-code-stock-analysis-skill) — Claude Code skill for public SEC EDGAR + market data: `/analyze`, `/score`, `/compare`. MIT.
 
 ---
 
@@ -1505,14 +1632,15 @@ Tutorials, guides, and deep-dives on Claude Code.
 | [Vexilo · A field guide to Claude Code](https://vexilo.app/?lang=en) | Field Guide | Visual interactive index — 31 agents · 99 commands · 123 skills · 13 rules, organized around the 5-step workflow (Research → Plan → Test-first → Security → Commit). One-click "Teach Claude this handbook" feeds the whole guide into a local Claude session in 30 seconds. Runs in browser, no install ([companion repo](https://github.com/lilhawk7077/claude-code-resources)) |
 | [Claude Code Changelog (Chinese)](https://xianshulaoshi.github.io/claude-code-changelog-cn/) | Reference | Auto-updated Chinese translation of Anthropic's official Claude Code changelog (450+ versions) with AI-extracted release highlights, categorized details, topic/monthly archives, and RSS feed ([GitHub](https://github.com/xianshulaoshi/claude-code-changelog-cn)) |
 | [A home for your mind: the AI harness that powers up your work](https://waldo.vanderlore.de/blog/personal-ai-operating-system/) | Guide | Five steps from a chat window to a Claude Code setup that knows your work, remembers decisions and runs on its own |
-| [Claude Code Cheat Sheet](https://coding-cheatsheet.com/) | Reference | Searchable quick reference for Claude Code commands, configuration, MCP servers, workflows, shortcuts, and common errors |
+| [Claude Code Cheat Sheet (coding-cheatsheet.com)](https://coding-cheatsheet.com/) | Reference | Searchable quick reference for Claude Code commands, configuration, MCP servers, workflows, shortcuts, and common errors |
 | [500k.io Skills Bank](https://500k.io/skills) | Directory | Searchable index of 638+ Claude, Claude Code and MCP skills — install command, compatibility matrix and popularity signals per entry, refreshed weekly |
 | [Skills vs MCP vs Plugins](https://www.morphllm.com/context-engineering) | Guide | When to use which extension mechanism in Claude Code |
 | [Context Engineering 101](https://newsletter.victordibia.com/p/context-engineering-101-how-agents) | Article | Three core strategies: compaction, isolation, agentic memory |
 | [Computer Use from CLI](https://code.claude.com/docs/en/computer-use) | Docs | Let Claude control your desktop — open apps, click, type, screenshot. macOS, Pro/Max, v2.1.85+. Per-app approval, tiered access, Esc abort |
 | [Dispatch & Remote Control](https://claude.com/blog/dispatch-and-computer-use) | Blog | Run Claude Code from phone/web, schedule recurring tasks, remote session control |
-| [Claude Code Cheat Sheet](https://cc.storyfox.cz/) | Reference | One-page printable reference, auto-updated daily, 4 languages |
+| [Claude Code Cheat Sheet (Storyfox)](https://cc.storyfox.cz/) | Reference | One-page printable reference, auto-updated daily, 4 languages |
 | [Multi-Agent Orchestra](https://addyosmani.com/blog/code-agent-orchestra/) | Blog | Addy Osmani's survey of multi-agent coding patterns |
+| [Claude CCAR-F & CCDV-F MCP & Guardrails Pattern Picker](https://nextgencertprep.com/tools/claude-mcp-tool-boundary-picker/) | Reference | Free zero-login interactive decision matrix covering 12 Claude Code & MCP architecture patterns (subagent context isolation, PreToolUse hooks, path-scoped rules, MCP host authorization, prompt caching, structured outputs) with official Anthropic doc links and a 6-question check ([MIT checklists & Anki](https://github.com/yingjieapple2026-tech/2027-cert-blueprint-checklists)) |
 
 ## Related Awesome Lists
 
@@ -1536,20 +1664,15 @@ GitHub projects are ordered by stars. Star counts are from December 20, 2026.
 
 ---
 
-## SKY-lv Skills
+## Star History
 
-30+ battle-tested OpenClaw skills for agent development. MIT Licensed.
-
-- [skylv-agent-evaluator](https://github.com/SKY-lv/agent-evaluator) - Score agent behavior
-- [skylv-metacognition-engine](https://github.com/SKY-lv/metacognition-engine) - Self-reflection
-- [skylv-self-healing-agent](https://github.com/SKY-lv/self-healing-agent) - Auto-repair errors
-- [skylv-cost-guard](https://github.com/SKY-lv/cost-guard) - API cost optimization
-- [skylv-browser-automation-agent](https://github.com/SKY-lv/browser-automation-agent) - Browser automation
-- [skylv-diff-viewer](https://github.com/SKY-lv/diff-viewer) - Diff comparison
-
-[Landing](https://sky-lv.github.io/awesome-openclaw-skills)
-
----
+<a href="https://star-history.com/#rohitg00/awesome-claude-code-toolkit&Date">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=rohitg00/awesome-claude-code-toolkit&type=Date&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=rohitg00/awesome-claude-code-toolkit&type=Date" />
+    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=rohitg00/awesome-claude-code-toolkit&type=Date" width="600" />
+  </picture>
+</a>
 
 ## Contributing
 
