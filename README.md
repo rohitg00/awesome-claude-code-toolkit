@@ -56,7 +56,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [MCP Configs](#mcp-configs) (30)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
-- [Companion Apps & GUIs](#companion-apps--guis) (133)
+- [Companion Apps & GUIs](#companion-apps--guis) (134)
 - [Ecosystem](#ecosystem) (184)
 - [Setup](#setup)
 - [Resources](#resources) (17)
@@ -1326,6 +1326,7 @@ GitHub projects are ordered by stars; entries without a GitHub repository follow
 | [Untether](https://github.com/littlebearapps/untether) | 81 | Telegram bridge for Claude Code (and 5 other AI agents). Send tasks by voice or text, stream progress, approve changes with inline buttons from your phone |
 | [Sillage](https://github.com/MarlBurroW/sillage) | 81 | Self-hosted, mobile-first web UI that drives the native Claude Code and Codex CLIs on your own machine. Sessions that outlive the client, full-text search over every conversation, an IDE panel (file explorer, editor, diffs, terminal), worktrees, a board the agents read through its own MCP server, and an installable PWA with push. Single Docker container. TypeScript, MIT |
 | [YYLO](https://github.com/yylo-dev/yylo) | 69 | Orchestrator that runs CLI coding agents (Claude Code, Codex, Gemini CLI) on a Kanban board, each task in an isolated git worktree behind a gated merge queue. MIT, `npm i -g @yylo/cli` |
+| [Threadlines](https://github.com/Threadlines/threadlines) | 66 | Desktop app for macOS, Windows and Linux that runs Claude Code, Codex, OpenCode, Grok Build and other coding agents. Several agents can share one thread, each thread can have its own git worktree, and pull requests, CI checks and a browser sit beside the chat. Electron, MIT |
 | [Watchfire](https://github.com/watchfire-io/watchfire) | 62 | Orchestration platform for AI coding agents (starting with Claude Code). Manages project context, breaks work into tasks, runs agents with full codebase awareness. Git worktree isolation, sandboxed execution, multiple agent modes (chat, task, autonomous). Go daemon + CLI/TUI + Electron GUI |
 | [Clave](https://github.com/codika-io/clave) | 55 | Native macOS app for running multiple coding-agent CLIs (Claude Code, Gemini CLI, Codex) in parallel. Split/grid layouts, per-project session groups, a built-in git panel with one-click AI commits, and local or remote (SSH/SFTP) file editing. Fully local, MIT |
 | [CC Harness](https://github.com/lookfree/cc-harness) | 53 | Electron desktop workbench for Claude Code -- live subagent topology from session files, token cost breakdown by source with drill-down to the exact message, hook sandbox, configuration audit |
