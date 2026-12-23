@@ -1418,6 +1418,7 @@ GitHub projects are ordered by stars; entries without a GitHub repository follow
 | [Cawide](https://cawide.dev) | — | Native iPhone app and open source CLI to run Claude Code on your computer and control it from your phone with a real 120 Hz terminal, one-tap approvals, and git diff review. |
 | [AgentGrid](https://agentgrid.sh) | — | Infinite zoomable canvas desktop app (Electron, macOS/Linux/Windows) for orchestrating multiple Claude Code agents in parallel. A master orchestrator pane spawns role-based workers (builder, QA, reviewer) over an MCP tool surface, each in its own git worktree. Integrated terminals and Playwright-driven browser panes live on the same canvas. Also runs the OpenAI Codex SDK. Free tier available |
 | [Shabash](https://shabash.tech) | — | Free Mac app that lists every Claude Code, Codex and Cursor session, waiting ones first, and gives each agent your team's standards. |
+| [Remio](https://remio.net/?ct=gh-claude-toolkit) | - | Remote desktop for Mac, Windows and Linux: check on Claude Code running on your computer from an iPhone, iPad or Android device, with the real screen and keyboard. Closed source, free for remote desktop |
 
 ---
 
