@@ -46,7 +46,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Table of Contents
 
-- [Plugins](#plugins) (340 listed)
+- [Plugins](#plugins) (341 listed)
 - [Agents](#agents) (136 bundled)
 - [Skills](#skills) (44 bundled) and [Community Skills](#community-skills) (186 listed)
 - [Commands](#commands) (42)
@@ -68,7 +68,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Plugins
 
-The catalog lists 340 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
+The catalog lists 341 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
 
 ### Featured
 
@@ -298,6 +298,7 @@ GitHub projects are ordered by repository stars; bundled plugins and entries wit
 | [claude-memory-boot](https://github.com/renkethye/claude-memory-boot) | File-based session memory in plain Markdown: a facts file without dates plus one short entry per working day. A `SessionStart` hook prints today's date and the last seven days of entries, counted from today, within a character budget; two skills set up the files and write the daily entry. Bash only, no network, no dependencies. A skills-only variant without the hook is included. MIT |
 | [google-doc-claude](https://github.com/anaypaul/google-doc-claude) | MCP server + CLI for Claude Code to read, write, and add true inline (anchored) comments to Google Docs -- anchored comments no public Google API can create, via Playwright browser automation. Tools: gdoc_comment, gdoc_read, gdoc_list_comments, gdoc_login, gdoc_status. MIT |
 | [zai-quota-statusline](https://github.com/moriarthur/zai-quota-statusline) | Statusline plugin for Z.AI / GLM Coding Plan users — 5h/7d quota windows with time-to-reset, context-left (filters Claude Code's transient phantom-100% frames), and session cost. Event-driven hooks fetch quota on prompt submit / turn end; no cron, no polling, no jq required. Bash 3.2 compatible, MIT. Install: `claude plugin marketplace add moriarthur/zai-quota-statusline`, then `claude plugin install zai-quota-statusline@moriarthur` |
+| [post-upload](https://github.com/Indreelforge/post-upload-mcp) | Connects Claude Code to the hosted Post-Upload MCP server (OAuth sign-in, no API key) to publish, schedule and analyse posts on 22 social networks: Instagram, TikTok, YouTube, LinkedIn, X, Threads and more. Install: `/plugin install post-upload --marketplace Indreelforge/post-upload-mcp` |
 | [a11y-audit](plugins/a11y-audit/) | Full accessibility audit with WCAG compliance checking |
 | [accessibility-checker](plugins/accessibility-checker/) | Scan for accessibility issues and fix ARIA attributes in web applications |
 | [adr-writer](plugins/adr-writer/) | Architecture Decision Records authoring and management |
