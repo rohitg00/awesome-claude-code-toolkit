@@ -7,6 +7,10 @@
     "zumpo": {
       "type": "http",
       "url": "https://api.zumpo.io/mcp"
+    },
+    "spreadcast": {
+      "type": "http",
+      "url": "https://spreadcast.app/api/mcp"
     }
   }
 }
