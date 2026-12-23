@@ -57,7 +57,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
 - [Companion Apps & GUIs](#companion-apps--guis) (133)
-- [Ecosystem](#ecosystem) (184)
+- [Ecosystem](#ecosystem) (185)
 - [Setup](#setup)
 - [Resources](#resources) (17)
 - [Related Awesome Lists](#related-awesome-lists) (13)
@@ -1567,6 +1567,7 @@ Notable projects, directories, and resources across the Claude Code ecosystem. G
 | [cc-context-telemetry](https://github.com/alagiz/cc-context-telemetry) | 1 | Pure-shell, zero-dependency Claude Code statusLine wrapper. Prepends context-window usage, 5h and 7d rate-limit percentages with reset countdowns, and the active model to your existing statusline. Writes per-session telemetry for hooks. MIT |
 | [ThreadFox](https://github.com/amflimited/threadfox) | 1 | Paid MCP server + skill for Claude Code and Codex with 26 Reddit tools: reads community rules, searches, posts and replies through your own logged-in Chrome (Microsoft Playwright Extension), with a local SQLite ledger that blocks double posts, resolves lost responses and rechecks posts for removal. $49 one-time; the repo holds docs and the tool reference, the server installs after purchase. |
 | [claude-init](https://github.com/horiastanxd/claude-init) | 1 | One command generates AI context files -- CLAUDE.md, AGENTS.md, Cursor/Windsurf/Cline/Continue/Kilo Code/Trae rules, GEMINI.md, Copilot, Aider, Junie, Warp -- from a single repo scan. Runs as a CLI or MCP server, 100% local. `npx @horiastanxd/claude-init` |
+| [OneDroid Indie](https://github.com/OneDro1d/onedroid-indie) | 1 | Keeps a signed, append-only record of each Claude Code session on your machine and checks what the agent says against it at the end of the turn. A claim the record disproves, such as "all tests pass" after a failed run, goes back to the agent to correct. One Go binary for Linux and macOS, no telemetry, Apache-2.0. `brew install --cask OneDro1d/tap/onedroid`, then `onedroid init --claude` |
 | [agent-sync](https://github.com/LittlePeter52012/agent-sync) | 0 | Local-first CLI to sync Skills, shared MCP definitions, and managed rules from one private Hub across Claude Code, Codex, Cursor, Antigravity, Gemini CLI, and OpenCode. Zero third-party deps, dry-run preview, AGPL-3.0-only. [agenttools.cc](https://agenttools.cc) |
 | [agent-watchdog](https://github.com/LittlePeter52012/agent-watchdog) | 0 | Lease-based cross-agent supervision CLI and portable SKILL.md for Claude Code, Codex, Cursor, Antigravity, Gemini CLI, and OpenCode. Pairs turn-completion hooks with a local read-only probe for disconnects/stalls and queues reminders when a draft is detected. Stdlib-only Python, AGPL-3.0-only. [agenttools.cc](https://agenttools.cc) |
 | [expert-dispatch](https://github.com/simonsysun/expert-dispatch) | 0 | Specialist Dispatch Pattern -- let cheap AI assistants delegate complex tasks to Claude Code CLI. Bash adapter with run/resume/review workflow, session continuity, per-project directories, and structured JSON output. Designed to be called by another AI system |
