@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "tabgecko": {
+      "command": "uvx",
+      "args": [
+        "tabgecko"
+      ],
+      "env": {
+        "TABGECKO_MCP_TOOLSET": "browser"
+      },
+      "description": "Dual-engine Chromium 160 & Firefox ESR isolated browser workspace with persistent profiles, per-profile proxies, DevTools, and 452 modular MCP tools (use TABGECKO_MCP_TOOLSET=browser|compact|core|full). Free tier includes 10 isolated profiles on Windows and macOS."
+    }
+  }
+}
