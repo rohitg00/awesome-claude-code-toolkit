@@ -1,14 +1,18 @@
 {
   "mcpServers": {
     "tabgecko": {
-      "command": "uvx",
+      "command": "npx",
       "args": [
-        "tabgecko"
+        "-y",
+        "github:Sucukdeluxe/tabgecko-mcp",
+        "mcp",
+        "--toolset",
+        "browser"
       ],
       "env": {
-        "TABGECKO_MCP_TOOLSET": "browser"
+        "TABGECKO_API_TOKEN": "${TABGECKO_API_TOKEN}"
       },
-      "description": "Dual-engine Chromium 160 & Firefox ESR isolated browser workspace with persistent profiles, per-profile proxies, DevTools, and 452 modular MCP tools (use TABGECKO_MCP_TOOLSET=browser|compact|core|full). Free tier includes 10 isolated profiles on Windows and macOS."
+      "description": "Dual-engine Chromium 160 & Firefox ESR isolated browser workspace with persistent profiles, per-profile proxies, DevTools, and 452 modular MCP tools (use --toolset browser|compact|core|full). Requires the TabGecko desktop app running with Settings -> API & MCP enabled and TABGECKO_API_TOKEN set. Free tier includes 10 isolated profiles on Windows and macOS."
     }
   }
 }
