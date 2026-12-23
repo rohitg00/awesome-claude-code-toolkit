@@ -3,7 +3,7 @@
     "martllm": {
       "type": "http",
       "url": "https://api.martllm.com/mcp/connect",
-      "description": "Paid market for image, video, music and speech generation across many providers. A quote tool returns the maximum cost of the next call and generation stays inside that ceiling, so a retry loop cannot outrun its budget. 48 media tools; prepaid with no free tier, card top-up."
+      "description": "Paid market for image, video, music and speech generation across many providers. Every call is quoted first with a hard maximum, and the call is refused if it could exceed that. That bounds each call, not the total; per-key spend limits cap the running total. 48 media tools; prepaid with no free tier, card top-up."
     }
   }
 }
