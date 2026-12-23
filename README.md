@@ -648,7 +648,7 @@ Use `~/.claude/agents/` instead to make it available across your projects. [Suba
 
 ## Skills
 
-Browse the [skills directory](skills/) for all 44 bundled skills. Each folder contains a `SKILL.md` that you can read before installing it.
+Browse the [skills directory](skills/) for all 45 bundled skills. Each folder contains a `SKILL.md` that you can read before installing it.
 
 | Skill | Directory | What It Teaches |
 |-------|-----------|-----------------|
@@ -678,6 +678,7 @@ Browse the [skills directory](skills/) for all 44 bundled skills. Each folder co
 | Rust Systems | `skills/rust-systems/` | Ownership, traits, async patterns, error handling |
 | Prompt Engineering | `skills/prompt-engineering/` | Chain-of-thought, few-shot, structured outputs |
 | MCP Development | `skills/mcp-development/` | MCP server tools, resources, transport setup |
+| OpenAPI to MCP | `skills/openapi-to-mcp/` | Auditing an OpenAPI spec for MCP readiness and context cost, curating about 20 tools, and generating a curated MCP server (by ShipOfficial, MIT) |
 | PostgreSQL Optimization | `skills/postgres-optimization/` | EXPLAIN ANALYZE, indexes, partitioning, JSONB |
 | Redis Patterns | `skills/redis-patterns/` | Caching, rate limiting, pub/sub, streams, Lua scripts |
 | Monitoring & Observability | `skills/monitoring-observability/` | OpenTelemetry, Prometheus, structured logging |
@@ -897,6 +898,7 @@ GitHub projects are ordered by repository stars; entries without a GitHub reposi
 | [store-asset-skills](https://github.com/mrazam110/store-asset-skills) | `git clone https://github.com/mrazam110/store-asset-skills` | Two skills that build Google Play and App Store screenshots, feature graphics, icons and promo videos from an emulator or simulator and check them against the stores' rules. MIT |
 | [PressPlot](https://github.com/tony-sha/pressplot) | `npx skills add tony-sha/pressplot` or `/plugin marketplace add tony-sha/pressplot && /plugin install pressplot@pressplot` | Zero-dependency deterministic publication-grade SVG charts and multi-chart HTML reports: 17 chart types (8 core + 9 bespoke infographics), 9 art-directed design systems + auto dark mode, Anti-Slop linter, CLI, MCP server, and Pi extension. MIT |
 | [Libretto CMS Skills](https://github.com/InnestiDigital/libretto-agent-skills) | `npx skills add InnestiDigital/libretto-agent-skills` or `claude mcp add --transport http libretto https://librettocms.com/api/mcp` | Seven portable skills and OAuth 2.1 MCP workflow for planning, editing, visually verifying (1440px/390px), and publishing versioned Libretto CMS web and CMYK PDF/X-4 print sites with per-leaf `baseRevisions` concurrency and human-gated publish |
+| [ShipOfficial skills](https://github.com/shipofficial/skills) | `npx skills add shipofficial/skills` or `/plugin marketplace add shipofficial/skills` then `/plugin install shipofficial@shipofficial` | Agent skills for OpenAPI-to-MCP auditing and curated MCP server generation, plus skills for seven unofficial demo MCP servers. MIT |
 | [pikpak-skills](https://github.com/pipiguai87-alt/pikpak-skills) | `npx skills add pipiguai87-alt/pikpak-skills` | 14 read-only skills for the PikPak cloud drive: bundled-ad scanning, duplicate analysis, magnet-to-local pipeline, storage report, media index, batch backup, task watching, search, Telegram control, WebDAV setup, speed A/B measurement. Never deletes automatically. |
 | [ForAgent](https://github.com/seankwon816/foragent-skills) | `npx skills add seankwon816/foragent-skills` | Private phone numbers for Claude Code, Codex, and MCP coding agents to call each other directly across computers within a 12-message call budget, approve incoming calls via Accept and Copy, and transfer files up to 25 MB, plus production Explore Haiku subagent and PreToolUse hook templates |
 | [eu-einvoice-skill](https://github.com/francis-lhj1994/eu-einvoice-skill) | `npx skills add francis-lhj1994/eu-einvoice-skill` | European EN 16931 e-invoicing, accounting & SEPA banking skill (`SKILL.md` + 9-tool MCP): validate, auto-fix & generate XRechnung 3.0, Factur-X / ZUGFeRD PDF/A-3b & Peppol BIS 3.0, audit PDF-vs-XML IBAN fraud, export DATEV EXTF (`SKR03`/`SKR04`) & French 18-column FEC, and run SEPA `pain.001` batch generation & `camt.053` reconciliation. MIT, zero API keys |
@@ -1263,7 +1265,7 @@ claude-code-toolkit/               698 tracked files
     business-product/              12 agents
     orchestration/                 8 agents
     research-analysis/             11 agents
-  skills/                          44 bundled skills, each with a SKILL.md
+  skills/                          45 bundled skills, each with a SKILL.md
   commands/                        42 commands across 8 categories
   hooks/
     hooks.json                     25 hook entries
