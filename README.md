@@ -48,7 +48,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 - [Plugins](#plugins) (340 listed)
 - [Agents](#agents) (136 bundled)
-- [Skills](#skills) (44 bundled) and [Community Skills](#community-skills) (186 listed)
+- [Skills](#skills) (44 bundled) and [Community Skills](#community-skills) (187 listed)
 - [Commands](#commands) (42)
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
@@ -720,6 +720,7 @@ GitHub projects are ordered by repository stars; entries without a GitHub reposi
 
 | Skill | Install | What It Teaches |
 |-------|---------|------------------|
+| [archify](https://github.com/tt-a1i/archify) | `npx -y skills add tt-a1i/archify --skill archify --skill archify-pr --agent claude-code --global --copy --yes` | Interactive & editable architecture diagrams for AI coding agents (v3.4.0) — deterministic SVG/HTML across 10 diagram types, offline Shift+E Direct Edit, `.excalidraw` export, local zero-upload codebase analysis with `file:line` provenance, PR diff walkthroughs (`archify-pr`), and CLI `.pptx` Story export (`archify story pptx`). Apache-2.0. [Website](https://archify.si). 113,600+ stars |
 | [claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | `git clone` | Comprehensive reference implementation for Claude Code configuration -- skills, subagents, hooks, commands with practical examples. 17,400+ stars |
 | [claude-seo](https://github.com/AgriciDaniel/claude-seo) | `git clone https://github.com/AgriciDaniel/claude-seo` | Comprehensive SEO suite — 30+ skills, 10 agents, site audits, E-E-A-T, GEO, schema, local SEO. MIT |
 | [claude-skills (alirezarezvani)](https://github.com/alirezarezvani/claude-skills) | `git clone` | 192 production-ready skills across 9 domains (engineering, marketing, product, compliance, C-level advisory) with 254 Python automation tools. 5,300+ stars |
