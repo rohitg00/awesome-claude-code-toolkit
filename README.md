@@ -1205,7 +1205,7 @@ Enable only the servers you need: merge their `mcpServers` entries into your pro
 | SEO Research | [`seobyagents.json`](mcp-configs/seobyagents.json) | SeoByAgents keyword, SERP and AI-visibility research; OAuth, activated account and paid credits required ([setup](https://seobyagents.com/docs)) |
 | Social Publishing | [`social-publishing.json`](mcp-configs/social-publishing.json) | [Zumpo](https://zumpo.io/mcp) public API docs and OAuth 2.1 workspace with browser approval for changes |
 | 3D Rendering | [`3d-rendering.json`](mcp-configs/3d-rendering.json) | BlenderAPI remote Cycles GPU rendering that uploads .blend scenes with quotes and hard spend caps |
-| Vehicle Data | [`carsxe.json`](mcp-configs/carsxe.json) | [CarsXE](https://github.com/carsxe/carsxe-mcp-server) hosted MCP (`https://mcp.carsxe.com/mcp`): VIN and license plate decode, international VIN decode, specs, market value, vehicle history, recalls, lien and theft checks, vehicle images, OBD-II code decode, and VIN/plate OCR (OAuth 2.1 or CarsXE API key) |
+| Vehicle Data | [`carsxe.json`](mcp-configs/carsxe.json) | [CarsXE](https://github.com/carsxe/carsxe-mcp-server) hosted MCP (`https://mcp.carsxe.com/mcp`): VIN and license plate decode, international VIN decode, specs, market value, vehicle history, recalls, lien and theft checks, vehicle images, OBD-II code decode, and VIN/plate OCR (OAuth 2.1 when `CARSXE_API_KEY` is unset, or a CarsXE API key) |
 
 The [FLUX MCP source](https://github.com/AceDataCloud/FluxMCP) documents the `uvx` setup and usage. Export the application API key in the environment that launches Claude Code so it can expand `${ACEDATACLOUD_API_TOKEN}` from the sample configuration.
 
@@ -1272,7 +1272,7 @@ claude-code-toolkit/               698 tracked files
   rules/                           15 coding rules
   templates/claude-md/             7 CLAUDE.md templates
   templates/agents-md/             1 AGENTS.md starter
-  mcp-configs/                     30 server configurations
+  mcp-configs/                     31 server configurations
   contexts/                        5 context modes
   examples/                        3 walkthrough examples
   setup/                           Interactive installer
