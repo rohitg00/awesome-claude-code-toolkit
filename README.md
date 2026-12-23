@@ -57,7 +57,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
 - [Companion Apps & GUIs](#companion-apps--guis) (133)
-- [Ecosystem](#ecosystem) (184)
+- [Ecosystem](#ecosystem) (185)
 - [Setup](#setup)
 - [Resources](#resources) (17)
 - [Related Awesome Lists](#related-awesome-lists) (13)
@@ -1611,6 +1611,7 @@ Notable projects, directories, and resources across the Claude Code ecosystem. G
 | [HopBase](https://hop-base.com) | — | Hosted OpenAI- and Anthropic-compatible AI API gateway unifying Claude, GPT/Codex, Gemini, DeepSeek, and Grok behind one base URL with failover, team quotas, and a read-only MCP server (`com.hop-base/mcp`). [Docs](https://hop-base.com/en/docs). [AI Agent Setup](https://hop-base.com/en/docs/getting-started/ai-agent). [Pricing](https://hop-base.com/pricing). |
 | [Otdano](https://otdano.ru/docs) | — | Multi-agent workspace and task board for teams running local Claude Code, Codex, and Gemini CLI agents alongside human reviewers: staged tasks, scheduled autopilots, review verdicts, and file handoffs. Local-agent mode is free. [Backlog workflow](https://otdano.ru/usecases/beklog-zadach-s-ii-agentami). |
 | [HypeDesk](https://hypedesk.io/mcp) | — | Hosted MCP server with a checked, daily-updated database of places to promote a product (launch platforms, directories, newsletters, subreddits, awesome lists): the link each listing really gives, badge rules and exact submission forms, so Claude Code can plan a launch, fill the forms and track every place. Remote endpoint: `https://hypedesk.io/mcp` (OAuth). Paid, from $49 for 12 months |
+| [QuestionPunk](https://www.questionpunk.com/features/mcp-server) | — | Hosted survey and AI interview MCP server. Claude Code can draft a study, edit its questions, publish it when you ask, and read responses, reports and cross-tabs. OAuth sign-in. Remote endpoint: `https://app.questionpunk.com/api/v1` |
 
 
 ---
