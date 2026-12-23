@@ -1017,7 +1017,7 @@ Then invoke in Claude Code:
 
 ## Hooks
 
-Twenty bundled hook scripts cover the eight events configured in [`hooks/hooks.json`](hooks/hooks.json). The table also lists three community scripts.
+Twenty bundled hook scripts cover the eight events configured in [`hooks/hooks.json`](hooks/hooks.json). The table also lists four community scripts.
 
 ### Hook Scripts
 
@@ -1032,6 +1032,7 @@ Twenty bundled hook scripts cover the eight events configured in [`hooks/hooks.j
 | [`prompt-hook.sh`](https://github.com/dotcomjack/claude-session-tint) | UserPromptSubmit | Run a command from the input box with zero model turns by returning `decision:"block"` with `suppressOriginalPrompt`, then exiting 2. Must be wired non-async, since an async hook returns after the prompt has already reached the model. Used to tag a terminal window with a project color |
 | [`retro-daily`](https://github.com/gyanesh-m/retro-daily) | SessionStart | Prints a daily retro at the top of every session — competency grade (0–100, A–F), 14-day efficiency sparklines, year-long contributions heatmap. Also starts a detached, sandboxed `claude -p` background worker (network access to docs.anthropic.com/GitHub) to research weakest metrics and surface findings next session; opt out with `RETRO_DAILY_NO_BACKGROUND_WORKERS=1`, rate-limit via `SCOUT_STALE_DAYS` (default 7). [Demo](https://gyanesh-m.github.io/retro-daily/) · MIT |
 | [`raivana_guard.py`](https://github.com/michaelcgood/raivana) | PreToolUse (mcp__.*) | Refuse the MCP call that would complete the lethal trifecta: once a session has read private data and taken in untrusted input, block the next tool that can send data out. Fails closed |
+| [`halthook`](https://github.com/DLAte-1201/halthook) | PreToolUse (Bash, PowerShell, Read, Grep), Stop | Deny deletes and git commands that would destroy work git cannot restore, deny reads of `.env` files and private keys, and send back replies that claim passing tests when no command ran. Install: `npx github:DLAte-1201/halthook install` |
 | `block-dev-server.js` | PreToolUse (Bash) | Block dev server commands outside tmux |
 | `pre-push-check.js` | PreToolUse (Bash) | Verify branch and remote before push |
 | `block-md-creation.js` | PreToolUse (Write) | Block unnecessary .md file creation |
