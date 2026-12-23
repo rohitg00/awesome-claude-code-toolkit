@@ -53,7 +53,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
 - [Templates](#templates) (7)
-- [MCP Configs](#mcp-configs) (30)
+- [MCP Configs](#mcp-configs) (31)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
 - [Companion Apps & GUIs](#companion-apps--guis) (133)
@@ -1169,7 +1169,7 @@ cp templates/claude-md/standard.md CLAUDE.md
 
 ## MCP Configs
 
-Thirty curated Model Context Protocol server configurations.
+Thirty-one curated Model Context Protocol server configurations.
 
 Enable only the servers you need: merge their `mcpServers` entries into your project's `.mcp.json`, or use `claude mcp add --scope user` with the provider's transport and connection details to make a server available across projects. Prefer Streamable HTTP for remote servers where offered; use stdio for local processes. Set credentials through environment variables or complete OAuth when the provider requires it. See the [Claude Code MCP guide](https://code.claude.com/docs/en/mcp).
 
@@ -1201,7 +1201,7 @@ Enable only the servers you need: merge their `mcpServers` entries into your pro
 | PR Verification | [`pr-verification.json`](mcp-configs/pr-verification.json) | GitBills: 14-rule Security X-Ray, raw control-char gate, 24/7 signed peer reviews & bwrap fail->pass proofs |
 | Agent Memory (Memoreal) | [`memory.json`](mcp-configs/memory.json) | Memoreal: deterministic long-term memory and polyglot code intelligence (32 MCP tools) |
 | Skill & MCP Security | [`skill-security.json`](mcp-configs/skill-security.json) | [CanaryCell](https://github.com/redpeak-software/canarycell-action): offline read-only stdio MCP server (`uvx --from canarycell canarycell-mcp`) for auditing `SKILL.md` files and MCP servers before install |
-| Supabase & Next.js Security | [`supabase-nextjs-security.json`](mcp-configs/supabase-nextjs-security.json) | [PatchGuard](https://github.com/zaca-afk/patchguard): zero-dep offline stdio MCP server (`npx -y github:zaca-afk/patchguard#v0.2.1 mcp`) with 5 tools and 25 rules for Supabase RLS, Edge Functions, Next.js auth/webhooks, secrets, and MCP configs |
+| Supabase & Next.js Security | [`supabase-nextjs-security.json`](mcp-configs/supabase-nextjs-security.json) | [PatchGuard](https://github.com/zaca-afk/patchguard) by [@zaca-afk](https://github.com/zaca-afk): zero-dep offline stdio MCP server (`npx -y github:zaca-afk/patchguard#616fe85ebc3aa5ff9e897aeb5a2fad0bf6cd402c mcp`, `v0.2.2`) with 5 tools and 25 rules for Supabase RLS, Edge Functions, Next.js auth/webhooks, secrets, and MCP configs |
 | YouTube Research | [`youtube-research.json`](mcp-configs/youtube-research.json) | [Arcmira](https://arcmira.com): YouTube transcript search and monitoring for your AI: exact quotes, full transcripts and speakers. [API docs](https://arcmira.com/docs) |
 | SEO Research | [`seobyagents.json`](mcp-configs/seobyagents.json) | SeoByAgents keyword, SERP and AI-visibility research; OAuth, activated account and paid credits required ([setup](https://seobyagents.com/docs)) |
 | Social Publishing | [`social-publishing.json`](mcp-configs/social-publishing.json) | [Zumpo](https://zumpo.io/mcp) public API docs and OAuth 2.1 workspace with browser approval for changes |
