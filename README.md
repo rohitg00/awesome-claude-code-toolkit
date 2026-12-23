@@ -46,7 +46,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Table of Contents
 
-- [Plugins](#plugins) (340 listed)
+- [Plugins](#plugins) (341 listed)
 - [Agents](#agents) (136 bundled)
 - [Skills](#skills) (44 bundled) and [Community Skills](#community-skills) (186 listed)
 - [Commands](#commands) (42)
@@ -68,7 +68,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Plugins
 
-The catalog lists 340 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
+The catalog lists 341 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
 
 ### Featured
 
@@ -239,6 +239,7 @@ GitHub projects are ordered by repository stars; bundled plugins and entries wit
 | [conversion-craft](https://github.com/nemolabsdev/conversion-craft) | Complete conversion-design team: 9 agents (adversarial art-director on Opus), 16 research-sourced skills, 3 mechanical QA gates incl. a rendered-page geometry audit (per-line CPL, fold contracts, computed-style asserts). Self-audited across 8 public rounds. MIT. Install: `/plugin marketplace add nemolabsdev/conversion-craft` |
 | [craft-statusline](https://github.com/derjochenmeyer/claude-code-craft-statusline) | Bash statusline plugin for Claude Code with state-aware git branch (ahead / behind / stashed / conflict / combined signals), context window with absolute-token traffic light (yellow at 400k tokens, red at 85%), 5h/7d rate limits, and optional cost. Bash 3.2 compatible, jq is the only dependency. Install: `/plugin marketplace add derjochenmeyer/claude-code-craft-statusline` |
 | [Computer Use](https://github.com/ridelink0/claude-computer-use) | Codex-style computer use for Claude Code: drives Windows and macOS apps through the accessibility tree (UI Automation, AXUIElement) rather than screenshots, about 20x cheaper, with safety tiers, one-call action sequences, and coexistence so you keep working on the same desktop while it works. MIT. |
+| [theboringcode](https://github.com/ilangranot/theboringcode-dev) | Gives Claude Code a set of coding rules over MCP and reviews its changes against them. Works without an account; changes sent for review go to theboringcode.dev and Anthropic. |
 | [cc-cost](https://github.com/lob-labs/cc-cost) | Single-file Python CLI that parses Claude Code transcript JSONL and reports cost, prompt-cache hit rate, tool-call distribution, top expensive turns, and actionable optimization recommendations (`--diagnose`, `--md`, `--top N`). MIT, no third-party deps. |
 | [/cht](https://github.com/kosoukhov/cht-cli) | Chat persistence for Claude Code — 13 slash commands + hooks for saving conversations as local markdown files. Crash-proof auto-save via hooks, project-based organization, search, and management. npm: `@kosoukhov/cht-cli` |
 | [cc-aws-keepalive](https://github.com/GeiserX/cc-aws-keepalive) | Keep Claude Code sessions alive through AWS credential expiry -- proactive expiration warnings, credential refresh bypass for Bedrock SSO/SAML, optional statusline countdown timer. 4 hook scripts, zero dependencies |
