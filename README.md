@@ -48,7 +48,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 - [Plugins](#plugins) (340 listed)
 - [Agents](#agents) (136 bundled)
-- [Skills](#skills) (44 bundled) and [Community Skills](#community-skills) (186 listed)
+- [Skills](#skills) (44 bundled) and [Community Skills](#community-skills) (187 listed)
 - [Commands](#commands) (42)
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
@@ -896,6 +896,7 @@ GitHub projects are ordered by repository stars; entries without a GitHub reposi
 | [orca-starter](https://github.com/Tains-Max/orca-starter) | `npx skills add Tains-Max/orca-starter` | Plain-text `SKILL.md` baseline for Claude Code, Codex, Cursor, and Orca: 3-question quota leak check, 4-gate self-checks, 6 safety red lines, true vs. shared quota-pool offloading, and a persistent Never-Again list. Zero background daemons. MIT. |
 | [store-asset-skills](https://github.com/mrazam110/store-asset-skills) | `git clone https://github.com/mrazam110/store-asset-skills` | Two skills that build Google Play and App Store screenshots, feature graphics, icons and promo videos from an emulator or simulator and check them against the stores' rules. MIT |
 | [PressPlot](https://github.com/tony-sha/pressplot) | `npx skills add tony-sha/pressplot` or `/plugin marketplace add tony-sha/pressplot && /plugin install pressplot@pressplot` | Zero-dependency deterministic publication-grade SVG charts and multi-chart HTML reports: 17 chart types (8 core + 9 bespoke infographics), 9 art-directed design systems + auto dark mode, Anti-Slop linter, CLI, MCP server, and Pi extension. MIT |
+| [gls-shipping](https://github.com/bitranox/lib_gls_api) | `/plugin marketplace add bitranox/lib_gls_api` then `/plugin install lib-gls-api@lib-gls-api` | Ships parcels with GLS through the ShipIT REST API: creates shipments and labels, tracks and cancels them, finds parcel shops and orders pickups. After a timeout it looks for the parcel instead of ordering a second one. Comes with a typed Python client and command line. Needs your own GLS access; not yet run against a live GLS account. MIT |
 | [Libretto CMS Skills](https://github.com/InnestiDigital/libretto-agent-skills) | `npx skills add InnestiDigital/libretto-agent-skills` or `claude mcp add --transport http libretto https://librettocms.com/api/mcp` | Seven portable skills and OAuth 2.1 MCP workflow for planning, editing, visually verifying (1440px/390px), and publishing versioned Libretto CMS web and CMYK PDF/X-4 print sites with per-leaf `baseRevisions` concurrency and human-gated publish |
 | [pikpak-skills](https://github.com/pipiguai87-alt/pikpak-skills) | `npx skills add pipiguai87-alt/pikpak-skills` | 14 read-only skills for the PikPak cloud drive: bundled-ad scanning, duplicate analysis, magnet-to-local pipeline, storage report, media index, batch backup, task watching, search, Telegram control, WebDAV setup, speed A/B measurement. Never deletes automatically. |
 | [ForAgent](https://github.com/seankwon816/foragent-skills) | `npx skills add seankwon816/foragent-skills` | Private phone numbers for Claude Code, Codex, and MCP coding agents to call each other directly across computers within a 12-message call budget, approve incoming calls via Accept and Copy, and transfer files up to 25 MB, plus production Explore Haiku subagent and PreToolUse hook templates |
