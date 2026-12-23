@@ -8,7 +8,7 @@
     "firecrawl": {
       "type": "http",
       "url": "https://mcp.firecrawl.dev/v2/mcp",
-      "description": "Live web Search, Scrape, Crawl, Map, and data providers in Firecrawl Alexandria via hosted Streamable HTTP MCP. Keyless access included."
+      "description": "Hosted Streamable HTTP MCP for live web Search, Scrape, and Parse (keyless access included), plus Crawl, Map, and Firecrawl Alexandria data providers when authenticated."
     },
     "fetch": {
       "command": "npx",
