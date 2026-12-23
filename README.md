@@ -421,6 +421,7 @@ GitHub projects are ordered by repository stars; bundled plugins and entries wit
 | [workflow-optimizer](plugins/workflow-optimizer/) | Development workflow analysis and optimization recommendations |
 | [worktable](plugins/worktable/) | Create shared Docs, structured Records, interactive HTML tools, and review annotations through the Worktable MCP server. |
 | [Shipvela](plugins/shipvela/README.md) | Static website publishing through OAuth/MCP with owner approval, status and logs; MIT client plugin, requires a hosted-service account (free tier available) |
+| [agent-undelete](https://github.com/whotakeaurumk/agent-undelete) | Recovers deleted files from local Claude Code and Codex session logs into a new folder and marks each file as complete, outdated or partial. Works offline, never changes a log. Python 3.9+, MIT. |
 
 ### Installing a Plugin
 
