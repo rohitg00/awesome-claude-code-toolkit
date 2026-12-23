@@ -76,12 +76,12 @@
     "agentcost-guard": {
       "command": "agentcost-guard-mcp",
       "args": [],
-      "description": "Zero-dependency MIT budget firewall & secret-leak blocker for Claude Code and AI agents (atomic USD spend caps, loop kill-switch, 15+ credential leak patterns). Repo: https://github.com/iix-ai/agentcost-guard"
+      "description": "Zero-dependency MIT MCP tools for AI spend burn simulation, on-demand outbound secret-leak scanning, and LLM model pricing lookup (pair with the `agentcost-guard` local HTTP proxy for active hard USD/loop enforcement). Repo: https://github.com/iix-ai/agentcost-guard"
     },
     "crashield": {
       "command": "crashield-mcp",
       "args": [],
-      "description": "Zero-dependency MIT EU Cyber Resilience Act (CRA) CycloneDX 1.5 SBOM generator and live Google OSV.dev CVE scanner for package.json, pyproject.toml, go.mod, and Cargo.toml. Repo: https://github.com/iix-ai/crashield"
+      "description": "Zero-dependency MIT EU Cyber Resilience Act (CRA) CycloneDX 1.5 SBOM generator and chunked Google OSV.dev CVE scanner for package.json, pyproject.toml (with extras), go.mod, and Cargo.toml. Repo: https://github.com/iix-ai/crashield"
     }
   }
 }
