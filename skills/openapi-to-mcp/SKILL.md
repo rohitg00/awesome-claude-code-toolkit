@@ -32,6 +32,8 @@ There is no done-for-you service involved in this skill.
 ## Step 1: get the spec
 
 - Accept a local file (JSON or YAML) or download a URL with `curl -sL <url> -o spec.json`.
+  Before downloading, check that `spec.json` does not already exist in the working directory
+  (`curl -o` overwrites it without asking); if it does, download to a new name instead.
 - Confirm it is OpenAPI 3.x (`openapi: 3.x`) or Swagger 2.0 (`swagger: "2.0"`). Anything else is out of scope; say so.
 - Record the spec's sha256 if the user wants a reproducible report.
 
@@ -84,7 +86,9 @@ naive (FastMCP) vs 17.7 KB for the curated 21-tool server (https://shipofficial.
 ```
 pip install "mcpgen @ git+https://github.com/shipofficial/mcpgen"
 mcpgen inspect spec.json --name my-api-mcp --scaffold curation.yaml --max-tools 20
-# edit curation.yaml: tool names, descriptions, tiers, auth env vars, hidden params
+# edit curation.yaml: tool names, descriptions, auth env vars, hidden params
+# a tool's tier comes from its annotations, not from the scaffold's `tier` field: to mark a
+# write tool as destructive set `annotations: {destructive: true}` on it (and `read_only: false`)
 # keep `name: my-api-mcp`; it becomes the package name and the executable that uvx runs
 mcpgen generate --spec spec.json --curation curation.yaml --out ./my-api-mcp
 python harness/run.py --server-dir ./my-api-mcp --spec spec.json --out ./reports   # from a mcpgen checkout
@@ -112,11 +116,15 @@ enter payment details on the user's behalf.
     "my-api": {
       "command": "uvx",
       "args": ["--from", "./my-api-mcp", "my-api-mcp"],
-      "env": { "MY_API_API_KEY": "<set by the user in their own config>" }
+      "env": { "<credential env var from the generated server>": "<set by the user in their own config>" }
     }
   }
 }
 ```
+
+The credential variable name is the one the generated server reads: use the name set in
+`curation.yaml` (an explicit `auth` entry, or `<ENV_PREFIX>_...` derived from `env_prefix` and the
+security scheme, for example `VENDOR_X_API_KEY`), and check it in the generated server's README.
 
 Never ask the user to paste secrets into the chat. Ask them to put credentials in their client
 config or environment. After connecting, list the tools and confirm the exposed count matches the read-only tools in
@@ -131,6 +139,11 @@ Seven free, unofficial ShipOfficial demo servers, built with mcpgen from public 
 as remote Streamable HTTP endpoints. They answer `initialize` and `tools/list` without
 credentials; calling the vendor API needs the user's own vendor credentials, sent as
 `X-Upstream-*` request headers. All are read-only by default.
+
+Those headers go to ShipOfficial's server, which forwards them to the vendor and does not store or
+log them. Tell the user this before they add a credential, suggest a sandbox or limited-scope key
+where the vendor offers one, and for production keys suggest running the open-source server
+themselves (https://github.com/shipofficial).
 
 | Demo | Endpoint | Credential header(s) | Skill |
 |---|---|---|---|

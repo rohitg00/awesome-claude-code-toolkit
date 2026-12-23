@@ -69,20 +69,168 @@ def _parse_yaml(text: str):
         sys.exit(f"Spec is neither valid JSON nor valid YAML: {str(e).splitlines()[0]}")
 
 
-def external_refs(doc) -> list[str]:
-    """Every $ref that points outside this document (another file or a URL), with its location."""
-    found, stack = [], [("", doc)]
+def find_cycle(doc):
+    """Location of a container that contains itself, e.g. a YAML alias pointing back to an ancestor.
+
+    YAML aliases are kept as shared objects by PyYAML, so a self-referencing alias makes a real
+    cycle in the parsed document, and any walk over it that does not track visited containers
+    never ends. Shared but non-cyclic aliases are fine: each container is checked once, so
+    heavily shared ("billion laughs" style) documents stay linear. Returns None if there is no cycle.
+    """
+    WHITE, GREY, BLACK = 0, 1, 2
+    state = {}
+    # explicit stack of (container, location, leaving) frames, so deep documents do not hit recursion limits
+    stack = [(doc, "", False)]
     while stack:
-        where, node = stack.pop()
+        node, where, leaving = stack.pop()
+        if not isinstance(node, (dict, list)):
+            continue
+        if leaving:
+            state[id(node)] = BLACK
+            continue
+        st = state.get(id(node), WHITE)
+        if st == GREY:
+            return where or "/"
+        if st == BLACK:
+            continue
+        state[id(node)] = GREY
+        stack.append((node, where, True))
         if isinstance(node, dict):
-            ref = node.get("$ref")
-            if isinstance(ref, str) and not ref.startswith("#"):
-                found.append(f"{where or '/'}: {ref}")
             for k, v in node.items():
-                stack.append((f"{where}/{k}", v))
-        elif isinstance(node, list):
+                if isinstance(v, (dict, list)):
+                    stack.append((v, f"{where}/{k}", False))
+        else:
             for i, v in enumerate(node):
-                stack.append((f"{where}/{i}", v))
+                if isinstance(v, (dict, list)):
+                    stack.append((v, f"{where}/{i}", False))
+    return None
+
+
+# Contexts for the external-$ref walk. A context says what kind of OpenAPI object a node is, so a
+# key such as "default", "example" or "x-rate-limit" is read as a keyword only where it is one,
+# and as a name where the parent is a map of named objects.
+C_ROOT = "root"                  # OpenAPI / Swagger root
+C_MAP_PATH = "map_path"          # paths, webhooks, components.pathItems: path -> Path Item
+C_PATH_ITEM = "path_item"
+C_OPERATION = "operation"
+C_LIST_PARAM = "list_param"      # parameters: [Parameter]
+C_PARAM = "param"                # Parameter or Header Object
+C_MAP_RESPONSE = "map_response"  # responses: status code / "default" -> Response
+C_RESPONSE = "response"
+C_MAP_MEDIA = "map_media"        # content: media type -> Media Type
+C_MEDIA = "media"
+C_MAP_EXAMPLE = "map_example"    # examples: name -> Example Object (or a Reference)
+C_EXAMPLE = "example_object"
+C_MAP_HEADER = "map_header"      # headers: name -> Header
+C_MAP_LINK = "map_link"          # links: name -> Link
+C_MAP_CALLBACK = "map_callback"  # callbacks: name -> Callback (map expression -> Path Item)
+C_MAP_ENCODING = "map_encoding"  # encoding: property name -> Encoding
+C_ENCODING = "encoding"
+C_REQUEST_BODY = "request_body"
+C_SCHEMA = "schema"
+C_MAP_SCHEMA = "map_schema"      # properties, $defs, components.schemas, Swagger definitions, ...
+C_LIST_SCHEMA = "list_schema"    # allOf, oneOf, anyOf, prefixItems
+C_COMPONENTS = "components"
+C_MAP_GENERIC = "map_generic"    # other maps of named objects (securitySchemes, Swagger parameters...)
+C_LITERAL = "literal"            # sample data: example, default, const, enum, x-* values
+C_ANY = "any"                    # unknown position: scan, and treat children as unknown too
+
+_ROOT_KEYS = {"paths": C_MAP_PATH, "webhooks": C_MAP_PATH, "components": C_COMPONENTS,
+              "definitions": C_MAP_SCHEMA, "parameters": C_MAP_GENERIC, "responses": C_MAP_RESPONSE}
+_COMPONENT_KEYS = {"schemas": C_MAP_SCHEMA, "responses": C_MAP_RESPONSE, "parameters": C_MAP_GENERIC,
+                   "examples": C_MAP_EXAMPLE, "requestBodies": C_MAP_GENERIC, "headers": C_MAP_HEADER,
+                   "securitySchemes": C_MAP_GENERIC, "links": C_MAP_LINK, "callbacks": C_MAP_CALLBACK,
+                   "pathItems": C_MAP_PATH}
+_PATH_ITEM_KEYS = {**{m: C_OPERATION for m in METHODS}, "parameters": C_LIST_PARAM}
+_OPERATION_KEYS = {"parameters": C_LIST_PARAM, "requestBody": C_REQUEST_BODY, "responses": C_MAP_RESPONSE,
+                   "callbacks": C_MAP_CALLBACK}
+_PARAM_KEYS = {"schema": C_SCHEMA, "content": C_MAP_MEDIA, "example": C_LITERAL, "examples": C_MAP_EXAMPLE}
+_RESPONSE_KEYS = {"headers": C_MAP_HEADER, "content": C_MAP_MEDIA, "links": C_MAP_LINK,
+                  "schema": C_SCHEMA, "examples": C_LITERAL}  # Swagger 2.0 response "examples" is sample data
+_MEDIA_KEYS = {"schema": C_SCHEMA, "example": C_LITERAL, "examples": C_MAP_EXAMPLE, "encoding": C_MAP_ENCODING}
+_REQUEST_BODY_KEYS = {"content": C_MAP_MEDIA}
+_ENCODING_KEYS = {"headers": C_MAP_HEADER}
+_SCHEMA_MAP_KEYS = {"properties", "patternProperties", "dependentSchemas", "definitions", "$defs",
+                    "dependentRequired"}
+_SCHEMA_LIST_KEYS = {"allOf", "oneOf", "anyOf", "prefixItems"}
+_SCHEMA_KEYS = {"items", "additionalItems", "additionalProperties", "unevaluatedProperties", "unevaluatedItems",
+                "not", "if", "then", "else", "contains", "propertyNames", "contentSchema"}
+_SCHEMA_LITERAL_KEYS = {"example", "examples", "default", "const", "enum"}
+_MAP_VALUES = {C_MAP_PATH: C_PATH_ITEM, C_MAP_RESPONSE: C_RESPONSE, C_MAP_MEDIA: C_MEDIA,
+               C_MAP_EXAMPLE: C_EXAMPLE, C_MAP_HEADER: C_PARAM, C_MAP_CALLBACK: C_MAP_PATH,
+               C_MAP_ENCODING: C_ENCODING, C_MAP_SCHEMA: C_SCHEMA, C_MAP_LINK: C_ANY, C_MAP_GENERIC: C_ANY}
+_KEY_TABLES = {C_ROOT: _ROOT_KEYS, C_COMPONENTS: _COMPONENT_KEYS, C_PATH_ITEM: _PATH_ITEM_KEYS,
+               C_OPERATION: _OPERATION_KEYS, C_PARAM: _PARAM_KEYS, C_RESPONSE: _RESPONSE_KEYS,
+               C_MEDIA: _MEDIA_KEYS, C_REQUEST_BODY: _REQUEST_BODY_KEYS, C_ENCODING: _ENCODING_KEYS}
+
+
+def _child_context(ctx: str, key: str, value) -> str:
+    """Context of dict key 'key' (with its value) inside a node of context 'ctx'."""
+    if ctx == C_LITERAL:
+        return C_LITERAL
+    if ctx in _MAP_VALUES:
+        # Do not skip "x-" keys here: in a map of named objects the key is a name, and a header or
+        # schema may be called "x-rate-limit". Scanning an extension stored beside the names can
+        # only add a report, never hide one.
+        return _MAP_VALUES[ctx]
+    if ctx == C_EXAMPLE:
+        return C_LITERAL if key == "value" or key.startswith("x-") else C_ANY
+    if ctx == C_SCHEMA:
+        if key in _SCHEMA_MAP_KEYS:
+            return C_MAP_SCHEMA
+        if key in _SCHEMA_LIST_KEYS:
+            return C_LIST_SCHEMA
+        if key in _SCHEMA_KEYS:
+            return C_LIST_SCHEMA if key in ("items", "additionalItems") and isinstance(value, list) else C_SCHEMA
+        if key in _SCHEMA_LITERAL_KEYS or key.startswith("x-"):
+            return C_LITERAL
+        return C_ANY
+    table = _KEY_TABLES.get(ctx)
+    if table is not None and key in table:
+        return table[key]
+    if key.startswith("x-"):
+        return C_LITERAL
+    return C_ANY
+
+
+def external_refs(doc) -> list[str]:
+    """Every $ref that points outside this document (another file or a URL), with its location.
+
+    The walk is context-aware: it knows whether a node is the root, a map of named objects
+    (paths, responses, components.schemas, headers, callbacks, links, encoding, examples, ...),
+    a schema, an Example Object, or literal sample data. Literal data is not searched: example,
+    default, const and enum values, schema examples, x-* extension values, Swagger 2.0 response
+    examples, and the "value" of an Example Object. Names in a map of named objects are just
+    names, so a response "default", a schema called "example" or a header "x-rate-limit" is
+    still searched, and so is an examples-map entry called "value". Unknown positions are
+    scanned too: when unsure, a $ref is reported rather than missed.
+    Each container is scanned once per context, so shared YAML aliases stay fast, while an
+    object reused both as sample data and as a schema is still checked where it is a schema.
+    """
+    found, seen = [], set()
+    stack = [(doc, "", C_ROOT)]
+    while stack:
+        node, where, ctx = stack.pop()
+        if ctx == C_LITERAL or not isinstance(node, (dict, list)):
+            continue
+        if (id(node), ctx) in seen:
+            continue  # already scanned in this context (load() rejects cyclic documents before this)
+        seen.add((id(node), ctx))
+        if isinstance(node, list):
+            if ctx == C_LIST_PARAM:
+                item_ctx = C_PARAM
+            elif ctx == C_LIST_SCHEMA:
+                item_ctx = C_SCHEMA
+            else:
+                item_ctx = C_ANY
+            for i, v in enumerate(node):
+                stack.append((v, f"{where}/{i}", item_ctx))
+            continue
+        ref = node.get("$ref")
+        if isinstance(ref, str) and not is_internal_ref(ref):
+            found.append(f"{where or '/'}: {ref}")
+        for k, v in node.items():
+            stack.append((v, f"{where}/{k}", _child_context(ctx, str(k), v)))
     return sorted(found)
 
 
@@ -110,6 +258,11 @@ def load(path: Path):
         sys.exit("Missing 'openapi' (3.x) or 'swagger' (2.0) root field.")
     if not isinstance(doc.get("paths"), dict):
         sys.exit("Spec has no 'paths' object.")
+    cyc = find_cycle(doc)
+    if cyc is not None:
+        sys.exit(f"Spec contains a circular reference: the value at '{cyc}' contains itself, "
+                 "for example through a YAML alias that points back to an enclosing object or list. "
+                 "Remove the cycle (inline or restructure that part) and run the audit again.")
     ext = external_refs(doc)
     if ext:
         shown = "; ".join(ext[:5]) + (f"; and {len(ext) - 5} more" if len(ext) > 5 else "")
@@ -118,10 +271,22 @@ def load(path: Path):
     return doc, raw
 
 
+def is_internal_ref(ref: str) -> bool:
+    """True for a reference to this document: '#/...' pointer, '#' or '' (both mean the whole current document)."""
+    return ref == "" or ref.startswith("#")
+
+
 def resolve(doc, obj, seen=None):
     seen = seen or set()
     while isinstance(obj, dict) and isinstance(obj.get("$ref"), str):
         ref = obj["$ref"]
+        if ref in ("", "#"):
+            # Empty URI reference (or '#') = the current document itself (RFC 3986, sections 4.4 and 5.4).
+            if ref in seen:
+                return {}
+            seen.add(ref)
+            obj = doc
+            continue
         if not ref.startswith("#/") or ref in seen:
             return {}
         seen.add(ref)
@@ -161,8 +326,17 @@ def simplify(doc, schema, depth=0, _path=frozenset()):
                 merged["properties"].update(ss["properties"])
             if isinstance(ss.get("required"), list):
                 merged["required"].extend(ss["required"])
+        # Properties and required declared beside the allOf belong to the same schema: keep them too.
+        if isinstance(schema.get("properties"), dict):
+            merged["properties"].update({k: simplify(doc, v, depth + 1, _path | {id(schema)})
+                                         for k, v in list(schema["properties"].items())[:25]})
+        if isinstance(schema.get("required"), list):
+            merged["required"].extend(schema["required"][:25])
+        merged["required"] = list(dict.fromkeys(merged["required"]))
         if not merged["required"]:
             del merged["required"]
+        if schema.get("description"):
+            merged["description"] = re.sub(r"\s+", " ", str(schema["description"])).strip()[:200]
         return merged
     out = {}
     if schema.get("type"):
@@ -235,8 +409,17 @@ def operations(doc, prefix):
             props, required = {}, []
             body_schema = None
             plist = op.get("parameters") if isinstance(op.get("parameters"), list) else []
+            # An operation-level parameter overrides a path-level parameter with the same name and
+            # location (OpenAPI), so keep only the effective one, including its "required" flag.
+            effective = {}
             for p_raw in list(path_params) + plist:
                 p = resolve(doc, p_raw)
+                key = (str(p.get("name")), p.get("in"))
+                if key in effective and any(p_raw is q for q in plist):
+                    effective[key] = p
+                elif key not in effective:
+                    effective[key] = p
+            for p in effective.values():
                 if not p.get("name") or p.get("in") in ("header", "cookie"):
                     continue
                 if p.get("in") == "body" and p.get("schema"):
@@ -258,21 +441,28 @@ def operations(doc, prefix):
                     body_schema = jc["schema"]
             if body_schema is not None:
                 bs = simplify(doc, body_schema)
-                if (bs.get("type") == "object" and isinstance(bs.get("properties"), dict) and len(bs["properties"]) <= 12
-                        and any(snake(fk) in props for fk in bs["properties"])):
-                    # A body field has the same name as a path/query parameter: keep the body nested
-                    # so neither schema is overwritten in the token estimate.
+
+                def nested_body_key():
+                    # First free name among body, request_body, request_request_body, ...
                     key = "body"
                     while key in props:
                         key = "request_" + key
-                    props[key] = bs
-                elif bs.get("type") == "object" and isinstance(bs.get("properties"), dict) and len(bs["properties"]) <= 12:
-                    for fk, fv in bs["properties"].items():
-                        props[snake(fk)] = fv
-                    for rq in bs.get("required") or []:
-                        required.append(snake(rq))
+                    return key
+
+                if bs.get("type") == "object" and isinstance(bs.get("properties"), dict) and len(bs["properties"]) <= 12:
+                    names = [snake(fk) for fk in bs["properties"]]
+                    if len(set(names)) != len(names) or any(n in props for n in names):
+                        # A body field has the same name as a path/query parameter, or two body fields
+                        # normalize to the same argument name (fooBar and foo_bar): keep the body nested
+                        # so no schema is overwritten in the token estimate.
+                        props[nested_body_key()] = bs
+                    else:
+                        for fk, fv in bs["properties"].items():
+                            props[snake(fk)] = fv
+                        for rq in bs.get("required") or []:
+                            required.append(snake(rq))
                 else:
-                    props["body"] = bs
+                    props[nested_body_key()] = bs
             summary = op.get("summary") or ""
             desc = re.sub(r"\s+", " ", str(summary or op.get("description") or f"{m.upper()} {path}")).strip()[:260]
             input_schema = {"type": "object", "properties": props}
@@ -420,21 +610,39 @@ def audit(path: Path, budget: int):
     }
 
 
+_MD_SPECIAL = re.compile(r"([\\`*_{}\[\]()#+\-.!|<>~&])")
+
+
+def md_text(v) -> str:
+    """Spec-derived text as plain Markdown text: one line, with Markdown and HTML characters escaped."""
+    one_line = re.sub(r"\s+", " ", str(v)).strip()
+    return _MD_SPECIAL.sub(r"\\\1", one_line)
+
+
+def md_code(v) -> str:
+    """Spec-derived text inside a code span, using a backtick fence longer than any run inside it."""
+    one_line = re.sub(r"\s+", " ", str(v)).strip().replace("|", "\\|")
+    longest = max((len(m) for m in re.findall(r"`+", one_line)), default=0)
+    fence = "`" * (longest + 1)
+    pad = " " if one_line.startswith("`") or one_line.endswith("`") else ""
+    return f"{fence}{pad}{one_line}{pad}{fence}"
+
+
 def markdown(r) -> str:
     n, c = r["naive"], r["curated_draft"]
     t = r["by_tier"]
-    L = [f"# MCP readiness audit: {r['title']} {r['version']}".rstrip(), ""]
-    L.append(f"- Spec: {code(r['spec'])} (sha256 {code(r['sha256'][:16] + '...')}, {round(r['spec_bytes'] / 1024)} KB, {r['spec_version']})")
-    L.append(f"- Base URL: {r['base_url']}")
+    L = [f"# MCP readiness audit: {md_text(r['title'])} {md_text(r['version'])}".rstrip(), ""]
+    L.append(f"- Spec: {md_code(r['spec'])} (sha256 {code(r['sha256'][:16] + '...')}, {round(r['spec_bytes'] / 1024)} KB, {md_text(r['spec_version'])})")
+    L.append(f"- Base URL: {md_code(r['base_url'])}")
     L.append(f"- Operations: **{r['operations']}** ({t['read']} read / {t['write']} write / {t['destructive']} destructive by HTTP method)")
     L.append(f"- Studio readiness score: **{r['readiness']['score']}/100 (grade {r['readiness']['grade']})**")
     L += ["", "| Readiness check | Points | Detail |", "|---|---|---|"]
     for ch in r["readiness"]["checks"]:
-        L.append(f"| {ch['label']} | {ch['points']}/{ch['max']} | {ch['detail']} |")
+        L.append(f"| {ch['label']} | {ch['points']}/{ch['max']} | {md_text(ch['detail'])} |")
     L += ["", "## Auth schemes"]
     if r["auth_schemes"]:
         for a in r["auth_schemes"]:
-            L.append(f"- {code(a['name'])}: {a['kind']}")
+            L.append(f"- {md_code(a['name'])}: {md_text(a['kind'])}")
     else:
         L.append("- None declared in the spec. Confirm how the API authenticates before generating a server.")
     if any(a["kind"].startswith("oauth2") for a in r["auth_schemes"]):
@@ -450,10 +658,10 @@ def markdown(r) -> str:
     if r["noise_buckets"]:
         L += ["", "Operations that are often noise for agents: " + ", ".join(f"{k} {v}" for k, v in sorted(r["noise_buckets"].items())) + "."]
     if r["largest_naive_tools"]:
-        L += ["", "Largest naive tool definitions: " + ", ".join(f"{code(x['tool'])} (~{x['est_tokens']} tokens)" for x in r["largest_naive_tools"]) + "."]
+        L += ["", "Largest naive tool definitions: " + ", ".join(f"{md_code(x['tool'])} (~{x['est_tokens']} tokens)" for x in r["largest_naive_tools"]) + "."]
     L += ["", f"## Curated draft selection ({c['tools']} tools)", "", "| Tool | Operation | Tier | Heuristic |", "|---|---|---|---|"]
     for s in c["selection"]:
-        L.append(f"| {code(s['tool'])} | {s['op']} | {s['tier']} | {s['score']} |")
+        L.append(f"| {md_code(s['tool'])} | {md_text(s['op'])} | {s['tier']} | {s['score']} |")
     L += ["", "Next: review this selection with the user, then generate the server with mcpgen or the free Studio at https://shipofficial.dev/app/."]
     return "\n".join(L) + "\n"
 
