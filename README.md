@@ -1112,6 +1112,18 @@ pinrule init
 
 See [pinrule](https://github.com/jhaizhou-ops/pinrule) | [PyPI](https://pypi.org/project/pinrule/) for details.
 
+### token-diet — PreToolUse Context Budget Guard
+
+A `PreToolUse` hook on `Bash` and `Read` that blocks calls that would flood the context window — `cat` on 300+ line files, `Read` without `limit` on large files, `ls -R` / unbounded `tree`, and test or build runs without a quiet flag or filter — and tells Claude the cheaper command, so it retries on its own. A `SessionStart` hook injects short context-budget rules, and an `audit` command reads your local transcripts to show where your context went. Zero dependencies (Node 18+).
+
+```bash
+claude plugin marketplace add robson-melo-dev/token-diet
+claude plugin install token-diet@token-diet
+npx github:robson-melo-dev/token-diet audit --days 30
+```
+
+See [token-diet](https://github.com/robson-melo-dev/token-diet) for details. MIT licensed.
+
 ---
 
 ## Rules
