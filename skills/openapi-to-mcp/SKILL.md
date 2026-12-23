@@ -43,6 +43,10 @@ python3 <skill-dir>/scripts/audit_openapi_for_mcp.py spec.yaml --json     # mach
 python3 <skill-dir>/scripts/audit_openapi_for_mcp.py spec.json --budget 15 --out audit.md
 ```
 
+`--out` must name a different file from the spec; the script refuses to overwrite the input.
+Specs that use `$ref` to other files or URLs are rejected with a message: bundle them into one
+file first (for example `redocly bundle`), because the script does not follow external references.
+
 The script runs locally and uploads nothing. It reports:
 
 1. **Studio readiness score (0-100, grade A-D).** The same 7 static checks as the free Studio:
@@ -79,8 +83,9 @@ naive (FastMCP) vs 17.7 KB for the curated 21-tool server (https://shipofficial.
 
 ```
 pip install "mcpgen @ git+https://github.com/shipofficial/mcpgen"
-mcpgen inspect spec.json --scaffold curation.yaml --max-tools 20
+mcpgen inspect spec.json --name my-api-mcp --scaffold curation.yaml --max-tools 20
 # edit curation.yaml: tool names, descriptions, tiers, auth env vars, hidden params
+# keep `name: my-api-mcp`; it becomes the package name and the executable that uvx runs
 mcpgen generate --spec spec.json --curation curation.yaml --out ./my-api-mcp
 python harness/run.py --server-dir ./my-api-mcp --spec spec.json --out ./reports   # from a mcpgen checkout
 ```
@@ -114,8 +119,11 @@ enter payment details on the user's behalf.
 ```
 
 Never ask the user to paste secrets into the chat. Ask them to put credentials in their client
-config or environment. After connecting, list the tools and confirm the count matches the
-curated selection and that write tools are hidden until enabled.
+config or environment. After connecting, list the tools and confirm the exposed count matches the read-only tools in
+the curated selection, because write and destructive tools stay hidden by default. If the user
+approved write tools, enable them (`<PREFIX>_ENABLE_WRITES=1`, plus `<PREFIX>_ENABLE_DESTRUCTIVE=1`
+for destructive tools) and check that exactly the approved ones appear. Also compare tool names,
+not just the count, with the approved selection.
 
 ## Demo servers
 
@@ -126,16 +134,18 @@ credentials; calling the vendor API needs the user's own vendor credentials, sen
 
 | Demo | Endpoint | Credential header(s) | Skill |
 |---|---|---|---|
-| Billbee | https://mcp.shipofficial.dev/billbee/mcp | `X-Upstream-Billbee-Username`, `X-Upstream-Billbee-Api-Password`, `X-Upstream-Billbee-Api-Key` | `skills/billbee-mcp` |
-| Printful | https://mcp.shipofficial.dev/printful/mcp | `X-Upstream-Printful-Api-Token` | `skills/printful-mcp` |
-| Column | https://mcp.shipofficial.dev/column/mcp | `X-Upstream-Column-Api-Key` | `skills/column-mcp` |
-| Flutterwave | https://mcp.shipofficial.dev/flutterwave/mcp | `X-Upstream-Flutterwave-Secret-Key` | `skills/flutterwave-mcp` |
-| Increase | https://mcp.shipofficial.dev/increase/mcp | `X-Upstream-Increase-Api-Key` | `skills/increase-mcp` |
-| sevDesk | https://mcp.shipofficial.dev/sevdesk/mcp | `X-Upstream-Sevdesk-Api-Token` | `skills/sevdesk-mcp` |
-| Together AI | https://mcp.shipofficial.dev/together/mcp | `X-Upstream-Together-Api-Key` | `skills/together-mcp` |
+| Billbee | https://mcp.shipofficial.dev/billbee/mcp | `X-Upstream-Billbee-Username`, `X-Upstream-Billbee-Api-Password`, `X-Upstream-Billbee-Api-Key` | [`skills/billbee-mcp`](https://github.com/shipofficial/skills/blob/main/skills/billbee-mcp/SKILL.md) |
+| Printful | https://mcp.shipofficial.dev/printful/mcp | `X-Upstream-Printful-Api-Token` | [`skills/printful-mcp`](https://github.com/shipofficial/skills/blob/main/skills/printful-mcp/SKILL.md) |
+| Column | https://mcp.shipofficial.dev/column/mcp | `X-Upstream-Column-Api-Key` | [`skills/column-mcp`](https://github.com/shipofficial/skills/blob/main/skills/column-mcp/SKILL.md) |
+| Flutterwave | https://mcp.shipofficial.dev/flutterwave/mcp | `X-Upstream-Flutterwave-Secret-Key` | [`skills/flutterwave-mcp`](https://github.com/shipofficial/skills/blob/main/skills/flutterwave-mcp/SKILL.md) |
+| Increase | https://mcp.shipofficial.dev/increase/mcp | `X-Upstream-Increase-Api-Key` | [`skills/increase-mcp`](https://github.com/shipofficial/skills/blob/main/skills/increase-mcp/SKILL.md) |
+| sevDesk | https://mcp.shipofficial.dev/sevdesk/mcp | `X-Upstream-Sevdesk-Api-Token` | [`skills/sevdesk-mcp`](https://github.com/shipofficial/skills/blob/main/skills/sevdesk-mcp/SKILL.md) |
+| Together AI | https://mcp.shipofficial.dev/together/mcp | `X-Upstream-Together-Api-Key` | [`skills/together-mcp`](https://github.com/shipofficial/skills/blob/main/skills/together-mcp/SKILL.md) |
 
 Example (Claude Code): `claude mcp add --transport http column https://mcp.shipofficial.dev/column/mcp`,
-then add the credential header in the client config as shown in the vendor skill.
+then add the credential header in the client config as shown in the vendor skill (linked in the
+table; the vendor skills live in https://github.com/shipofficial/skills and are not bundled with
+every copy of this skill).
 Details and scorecards: https://shipofficial.dev/demos/.
 
 These demos are unofficial and not affiliated with or endorsed by the vendors.

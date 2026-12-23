@@ -39,25 +39,83 @@ def code(s) -> str:
     return BT + str(s) + BT
 
 
+def _yaml_loader(yaml):
+    """SafeLoader that keeps scalars JSON-compatible: unquoted dates stay strings and only
+    true/false (any case) are booleans, as in the YAML 1.2 / JSON data model OpenAPI uses."""
+
+    class Loader(yaml.SafeLoader):
+        pass
+
+    Loader.yaml_implicit_resolvers = {
+        ch: [(tag, rx) for tag, rx in resolvers if tag not in ("tag:yaml.org,2002:timestamp", "tag:yaml.org,2002:bool")]
+        for ch, resolvers in yaml.SafeLoader.yaml_implicit_resolvers.items()
+    }
+    Loader.add_implicit_resolver(
+        "tag:yaml.org,2002:bool",
+        re.compile(r"^(?:true|True|TRUE|false|False|FALSE)$"),
+        list("tTfF"),
+    )
+    return Loader
+
+
+def _parse_yaml(text: str):
+    try:
+        import yaml  # type: ignore
+    except ImportError:
+        sys.exit("YAML spec detected but PyYAML is not installed. Run: pip install pyyaml  (or convert the spec to JSON)")
+    try:
+        return yaml.load(text, Loader=_yaml_loader(yaml))
+    except yaml.YAMLError as e:
+        sys.exit(f"Spec is neither valid JSON nor valid YAML: {str(e).splitlines()[0]}")
+
+
+def external_refs(doc) -> list[str]:
+    """Every $ref that points outside this document (another file or a URL), with its location."""
+    found, stack = [], [("", doc)]
+    while stack:
+        where, node = stack.pop()
+        if isinstance(node, dict):
+            ref = node.get("$ref")
+            if isinstance(ref, str) and not ref.startswith("#"):
+                found.append(f"{where or '/'}: {ref}")
+            for k, v in node.items():
+                stack.append((f"{where}/{k}", v))
+        elif isinstance(node, list):
+            for i, v in enumerate(node):
+                stack.append((f"{where}/{i}", v))
+    return sorted(found)
+
+
 def load(path: Path):
     raw = path.read_bytes()
     text = raw.decode("utf-8-sig")
     stripped = text.lstrip()
+    doc = None
     if stripped.startswith("{") or stripped.startswith("["):
-        doc = json.loads(text)
-    else:
+        # A leading brace does not mean JSON: YAML flow mappings start with '{' too.
         try:
-            import yaml  # type: ignore
-        except ImportError:
-            sys.exit("YAML spec detected but PyYAML is not installed. Run: pip install pyyaml  (or convert the spec to JSON)")
-        doc = yaml.safe_load(text)
+            doc = json.loads(text)
+        except json.JSONDecodeError as e:
+            try:
+                import yaml  # type: ignore  # noqa: F401
+            except ImportError:
+                sys.exit(f"Spec starts with '{{' or '[' but is not valid JSON ({e.msg} at line {e.lineno}). "
+                         "If it is flow-style YAML, install PyYAML: pip install pyyaml")
+            doc = _parse_yaml(text)
+    else:
+        doc = _parse_yaml(text)
     if not isinstance(doc, dict):
         sys.exit("Spec is not an object.")
     if not (doc.get("openapi") or doc.get("swagger")):
         sys.exit("Missing 'openapi' (3.x) or 'swagger' (2.0) root field.")
     if not isinstance(doc.get("paths"), dict):
         sys.exit("Spec has no 'paths' object.")
-    return doc, text, len(raw)
+    ext = external_refs(doc)
+    if ext:
+        shown = "; ".join(ext[:5]) + (f"; and {len(ext) - 5} more" if len(ext) > 5 else "")
+        sys.exit(f"Spec uses {len(ext)} external $ref(s) to other files or URLs, which this audit does not follow "
+                 f"({shown}). Bundle the spec into one file first (for example with redocly bundle) and audit the bundled file.")
+    return doc, raw
 
 
 def resolve(doc, obj, seen=None):
@@ -87,16 +145,18 @@ def slugify(s: str) -> str:
     return re.sub(r"-+", "-", re.sub(r"[^a-z0-9]+", "-", s.lower())).strip("-")
 
 
-def simplify(doc, schema, depth=0):
+def simplify(doc, schema, depth=0, _path=frozenset()):
     if not isinstance(schema, dict):
         return {"type": "string"}
     schema = resolve(doc, schema)
     if not schema:
         return {"type": "string"}
+    if id(schema) in _path:
+        return {"type": "object"}  # cycle (e.g. an allOf that refers back to itself)
     if isinstance(schema.get("allOf"), list):
         merged = {"type": "object", "properties": {}, "required": []}
         for sub in schema["allOf"]:
-            ss = simplify(doc, sub, depth + 1)
+            ss = simplify(doc, sub, depth + 1, _path | {id(schema)})
             if isinstance(ss.get("properties"), dict):
                 merged["properties"].update(ss["properties"])
             if isinstance(ss.get("required"), list):
@@ -198,7 +258,15 @@ def operations(doc, prefix):
                     body_schema = jc["schema"]
             if body_schema is not None:
                 bs = simplify(doc, body_schema)
-                if bs.get("type") == "object" and isinstance(bs.get("properties"), dict) and len(bs["properties"]) <= 12:
+                if (bs.get("type") == "object" and isinstance(bs.get("properties"), dict) and len(bs["properties"]) <= 12
+                        and any(snake(fk) in props for fk in bs["properties"])):
+                    # A body field has the same name as a path/query parameter: keep the body nested
+                    # so neither schema is overwritten in the token estimate.
+                    key = "body"
+                    while key in props:
+                        key = "request_" + key
+                    props[key] = bs
+                elif bs.get("type") == "object" and isinstance(bs.get("properties"), dict) and len(bs["properties"]) <= 12:
                     for fk, fv in bs["properties"].items():
                         props[snake(fk)] = fv
                     for rq in bs.get("required") or []:
@@ -308,7 +376,8 @@ def auth_report(doc):
 
 
 def audit(path: Path, budget: int):
-    doc, text, raw_bytes = load(path)
+    doc, raw = load(path)
+    raw_bytes = len(raw)
     title = str((doc.get("info") or {}).get("title") or "API").strip()
     prefix = snake(slugify(title))[:18] or "api"
     ops = operations(doc, prefix)
@@ -330,7 +399,7 @@ def audit(path: Path, budget: int):
     biggest = sorted(ops, key=lambda o: size(tool_def(o)), reverse=True)[:5]
     return {
         "spec": str(path),
-        "sha256": hashlib.sha256(path.read_bytes()).hexdigest(),
+        "sha256": hashlib.sha256(raw).hexdigest(),  # the bytes that were audited, not a second read
         "title": title,
         "version": str((doc.get("info") or {}).get("version") or ""),
         "spec_version": str(doc.get("openapi") or doc.get("swagger")),
@@ -396,11 +465,27 @@ def main():
     ap.add_argument("--json", action="store_true", help="print JSON instead of Markdown")
     ap.add_argument("--out", type=Path, help="also write the Markdown report to this file")
     a = ap.parse_args()
+    if a.budget < 0:
+        ap.error("--budget must be 0 or more")
+    if a.out is not None:
+        try:
+            same = a.out.exists() and a.spec.exists() and a.out.samefile(a.spec)
+        except OSError:
+            same = False
+        if same or a.out.resolve() == a.spec.resolve():
+            ap.error(f"--out {a.out} is the input spec {a.spec}; refusing to overwrite it")
     r = audit(a.spec, a.budget)
     md = markdown(r)
     if a.out:
-        a.out.write_text(md)
-    print(json.dumps(r, indent=1, ensure_ascii=False) if a.json else md)
+        a.out.write_text(md, encoding="utf-8")
+    out_text = json.dumps(r, indent=1, ensure_ascii=False) if a.json else md
+    try:
+        print(out_text)
+    except UnicodeEncodeError:
+        # Non-UTF-8 stdout (e.g. ASCII locale): still emit the report as UTF-8 bytes.
+        sys.stdout.flush()
+        sys.stdout.buffer.write(out_text.encode("utf-8"))
+        sys.stdout.buffer.flush()
 
 
 if __name__ == "__main__":
