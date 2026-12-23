@@ -1678,3 +1678,4 @@ Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines
 ## License
 
 [Apache-2.0](LICENSE) · [Disclaimer](DISCLAIMER.md) · [Project support](SPONSORS.md)
+- [ChargebackDesk](https://github.com/dheerajitbhu/chargebackdesk-plugin) - Official Claude Code plugin, 3 skills, and hosted remote MCP server (`https://app.thechargebackdesk.com/mcp`) for inspecting Stripe chargebacks, gathering evidence answers, and reviewing draft responses.
