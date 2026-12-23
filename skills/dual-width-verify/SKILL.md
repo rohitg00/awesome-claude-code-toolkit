@@ -14,7 +14,34 @@ Run this async snippet in Playwright, Puppeteer, or DevTools console on every mo
 ```js
 (async () => {
   const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-  const step = Math.max(300, Math.floor(window.innerHeight * 0.75));
+  const isVisible = (el) => {
+    const s = getComputedStyle(el);
+    if (s.display === 'none' || s.visibility === 'hidden' || parseFloat(s.opacity) === 0) return false;
+    const r = el.getBoundingClientRect();
+    return r.width > 0 && r.height > 0;
+  };
+  const checkControl = (el) => {
+    const r = el.getBoundingClientRect();
+    if (r.width < 20 || r.height < 20 || r.bottom <= 0 || r.top >= window.innerHeight) return false;
+    const insetX = Math.min(8, r.width * 0.2);
+    const insetY = Math.min(8, r.height * 0.2);
+    const left = Math.max(1, r.left + insetX);
+    const right = Math.min(window.innerWidth - 1, r.right - insetX);
+    const top = Math.max(1, r.top + insetY);
+    const bottom = Math.min(window.innerHeight - 1, r.bottom - insetY);
+    if (bottom <= top || right <= left) return false;
+    const cx = (left + right) / 2;
+    const cy = (top + bottom) / 2;
+    // Sample center + axis midpoints so pill-shaped rounded corners never false-positive.
+    const points = [[cx, cy], [left, cy], [right, cy], [cx, top], [cx, bottom]];
+    return points.some(([px, py]) => {
+      const hit = document.elementFromPoint(px, py);
+      return hit && !el.contains(hit) && !hit.contains(el);
+    });
+  };
+
+  // Scroll through full page height using instant scrolling so lazy images trigger and fixed overlays are tested.
+  const step = Math.max(250, Math.floor(window.innerHeight * 0.5));
   const maxScroll = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
   const positions = [0];
   for (let y = step; y < maxScroll; y += step) positions.push(y);
@@ -22,43 +49,38 @@ Run this async snippet in Playwright, Puppeteer, or DevTools console on every mo
 
   const occludedSet = new Set();
   for (const y of positions) {
-    window.scrollTo(0, y);
-    await sleep(150);
+    window.scrollTo({ top: y, left: 0, behavior: 'instant' });
+    await sleep(100);
     for (const el of document.querySelectorAll('a, button')) {
-      const r = el.getBoundingClientRect();
-      if (r.width < 20 || r.height < 20 || r.bottom <= 0 || r.top >= window.innerHeight) continue;
-      const top = Math.max(1, r.top + 2);
-      const bottom = Math.min(window.innerHeight - 1, r.bottom - 2);
-      const left = Math.max(1, r.left + 2);
-      const right = Math.min(window.innerWidth - 1, r.right - 2);
-      if (bottom <= top || right <= left) continue;
-      const points = [
-        [(left + right) / 2, (top + bottom) / 2],
-        [left, top],
-        [right, top],
-        [left, bottom],
-        [right, bottom],
-      ];
-      const blocked = points.some(([px, py]) => {
-        const hit = document.elementFromPoint(px, py);
-        return hit && !el.contains(hit) && !hit.contains(el);
-      });
-      if (blocked) occludedSet.add(el.textContent?.trim().slice(0, 40) || el.tagName);
+      if (isVisible(el) && checkControl(el)) {
+        occludedSet.add(el.textContent?.trim().slice(0, 40) || el.tagName);
+      }
     }
   }
-  window.scrollTo(0, 0);
+  // Also scroll each interactive control directly to viewport center so scroll-step gaps cannot miss a blocked CTA.
+  for (const el of document.querySelectorAll('a, button')) {
+    if (!isVisible(el)) continue;
+    el.scrollIntoView({ block: 'center', behavior: 'instant' });
+    if (checkControl(el)) {
+      occludedSet.add(el.textContent?.trim().slice(0, 40) || el.tagName);
+    }
+  }
+  window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
 
-  // Wait up to 3s for visible and scrolled images to settle; never treat still-loading images as passed.
+  // Wait up to 3s for visible images to settle; ignore responsive images hidden by CSS at this viewport width.
+  const visibleImages = () => [...document.images].filter((img) => {
+    const s = getComputedStyle(img);
+    if (s.display === 'none' || s.visibility === 'hidden') return false;
+    const r = img.getBoundingClientRect();
+    return r.width > 0 || r.height > 0 || img.offsetParent !== null;
+  });
   const deadline = Date.now() + 3000;
-  while (Date.now() < deadline && [...document.images].some((img) => !img.complete)) {
+  while (Date.now() < deadline && visibleImages().some((img) => !img.complete)) {
     await sleep(100);
   }
-  const brokenImages = [...document.images]
-    .filter((img) => img.complete && img.naturalWidth === 0)
-    .map((img) => img.src);
-  const unresolvedImages = [...document.images]
-    .filter((img) => !img.complete)
-    .map((img) => img.src);
+  const imgs = visibleImages();
+  const brokenImages = imgs.filter((img) => img.complete && img.naturalWidth === 0).map((img) => img.src);
+  const unresolvedImages = imgs.filter((img) => !img.complete).map((img) => img.src);
 
   const overflow = Math.max(0, document.documentElement.scrollWidth - window.innerWidth);
   const h1s = [...document.querySelectorAll('h1')].map((el) => el.textContent?.trim());
