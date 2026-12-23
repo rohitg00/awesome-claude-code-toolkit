@@ -631,7 +631,7 @@ There are 136 bundled agents organized into ten categories. Each agent defines a
 | [agntk](https://github.com/Phoenixrr2113/agntk) | Zero-config AI agent CLI with 20+ tools, persistent memory, Ollama auto-detection, and free tier |
 | [qa-orchestra](https://github.com/Anasss/qa-orchestra) | Multi-agent QA toolkit with 10 specialized agents — orchestrator, environment-manager, functional-reviewer, test-scenario-designer, browser-validator, automation-writer, manual-validator, bug-reporter, release-analyzer, smart-test-selector. Stack-agnostic, output-chained, live validation via Chrome MCP |
 | [Kith](https://github.com/connorhriley/kith) | Local coordination layer for running parallel coding agents at scale (Claude Code, Cursor, Codex): exclusive file claims, worktree adoption with `.env` carryover, port/command locks, verified merges, VS Code/Cursor sidebar, macOS menu bar, and zero-install `npx kith-coord audit` via local SQLite and MCP with no hosted server |
-| [orchplay](https://github.com/stillcuriouscat/orchplay) | One Claude Code agent manages your other coding agents (Claude Code, Codex, omp) in Herdr: hands out tasks, follows up, checks finished work, and asks you only your own decisions on Slack, numbered so you answer from your phone. MIT |
+| [orchplay](https://github.com/stillcuriouscat/orchplay) | One Claude Code agent manages your other coding agents (Claude Code, Codex, omp) in Herdr: hands out tasks, follows up, checks finished work, and asks you only your own decisions on Slack, numbered so you answer from your phone. By [stillcuriouscat](https://github.com/stillcuriouscat). MIT |
 
 ### Using Agents
 
