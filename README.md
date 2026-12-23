@@ -1205,6 +1205,7 @@ Enable only the servers you need: merge their `mcpServers` entries into your pro
 | SEO Research | [`seobyagents.json`](mcp-configs/seobyagents.json) | SeoByAgents keyword, SERP and AI-visibility research; OAuth, activated account and paid credits required ([setup](https://seobyagents.com/docs)) |
 | Social Publishing | [`social-publishing.json`](mcp-configs/social-publishing.json) | [Zumpo](https://zumpo.io/mcp) public API docs and OAuth 2.1 workspace with browser approval for changes |
 | 3D Rendering | [`3d-rendering.json`](mcp-configs/3d-rendering.json) | BlenderAPI remote Cycles GPU rendering that uploads .blend scenes with quotes and hard spend caps |
+| AI Phone Receptionist | [`skipcalls.json`](mcp-configs/skipcalls.json) | [SkipCalls](https://github.com/cail-io/skipcalls-agent-skills): hosted AI phone receptionist MCP server (`https://be.skipcalls.com/mcp`, OAuth 2.1) for managing calls, transcripts, SMS, calendar bookings, transfers, and webhooks (paid plan, 7-day trial on Starter monthly) |
 
 The [FLUX MCP source](https://github.com/AceDataCloud/FluxMCP) documents the `uvx` setup and usage. Export the application API key in the environment that launches Claude Code so it can expand `${ACEDATACLOUD_API_TOKEN}` from the sample configuration.
 
