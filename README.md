@@ -48,7 +48,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 - [Plugins](#plugins) (340 listed)
 - [Agents](#agents) (136 bundled)
-- [Skills](#skills) (44 bundled) and [Community Skills](#community-skills) (186 listed)
+- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (186 listed)
 - [Commands](#commands) (42)
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
@@ -648,7 +648,7 @@ Use `~/.claude/agents/` instead to make it available across your projects. [Suba
 
 ## Skills
 
-Browse the [skills directory](skills/) for all 44 bundled skills. Each folder contains a `SKILL.md` that you can read before installing it.
+Browse the [skills directory](skills/) for all 46 bundled skills. Each folder contains a `SKILL.md` that you can read before installing it.
 
 | Skill | Directory | What It Teaches |
 |-------|-----------|-----------------|
@@ -693,6 +693,8 @@ Browse the [skills directory](skills/) for all 44 bundled skills. Each folder co
 | Onboard Repo | `skills/onboard-repo/` | One-pass repo onboarding: stack, entry points, layer map, conventions, risks, smallest test gate — before any edits |
 | anywrite | `skills/anywrite/` | Drive Anytype from the CLI — objects, properties, tags, types, lists, files, chat, search across all 52 local-API endpoints |
 | url-to-markdown | `skills/url-to-markdown/` | Read public webpages as clean Markdown for LLM context through the ReplyNodes read-only endpoint. |
+| Dual-Width Verify | `skills/dual-width-verify/` | Deterministic 1440px desktop & 390px mobile DOM/visual audit (overflow, headings, images, multi-point occlusion, focus) |
+| SaaS Pricing to Signup | `skills/saas-pricing-to-signup/` | Single-source pricing tiers, monthly/annual toggle URL handoffs, validation, and mobile tap-target checks |
 
 ### Installing Skills
 
