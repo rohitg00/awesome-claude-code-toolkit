@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "marly-studio": {
+      "type": "http",
+      "url": "https://marly.studio/api/mcp",
+      "headers": {
+        "Authorization": "Bearer ${MARLY_STUDIO_API_TOKEN}"
+      },
+      "description": "Turn Twitch/Kick VODs and uploaded videos into captioned 9:16 vertical clips at source FPS up to 60. 10 tools and 2 resources (URL import for supported non-YouTube sources, single/multipart file upload, job status, and clip results). Free weekly source hours (3h/week with Google sign-in; free exports carry a watermark). Create a scoped bearer token at https://marly.studio/settings."
+    }
+  }
+}
