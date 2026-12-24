@@ -56,7 +56,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [MCP Configs](#mcp-configs) (42)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
-- [Companion Apps & GUIs](#companion-apps--guis) (153)
+- [Companion Apps & GUIs](#companion-apps--guis) (154)
 - [Ecosystem](#ecosystem) (204)
 - [Setup](#setup)
 - [Resources](#resources) (21)
@@ -1554,6 +1554,7 @@ GitHub projects are ordered by stars; entries without a GitHub repository follow
 | [Shabash](https://shabash.tech) | — | Free Mac app that lists every Claude Code, Codex and Cursor session, waiting ones first, and gives each agent your team's standards. |
 | [Kanban Pro](https://goodguyapps.com/) | — | Free, closed-source, local-first Markdown project manager for macOS, Windows and Linux. Every ticket is a Markdown file; per-ticket terminals run Claude Code, Codex and other agent CLIs, columns can hand a card to an agent and move it on when the agent finishes (Plan → Build → Review), and a bundled `kp` CLI and MCP server work the same board. No account |
 | [Pocket Screen](https://lp.toybird.com/en/pocket-screen/) | — | macOS utility by Toybird Labs. Its AI Monitor keeps selected Claude Code and Codex conversations visible in resizable, always-on-top Reference Views, helping users follow agent progress and notice when input is needed while working in other apps. Read-only views; replies are made in the original app. Free to try, with optional lifetime or monthly upgrades. |
+| [Tenslo Code](https://tenslo.com/code) | — | Desktop app for macOS, Windows and Linux that runs Claude Code, Codex and other coding agents side by side, each in its own git worktree, and shows which one needs an answer. Free, closed source, no account |
 
 ---
 
