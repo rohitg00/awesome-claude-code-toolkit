@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "patchguard": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "github:zaca-afk/patchguard#616fe85ebc3aa5ff9e897aeb5a2fad0bf6cd402c",
+        "mcp"
+      ],
+      "description": "Zero-dependency offline stdio MCP server (PatchGuard v0.2.2; 5 tools, 25 deterministic rules) for auditing Supabase SQL RLS migrations, Edge Functions (config.toml aware), offline JWT service_role decoding, Next.js auth/webhooks/IDOR, and MCP JSON configs with zero network calls or telemetry."
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "exhibitview": {
+      "type": "http",
+      "url": "https://mcp.exhibitview.net/public/mcp",
+      "description": "ExhibitView Legaltech Intelligence: read-only search of sourced legaltech funding rounds, acquisitions and legal conferences. No account or API key."
+    }
+  }
+}
