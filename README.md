@@ -1437,6 +1437,7 @@ GitHub projects are ordered by stars; entries without a GitHub repository follow
 | [AgentGrid](https://agentgrid.sh) | — | Infinite zoomable canvas desktop app (Electron, macOS/Linux/Windows) for orchestrating multiple Claude Code agents in parallel. A master orchestrator pane spawns role-based workers (builder, QA, reviewer) over an MCP tool surface, each in its own git worktree. Integrated terminals and Playwright-driven browser panes live on the same canvas. Also runs the OpenAI Codex SDK. Free tier available |
 | [Shabash](https://shabash.tech) | — | Free Mac app that lists every Claude Code, Codex and Cursor session, waiting ones first, and gives each agent your team's standards. |
 | [Bolt](https://github.com/anascherif/bolt) | 1 | Windows hotkey and Claude Code Ctrl+G editor that turns a rough prompt into a structured one without adding requirements; lists every change and replaces secrets with placeholders |
+| [Kanban Pro](https://goodguyapps.com/) | — | Free, closed-source, local-first Markdown project manager for macOS, Windows and Linux. Every ticket is a Markdown file; per-ticket terminals run Claude Code, Codex and other agent CLIs, columns can hand a card to an agent and move it on when the agent finishes (Plan → Build → Review), and a bundled `kp` CLI and MCP server work the same board. No account |
 
 ---
 
