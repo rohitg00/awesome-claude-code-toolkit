@@ -685,6 +685,7 @@ Browse the [skills directory](skills/) for all 46 bundled skills. Each folder co
 | Security Hardening | `skills/security-hardening/` | Input validation, auth patterns, secrets management, CSP |
 | [Prism Scanner](https://github.com/aidongise-cell/prism-scanner) | `pip install prism-scanner` | Agent skill/plugin/MCP security scanner — 39+ rules, AST taint tracking, A-F grading |
 | [mocktrap](https://github.com/realUdachnik/mocktrap) | `skills/mocktrap/` | Block fake green tests (skips, self-mocks, weak asserts) via local Rust AST + `--mutate` Stop-Hook |
+| [Slop Gate Lite](https://github.com/NorthlineSystems/slop-gate-lite) | `skills/slop-gate-lite/` | Offline pre-merge check for AI-written git diffs: hallucinated imports, debug leftovers, truncation placeholders, and oversized diffs |
 | DevOps Automation | `skills/devops-automation/` | Infrastructure as code, GitOps, monitoring, incident response |
 | Continuous Learning | `skills/continuous-learning/` | Session summaries, learning logs, pattern extraction |
 | React Patterns | `skills/react-patterns/` | Hooks, server components, suspense, error boundaries |
