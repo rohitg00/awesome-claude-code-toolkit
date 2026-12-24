@@ -1554,6 +1554,7 @@ GitHub projects are ordered by stars; entries without a GitHub repository follow
 | [Shabash](https://shabash.tech) | — | Free Mac app that lists every Claude Code, Codex and Cursor session, waiting ones first, and gives each agent your team's standards. |
 | [Kanban Pro](https://goodguyapps.com/) | — | Free, closed-source, local-first Markdown project manager for macOS, Windows and Linux. Every ticket is a Markdown file; per-ticket terminals run Claude Code, Codex and other agent CLIs, columns can hand a card to an agent and move it on when the agent finishes (Plan → Build → Review), and a bundled `kp` CLI and MCP server work the same board. No account |
 | [Pocket Screen](https://lp.toybird.com/en/pocket-screen/) | — | macOS utility by Toybird Labs. Its AI Monitor keeps selected Claude Code and Codex conversations visible in resizable, always-on-top Reference Views, helping users follow agent progress and notice when input is needed while working in other apps. Read-only views; replies are made in the original app. Free to try, with optional lifetime or monthly upgrades. |
+| [Pushary](https://pushary.com/docs/agents/guides/claude-code) | — | iPhone and Android app that lets you answer Claude Code when you are away from the keyboard. Hooks send each permission it stops on to your lock screen. Miss the push and Pushary can call your phone number, read the request aloud and take a spoken yes or no. Also works with Codex, Gemini CLI, Cursor and others. Paid, 3-day trial |
 
 ---
 
