@@ -4,6 +4,11 @@
       "type": "http",
       "url": "https://www.adspy.sh/mcp",
       "description": "Hosted Adspy MCP server (adspy.sh) for researching brands' public Meta and Google ads and their organic TikTok, YouTube and Instagram posts from Claude Code, Codex or another MCP client. OAuth sign-in in the browser; a paid Adspy plan is needed (from $19 a month, 3-day trial with a card). Not affiliated with AdSpy (adspy.com)."
+    },
+    "improvado": {
+      "type": "http",
+      "url": "https://ai.improvado.io/experimental/agent/api/mcp-customer/v1/invoke/",
+      "description": "Hosted Improvado MCP server for querying connected advertising, web analytics and CRM data to compare campaign performance across channels. Requires an Improvado account and OAuth sign-in. If you use a different Improvado sign-in domain, replace ai.improvado.io with that domain and keep the path."
     }
   }
 }
