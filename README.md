@@ -57,7 +57,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
 - [Companion Apps & GUIs](#companion-apps--guis) (134)
-- [Ecosystem](#ecosystem) (185)
+- [Ecosystem](#ecosystem) (187)
 - [Setup](#setup)
 - [Resources](#resources) (17)
 - [Related Awesome Lists](#related-awesome-lists) (13)
@@ -1621,6 +1621,9 @@ Notable projects, directories, and resources across the Claude Code ecosystem. G
 | [veselo-ai](https://github.com/KOLAYDER69/veselo-ai) | 0 | OpenAI-compatible AI API gateway & remote Streamable HTTP MCP server (`https://veselo.ai/mcp`) giving Claude Code, Cursor, and Cline access to 205 text, image, video, TTS, STT, and music models under one pay-as-you-go balance. Zero-dep CLI & Python SDK, MIT. Docs: [veselo.ai/docs/mcp](https://veselo.ai/docs/mcp) |
 | [Memory Cloud](https://github.com/DomiAi2026/memory-cloud) | 0 | Cross-Agent shared cloud memory layer (MCP server and CLI) for Claude Code, Codex, Cursor and other AI Agents |
 | [claude-code-md-color](https://github.com/LetitiaChan/claude-code-md-color) | 0 | Claude Code terminal plugin that colors `**bold**` (`#f38ba8` pink) and `` `inline code` `` (`#a6e3a1` green) in `AssistantMessage` replies using the Catppuccin Mocha palette (matching Codex TUI), while falling back to the native Markdown renderer for code blocks, tables, headings, and links. TypeScript, MIT. |
+| [Byheart](https://github.com/pzzaworks/byheart) | 0 | Tells code a coding agent looked up from code it wrote from memory, and checks the remembered imports against the installed packages. |
+| [Trodden](https://github.com/pzzaworks/trodden) | 0 | Reads coding agent session logs, finds the files agents looked for and never found, and writes signs to the real ones for the next session. |
+| [Unsaid](https://github.com/pzzaworks/unsaid) | 0 | Gives one prompt to several coding agents, or to one agent several times, and lists the decisions the prompt left open. |
 | [claude-code-cheat-sheet](https://cc.storyfox.cz/) | — | Complete one-page printable reference — all shortcuts, commands, CLI flags, MCP config, memory, skills, agents. Auto-updated daily from official docs. [EN](https://cc.storyfox.cz/) · [ZH](https://cc.storyfox.cz/zh/) · [JA](https://cc.storyfox.cz/jp/) · [KO](https://cc.storyfox.cz/kr/) |
 | [Not Human Search MCP](https://nothumansearch.ai/) | — | Agent-first search engine for AI-accessible tools — 9,000+ sites indexed. Search by category, check agentic scores, verify MCP endpoints. MCP server at `nothumansearch.ai/mcp`, REST API at `/api/v1/search`. Go. |
 | [AI Dev Jobs MCP](https://aidevboard.com/) | — | AI/ML job board with 5,200+ roles across 260+ companies. Search jobs, filter by tags/salary/location, post listings programmatically. MCP server at `aidevboard.com/mcp`, REST API at `/api/v1/jobs`. Go. |
