@@ -56,7 +56,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [MCP Configs](#mcp-configs) (30)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
-- [Companion Apps & GUIs](#companion-apps--guis) (133)
+- [Companion Apps & GUIs](#companion-apps--guis) (134)
 - [Ecosystem](#ecosystem) (184)
 - [Setup](#setup)
 - [Resources](#resources) (17)
