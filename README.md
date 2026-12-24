@@ -57,7 +57,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
 - [Companion Apps & GUIs](#companion-apps--guis) (134)
-- [Ecosystem](#ecosystem) (184)
+- [Ecosystem](#ecosystem) (185)
 - [Setup](#setup)
 - [Resources](#resources) (17)
 - [Related Awesome Lists](#related-awesome-lists) (13)
@@ -1507,6 +1507,7 @@ Notable projects, directories, and resources across the Claude Code ecosystem. G
 | [vibe-replay](https://github.com/tuo-lei/vibe-replay) | 40 | Turn AI coding sessions into shareable, interactive HTML replays with animated playback, insights, and PR integration. Supports Claude Code and Cursor. [Website](https://vibe-replay.com) |
 | [Mneme HQ](https://github.com/MnemeHQ/mneme) | 36 | Engineering governance for AI coding agents -- injects architectural decisions and standards into context and validates AI-generated code against them before it lands. Claude Code + Cursor |
 | [Grafema](https://github.com/Disentinel/grafema) | 35 | Semantic code graph MCP server for AI coding agents. Indexes codebases into typed graphs (functions/types/modules as nodes; CALLS/IMPORTS/DATAFLOW edges) with 40+ tools for call-chain tracing, data-flow analysis, and semantic code search. stdio transport. `npm install -g grafema` |
+| [mcp-doctor](https://github.com/vishalhabib99/mcp-doctor) | 35 | Finds which MCP servers installed in Claude Code (including plugin servers) and six other apps fail to start, with the cause and a fix; it lists tools but never calls one. Also scans MCP server source code for defects. Run: `uvx mcp-server-lint@latest checkup`. MIT |
 | [airgap](https://github.com/dhruvil-codes/airgap) | 34 | Open-source Rust MCP server (MIT/Apache-2.0) that runs untrusted installs, builds, local patches, and GitHub PRs in disposable Linux microVMs (GMI Cloud AgentBox v2 or E2B Firecracker) or in local Docker containers (which share the host kernel and do not provide microVM isolation), with prompt-injection scanning, dependency manifest auditing, canary honeytokens, and local secret redaction. Requires `GMI_AGENTBOX_API_KEY` for cloud sandboxes (or `E2B_API_KEY` / local Docker). Install: `npx -y airgap-mcp setup --yes` |
 | [agents-md-cookbook](https://github.com/Taiizor/agents-md-cookbook) | 33 | Tool-agnostic AGENTS.md authoring kit — 15 stack-specific templates, a tool compatibility matrix, a CLI + GitHub Action linter (`agents-md-lint`), and a migrator (`agents-md-migrate`) from .cursorrules/CLAUDE.md/Copilot/Windsurf/Cline/Aider. Zero-config, MIT. `npx agents-md-lint` |
 | [claude-starter-kit](https://github.com/awrshift/claude-starter-kit) | 33 | Ready-to-use project structure with persistent memory, session continuity, hooks, and 3 bundled skills (Gemini, Brainstorm, Design) |
