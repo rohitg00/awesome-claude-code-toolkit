@@ -2,7 +2,9 @@
   "mcpServers": {
     "aws": {
       "command": "uvx",
-      "args": ["awslabs.aws-mcp-server"],
+      "args": [
+        "awslabs.aws-mcp-server"
+      ],
       "env": {
         "AWS_PROFILE": "default",
         "AWS_REGION": "us-east-1"
@@ -11,12 +13,18 @@
     },
     "docker": {
       "command": "npx",
-      "args": ["-y", "@modelcontextprotocol/server-docker"],
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-docker"
+      ],
       "description": "Build, run, and manage Docker containers, images, volumes, and networks."
     },
     "github": {
       "command": "npx",
-      "args": ["-y", "@modelcontextprotocol/server-github"],
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-github"
+      ],
       "env": {
         "GITHUB_PERSONAL_ACCESS_TOKEN": "<your-github-pat>"
       },
@@ -24,22 +32,34 @@
     },
     "terraform": {
       "command": "npx",
-      "args": ["-y", "mcp-terraform"],
+      "args": [
+        "-y",
+        "mcp-terraform"
+      ],
       "description": "Plan, apply, and inspect Terraform state. Browse provider documentation and module registry."
     },
     "kubectl": {
       "command": "uvx",
-      "args": ["kubectl-mcp-server"],
+      "args": [
+        "kubectl-mcp-server"
+      ],
       "description": "270+ Kubernetes tools for cluster management, deployments, troubleshooting, and monitoring."
     },
     "filesystem": {
       "command": "npx",
-      "args": ["-y", "@modelcontextprotocol/server-filesystem", "/path/to/infra"],
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "/path/to/infra"
+      ],
       "description": "Read and write Terraform configs, Dockerfiles, CI/CD workflows, and Kubernetes manifests."
     },
     "sentry": {
       "command": "npx",
-      "args": ["-y", "@sentry/mcp-server"],
+      "args": [
+        "-y",
+        "@sentry/mcp-server"
+      ],
       "env": {
         "SENTRY_AUTH_TOKEN": "<your-sentry-auth-token>"
       },
@@ -52,6 +72,16 @@
         "Authorization": "Bearer ${HG_ORG_TOKEN}"
       },
       "description": "Deterministic pre-merge GitHub PR verification, anti-tamper test checks, and merge queue verdicts for parallel coding agents. 12 tools; public discovery and quickstart tools work without a token."
+    },
+    "agentcost-guard": {
+      "command": "agentcost-guard-mcp",
+      "args": [],
+      "description": "Zero-dependency MIT MCP tools for AI spend burn simulation, on-demand outbound secret-leak scanning, and LLM model pricing lookup (pair with the `agentcost-guard` local HTTP proxy for active hard USD/loop enforcement). Repo: https://github.com/iix-ai/agentcost-guard"
+    },
+    "crashield": {
+      "command": "crashield-mcp",
+      "args": [],
+      "description": "Zero-dependency MIT EU Cyber Resilience Act (CRA) CycloneDX 1.5 SBOM generator and chunked Google OSV.dev CVE scanner for package.json, pyproject.toml (with extras), go.mod, and Cargo.toml. Repo: https://github.com/iix-ai/crashield"
     }
   }
 }
