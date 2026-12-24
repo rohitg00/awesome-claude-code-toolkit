@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "buylinka": {
+      "type": "http",
+      "url": "https://mcp.buylinka.com/mcp",
+      "description": "Hosted Streamable HTTP MCP server for Buylinka, a B2B guest post and link insertion marketplace (OAuth 2.1 + PKCE/DCR or Bearer API key). Search vetted publisher websites, run live PBN and site-safety audits, research natural anchors and keywords, and manage 14-day delivery-protected backlink campaigns."
+    }
+  }
+}
