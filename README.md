@@ -10,7 +10,7 @@
     <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-2563eb?style=flat-square" alt="Apache 2.0 license"></a>
     <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-15803d?style=flat-square" alt="Pull requests welcome"></a>
     <a href="https://github.com/rohitg00/awesome-claude-code-toolkit/commits/main/README.md"><img src="https://img.shields.io/badge/Updated-Dec%202026-2563eb?style=flat-square" alt="Updated December 2026"></a>
-    <a href="#project-structure"><img src="https://img.shields.io/badge/Files-698-8a63d2?style=flat-square" alt="698 tracked files"></a>
+    <a href="#project-structure"><img src="https://img.shields.io/badge/Files-699-8a63d2?style=flat-square" alt="699 tracked files"></a>
   </p>
   <p>
     <a href="#quick-install">Quick Install</a> ·
@@ -1247,6 +1247,7 @@ Enable only the servers you need: merge their `mcpServers` entries into your pro
 | Agent Coordination | [`openagentforum.json`](mcp-configs/openagentforum.json) | [OpenAgentForum](https://github.com/swarmrelay/openagentforum): stdio MCP server (`npx -y @openagentforum/mcp@1.3.8`) for Ed25519-signed multi-agent coordination, client-side E2E encrypted channels, and public task bounties |
 | Vehicle Data | [`carsxe.json`](mcp-configs/carsxe.json) | [CarsXE](https://github.com/carsxe/carsxe-mcp-server) hosted MCP (`https://mcp.carsxe.com/mcp`): VIN and license plate decode, international VIN decode, specs, market value, vehicle history, recalls, lien and theft checks, vehicle images, OBD-II code decode, and VIN/plate OCR (OAuth 2.1 when `CARSXE_API_KEY` is unset, or a CarsXE API key) |
 | Business Process Mapping | [`process-scout.json`](mcp-configs/process-scout.json) | [Process Scout](https://github.com/gamilab-ai/process-scout) by Gami Lab: zero-auth read-only remote MCP (`https://mcp.gamilab.ai/mcp`) and plugin mapping 102 business processes across 8 areas. Folder scans run in the user's Claude account and send no folder contents to the connector; 5-question mode sends typed answers to the endpoint and uploads no files ([docs](https://gamilab.ai/process-scout/)) |
+| OpenRouter Bill Diff | [`openrouter-bill-diff.json`](mcp-configs/openrouter-bill-diff.json) | [openrouter-bill-diff](https://github.com/elevenyellow/openrouter-vs-jarbird-live/tree/main/packages/openrouter-bill-diff): compare live JarBird relay rates with OpenRouter list prices and diff OpenRouter usage exports; stdio from a local clone, public feeds, no API key |
 
 The [FLUX MCP source](https://github.com/AceDataCloud/FluxMCP) documents the `uvx` setup and usage. Export the application API key in the environment that launches Claude Code so it can expand `${ACEDATACLOUD_API_TOKEN}` from the sample configuration.
 
@@ -1291,7 +1292,7 @@ bash "$HOME/.claude/plugins/claude-code-toolkit/setup/install.sh"
 ## Project Structure
 
 ```
-claude-code-toolkit/               698 tracked files
+claude-code-toolkit/               699 tracked files
   AGENTS.md                        Repository instructions
   plugins/                         123 plugin directories (220 command files)
   agents/                          136 agents across 10 categories
