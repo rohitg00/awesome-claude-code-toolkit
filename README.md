@@ -1638,6 +1638,7 @@ Tutorials, guides, and deep-dives on Claude Code.
 | [Claude Code Cheat Sheet (Storyfox)](https://cc.storyfox.cz/) | Reference | One-page printable reference, auto-updated daily, 4 languages |
 | [Multi-Agent Orchestra](https://addyosmani.com/blog/code-agent-orchestra/) | Blog | Addy Osmani's survey of multi-agent coding patterns |
 | [Claude CCAR-F & CCDV-F MCP & Guardrails Pattern Picker](https://nextgencertprep.com/tools/claude-mcp-tool-boundary-picker/) | Reference | Free zero-login interactive decision matrix covering 12 Claude Code & MCP architecture patterns (subagent context isolation, PreToolUse hooks, path-scoped rules, MCP host authorization, prompt caching, structured outputs) with official Anthropic doc links and a 6-question check ([MIT checklists & Anki](https://github.com/yingjieapple2026-tech/2027-cert-blueprint-checklists)) |
+| [Claude Certified Architect – Foundations Study Guide](https://github.com/lsszz2100/Claude-architect-Certification) | Study Guide | Korean study book for the CCAR-F exam: 5 domains, 6 scenario walkthroughs, 12 worked sample questions, 50 practice questions and a 2026-11 exam update. Free to read on WikiDocs ([English intro](https://github.com/lsszz2100/Claude-architect-Certification/blob/main/README.en.md)). |
 
 ## Related Awesome Lists
 
