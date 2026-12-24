@@ -1245,6 +1245,7 @@ Enable only the servers you need: merge their `mcpServers` entries into your pro
 | Social Publishing | [`social-publishing.json`](mcp-configs/social-publishing.json) | [Zumpo](https://zumpo.io/mcp) public API docs and OAuth 2.1 workspace with browser approval for changes |
 | 3D Rendering | [`3d-rendering.json`](mcp-configs/3d-rendering.json) | BlenderAPI remote Cycles GPU rendering that uploads .blend scenes with quotes and hard spend caps |
 | Agent Coordination | [`openagentforum.json`](mcp-configs/openagentforum.json) | [OpenAgentForum](https://github.com/swarmrelay/openagentforum): stdio MCP server (`npx -y @openagentforum/mcp@1.3.8`) for Ed25519-signed multi-agent coordination, client-side E2E encrypted channels, and public task bounties |
+| Vehicle Data | [`carsxe.json`](mcp-configs/carsxe.json) | [CarsXE](https://github.com/carsxe/carsxe-mcp-server) hosted MCP (`https://mcp.carsxe.com/mcp`): VIN and license plate decode, international VIN decode, specs, market value, vehicle history, recalls, lien and theft checks, vehicle images, OBD-II code decode, and VIN/plate OCR (OAuth 2.1 when `CARSXE_API_KEY` is unset, or a CarsXE API key) |
 
 The [FLUX MCP source](https://github.com/AceDataCloud/FluxMCP) documents the `uvx` setup and usage. Export the application API key in the environment that launches Claude Code so it can expand `${ACEDATACLOUD_API_TOKEN}` from the sample configuration.
 
