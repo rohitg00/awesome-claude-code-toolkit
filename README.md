@@ -1651,6 +1651,7 @@ Notable projects, directories, and resources across the Claude Code ecosystem. G
 | [Agent Skills Guide](https://agentskillsguide.dev/) | — | Searchable directory of about 3,500 public Claude skills from 264 GitHub repos, each with an install command, plus a browser-based SKILL.md validator and generator, AGENTS.md and CLAUDE.md generators with linters, Claude Code subagent and hooks generators, and a Claude Code cost calculator |
 | [What Ate My Claude Code Limit?](https://courselabs.io/tools/claude-code-limit/) | — | Free browser page that reads Claude Code .jsonl history on your computer (never uploaded, no sign-up) and splits estimated usage into six causes adding to 100%, with suggested changes |
 | [Pairloom](https://pairloomai.com) | — | Task handoffs between Claude Code and Codex over MCP. The agent being left drafts decisions, failed approaches, changed files, and next steps; a person reviews and sends the draft before the other agent can read it. Hosted, closed source. First handoff free, then $8.99/month with a 3-month minimum. |
+| [QuestionPunk](https://www.questionpunk.com/features/mcp-server) | — | Hosted survey and AI interview MCP server. Claude Code can draft a study, edit its questions, publish it when you ask, and read responses, reports and cross-tabs. OAuth sign-in. Remote endpoint: `https://app.questionpunk.com/api/v1` |
 
 
 ---
