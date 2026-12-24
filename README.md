@@ -1114,6 +1114,28 @@ pinrule init
 
 See [pinrule](https://github.com/jhaizhou-ops/pinrule) | [PyPI](https://pypi.org/project/pinrule/) for details.
 
+### txguard: Flight Recorder and Verified Undo for Agent Hooks
+
+Pre/post hooks journal every Write/Edit/Bash call outside the
+workspace before it runs, with before-image blobs and a
+hash-chained log. `txguard log` shows what the agent changed and
+`txguard undo` restores the before-state, refusing to clobber a
+file that changed again since (concurrent edit is a conflict,
+never overwritten). A deterministic policy layer also gates
+destructive shell forms: 2,332/2,332 corpus attacks blocked,
+0/2,248 benign controls at v0.21.264. Stdlib-only Python, no
+model calls, no telemetry, hooks never block the agent on a
+recording failure.
+
+```bash
+pip install git+https://github.com/aniketatgithub/txguard
+txguard hooks-config   # merge into .claude/settings.json
+txguard doctor
+```
+
+See [txguard](https://github.com/aniketatgithub/txguard) for
+details. MIT licensed.
+
 ---
 
 ## Rules
