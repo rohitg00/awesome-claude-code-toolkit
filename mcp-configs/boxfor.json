@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "boxfor": {
+      "type": "http",
+      "url": "https://boxfor.ai/mcp?guest=1",
+      "description": "Zero-signup Ubuntu 24.04 Linux boxes and public HTTPS/WSS deployment for AI agents (Python, Node.js 22, SQLite, Docker, and 16 one-call open-source apps free for 72h)."
+    }
+  }
+}
