@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "sophon-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "github:Sophon-LLC/sophon-mcp"
+      ],
+      "description": "Zero-dependency read-only MIT MCP server (stdio + Streamable HTTP) for local PDF redaction and metadata leak auditing (black-box overlay text, XMP/Info metadata, incremental-update revisions) plus querying 16 open voice-agent benchmarks and 25 PDF/OOXML fidelity fixtures with no API keys or file uploads."
+    }
+  }
+}
