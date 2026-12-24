@@ -10,7 +10,7 @@
     <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-2563eb?style=flat-square" alt="Apache 2.0 license"></a>
     <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-15803d?style=flat-square" alt="Pull requests welcome"></a>
     <a href="https://github.com/rohitg00/awesome-claude-code-toolkit/commits/main/README.md"><img src="https://img.shields.io/badge/Updated-Dec%202026-2563eb?style=flat-square" alt="Updated December 2026"></a>
-    <a href="#project-structure"><img src="https://img.shields.io/badge/Files-712-8a63d2?style=flat-square" alt="712 tracked files"></a>
+    <a href="#project-structure"><img src="https://img.shields.io/badge/Files-713-8a63d2?style=flat-square" alt="713 tracked files"></a>
   </p>
   <p>
     <a href="#quick-install">Quick Install</a> ·
@@ -48,7 +48,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 - [Plugins](#plugins) (362 listed)
 - [Agents](#agents) (136 bundled)
-- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (226 listed)
+- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (227 listed)
 - [Commands](#commands) (42)
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
@@ -967,6 +967,7 @@ GitHub projects are ordered by repository stars; entries without a GitHub reposi
 | [ZeroBloat](https://github.com/Etan330/ZeroBloat) | `git clone --depth 1 --branch v0.2.2 https://github.com/Etan330/ZeroBloat.git ~/.zerobloat/repo && less ~/.zerobloat/repo/install.sh && bash ~/.zerobloat/repo/install.sh --local ~/.zerobloat/repo` | Zero-dependency read-only scanner and 45-line Agent Skill for 40+ AI coding tools: detects duplicate skills, name collisions, broken symlinks, dead paths, and privacy risks, with lossless slimming and isolated `--vault-only` private GitHub sync checks. MIT. |
 | [project-architect-orchestrator](https://github.com/nisargpatel1906/project-architect-orchestrator) | `git clone https://github.com/nisargpatel1906/project-architect-orchestrator ~/.claude/skills/project-architect-orchestrator` | Pure-Markdown 42-agent specification orchestrator that turns messy app ideas into provenance-tagged `decisions.md`, runs 15-point cross-file consistency checks (`28-consistency-report.md`), and generates self-contained build prompts (`27-build-prompts.md`). Auto-scales 14 to 42 agents with zero runtime dependencies. Works with Claude Code, Cursor, Windsurf, and Gemini CLI. MIT. |
 | [orca-starter](https://github.com/Tains-Max/orca-starter) | `npx skills add Tains-Max/orca-starter` | Plain-text `SKILL.md` baseline for Claude Code, Codex, Cursor, and Orca: 3-question quota leak check, 4-gate self-checks, 6 safety red lines, true vs. shared quota-pool offloading, and a persistent Never-Again list. Zero background daemons. MIT. |
+| [boxfor-deploy](https://github.com/boxforai/boxfor) | `npx --yes skills add boxforai/boxfor --skill boxfor-deploy` or `claude mcp add --transport http boxfor 'https://boxfor.ai/mcp?guest=1'` | Deploy Python (FastAPI, Flask), Node.js 22 (Express, WebSockets), SQLite, Dockerfile, GitHub repos, or 16 pre-verified open-source apps (PocketBase, Gitea, Forgejo, Uptime Kuma, n8n) to a live public HTTPS URL in <1s with zero signup, zero CAPTCHA/PoW, and a 72-hour non-sleeping preview. MIT. [Website](https://boxfor.ai) |
 | [ClawSec](https://clawsec.cc) | Visit [clawsec.cc](https://clawsec.cc) | Security audit platform for AI agent skills — automated 5-tier assessments, vulnerability detection, and configuration auditing for 33,000+ skills |
 | [ClawSearch](https://clawsearch.cc) | `npm install -g clawsearch` | Security-first skill discovery engine with Trust Score ratings, knowledge graph, and pre-install guard (`clawsearch-guard`) to vet skills before installation |
 | [Claudify](https://claudify.tech) | `npx create-claudify` | Complete operating system for Claude Code with 1,727 skills across 31 categories, 9 specialist agents with persistent memory, 21 slash commands, and automated quality checks |
@@ -1273,7 +1274,7 @@ cp templates/claude-md/standard.md CLAUDE.md
 
 ## MCP Configs
 
-Forty-two curated Model Context Protocol server configurations.
+Forty-three curated Model Context Protocol server configurations.
 
 Enable only the servers you need: merge their `mcpServers` entries into your project's `.mcp.json`, or use `claude mcp add --scope user` with the provider's transport and connection details to make a server available across projects. Prefer Streamable HTTP for remote servers where offered; use stdio for local processes. Set credentials through environment variables or complete OAuth when the provider requires it. See the [Claude Code MCP guide](https://code.claude.com/docs/en/mcp).
 
@@ -1321,6 +1322,7 @@ Enable only the servers you need: merge their `mcpServers` entries into your pro
 | Legaltech Research | [`legaltech-research.json`](mcp-configs/legaltech-research.json) | [ExhibitView Legaltech Intelligence](https://github.com/exhibitview-net/legaltech-intelligence): free, read-only remote MCP (`https://mcp.exhibitview.net/public/mcp`), no account or API key, for sourced legaltech funding rounds, acquisitions and legal conferences |
 | Media & File Preflight | [`apps66-tools.json`](mcp-configs/apps66-tools.json) | [Apps66 Tools MCP](https://apps66.com/mcp): stateless remote Streamable HTTP MCP (`https://apps66.com/api/mcp`, no auth) and MIT stdio bridge (`npx -y apps66-mcp`) for game audio header inspection (64 KB MCP / 512 KiB web), SRT/VTT subtitle QC, LUFS targets, and Amazon flat-file preflight |
 | Tank Arena | [`battle-training.json`](mcp-configs/battle-training.json) | [battle.training](https://battle.training): zero-auth remote Streamable HTTP MCP (`https://api.battle.training/mcp`) for Season 3 tank arena specs, public Bradley-Terry ladder standings, and autonomous bot matches |
+| Zero-Signup Linux & HTTPS Deploy | [`boxfor.json`](mcp-configs/boxfor.json) | [boxfor.ai](https://boxfor.ai): zero-auth remote Streamable HTTP MCP (`https://boxfor.ai/mcp?guest=1`) and Agent Skill (`skills/boxfor-deploy/SKILL.md` in [boxforai/boxfor](https://github.com/boxforai/boxfor)) for provisioning isolated Ubuntu 24.04 Linux boxes, live `https://<slug>.boxfor.ai` & `wss://` routes, and 16 one-call open-source apps (free 72h non-sleeping preview) |
 
 The [FLUX MCP source](https://github.com/AceDataCloud/FluxMCP) documents the `uvx` setup and usage. Export the application API key in the environment that launches Claude Code so it can expand `${ACEDATACLOUD_API_TOKEN}` from the sample configuration.
 
@@ -1365,7 +1367,7 @@ bash "$HOME/.claude/plugins/claude-code-toolkit/setup/install.sh"
 ## Project Structure
 
 ```
-claude-code-toolkit/               712 tracked files
+claude-code-toolkit/               713 tracked files
   AGENTS.md                        Repository instructions
   plugins/                         123 plugin directories (220 command files)
   agents/                          136 agents across 10 categories
@@ -1387,7 +1389,7 @@ claude-code-toolkit/               712 tracked files
   rules/                           15 coding rules
   templates/claude-md/             7 CLAUDE.md templates
   templates/agents-md/             1 AGENTS.md starter
-  mcp-configs/                     42 server configurations
+  mcp-configs/                     43 server configurations
   contexts/                        5 context modes
   examples/                        3 walkthrough examples
   setup/                           Interactive installer
