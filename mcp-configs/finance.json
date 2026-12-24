@@ -10,6 +10,11 @@
       "args": ["-m", "chartlibrary_mcp"],
       "description": "Historical chart pattern search engine. Search 24M+ pre-computed embeddings across 15K+ symbols and 10 years of data. 19 tools for pattern matching, forward returns, regime analysis, anomaly detection, and trading signals. Free tier: 200 calls/day, no signup. Install: pip install chartlibrary-mcp"
     },
+    "equibles": {
+      "type": "http",
+      "url": "https://mcp.equibles.com/mcp",
+      "description": "Stock market data hosted by Equibles: financial statements, full-text search across SEC filings with line citations, earnings call transcripts, 13F and insider holdings, congressional trades, short interest and prices. Browser sign-in (OAuth) or an API key. Free plan: 100 requests a day, no credit card; real-time quotes and option chains need a paid plan. Most tools read data; portfolio, watchlist and feedback tools write to your own account."
+    },
     "points-and-stays": {
       "type": "streamable-http",
       "url": "https://pointsandstays-mcp.team-f86.workers.dev/mcp",
