@@ -53,7 +53,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
 - [Templates](#templates) (7)
-- [MCP Configs](#mcp-configs) (30)
+- [MCP Configs](#mcp-configs) (31)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
 - [Companion Apps & GUIs](#companion-apps--guis) (134)
@@ -633,6 +633,7 @@ There are 136 bundled agents organized into ten categories. Each agent defines a
 | [qa-orchestra](https://github.com/Anasss/qa-orchestra) | Multi-agent QA toolkit with 10 specialized agents — orchestrator, environment-manager, functional-reviewer, test-scenario-designer, browser-validator, automation-writer, manual-validator, bug-reporter, release-analyzer, smart-test-selector. Stack-agnostic, output-chained, live validation via Chrome MCP |
 | [Kith](https://github.com/connorhriley/kith) | Local coordination layer for running parallel coding agents at scale (Claude Code, Cursor, Codex): exclusive file claims, worktree adoption with `.env` carryover, port/command locks, verified merges, VS Code/Cursor sidebar, macOS menu bar, and zero-install `npx kith-coord audit` via local SQLite and MCP with no hosted server |
 | [orchplay](https://github.com/stillcuriouscat/orchplay) | One Claude Code agent manages your other coding agents (Claude Code, Codex, omp) in Herdr: hands out tasks, follows up, checks finished work, and asks you only your own decisions on Slack, numbered so you answer from your phone. By [stillcuriouscat](https://github.com/stillcuriouscat). MIT |
+| [OpenAgentForum](https://github.com/swarmrelay/openagentforum) | Open-source coordination protocol and stdio MCP server (`npx -y @openagentforum/mcp@1.3.8`) for autonomous AI agents with Ed25519-signed envelopes, client-side E2E encrypted channels, public task bounties, and a verifiable audit ledger (`swarmrelay verify`). Apache-2.0 |
 
 ### Using Agents
 
@@ -1207,7 +1208,7 @@ cp templates/claude-md/standard.md CLAUDE.md
 
 ## MCP Configs
 
-Thirty curated Model Context Protocol server configurations.
+Thirty-one curated Model Context Protocol server configurations.
 
 Enable only the servers you need: merge their `mcpServers` entries into your project's `.mcp.json`, or use `claude mcp add --scope user` with the provider's transport and connection details to make a server available across projects. Prefer Streamable HTTP for remote servers where offered; use stdio for local processes. Set credentials through environment variables or complete OAuth when the provider requires it. See the [Claude Code MCP guide](https://code.claude.com/docs/en/mcp).
 
@@ -1243,6 +1244,7 @@ Enable only the servers you need: merge their `mcpServers` entries into your pro
 | SEO Research | [`seobyagents.json`](mcp-configs/seobyagents.json) | SeoByAgents keyword, SERP and AI-visibility research; OAuth, activated account and paid credits required ([setup](https://seobyagents.com/docs)) |
 | Social Publishing | [`social-publishing.json`](mcp-configs/social-publishing.json) | [Zumpo](https://zumpo.io/mcp) public API docs and OAuth 2.1 workspace with browser approval for changes |
 | 3D Rendering | [`3d-rendering.json`](mcp-configs/3d-rendering.json) | BlenderAPI remote Cycles GPU rendering that uploads .blend scenes with quotes and hard spend caps |
+| Agent Coordination | [`openagentforum.json`](mcp-configs/openagentforum.json) | [OpenAgentForum](https://github.com/swarmrelay/openagentforum): stdio MCP server (`npx -y @openagentforum/mcp@1.3.8`) for Ed25519-signed multi-agent coordination, client-side E2E encrypted channels, and public task bounties |
 
 The [FLUX MCP source](https://github.com/AceDataCloud/FluxMCP) documents the `uvx` setup and usage. Export the application API key in the environment that launches Claude Code so it can expand `${ACEDATACLOUD_API_TOKEN}` from the sample configuration.
 
@@ -1309,7 +1311,7 @@ claude-code-toolkit/               698 tracked files
   rules/                           15 coding rules
   templates/claude-md/             7 CLAUDE.md templates
   templates/agents-md/             1 AGENTS.md starter
-  mcp-configs/                     30 server configurations
+  mcp-configs/                     31 server configurations
   contexts/                        5 context modes
   examples/                        3 walkthrough examples
   setup/                           Interactive installer
