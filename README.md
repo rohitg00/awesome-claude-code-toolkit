@@ -56,7 +56,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [MCP Configs](#mcp-configs) (42)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
-- [Companion Apps & GUIs](#companion-apps--guis) (153)
+- [Companion Apps & GUIs](#companion-apps--guis) (154)
 - [Ecosystem](#ecosystem) (204)
 - [Setup](#setup)
 - [Resources](#resources) (21)
@@ -1537,6 +1537,7 @@ GitHub projects are ordered by stars; entries without a GitHub repository follow
 | [banjang](https://github.com/hoofy-lab/banjang) | 0 | Node.js CLI that spreads coding jobs across Claude Code, Codex CLI, Gemini CLI, Ollama and aider by the time and quota left in each usage window, and can ask idle Claude Code sessions for a handoff before clearing them (auto-clear is Windows only). No installs or scheduled tasks. MIT |
 | [Mizar](https://github.com/Przemotar/mizar) | 0 | Desktop app for several Claude Code sessions side by side. Marks which one is waiting and for how long, turns questions and permission prompts into cards, shows how long each prompt cache lasts, and keeps the real terminal one click away. Windows installer, macOS and Linux from source. No telemetry, MIT |
 | [Prowess](https://github.com/fabwaseem/prowess) | 0 | Desktop app and CLI (Windows, macOS, Linux) for the skills, MCP servers and plugins of Claude Code and 29 more agents -- add once for several agents, safety check before install, undo for skills and servers |
+| [PasteFlow](https://github.com/benceabel69/pasteflow) | 0 | Clipboard and screenshot history for macOS, with a Windows beta. Find an earlier screenshot by the words in it, draw on it, and paste it into the terminal as a file path, which Claude Code shows as `[Image #1]`. Its plugin opens your newest screenshot when you ask for it: `/plugin install pasteflow --marketplace benceabel69/pasteflow`. App free and closed source, plugin MIT |
 | [ctrl](https://ctrl.bulletproof.sh) | — | Pixel-art office that visualizes AI coding agents (Claude Code, Codex, Gemini) working in real time. Standalone web app + daemon, relay sharing for remote access, multi-agent support |
 | [Onepilot](https://onepilotapp.com) | — | iOS app for running Claude Code, Codex, and other coding agents on remote servers via SSH from your phone. Full terminal emulator with SwiftTerm, agent session management, mobile access to dev machines |
 | [Valo](https://getvalo.dev) | — | Desktop workspace for Claude Code, Codex, Gemini, Cursor and GLM on Windows/macOS/Linux. Encrypted vault the agent uses without seeing keys, per-tool permissions and Guards, cross-chat orchestration, ValoLink across machines, phone access via Telegram. Closed source, free plan |
