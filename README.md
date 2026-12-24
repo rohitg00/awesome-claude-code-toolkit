@@ -423,6 +423,7 @@ GitHub projects are ordered by repository stars; bundled plugins and entries wit
 | [screen-reader-tester](plugins/screen-reader-tester/) | Screen reader compatibility testing and ARIA fixes |
 | [security-guidance](plugins/security-guidance/) | Security best practices advisor with vulnerability detection and fixes |
 | [seed-generator](plugins/seed-generator/) | Database seeding script generation with realistic data |
+| [skill-auto-installer](plugins/skill-auto-installer/) | Natural language intent analysis → skill recommendation. Inspects the resolved source and requires explicit user confirmation before installing from local marketplaces; never installs silently or auto-executes installed skills. Supports 17 intent domains (PDF, Excel, PPT, Word, frontend design, MCP builder, Claude API, etc.). |
 | [slack-notifier](plugins/slack-notifier/) | Slack integration for deployment and build notifications |
 | [smart-commit](plugins/smart-commit/) | Intelligent git commits with conventional format, semantic analysis, and changelog generation |
 | [sprint-prioritizer](plugins/sprint-prioritizer/) | Sprint planning with story prioritization and capacity estimation |
