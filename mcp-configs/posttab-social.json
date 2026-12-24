@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "posttab": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "posttab-mcp@2.3.3"
+      ],
+      "description": "Local-first, browser-native MCP server (22 tools) for publishing and reading metrics across 11 social platforms via real browser tabs with zero social API keys; native scheduling on 5 platforms (X, LinkedIn, Substack, YouTube Shorts, TikTok) with local queue reminders on the other 6, and social listening/engagement on X, LinkedIn, Reddit, and Substack. Free unlimited publishing; optional Pro/Lifetime."
+    }
+  }
+}
