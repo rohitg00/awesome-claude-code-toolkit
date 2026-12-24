@@ -48,7 +48,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 - [Plugins](#plugins) (340 listed)
 - [Agents](#agents) (136 bundled)
-- [Skills](#skills) (44 bundled) and [Community Skills](#community-skills) (186 listed)
+- [Skills](#skills) (44 bundled) and [Community Skills](#community-skills) (187 listed)
 - [Commands](#commands) (42)
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
@@ -750,6 +750,7 @@ GitHub projects are ordered by repository stars; entries without a GitHub reposi
 | [FFUF Web Fuzzing](https://github.com/jthack/ffuf_claude_skill) | `git clone` | Web vulnerability fuzzing and security testing via FFUF |
 | [Infrasity-Labs/dev-gtm-claude-skills](https://github.com/Infrasity-Labs/dev-gtm-claude-skills) | `npx skills add Infrasity-Labs/dev-gtm-claude-skills` | Open-source, cross-platform agent skills for Claude Code and agentskills.io-compatible platforms. These skills are for SEO, GEO (Generative Engine Optimization), AI discoverability, and developer marketing. |
 | [Product Manager Skills](https://github.com/Digidai/product-manager-skills) | `clawhub install product-manager-skills` | Senior PM agent with 6 knowledge domains, 12 templates, and 30+ frameworks covering discovery, strategy, delivery, SaaS metrics, PM career coaching (IC to CPO), and AI product craft |
+| [firecrawl/skills](https://github.com/firecrawl/skills) | `npx skills add firecrawl/skills` | Agent skills (`firecrawl-alexandria`, `firecrawl-lead-gen`, `firecrawl-lead-research`, `firecrawl-seo-audit`) for Search, Scrape, Parse, Crawl, Map, Interact, Agent, and Monitor plus data providers in [Firecrawl Alexandria](https://alexandria.firecrawl.dev/categories/developer) |
 | [Markdown to EPUB](https://github.com/smerchek/claude-epub-skill) | `git clone` | Convert markdown files into EPUB ebooks |
 | [naming](https://github.com/glacierphonk/naming) | `git clone https://github.com/glacierphonk/naming ~/.claude/skills/naming` | Metaphor-driven naming for products, SaaS, brands, bots, and open source projects. Produces memorable, meaningful names |
 | [Satori](https://github.com/MetcalfSolutions/Satori) | `npx skills add MetcalfSolutions/Satori` | Open-source wisdom companion skill (Apache 2.0) with sub-8 KB Turn-1 load (SKILL.md is 7,719 bytes at v6.5.5), a local SQLite memory vault, and trigger discipline that stays silent during pure coding work |
@@ -1219,7 +1220,7 @@ Enable only the servers you need: merge their `mcpServers` entries into your pro
 | Data Science | [`data-science.json`](mcp-configs/data-science.json) | Jupyter, SQLite, PostgreSQL, Filesystem |
 | Frontend | [`frontend.json`](mcp-configs/frontend.json) | Puppeteer, Figma, Storybook |
 | Crypto / DeFi | [`crypto-defi.json`](mcp-configs/crypto-defi.json) | defi-mcp, Filesystem, Fetch, Memory |
-| Research | [`research.json`](mcp-configs/research.json) | BGPT scientific papers, Brave Search, Fetch, Memory, Filesystem |
+| Research | [`research.json`](mcp-configs/research.json) | BGPT scientific papers, Firecrawl hosted Keyless MCP (`https://mcp.firecrawl.dev/v2/mcp`), Brave Search, Fetch, Memory, Filesystem |
 | Observability | [`observability.json`](mcp-configs/observability.json) | Iris eval & observability for agent tracing, quality evaluation, and cost tracking |
 | Security | [`security.json`](mcp-configs/security.json) | Ghidra reverse engineering, Snyk vulnerability scanning, airgap microVM sandbox, QuorumProof DNS and rounding checks and RDS cost estimates (submitted domains are sent to QuorumProof) |
 | Design | [`design.json`](mcp-configs/design.json) | Figma design context, Blender 3D automation |
