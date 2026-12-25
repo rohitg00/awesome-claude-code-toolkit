@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "hyperliquid-api-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "hyperliquid-api-mcp@1.1.0"
+      ],
+      "description": "Read-only MIT stdio MCP server for Hyperliquid perpetuals and spot market data powered by @siebly/hyperliquid-api (mid prices, funding rate rankings, open interest, L2 order books, OHLCV candles, and public wallet summaries; no API key required)."
+    },
+    "crypto-exchange-mcp-server": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "crypto-exchange-mcp-server@0.2.1"
+      ],
+      "description": "Read-only MIT stdio MCP server for cross-exchange spot and derivatives market data across all 10 active Siebly TypeScript SDKs: Hyperliquid, Binance, Bybit, OKX, Bitget, KuCoin, Gate.io, Coinbase, Kraken, and HTX (no API key required)."
+    }
+  }
+}
