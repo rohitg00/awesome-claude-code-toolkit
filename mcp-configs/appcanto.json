@@ -6,7 +6,7 @@
       "headers": {
         "Authorization": "Bearer ${APPCANTO_API_KEY}"
       },
-      "description": "Remote Streamable HTTP MCP server (Bearer token auth) with 21 tools for mobile app analytics: query App Store Connect, Google Play, AdMob, AdSense, and GA4 revenue, installs, subscriptions, payouts, ASO keyword ranks, and user reviews directly from Claude Code."
+      "description": "Remote Streamable HTTP MCP server using a Personal Bearer token (act_... via APPCANTO_API_KEY; read-only Finance key recommended for analytics). Exposes 21 tools (12 read-only Finance + 9 Admin) for App Store Connect, Google Play, AdMob, AdSense, and GA4 revenue, installs, subscriptions, payouts, ASO keyword ranks, and user reviews."
     }
   }
 }
