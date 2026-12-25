@@ -3,7 +3,7 @@
     "liebreich-eu-compliance": {
       "type": "http",
       "url": "https://liebreichsoftware.com/mcp",
-      "description": "Liebreich EU Compliance & XRechnung MCP (MIT): 13 tools for German XRechnung 3.0.2 (UBL/CII) & ZUGFeRD 2.3 (EN 16931 / KoSIT) validation, EU VAT/LEI lookup, WCAG 2.2 / GDPR, and NIS2/DORA checks. Also available locally via npx -y liebreich-mcp-compliance."
+      "description": "Liebreich EU Compliance & XRechnung MCP (MIT): 13 hosted tools for German XRechnung 3.0.2 (UBL/CII) & ZUGFeRD 2.3 (EN 16931 / KoSIT) validation, EU VAT/LEI lookup, WCAG 2.2 / GDPR, and NIS2/DORA checks. Also supports a local stdio bridge to the hosted endpoint via npx -y liebreich-mcp-compliance mcp."
     }
   }
 }
