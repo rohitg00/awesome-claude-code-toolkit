@@ -977,6 +977,7 @@ GitHub projects are ordered by repository stars; entries without a GitHub reposi
 
 ---
 
+| [Dogflooded](https://github.com/AussieIce/Dogflooded) | `claude mcp add --scope user dogflooded -- uvx dogflooded` | Zero-dependency local MCP server & skill (Python 3.10+ stdlib) cutting AI coding tokens via AST symbol/signature slicing, live SHA-256 session dedup, zero-target edits with caller signature-drift warnings, connected-app output compression, and AST answer grounding. MIT |
 ## Commands
 
 Forty-two slash commands organized into eight categories. Drop these into your project's `.claude/commands/` directory.
