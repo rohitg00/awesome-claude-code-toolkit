@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "vaultfile": {
+      "command": "npx",
+      "args": ["-y", "github:yonggunyoung/vaultfile-mcp"],
+      "description": "Zero-dependency local stdio MCP server (Node.js 20+, MIT, no API key) with 5 privacy & file utilities: redact_pii (emails, SSNs, Luhn credit cards, EU IBANs & AWS/OpenAI/Stripe/GitHub keys), hash_file_checksum (SHA-256/512/MD5), parse_ofx_to_csv (bank OFX/QFX/QBO to QuickBooks/Xero CSV), shift_subtitles (SRT/WebVTT ±ms), and create_ics_invite (RFC 5545). Official companion to 48 zero-upload browser tools at https://ddukkit.com/files/."
+    }
+  }
+}
