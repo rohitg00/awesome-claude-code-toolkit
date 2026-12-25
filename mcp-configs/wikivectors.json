@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "wikivectors": {
+      "type": "http",
+      "url": "https://wikivectors.com/mcp/connect",
+      "description": "WikiVectors: hourly-fresh English Wikipedia search, cited short answers, pages, infobox facts, and tables with CC BY-SA 4.0 revision permalinks (OAuth 2.1, 1,000 free calls/month)."
+    }
+  }
+}
