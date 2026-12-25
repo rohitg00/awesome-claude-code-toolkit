@@ -57,7 +57,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
 - [Companion Apps & GUIs](#companion-apps--guis) (153)
-- [Ecosystem](#ecosystem) (204)
+- [Ecosystem](#ecosystem) (205)
 - [Setup](#setup)
 - [Resources](#resources) (21)
 - [Related Awesome Lists](#related-awesome-lists) (14)
@@ -1637,6 +1637,7 @@ Notable projects, directories, and resources across the Claude Code ecosystem. G
 | [Claude Code AWS Gateway](https://github.com/antkawam/claude-code-aws-gateway) | 21 | Self-hosted API gateway that routes Claude Code through Amazon Bedrock with team API keys, budgets, rate limits, OIDC SSO, SCIM provisioning, and an admin portal for analytics |
 | [PRISM](https://github.com/jakeefr/prism) | 21 | Session intelligence for Claude Code — reads ~/.claude/projects/ JSONL to surface token waste, CLAUDE.md adherence failures, and attention curve degradation. Generates diff-format CLAUDE.md recommendations. Read-only, zero telemetry |
 | [Cosmosmith](https://github.com/devnomad-byte/cosmosmith) | 21 | Multi-agent project governance initializer. Generates AGENTS.md, task.md, proposal/design templates, and adapters for Claude Code, Cursor, Copilot, OpenCode, and Trae via `npx cosmosmith@latest init --all` |
+| [Research Partner](https://github.com/mhngu23/research-partner-agent) | 21 | Self-hosted Discord and Slack bot built on the Claude Agent SDK that reviews a research group member's own paper draft (PDF, Word, LaTeX zip or GitHub link), looks up each cited reference in Crossref, DataCite, OpenAlex and arXiv, and re-reviews a new version against its earlier review. MIT |
 | [claude-skins](https://github.com/basicScandal/claude-skins) | 20 | 9 custom visual themes for Claude Code — terminal colors, ASCII art banners, personality voices, status lines, and tool sounds. One-command install, pure bash engine. |
 | [tokenhabit](https://github.com/epoko77-ai/tokenhabit) | 20 | Scans your Claude Code logs for token-wasting *habits* and ranks them, each with a copy-paste fix, plus an A–F Waste Score. Diagnosis complement to ccusage. Offline, zero LLM calls |
 | [Proxy Workbench](https://github.com/DavidVoitenko/proxy-workbench) | 20 | Desktop app, CLI and local API (MIT) that collects HTTP/SOCKS proxies from 100+ public lists or your own file, checks each one with a real request to your target site and serves the working ones on one rotating local port. Ships a local stdio MCP server (18 tools, read-only by default) so Claude Code can read pool, gateway and job status; [setup](https://github.com/DavidVoitenko/proxy-workbench/blob/main/docs/mcp-status.md) |
