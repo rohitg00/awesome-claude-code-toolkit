@@ -57,7 +57,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
 - [Companion Apps & GUIs](#companion-apps--guis) (153)
-- [Ecosystem](#ecosystem) (204)
+- [Ecosystem](#ecosystem) (205)
 - [Setup](#setup)
 - [Resources](#resources) (21)
 - [Related Awesome Lists](#related-awesome-lists) (14)
@@ -1695,6 +1695,7 @@ Notable projects, directories, and resources across the Claude Code ecosystem. G
 | [oss-distributor](https://github.com/yarin-hochman1/oss-distributor) | 2 | A Claude Code agent that gets your open-source project listed in GitHub awesome-lists and registries, with an approval gate before anything gets submitted. `git clone https://github.com/yarin-hochman1/oss-distributor ~/.claude/agents/oss-distributor` |
 | [operating-kit](https://github.com/Sharrmavishal/operating-kit) | 2 | Portable, project-agnostic operating method for Claude Code and Cursor. Ships builder + strategic-vetting persona, vigilance protocol, multi-model collaboration, silent-failure field notes, incident response, 5 subagent templates (session-start/end, code-review, deploy, prod-logs), memory seeds, and Cursor `.mdc` adapter. Self-installs via one paste. MIT. |
 | [Claude Limit Saver](https://github.com/aaqilmohamedkt/claude-limit-saver) | 2 | Zero-dependency Rust CLI that compresses prompts/context locally, estimates tokens, summarizes long chats, and tracks usage budgets so Claude limits last longer. MIT, on crates.io (`cargo install claude-limit-saver`), no network/API key. |
+| [autosplit](https://github.com/magestican/claude-code-autosplit) | 2 | Hooks that watch session size, ask Claude for a written handoff before compaction, and continue the remaining work in a fresh session. Plain Node, no dependencies. MIT. |
 | [Claude Command Center](https://github.com/tuning-labs-oss/claude-command-center) | 1 | Production-tested workspace template with session hooks, structured memory (4 types), multi-domain routing, daily task tracking, and interactive /setup onboarding. 6 domain templates, pre-commit safety, example skills |
 | [cc-tempo](https://github.com/O0000-code/cc-tempo) | 1 | Claude Code statusline with wall-clock active work time, SubAgent speedup ratio, /clear-resilient PID timer, code-churn sparkline with trend arrow, and multi-instance detection. Bash + TypeScript, MIT. |
 | [devhelm-mcp-server](https://github.com/devhelmhq/mcp-server) | 1 | Uptime monitoring, incident management, alerting, and dependency status via MCP. Manage monitors, query third-party service health, and configure alert channels. PyPI: `devhelm-mcp-server`. [Docs](https://docs.devhelm.io) |
