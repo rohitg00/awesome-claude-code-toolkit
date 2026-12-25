@@ -48,7 +48,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 - [Plugins](#plugins) (362 listed)
 - [Agents](#agents) (136 bundled)
-- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (226 listed)
+- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (227 listed)
 - [Commands](#commands) (42)
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
@@ -967,6 +967,7 @@ GitHub projects are ordered by repository stars; entries without a GitHub reposi
 | [ZeroBloat](https://github.com/Etan330/ZeroBloat) | `git clone --depth 1 --branch v0.2.2 https://github.com/Etan330/ZeroBloat.git ~/.zerobloat/repo && less ~/.zerobloat/repo/install.sh && bash ~/.zerobloat/repo/install.sh --local ~/.zerobloat/repo` | Zero-dependency read-only scanner and 45-line Agent Skill for 40+ AI coding tools: detects duplicate skills, name collisions, broken symlinks, dead paths, and privacy risks, with lossless slimming and isolated `--vault-only` private GitHub sync checks. MIT. |
 | [project-architect-orchestrator](https://github.com/nisargpatel1906/project-architect-orchestrator) | `git clone https://github.com/nisargpatel1906/project-architect-orchestrator ~/.claude/skills/project-architect-orchestrator` | Pure-Markdown 42-agent specification orchestrator that turns messy app ideas into provenance-tagged `decisions.md`, runs 15-point cross-file consistency checks (`28-consistency-report.md`), and generates self-contained build prompts (`27-build-prompts.md`). Auto-scales 14 to 42 agents with zero runtime dependencies. Works with Claude Code, Cursor, Windsurf, and Gemini CLI. MIT. |
 | [orca-starter](https://github.com/Tains-Max/orca-starter) | `npx skills add Tains-Max/orca-starter` | Plain-text `SKILL.md` baseline for Claude Code, Codex, Cursor, and Orca: 3-question quota leak check, 4-gate self-checks, 6 safety red lines, true vs. shared quota-pool offloading, and a persistent Never-Again list. Zero background daemons. MIT. |
+| [ai-search-readiness](https://github.com/verpeak/ai-search-json-ld-templates) | `npx skills add verpeak/ai-search-json-ld-templates` | Read-only `curl` checks for `robots.txt` AI crawlers, `/llms.txt`, `/pricing.md`, and JSON-LD Organization/SoftwareApplication/Product/Offer markup (companion SaaS and Shopify starter templates live in the repository root). MIT. |
 | [ClawSec](https://clawsec.cc) | Visit [clawsec.cc](https://clawsec.cc) | Security audit platform for AI agent skills — automated 5-tier assessments, vulnerability detection, and configuration auditing for 33,000+ skills |
 | [ClawSearch](https://clawsearch.cc) | `npm install -g clawsearch` | Security-first skill discovery engine with Trust Score ratings, knowledge graph, and pre-install guard (`clawsearch-guard`) to vet skills before installation |
 | [Claudify](https://claudify.tech) | `npx create-claudify` | Complete operating system for Claude Code with 1,727 skills across 31 categories, 9 specialist agents with persistent memory, 21 slash commands, and automated quality checks |
