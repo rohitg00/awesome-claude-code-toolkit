@@ -7,6 +7,11 @@
     "blender": {
       "command": "npx",
       "args": ["-y", "blender-mcp"]
+    },
+    "fontsona": {
+      "type": "http",
+      "url": "https://fontsona.ai/mcp",
+      "description": "Hosted Fontsona MCP server for the fonts of pages, slides and documents. It returns the user's own fonts and saved type presets as one stylesheet, with a font for each language, and says which characters a font lacks. 10 tools: 8 read; 2 write to your own account (save a preset, log an output). Browser sign-in (OAuth), no API key. Needs a Fontsona account; there is a free plan. Docs: https://fontsona.ai/docs/"
     }
   }
 }
