@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "r7lab": {
+      "type": "http",
+      "url": "https://r7ai.xyz/mcp",
+      "description": "Zero-auth remote Streamable HTTP MCP server (15 calls/hr free per IP; Official MCP Registry: io.github.R7lab/r7lab-mcp-actors) with 8 read-only pure-HTTP tools: geo_aeo_pqc_audit (GEO/AEO, /llms.txt, AI crawler robots.txt & RFC 10024 Post-Quantum TLS 1.3), prediction_markets_scan (Kalshi, Polymarket & Manifold spreads), trustmrr_revenue_intel (verified SaaS MRR & M&A multiples), app_extension_store_intel (App Store, Google Play & Chrome Web Store + MV3 manifest audit), ycombinator_startup_intel (6,425+ YC startups), korea_crypto_kimchi_intel (Upbit/Bithumb/Coinone Kimchi Premium & perp funding), naver_korea_intel, and musinsa_kfashion_intel."
+    }
+  }
+}
