@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "seedtopic": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "git+https://github.com/Pocketaigc/seedtopic-mcp@refs/tags/v0.2.0",
+        "seedtopic-mcp",
+        "--demo"
+      ],
+      "description": "SeedTopic MCP v0.2.0 (MIT, Python 3.10+ stdlib): stdio server with 5 read-only tools (subreddit rule, flair, removal-risk pre-check, catalog, account, and order status) and 2 optional tools to create or cancel paid post and comment orders. Runs offline via --demo without an API key; remove --demo and set SEEDTOPIC_API_KEY for live workspace calls."
+    }
+  }
+}
