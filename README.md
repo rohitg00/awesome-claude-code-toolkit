@@ -48,7 +48,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 - [Plugins](#plugins) (362 listed)
 - [Agents](#agents) (136 bundled)
-- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (226 listed)
+- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (227 listed)
 - [Commands](#commands) (42)
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
@@ -843,6 +843,7 @@ GitHub projects are ordered by repository stars; entries without a GitHub reposi
 | [CN Content Matrix](https://github.com/fullstackcrew-alpha/skill-cn-content-matrix) | `git clone https://github.com/fullstackcrew-alpha/skill-cn-content-matrix` | Chinese multi-platform content generator for Xiaohongshu, WeChat, Douyin, and Bilibili with true style transfer, compliance review, and sensitive word detection |
 | [browser-sense](https://github.com/Veer376/browser-sense) | `npx skills add Veer376/browser-sense` | Use a real Chrome through Playwright CLI and wait for a page to change. The end of the wait wakes Claude Code; in Codex the command waits. Your own Chrome needs Microsoft's Playwright Extension and its token; a separate browser does not. Mac, new on Windows and Linux. By Veer376. Apache-2.0. |
 | [pixgt-skills](https://github.com/pixgt-ai/pixgt-skills) | `npx skills add pixgt-ai/pixgt-skills` | E-commerce visual generation skill and zero-dependency Python 3 CLI for product image suites (main image, selling points, scenes, white background, specs), commercial photos, and showcase videos via PixGT Open API. MIT |
+| [itwalks](https://github.com/abdumutalipabay0/itwalks) | `npx skills add abdumutalipabay0/itwalks` or `/plugin marketplace add abdumutalipabay0/itwalks` then `/plugin install itwalks@itwalks` | Small walking robots from one message: Claude draws the body, itwalks finds a gait in MuJoCo on the CPU, tests it in 100 simulated worlds with weak servos and loose gears, and writes a 3D page, a video and the program for an Arduino, ESP32 or Pico. Simulation only, no robot built from it yet. MIT |
 | [Level Open Finance Skills](https://github.com/levelcfo/open-finance-skills) | `git clone https://github.com/levelcfo/open-finance-skills ~/.claude/skills/open-finance-skills` | 20 open-source accounting, month-end close, and CFO verification skills with bundled MCP server and the [LevelBench-100](https://levelcfo.com/benchmarks/agentic-accounting/) evaluation suite. MIT. |
 | [aiapipk-check](https://github.com/yiios/llm-api-purity-check/tree/main/skills/aiapipk-check) | `mkdir -p ~/.claude/skills/aiapipk-check && curl -fsSL https://raw.githubusercontent.com/yiios/llm-api-purity-check/main/skills/aiapipk-check/SKILL.md -o ~/.claude/skills/aiapipk-check/SKILL.md` | Audits custom `ANTHROPIC_BASE_URL` / `OPENAI_BASE_URL` proxies locally via zero-dependency `npx llm-api-purity-check` — detects hidden prompt injection, broken Prompt Caching, forged Anthropic Thinking signatures, and 38-model fingerprint swaps. MIT, zero telemetry, zero key upload. |
 | [unpolish-ai-writing](https://github.com/wilu222/unpolish-ai-writing) | `npx skills add wilu222/unpolish-ai-writing` | Removes AI writing tells (stock vocabulary, rule of three, em-dash habits), then optionally adds sparse typos at rates from human typing-error research. Seeded and reproducible. MIT |
