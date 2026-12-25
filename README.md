@@ -46,7 +46,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Table of Contents
 
-- [Plugins](#plugins) (362 listed)
+- [Plugins](#plugins) (364 listed)
 - [Agents](#agents) (136 bundled)
 - [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (226 listed)
 - [Commands](#commands) (42)
@@ -68,7 +68,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Plugins
 
-The catalog lists 362 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
+The catalog lists 364 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
 
 ### Featured
 
@@ -140,6 +140,7 @@ GitHub projects are ordered by repository stars; bundled plugins and entries wit
 | [AutoSearch](https://github.com/0xmariowu/Autosearch) | Self-evolving deep research plugin for Claude Code -- 32 dedicated search channels (arXiv, GitHub, Reddit, HN, zhihu, bilibili, CSDN + 25 more), LLM-scored evaluation, cited reports in Markdown/HTML/Slides, cross-session learning. Zero API keys required |
 | [RunAPI MCP Server](https://github.com/runapi-ai/mcp) | 130+ AI models for image, video, music, audio, and LLM generation from 18 providers. Free catalog tools for model discovery and pricing; authenticated tools for media task creation, polling, and LLM chat. Run with `npx @runapi.ai/mcp`. |
 | [trailhead](https://github.com/ToRvaLDz/trailhead) | Runs a large project as a map of decision tickets on GitHub Issues, resolved one at a time by a discuss → plan → execute → verify engine with atomic commits, an optional cross-AI plan review, and a throwaway UI prototype step before UI code. Self-contained; works with Claude Code and Codex; needs only an authenticated gh CLI. |
+| [LibreEmbed](https://github.com/Ormus-Solutions/LibreEmbed-Claude-Code) | 16 plugins for embedded systems and firmware: ARM Cortex-M, bare metal, RTOS patterns, bootloaders, communication buses, IoT protocols, embedded Linux, FPGA integration, power and memory management, safety-critical code, firmware update, sensors, debug and trace, and testing. Each of the 15 domain plugins has one agent, one command and one skill; the 16th adds three optional safety hooks. MIT. Install: `/plugin marketplace add Ormus-Solutions/LibreEmbed-Claude-Code`, then `/plugin install rtos-patterns@libre-embed` |
 | [WebMCP Kit](https://github.com/nekuda-ai/webmcp-kit) | Coding-agent plugin that maps a web app's user journeys in a visual Explorer, proposes WebMCP tools for approval, implements them through the app's own logic, and verifies each tool in a real browser. |
 | [claude-cost-optimizer](https://github.com/Sagargupta16/claude-cost-optimizer) | Installable cost-mode skill (30-60% cost savings, up to 70% in strict mode) + 10 guides, 10 templates, budget hooks. Install: `npx skills add Sagargupta16/claude-cost-optimizer` |
 | [mario-plugin](https://github.com/SimplibotAI/mario-plugin) | Breach and flaw alerts for the services and packages a project depends on, read and fixed by the agent. Plugin, MCP server and a GitHub Action that fails pull requests adding a compromised package. Hosted service with a free plan, MIT client |
@@ -162,6 +163,7 @@ GitHub projects are ordered by repository stars; bundled plugins and entries wit
 | [logic-lens](https://github.com/hyhmrright/logic-lens) | Logic-first code review plugin for Claude Code — detects behavioral bugs via semi-formal execution tracing. Finds logic errors linters and type checkers miss. Structured findings: Premises → Trace → Divergence → Remedy with L1–L6 risk codes. Six skills: logic-review, logic-explain, logic-diff, logic-locate, logic-health, logic-fix-all. |
 | [claude-code-hooks](https://github.com/yurukusa/claude-code-hooks) | 15 production-tested hooks from 160+ hours of autonomous operation. Destructive command blocker, branch guard, syntax check, context monitor, permission auto-approver. Bash, zero deps |
 | [knowledge-graph](https://github.com/hilyfux/knowledge-graph) | Built on Anthropic internal engineering practices and Karpathy's AutoResearch methodology. A zero-dependency, git-native memory layer for Claude Code that persists learned context across sessions. Pure bash, ~3ms/event, privacy-first |
+| [design-mastery](https://github.com/HermeticOrmus/design-mastery-claude-code) | Plugin with 3 agents, 4 commands and 5 skills for visual design: design principles, 11 design movements, reference files on seven designers (Saul Bass, Massimo Vignelli, Dieter Rams, Paula Scher, Josef Müller-Brockmann, David Carson, Paul Rand), brand systems, and a Define, Build, Review, Refine loop for SaaS landing pages. `/design-audit` scores a UI on eight dimensions. MIT. Install: `/plugin marketplace add HermeticOrmus/design-mastery-claude-code`, then `/plugin install design-mastery@design-mastery` |
 | [jarvis](https://github.com/Ramsbaby/jarvis) | Turns an idle Claude Max subscription into a 24/7 AI ops system — Discord bot, 76 scheduled tasks, 12 AI teams, local LanceDB RAG, 98% context compression via Nexus CIG, and 4-layer self-healing infrastructure. Uses `claude -p` headless mode at $0 extra cost. |
 | [repo-visuals](https://github.com/livlign/claude-skills/tree/main/plugins/repo-visuals) | Designs bespoke GitHub README hero visuals — animated GIF or static PNG — through a structured discovery dialog. Retina capture via Puppeteer + ffmpeg. Heroes merged into HTMLHint, Terminal.Gui, ast-graph. |
 | [claude-channel-instagram](https://github.com/riasistemas/claude-channel-instagram) | Instagram Graph API bridge for Claude Code -- comments, DMs, comment-to-DM bootstrap, audio transcription, pluggable extensions system. Official Meta API (no scraping). Apache-2.0, by RIA Systems (verified Meta Tech Provider). Landing: [claude-plugins.riasistemas.com.br/instagram](https://claude-plugins.riasistemas.com.br/instagram). Install: `/plugin marketplace add riasistemas/claude-plugins` then `/plugin install instagram@riasistemas` |
