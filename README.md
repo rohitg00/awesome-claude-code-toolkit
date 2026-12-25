@@ -1289,7 +1289,7 @@ Enable only the servers you need: merge their `mcpServers` entries into your pro
 | Research | [`research.json`](mcp-configs/research.json) | BGPT scientific papers, Firecrawl hosted Keyless MCP (`https://mcp.firecrawl.dev/v2/mcp`), Brave Search, Fetch, Memory, Filesystem |
 | Observability | [`observability.json`](mcp-configs/observability.json) | Iris eval & observability for agent tracing, quality evaluation, and cost tracking |
 | Security | [`security.json`](mcp-configs/security.json) | Ghidra reverse engineering, Snyk vulnerability scanning, airgap microVM sandbox, QuorumProof DNS and rounding checks and RDS cost estimates (submitted domains are sent to QuorumProof) |
-| Design | [`design.json`](mcp-configs/design.json) | Figma design context, Blender 3D automation |
+| Design | [`design.json`](mcp-configs/design.json) | Figma design context, Blender 3D automation, Fontsona brand fonts and type presets (hosted, OAuth sign-in) |
 | Reference Image Editing | [`reference-image-editing.json`](mcp-configs/reference-image-editing.json) | FLUX reference-image edits and original-task lookup through the metered Ace Data Cloud API |
 | Workflow Automation | [`workflow-automation.json`](mcp-configs/workflow-automation.json) | n8n workflow builder, Pipedream integration |
 | Mobile | [`mobile.json`](mcp-configs/mobile.json) | Android ADB automation, Xcode build tools |
