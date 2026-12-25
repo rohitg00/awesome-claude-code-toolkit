@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "openrouter-bill-diff": {
+      "command": "node",
+      "args": [
+        "${OPENROUTER_BILL_DIFF_PATH}/bin/mcp.mjs"
+      ],
+      "description": "Compare live JarBird relay rates against OpenRouter list prices, diff an OpenRouter activity CSV or JSON usage export with cache-aware costs, and check relay audit status. Reads public JarBird feeds only, no API key required. Clone https://github.com/elevenyellow/openrouter-vs-jarbird-live and export OPENROUTER_BILL_DIFF_PATH in the environment that launches Claude Code. Set it to the absolute path of the cloned packages/openrouter-bill-diff directory, for example /home/alex/openrouter-vs-jarbird-live/packages/openrouter-bill-diff. Requires Node.js 20+."
+    }
+  }
+}

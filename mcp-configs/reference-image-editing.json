@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "flux-reference-image": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "mcp-flux-pro==2026.12.15.0",
+        "mcp-flux-pro"
+      ],
+      "env": {
+        "ACEDATACLOUD_API_TOKEN": "${ACEDATACLOUD_API_TOKEN}"
+      }
+    }
+  }
+}

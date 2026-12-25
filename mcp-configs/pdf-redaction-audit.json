@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "sophon-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "https://github.com/Sophon-LLC/sophon-mcp/archive/24b3b0ddccbc7fd92409361b3b13872e0d965c4b.tar.gz"
+      ],
+      "description": "Zero-dependency read-only MIT MCP server (v1.0.5, pinned to commit 24b3b0d) for local PDF redaction/metadata auditing (single-pass O(N) PDF lexical scanner honoring direct /Length boundaries and inspecting raw bytes + single-stage /FlateDecode streams via built-in node:zlib, XMP/Info metadata, and incremental %%EOF revisions) plus querying 16 open voice-agent benchmarks and 25 PDF/OOXML fixtures. Encrypted, multi-filter, non-FlateDecode, unclassifiable, and image-only PDFs are flagged or not decoded; a clean static result does not alone guarantee safe redaction."
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "process-scout": {
+      "type": "http",
+      "url": "https://mcp.gamilab.ai/mcp",
+      "description": "Zero-auth read-only remote MCP server by Gami Lab that maps 102 business processes across 8 company areas via a 5-question chat diagnosis without uploading company files. The local folder audit requires the separate process-scout-folder plugin."
+    }
+  }
+}
