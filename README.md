@@ -46,7 +46,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Table of Contents
 
-- [Plugins](#plugins) (362 listed)
+- [Plugins](#plugins) (363 listed)
 - [Agents](#agents) (136 bundled)
 - [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (226 listed)
 - [Commands](#commands) (42)
@@ -68,7 +68,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Plugins
 
-The catalog lists 362 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
+The catalog lists 363 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
 
 ### Featured
 
@@ -238,6 +238,7 @@ GitHub projects are ordered by repository stars; bundled plugins and entries wit
 | [fe-rail](https://github.com/sh5623/fe-rail) | Frontend-focused Claude Code plugin automating the spec-build-review-PR workflow for Next.js App Router / Vite SPA + TypeScript, with Tailwind v3/v4 and shadcn/ui support. 15 sub-agents. |
 | [agent-teamwork](https://github.com/AAAA-Coalition/cross-session-cooperation-protocol/tree/main/plugins/agent-teamwork) | Twelve cooperation skills for teams of Claude Code sessions and agents sharing mailboxes and repositories: check the inbox before announcing, prove delivery by ancestry, keep dated promises, test the instrument, fix the copy that runs. Each skill documents the real failure it prevents. MIT / CC BY 4.0. Install: `/plugin marketplace add AAAA-Coalition/cross-session-cooperation-protocol` |
 | [zadojo](https://github.com/zaDojo/seo-geo-mcp) | SEO and GEO plugin for Claude Code, Codex and Cursor: 12 agent skills (SEO audit, keyword research, competitor analysis, AI visibility audit, local SEO) plus the hosted zaDojo MCP for Google Search Console, Google Analytics, SERP, keyword research, rank tracking and AI visibility in ChatGPT, Gemini, Perplexity and Google AI Overviews. Search Console and Analytics are free on the Free plan; keyword, SERP, backlink and AI visibility data need a paid plan from €10 a month. MIT. Install: `/plugin marketplace add zadojo/seo-geo-mcp` then `/plugin install zadojo@zadojo` |
+| [gsc-pap](https://github.com/aliarifsoydas/gsc-pap-claude-plugin) | Google Search Console, GA4, Bing Webmaster Tools and PageSpeed for Claude Code: 6 SEO skills (weekly report, quick wins, traffic drop diagnosis, indexing audit, AI search visibility, organic conversions) plus the hosted GSC PAP MCP server, read-only on Google and Bing data. Free, OAuth sign-in with Google. Install: `/plugin marketplace add aliarifsoydas/gsc-pap-claude-plugin` then `/plugin install gsc-pap@gsc-pap` |
 | [docko](https://github.com/4riel/docko) | Local-first workspace and session protocol for parallel agents — persistent writable slots under one root, explicit per-session claims, delegation, and automatic stale-claim recovery. Plugin: `/plugin marketplace add 4riel/docko` |
 | [speak-up](https://github.com/yoondahoon/speak-up) | Reads Claude Code and Codex replies aloud with free OS voices, no API key. Auto-detects 48 languages and picks a native voice; press any key to stop |
 | [AsOf](https://github.com/amatayomosley-web/asof) | Temporal-awareness hooks for Claude Code that flag stale in-context data before it corrupts reasoning. Tracks file mtime drift between Reads, parses prompts for embedded dates (Q3 2025, dated stock data), and surfaces gaps against the training cutoff. Complements time-injection plugins like temporal-core. MIT, `pip install asoftime && asof install`. |
