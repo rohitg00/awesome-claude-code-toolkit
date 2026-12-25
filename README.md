@@ -46,7 +46,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Table of Contents
 
-- [Plugins](#plugins) (362 listed)
+- [Plugins](#plugins) (363 listed)
 - [Agents](#agents) (136 bundled)
 - [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (226 listed)
 - [Commands](#commands) (42)
@@ -68,7 +68,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Plugins
 
-The catalog lists 362 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
+The catalog lists 363 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
 
 ### Featured
 
@@ -274,6 +274,7 @@ GitHub projects are ordered by repository stars; bundled plugins and entries wit
 | [keep-advisor](https://github.com/Cole-Godfrey/keep-advisor) | Mod that gives Claude Code an advisor after the built-in `/advisor` turns off on January 5, 2027. It tells Claude to have a second model check its plan before writing anything and its work before saying it's done, and it shows the advice with its estimated cost. MIT. |
 | [agentleak](https://github.com/Mayanknishad9/agentleak) | Finds API keys and passwords that Claude Code, Codex, Cursor and other coding agents saved in their local session logs, and redacts them after confirmation (Cursor chat databases are reported only). The plugin warns in the session when a new secret lands in its log. Needs the agentleak CLI. Local only, Apache 2.0 |
 | [pocket-studio](https://github.com/wazzapsenk/pocket-studio) | Game studio for Unity projects: a producer skill, 28 role subagents, evidence-checked reports, a status board and safety-gate hooks. MIT. Install: `/plugin marketplace add wazzapsenk/pocket-studio`, then `/plugin install pocket-studio@pocket-studio` |
+| [Pakt](https://github.com/bob-collective/pakt-plugins) | Plugin by BOB for agent trades, USDC vaults and x402 payments checked against owner-approved limits before signing. Requires a Pakt account and browser sign-in. [Setup](https://usepakt.ai/docs/guides/quickstart). |
 | [codetape](https://github.com/888wing/codetape) | The flight recorder for AI coding — auto-records semantic traces and syncs README, CHANGELOG, CLAUDE.md. Zero deps. `npx codetape init` |
 | [papergarden](https://github.com/ocluf/papergarden-mcp) | Make a personalized illustrated book in a chat, with the people in it painted from your photos, and order it as a printed hardcover, through the hosted MCP server at papergarden.ai/mcp. Install: `/plugin marketplace add ocluf/papergarden-mcp` |
 | [background-timer](https://github.com/culminationAI/background-timer) | Background timer with task notifications -- set delayed checks without blocking conversation |
