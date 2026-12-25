@@ -59,7 +59,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Companion Apps & GUIs](#companion-apps--guis) (153)
 - [Ecosystem](#ecosystem) (204)
 - [Setup](#setup)
-- [Resources](#resources) (21)
+- [Resources](#resources) (22)
 - [Related Awesome Lists](#related-awesome-lists) (14)
 - [Star History](#star-history)
 - [Contributing](#contributing)
@@ -1791,6 +1791,7 @@ Tutorials, guides, and deep-dives on Claude Code.
 | [Computer Use from CLI](https://code.claude.com/docs/en/computer-use) | Docs | Let Claude control your desktop — open apps, click, type, screenshot. macOS, Pro/Max, v2.1.85+. Per-app approval, tiered access, Esc abort |
 | [Dispatch & Remote Control](https://claude.com/blog/dispatch-and-computer-use) | Blog | Run Claude Code from phone/web, schedule recurring tasks, remote session control |
 | [Claude Code Cheat Sheet (Storyfox)](https://cc.storyfox.cz/) | Reference | One-page printable reference, auto-updated daily, 4 languages |
+| [What's New in AI Coding Tools](https://lidnight.app/en/intel/coding/) | Reference | Latest versions of Claude Code, Codex, Gemini CLI, OpenCode and six other coding tools, with notes on what changed and what to do. Refreshed several times a day from official sources, no login |
 | [Multi-Agent Orchestra](https://addyosmani.com/blog/code-agent-orchestra/) | Blog | Addy Osmani's survey of multi-agent coding patterns |
 | [Claude CCAR-F & CCDV-F MCP & Guardrails Pattern Picker](https://nextgencertprep.com/tools/claude-mcp-tool-boundary-picker/) | Reference | Free zero-login interactive decision matrix covering 12 Claude Code & MCP architecture patterns (subagent context isolation, PreToolUse hooks, path-scoped rules, MCP host authorization, prompt caching, structured outputs) with official Anthropic doc links and a 6-question check ([MIT checklists & Anki](https://github.com/yingjieapple2026-tech/2027-cert-blueprint-checklists)) |
 | [Claude Certified Architect – Foundations Study Guide](https://github.com/lsszz2100/Claude-architect-Certification) | Study Guide | Korean study book for the CCAR-F exam: 5 domains, 6 scenario walkthroughs, 12 worked sample questions, 50 practice questions and a 2026-11 exam update. Free to read on WikiDocs ([English intro](https://github.com/lsszz2100/Claude-architect-Certification/blob/main/README.en.md)). |
