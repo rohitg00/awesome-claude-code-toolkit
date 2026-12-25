@@ -48,7 +48,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 - [Plugins](#plugins) (362 listed)
 - [Agents](#agents) (136 bundled)
-- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (226 listed)
+- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (229 listed)
 - [Commands](#commands) (42)
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
