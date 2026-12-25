@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "magic-hour": {
+      "type": "http",
+      "url": "https://mcp.magichour.ai/",
+      "description": "Magic Hour: create and edit video, images and audio, including image-to-video, face swap, lip sync and video translation. Browser OAuth sign-in on first use. Generations use your Magic Hour credits."
+    }
+  }
+}
