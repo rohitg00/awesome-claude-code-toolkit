@@ -1324,7 +1324,7 @@ Enable only the servers you need: merge their `mcpServers` entries into your pro
 
 For a post-deploy check with SafeCLI, substitute your public hostname and actual deployment time in this prompt.
 
-> Run `check_website` for `example.com`. The deploy finished at 2026-12-26 14:35 UTC. Compare `checkedAt` with that time. If the observation predates the deploy or its time is missing, mark the result inconclusive and request a fresh check. Otherwise, report only the verified steps and name the first unverified step.
+> Run `check_website` for `example.com`. Deployment finished at 2026-12-26T14:35:00Z. Check the exact hostname and compare `checkedAt` with deployment time. If the host differs or the observation is earlier, missing or tied at the available precision, leave the release unconfirmed. Otherwise, report the verified public steps and the first gap. A later check alone cannot identify the build or prove account access.
 
 The [FLUX MCP source](https://github.com/AceDataCloud/FluxMCP) documents the `uvx` setup and usage. Export the application API key in the environment that launches Claude Code so it can expand `${ACEDATACLOUD_API_TOKEN}` from the sample configuration.
 
