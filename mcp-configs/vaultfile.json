@@ -2,8 +2,8 @@
   "mcpServers": {
     "vaultfile": {
       "command": "npx",
-      "args": ["-y", "github:yonggunyoung/vaultfile-mcp#v1.1.1"],
-      "description": "Zero-dependency local stdio MCP server (Node.js 20+, MIT, no API key, pinned to v1.1.1) with 5 privacy & file utilities: redact_pii (emails, US SSNs, Luhn credit cards, ISO 13616 Mod-97 EU IBANs, phone numbers & AWS/OpenAI/Stripe/GitHub API keys), hash_file_checksum (SHA-256/512/MD5), parse_ofx_to_csv (bank OFX/QFX/QBO to QuickBooks/Xero CSV), shift_subtitles (SRT/WebVTT ±ms), and create_ics_invite (RFC 5545). Official companion to 48 zero-upload browser tools at https://ddukkit.com/files/."
+      "args": ["-y", "github:yonggunyoung/vaultfile-mcp#9c954c65f7b68bf3f74332220a619f557c3879e3"],
+      "description": "Zero-dependency local stdio MCP server by SummonPet Studio (@yonggunyoung, Node.js 20+, MIT, no API key, pinned to v1.1.2 commit 9c954c6) with 5 privacy & file utilities: redact_pii (scrubs local filePath on disk or text for emails, US SSNs, Luhn credit cards, ISO 13616 Mod-97 EU IBANs, phone numbers & AWS/OpenAI/Stripe/GitHub keys), hash_file_checksum (SHA-256/512/MD5), parse_ofx_to_csv (bank OFX/QFX/QBO with XML entity decoding to QuickBooks/Xero CSV), shift_subtitles (SRT/WebVTT ±ms), and create_ics_invite (RFC 5545 TEXT-escaped .ics). Official companion to 52 zero-upload browser tools at https://ddukkit.com/files/."
     }
   }
 }
