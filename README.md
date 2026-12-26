@@ -46,7 +46,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Table of Contents
 
-- [Plugins](#plugins) (362 listed)
+- [Plugins](#plugins) (363 listed)
 - [Agents](#agents) (136 bundled)
 - [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (226 listed)
 - [Commands](#commands) (42)
@@ -68,7 +68,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Plugins
 
-The catalog lists 362 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
+The catalog lists 363 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
 
 ### Featured
 
@@ -216,7 +216,7 @@ GitHub projects are ordered by repository stars; bundled plugins and entries wit
 | [claude-snapshot](https://github.com/adhenawer/claude-snapshot) | Portable Claude Code setup snapshots — export your settings, plugins, hooks, CLAUDE.md, and MCP configs as a `.tar.gz`, diff before applying, and restore on another machine in under 2 minutes. No network, no daemon, `.bak` safety on every apply. Node.js 18+, cross-platform (macOS + Linux). Install: `/plugin marketplace add adhenawer/claude-snapshot` |
 | [asitis](https://github.com/Katta041/asitis-agent-tools) | Read-only linter for CLAUDE.md, AGENTS.md, SKILL.md and rules. `/asitis:md-lint` flags broken @imports, an AGENTS.md Claude Code skips, hidden instructions and invisible characters; `/asitis:md-budget` estimates tokens loaded per session. Bundled MCP server runs under Node's permission model with read-only access. Install: `/plugin marketplace add Katta041/asitis-agent-tools` then `/plugin install asitis@asitis`. MIT |
 | [monot](https://github.com/rajnandan1/monot) | Branch-keyed memory for Claude Code and Codex: a fresh session picks up that branch's goal, tickets, PRs and commands from Markdown under ~/.monot/. macOS (Apple silicon) and Linux. MIT |
-| [fusen](https://github.com/souvikinator/fusen) | Opens the HTML pages Claude Code writes in your browser, so you can click what should change and comment on it. The comment goes back to the same session, and Claude fixes the file and replies. Pages can be shared for review with other people. Install: `/plugin install fusen --marketplace souvikinator/fusen`, plus the fusen program itself (macOS, Linux). MIT |
+| [fusen](https://github.com/souvikinator/fusen) | Opens the HTML pages Claude Code writes in your browser, so you can click what should change and comment on it. The comment goes back to the same session, and Claude fixes the file and replies. Pages can be shared for review with other people. Install: `/plugin install fusen --marketplace souvikinator/fusen`, plus the fusen program itself (macOS, Linux). MIT. By souvikinator |
 | [claude-code-sessions](https://github.com/apappascs/claude-code-sessions) | Session intelligence plugin. 11 skills for full-text search, token analytics, task management, session comparison, timeline views, and context recovery across all sessions. Includes a web dashboard. Zero runtime dependencies, read-only |
 | [obey](https://github.com/Lexxes-Projects/obey) | Rule enforcement plugin. Save rules with natural language, enforce with 17 lifecycle hooks. Three scopes (global, stack-specific, project-local), active blocking via PreToolUse, completion checklists via Stop hook, audit trail, auto-detects rule-like language. Cross-platform. |
 | [sharpen](https://github.com/melthond/sharpen) | When turned on with `/sharpen on`, rewrites each eligible prompt into a specific one using the conversation, the codebase and the installed skills, agents and MCP tools, and shows it for approval before work starts. Off by default; other slash commands and `raw:` prompts are skipped. Ships 11 skills. |
