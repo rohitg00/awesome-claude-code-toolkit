@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "tinyfish": {
+      "type": "http",
+      "url": "https://agent.tinyfish.ai/mcp",
+      "description": "TinyFish hosted MCP server for live web search, page fetching and extraction, browser automation, remote browser sessions, and page monitoring. Sign in with OAuth when the browser opens. Docs: https://docs.tinyfish.ai/mcp-integration"
+    }
+  }
+}
