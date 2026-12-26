@@ -57,7 +57,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
 - [Companion Apps & GUIs](#companion-apps--guis) (153)
-- [Ecosystem](#ecosystem) (204)
+- [Ecosystem](#ecosystem) (205)
 - [Setup](#setup)
 - [Resources](#resources) (21)
 - [Related Awesome Lists](#related-awesome-lists) (14)
@@ -1649,6 +1649,7 @@ Notable projects, directories, and resources across the Claude Code ecosystem. G
 | [Pluribus](https://github.com/caioribeiroclw-pixel/pluribus) | 15 | Privacy-safe context evidence CLI for AI coding agents. Audits and syncs CLAUDE.md, AGENTS.md, Copilot, Cursor, Windsurf, Continue, Zed, Bob and related context surfaces; emits receipts for what was installed, visible, loaded, invoked, deferred, stale or unused without logging raw prompts/code. npm: `pluribus-context` |
 | [agent-runbook](https://github.com/KnoxOps/agent-runbook) | 15 | Python CLI that compiles contract-based YAML runbooks into SKILL.md files for Claude Code and Codex agents. Define multi-step workflows with loops, branching, parallelism, and checkpoint-based resume — file-based state passing keeps context clean between steps. `pip install git+https://github.com/KnoxOps/agent-runbook.git` |
 | [agent-dotfiles](https://github.com/saqibameen/agent-dotfiles) | 14 | Write AI coding rules once, sync to every agent. Supports Command Code, Claude Code, Cursor, Copilot, Codex, OpenCode. |
+| [Veilway](https://github.com/TheBlindM/Veilway) | 11 | Self-hosted single-container (Rust + SQLite, Apache-2.0) secretless infrastructure gateway for Claude Code, Codex, and Cursor: opens authenticated `127.0.0.1` tunnels so unmodified `psql`, `mysql`, `redis-cli`, `curl`, and `ssh` work without exposing passwords or SSH keys in `.env` or LLM context, with 1-prompt blind SSH client onboarding, default-off SFTP guardrails, out-of-band `veilway tty` `sudo` popups, and live SQL/SSH replay |
 | [openclaw-memorybox](https://github.com/Ramsbaby/openclaw-memorybox) | 10 | Memory hygiene CLI for Claude Code — prevents context overflow crashes, 83% MEMORY.md size reduction, zero dependencies |
 | [cc-hud](https://github.com/WaterTian/cc-hud) | 10 | Compact single-line Claude Code statusline -- model, context usage (1/8-char progress bar), active subagents, 5h/7d rate-limit countdowns. Pure Node.js, zero deps, Windows-safe. |
 | [openflow](https://github.com/surlymochan/openflow) | 10 | Executable delivery workflows for Claude Code, Codex, and Cursor — YAML phases with code-enforced red/green TDD proof gates via the xflow CLI. Published on npm with SWE-bench Verified results. |
