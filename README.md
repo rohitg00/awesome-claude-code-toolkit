@@ -443,6 +443,7 @@ GitHub projects are ordered by repository stars; bundled plugins and entries wit
 | [workflow-optimizer](plugins/workflow-optimizer/) | Development workflow analysis and optimization recommendations |
 | [worktable](plugins/worktable/) | Create shared Docs, structured Records, interactive HTML tools, and review annotations through the Worktable MCP server. |
 | [Shipvela](plugins/shipvela/README.md) | Static website publishing through OAuth/MCP with owner approval, status and logs; MIT client plugin, requires a hosted-service account (free tier available) |
+| [framotion](https://github.com/samiarif02/framotion) | Checks a finished video before it is posted: frozen or black picture, dangerous flashing, weak opening, loudness, silence and size. Says what fails, at which second and how to cure it. Runs on your computer with ffmpeg, no key. Install: `/plugin install framotion --marketplace samiarif02/framotion` |
 
 ### Installing a Plugin
 
