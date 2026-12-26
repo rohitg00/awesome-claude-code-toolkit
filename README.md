@@ -1287,7 +1287,7 @@ Enable only the servers you need: merge their `mcpServers` entries into your pro
 | Frontend | [`frontend.json`](mcp-configs/frontend.json) | Puppeteer, Figma, Storybook |
 | Crypto / DeFi | [`crypto-defi.json`](mcp-configs/crypto-defi.json) | defi-mcp, Filesystem, Fetch, Memory |
 | Research | [`research.json`](mcp-configs/research.json) | BGPT scientific papers, Firecrawl hosted Keyless MCP (`https://mcp.firecrawl.dev/v2/mcp`), Brave Search, Fetch, Memory, Filesystem |
-| Observability | [`observability.json`](mcp-configs/observability.json) | Iris eval & observability for agent tracing, quality evaluation, and cost tracking |
+| Observability | [`observability.json`](mcp-configs/observability.json) | Iris eval & observability for agent tracing, quality evaluation, and cost tracking. [SafeCLI](https://safecli.org/docs/agents) for post-deploy DNS and HTTPS checks. Its `check_website` tool sends one public hostname to SafeCLI and requires no API key. |
 | Security | [`security.json`](mcp-configs/security.json) | Ghidra reverse engineering, Snyk vulnerability scanning, airgap microVM sandbox, QuorumProof DNS and rounding checks and RDS cost estimates (submitted domains are sent to QuorumProof) |
 | Design | [`design.json`](mcp-configs/design.json) | Figma design context, Blender 3D automation |
 | Reference Image Editing | [`reference-image-editing.json`](mcp-configs/reference-image-editing.json) | FLUX reference-image edits and original-task lookup through the metered Ace Data Cloud API |
