@@ -1214,6 +1214,17 @@ npx github:robson-melo-dev/token-diet audit --days 30
 
 See [token-diet](https://github.com/robson-melo-dev/token-diet) for details. MIT licensed.
 
+### vibebrake — Deterministic Loop & Unattended Edit Checkpoint
+
+`PreToolUse`, `PostToolUse`, and `PostToolUseFailure` hooks that hash proposed `Write`, `Edit`, and `MultiEdit` file contents in memory (SHA-256) to catch `A → B → A → B` rewrite loops, repeated full rewrites, identical failing calls, and unattended file-budget drift. Uses Claude Code's native `permissionDecision: "ask"` prompt and sends a plain-language 3-bullet summary request via `additionalContext` (what changed, why, what could break). Zero dependencies, zero extra model calls (Node 20+).
+
+```bash
+npx vibebrake demo
+npx vibebrake init
+```
+
+See [vibebrake](https://github.com/Rynia/vibebrake) | [npm](https://www.npmjs.com/package/vibebrake) for details. MIT licensed.
+
 ---
 
 ## Rules
