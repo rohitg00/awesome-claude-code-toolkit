@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "suprsonic": {
+      "type": "http",
+      "url": "https://suprsonic.ai/v1/mcp",
+      "description": "Suprsonic Unified Agent APIs: 26+ live tools for web scraping, Google SERP/Maps, YouTube/TikTok/Instagram video download & transcripts, audio transcription, email verification, company/people enrichment, deep research, and code execution. OAuth browser login or Bearer API key (25 free credits, no card)."
+    }
+  }
+}
