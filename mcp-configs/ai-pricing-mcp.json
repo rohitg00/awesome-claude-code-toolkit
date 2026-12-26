@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "suzhe-ai-pricing": {
+      "type": "http",
+      "url": "https://suzhe.ai/mcp",
+      "description": "Suzhe AI Pricing MCP (v1.5.0): zero-auth read-only Streamable HTTP server for live LLM API token pricing (>272K context-cliff multipliers, Anthropic prompt-cache breakevens), subscription plan comparisons, and OpenAI/Anthropic/Google/DeepSeek error code diagnostics. No account or API key required."
+    }
+  }
+}
