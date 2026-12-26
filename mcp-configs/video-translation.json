@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "videotranslator": {
+      "type": "http",
+      "url": "https://videotranslator.org/mcp"
+    }
+  }
+}
