@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "tronergy": {
+      "type": "http",
+      "url": "https://docs.tronergy.io/mcp/account",
+      "description": "Tronergy: TRON energy price, price history and USDT transfer cost. Browser sign-in; the user chooses read-only access or a 24-hour spending limit."
+    }
+  }
+}
