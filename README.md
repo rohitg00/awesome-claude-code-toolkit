@@ -56,7 +56,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [MCP Configs](#mcp-configs) (42)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
-- [Companion Apps & GUIs](#companion-apps--guis) (153)
+- [Companion Apps & GUIs](#companion-apps--guis) (154)
 - [Ecosystem](#ecosystem) (204)
 - [Setup](#setup)
 - [Resources](#resources) (21)
@@ -1466,6 +1466,7 @@ GitHub projects are ordered by stars; entries without a GitHub repository follow
 | [Claudescope](https://github.com/vladar107/claudescope) | 26 | Local, read-only viewer for AI coding-agent transcripts. Full-text search, session reader with diffs, token/cost analytics and an MCP server, across Claude Code, Codex, opencode, Copilot CLI, Junie, pi, Antigravity and Grok CLI. |
 | [Mudroom](https://github.com/Kernel-Hunter/mudroom) | 25 | Runs Claude Code, Codex, Gemini CLI and other coding agents on a clone of your project, so you can review the changes before applying them. Local VM by default on Apple silicon Macs, Docker or Podman containers on Linux, Windows and Intel Macs |
 | [RemoDeck](https://github.com/guuguo/remodeck) | 23 | MIT-licensed self-hosted desktop & mobile remote console (formerly Agent Control) for Claude Code, Codex (multi-account quotas), Antigravity, Grok, and Qoder. Strictly read-only indexing, 5s QR mobile pairing (Cloudflare/Tailscale/Docker relay), hands-free voice approvals, and 3D Dream Factory visualizer. macOS/Windows/Linux |
+| [OmegaStar](https://github.com/itsfutsy/OmegaStar) | 22 | Desktop app for building agents by describing who you'd hire and teaching them in conversation. The agents run on your own Claude Code login, what you teach is saved as skills with every edit undoable, and your real colleagues go on an org chart beside them. macOS/Windows/Linux. AGPL-3.0 |
 | [AgentBar](https://github.com/michalstrnadel/AgentBar) | 21 | Native macOS menu bar and notch app for Claude Code, Codex, Copilot, Cursor, Gemini and OpenCode -- see every session, allow or deny from the island, stop all agents at once, and rewind their file changes, shell commands included, from a local snapshot repo. Local-first, no telemetry. MIT |
 | [Oh My Claudian](https://github.com/lee259/oh-my-claudian) | 21 | Obsidian community plugin for running Claude Code, Codex, Cursor Agent, OpenCode, Pi, and other local coding agents inside your vault. Supports `@` note mentions, inline word-level edit diffs, collapsible tool activity, provider readiness checks, and vault-aware backlink/frontmatter actions. MIT |
 | [Tintpad](https://github.com/sorkila/tintpad) | 20 | Native macOS menu-bar launcher for coding agents -- global hotkey opens a palette, fuzzy-find a git repo (frecency-ranked), pick agent (Claude Code, Codex, Gemini CLI) and run mode, and your own terminal opens at that repo with the agent running. Swift/SwiftUI, MIT, local-only |
