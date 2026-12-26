@@ -56,7 +56,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [MCP Configs](#mcp-configs) (42)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
-- [Companion Apps & GUIs](#companion-apps--guis) (153)
+- [Companion Apps & GUIs](#companion-apps--guis) (154)
 - [Ecosystem](#ecosystem) (204)
 - [Setup](#setup)
 - [Resources](#resources) (21)
@@ -1503,7 +1503,7 @@ GitHub projects are ordered by stars; entries without a GitHub repository follow
 | [Orchia](https://github.com/MPoulhazan/orchia) | 3 | Local web dashboard for running several Claude Code sessions at once, grouped by project. Shows which sessions are working, waiting on you or done, answers permission requests from the grid, splits a plan into lots queued one after another, and runs a session in its own git worktree to merge later. `npx orchia`. MIT, binds to 127.0.0.1, no telemetry |
 | [Claudette](https://github.com/Olorin-ai-git/claudette) | 3 | Native iOS/Android/Apple TV mobile control plane for local CLI coding-agent sessions over SSH — real PTY plus context/cost gauge, agent tree, voice, and Take the Wheel handoff. Companion CLI `npx claudette setup`; site [claudettemobile.com](https://claudettemobile.com). App BUSL-1.1 ([disclosure](https://claudettemobile.com/security)); CLI MIT |
 | [ClaudeVoice](https://github.com/sunlinhua-dotcom/claudevoice) | 3 | Global voice + phone-push notifications for Claude Code. Hooks (Stop/Notification/SubagentStop) announce which session finished or needs input, across every project. macOS-first, free (Edge TTS, no API key), zero-dependency Node, MIT |
-| [Breathing Room](https://github.com/bucabay/breathing-room-app) | 3 | Free, open-source macOS menu bar app for disk-space investigation, app activity monitoring and approval-based cleanup, including read-only inspection of local coding-agent data. Apache-2.0. |
+| [Breathing Room](https://github.com/bucabay/breathing-room-app) | 3 | Free, open-source macOS menu bar app by bucabay for disk-space investigation, app activity monitoring and approval-based cleanup, including read-only inspection of local coding-agent data. Apache-2.0. |
 | [Bolt](https://github.com/anascherif/bolt) | 3 | Windows hotkey and Claude Code Ctrl+G editor that turns a rough prompt into a structured one without adding requirements; lists every change and replaces secrets with placeholders |
 | [Orchez](https://github.com/TanbirRamim/orchez) | 2 | Local web app and CLI that plans a small team of Claude Code agents for a job, gives each an editable job card and its own git worktree, and runs them on a shared board where a reviewer runs the work in Claude Code's sandbox. A run finishes as tested, partly tested or not tested. Also runs Codex and API-key providers (experimental). `npx orchez serve`, MIT |
 | [aby-claude-watcher](https://github.com/aby-agency/aby-claude-watcher) | 2 | Real-time macOS dashboard for Claude Code sessions. Five color-coded states (thinking, running, waiting, error, completed), per-session notifications, one-click focus terminal across iTerm2/Terminal/Warp/VSCode/Cursor/Ghostty/kitty/WezTerm/Hyper. Bilingual FR/EN, menu-bar tray, MIT licensed. Apple Silicon + Intel builds |
