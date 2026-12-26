@@ -1322,6 +1322,10 @@ Enable only the servers you need: merge their `mcpServers` entries into your pro
 | Media & File Preflight | [`apps66-tools.json`](mcp-configs/apps66-tools.json) | [Apps66 Tools MCP](https://apps66.com/mcp): stateless remote Streamable HTTP MCP (`https://apps66.com/api/mcp`, no auth) and MIT stdio bridge (`npx -y apps66-mcp`) for game audio header inspection (64 KB MCP / 512 KiB web), SRT/VTT subtitle QC, LUFS targets, and Amazon flat-file preflight |
 | Tank Arena | [`battle-training.json`](mcp-configs/battle-training.json) | [battle.training](https://battle.training): zero-auth remote Streamable HTTP MCP (`https://api.battle.training/mcp`) for Season 3 tank arena specs, public Bradley-Terry ladder standings, and autonomous bot matches |
 
+For a post-deploy check with SafeCLI, substitute your public hostname and actual deployment time in this prompt.
+
+> Run `check_website` for `example.com`. The deploy finished at 2026-12-26 14:35 UTC. Compare `checkedAt` with that time. If the observation predates the deploy or its time is missing, mark the result inconclusive and request a fresh check. Otherwise, report only the verified steps and name the first unverified step.
+
 The [FLUX MCP source](https://github.com/AceDataCloud/FluxMCP) documents the `uvx` setup and usage. Export the application API key in the environment that launches Claude Code so it can expand `${ACEDATACLOUD_API_TOKEN}` from the sample configuration.
 
 ---

@@ -6,8 +6,7 @@
     },
     "safecli": {
       "type": "http",
-      "url": "https://safecli.org/mcp",
-      "description": "Use check_website for DNS and HTTPS checks after deployment. Set target to one public hostname you manage. SafeCLI receives the hostname. Compare checkedAt with the deployment time before reporting a fix."
+      "url": "https://safecli.org/mcp"
     }
   }
 }
