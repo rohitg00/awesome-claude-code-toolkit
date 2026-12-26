@@ -3,7 +3,7 @@
     "suzhe-ai-pricing": {
       "type": "http",
       "url": "https://suzhe.ai/mcp",
-      "description": "Suzhe AI Pricing MCP (v1.5.0): zero-auth read-only Streamable HTTP server for live LLM API token pricing (>272K context-cliff multipliers, Anthropic prompt-cache breakevens), subscription plan comparisons, and OpenAI/Anthropic/Google/DeepSeek error code diagnostics. No account or API key required."
+      "description": "Suzhe AI Pricing MCP (v1.5.0): zero-auth read-only Streamable HTTP server for live LLM API token pricing (>272K context-cliff multipliers, Anthropic prompt-cache breakevens), subscription plan comparisons, and 28 error diagnostics (OpenAI/Anthropic/Google/Stripe/xAI/Cursor billing, Claude 5.6 HTTP 400/429, and DeepSeek/upstream HTTP 529/503 overloaded via provider_overloaded_529 in upstream suzhe-ai/ai-pricing-mcp; unmatched strings fall back to card_not_supported). No account or API key required."
     }
   }
 }
