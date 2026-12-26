@@ -1223,7 +1223,7 @@ npx vibebrake demo
 npx vibebrake init
 ```
 
-See [vibebrake](https://github.com/Rynia/vibebrake) | [npm](https://www.npmjs.com/package/vibebrake) for details. MIT licensed.
+See [vibebrake](https://github.com/Rynia/vibebrake) | [npm](https://www.npmjs.com/package/vibebrake) for details. By [Rynia Studios](https://github.com/Rynia). MIT licensed.
 
 ---
 
