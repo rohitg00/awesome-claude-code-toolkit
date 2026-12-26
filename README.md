@@ -46,7 +46,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Table of Contents
 
-- [Plugins](#plugins) (362 listed)
+- [Plugins](#plugins) (367 listed)
 - [Agents](#agents) (136 bundled)
 - [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (226 listed)
 - [Commands](#commands) (42)
@@ -68,7 +68,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Plugins
 
-The catalog lists 362 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
+The catalog lists 367 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
 
 ### Featured
 
@@ -323,7 +323,7 @@ GitHub projects are ordered by repository stars; bundled plugins and entries wit
 | [burn-my-usage](https://github.com/FantasticSalad/burn-my-usage) | Never end a week with spare usage. While you're away it fixes old code, builds your wishlist, runs the heavy jobs and tries ideas of its own, then leaves tested branches and an inbox for you to pick from. Nothing is merged without your approval, and a hook refuses risky commands. For subscription plans. MIT. Install: `/plugin marketplace add FantasticSalad/burn-my-usage`, then `/plugin install burn-my-usage@burn-my-usage` |
 | [whats-open](https://github.com/FantasticSalad/whats-open) | One report of everything you left unfinished across all your repos, then a cleanup of the part that's safe once you say yes, checked afterwards so no work goes missing. MIT. Install: `/plugin marketplace add FantasticSalad/whats-open`, then `/plugin install whats-open@whats-open` |
 | [last-drinks](https://github.com/FantasticSalad/last-drinks) | Every Claude Code session ends landed or parked, with a short list of what needs you. MIT. Install: `/plugin marketplace add FantasticSalad/last-drinks`, then `/plugin install last-drinks@last-drinks` |
-| [doxblock](https://github.com/FantasticSalad/doxblock) | Refuses a push to a public GitHub repo when a commit carries your real email, your name, a private repo's name or a path off your own machine. MIT. Install: `/plugin marketplace add FantasticSalad/doxblock`, then `/plugin install doxblock@doxblock` |
+| [doxblock](https://github.com/FantasticSalad/doxblock) | Refuses a push to a public GitHub repo when a commit carries your real email, your name, a private repo's name or a path off your own machine. MIT. Install: `/plugin marketplace add FantasticSalad/doxblock`, then `/plugin install doxblock@doxblock`. Start a new session and say `set up doxblock`: pushes aren't checked until you do |
 | [noticeboard](https://github.com/FantasticSalad/noticeboard) | Short messages between AI coding sessions, through a folder you already sync. MIT. Install: `/plugin marketplace add FantasticSalad/noticeboard`, then `/plugin install noticeboard@noticeboard` |
 | [a11y-audit](plugins/a11y-audit/) | Full accessibility audit with WCAG compliance checking |
 | [accessibility-checker](plugins/accessibility-checker/) | Scan for accessibility issues and fix ARIA attributes in web applications |
