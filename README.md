@@ -57,7 +57,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
 - [Companion Apps & GUIs](#companion-apps--guis) (153)
-- [Ecosystem](#ecosystem) (204)
+- [Ecosystem](#ecosystem) (205)
 - [Setup](#setup)
 - [Resources](#resources) (21)
 - [Related Awesome Lists](#related-awesome-lists) (14)
@@ -1683,6 +1683,7 @@ Notable projects, directories, and resources across the Claude Code ecosystem. G
 | [Nox](https://github.com/sehynn/nox) | 3 | Overnight batch skill for Claude Code and Codex: works a queue of independent tickets unattended (design → adversarial review by a separate agent → implement → test → draft PR), capped hard at draft-PR creation — never promotes to ready, never merges, never writes to prod. Every README claim links to a real issue/PR in a live demo repo, including two real prompt-injection tickets it refused. MIT |
 | [Weaver](https://github.com/sean35mm/weaver) | 3 | Local coordination CLI for multiple coding agents in one repo. Agents announce tasks, claim paths/globs, check overlaps, and leave shared notes through a repo-local SQLite store. Works across Claude Code, Codex, OpenCode, and Pi. MIT. |
 | [claude46](https://github.com/sparklingneuronics/claude-code-helpers) | 3 | Pin Claude Code to Opus 4.6 + version 2.1.110 for reproducible workflows. Separate `claude46` launcher with auto-updates blocked, while normal `claude` keeps updating. macOS, Linux, WSL, Windows. MIT |
+| [Tricut](https://github.com/S3096/tricut) | 3 | Single zero-CGO Go binary (2 direct deps, zero telemetry, Apache-2.0) for auditing Claude Code, Cursor, Windsurf, OpenCode, Codex, Gemini CLI, and MCP configs: 5-tier Lethal Trifecta attack-graph Min-Cut, 4-hop de-obfuscation, runtime MCP/LLM firewall (Dual-Label IFC, slow-drip, decoy canaries, zero-secret broker, OS sandboxes), built-in read-only `tricut mcp-server`, and a browser Go WASM playground ([playground](https://s3096.github.io/tricut/playground/)). `npx tricut scan --host` |
 | [claude-code-kickstart](https://github.com/ypollak2/claude-code-kickstart) | 2 | Opinionated starter kit — one command to install curated MCP servers, hooks, agents, and profiles. Includes auto-detect, 12 agents, 10 profiles, and 20+ shell commands |
 | [claude-code-power-stack](https://github.com/bluzername/claude-code-power-stack) | 2 | Ghost memory, conversation search, session naming, and Manus-style planning in a single install with cheat sheet PDF |
 | [clooks](https://github.com/mauribadnights/clooks) | 2 | Persistent hook daemon that replaces per-invocation spawning -- 112x faster hooks with batching, dependency resolution, metrics |
