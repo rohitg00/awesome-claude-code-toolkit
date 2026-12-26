@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "runaiapi": {
+      "type": "http",
+      "url": "https://runaiapi.com/api/mcp",
+      "headers": {
+        "Authorization": "Bearer ${RUNAIAPI_API_KEY}"
+      },
+      "description": "Unified AI API gateway remote Streamable HTTP MCP server (and MIT stdio bridge via npx -y github:xiaosanpao/runaiapi-mcp) exposing 6 tools: keyless list_models and estimate_video_cost, plus Bearer-authenticated chat_completion, generate_image, create_video_task, and get_video_task across Claude, Codex, DeepSeek, GLM, Qwen, Seedance, Kling, Nano Banana, and Seedream."
+    }
+  }
+}
