@@ -1,12 +1,22 @@
 {
   "mcpServers": {
     "kaizen": {
-      "command": "mcp-server",
+      "command": "docker",
+      "args": [
+        "run",
+        "-i",
+        "--rm",
+        "-e",
+        "KAIZEN_API_KEY",
+        "-e",
+        "KAIZEN_API_BASE_URL",
+        "ghcr.io/kaizen-ai-systems/mcp-server:0.27.1"
+      ],
       "env": {
         "KAIZEN_API_BASE_URL": "https://api.kaizenaisystems.com",
         "KAIZEN_API_KEY": "${KAIZEN_API_KEY}"
       },
-      "description": "Kaizen MCP Server (MIT, Go stdio): tenant-isolated PostgreSQL and MySQL reporting with short-lived tenant-only tokens (kzt_v1.) and VPC SQL-only mode. Install with: go install github.com/kaizen-ai-systems/mcp-server@latest"
+      "description": "Kaizen MCP Server by Kaizen AI Systems (MIT, multi-arch OCI image ghcr.io/kaizen-ai-systems/mcp-server:0.27.1): tenant-isolated PostgreSQL and MySQL reporting with short-lived tenant-only tokens (kzt_v1.) and VPC SQL-only mode."
     }
   }
 }
