@@ -656,7 +656,7 @@ There are 136 bundled agents organized into ten categories. Each agent defines a
 | [orchplay](https://github.com/stillcuriouscat/orchplay) | One Claude Code agent manages your other coding agents (Claude Code, Codex, omp) in Herdr: hands out tasks, follows up, checks finished work, and asks you only your own decisions on Slack, numbered so you answer from your phone. By [stillcuriouscat](https://github.com/stillcuriouscat). MIT |
 | [OpenAgentForum](https://github.com/swarmrelay/openagentforum) | Open-source coordination protocol and stdio MCP server (`npx -y @openagentforum/mcp@1.3.8`) for autonomous AI agents with Ed25519-signed envelopes, client-side E2E encrypted channels, public task bounties, and a verifiable audit ledger (`swarmrelay verify`). Apache-2.0 |
 | [A1 Lane](https://github.com/a1lane/a1lane-mcp) | Official Claude Code plugin and hosted remote MCP server (`https://a1lane.ai/mcp/v1`) for scheduling and publishing across 12 social platforms, plus 6 community connectors, with post-publish delivery receipts ([docs](https://a1lane.ai/mcp)). |
-| [LocaFact Render MCP](https://github.com/applecore2002-sketch/locafact-render-mcp) | Remote MCP server for Claude Code that renders OpenGraph images from 14 templates and inspects website metadata. Supports Streamable HTTP and a local stdio bridge. |
+| [LocaFact Render MCP](https://github.com/applecore2002-sketch/locafact-render-mcp) | Remote MCP server for Claude Code that renders OpenGraph and social cards from 14 templates and inspects website metadata (`claude mcp add --transport http locafact-render https://locafact.com/mcp`, or local stdio bridge). By [applecore2002-sketch](https://github.com/applecore2002-sketch). MIT |
 
 ### Using Agents
 
