@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "iter0": {
+      "type": "http",
+      "url": "https://iter0.com/api/mcp",
+      "description": "iter0 AI website builder: research competitors, compare three design directions, edit sections, and export standalone HTML, multi-page ZIP, or GitHub pull requests."
+    }
+  }
+}
