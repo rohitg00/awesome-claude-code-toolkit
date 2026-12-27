@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "flatkey": {
+      "type": "http",
+      "url": "https://console.flatkey.ai/mcp",
+      "description": "Hosted Flatkey MCP server for pictures and short videos: list_models, get_credits, generate_image, generate_video and get_video. Sign in with a Flatkey account in the browser (OAuth 2.1). Generation uses prepaid credit; listing models, reading the balance and checking a running video are free. Docs: https://docs.flatkey.ai/guides/flatkey-mcp"
+    }
+  }
+}
