@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "quickrouter-mcp-server"
+        "quickrouter-mcp-server@0.1.1"
       ],
       "description": "Look up model pricing by billing group and estimate text token costs without a key. Chat requires QUICKROUTER_API_KEY in the process environment."
     }
