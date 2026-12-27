@@ -1123,6 +1123,7 @@ If you prefer a typed, npm-installable foundation for writing hooks rather than 
 - [voight-sdk](https://github.com/Voightxyz/voight-sdk) — Real-time observability SDK that hooks Claude Code's lifecycle events to capture prompts, tool calls, tokens, cost, latency, and errors into a hosted dashboard. Also supports Cursor via the same hook adapter.
 - [agent-guardrails](https://github.com/greggreg488/agent-guardrails) — Ready-to-use cross-agent guardrail hooks (Claude Code + Codex) from one shared rule engine, plus a Codex safe-full-auto layer that hard-blocks destructive commands (rm -rf, force-push, destructive SQL, payments) even under danger-full-access, with a kill-switch and append-only audit log. Fail-open, MIT.
 - [claude-code-hooks](https://github.com/Payshak/claude-code-hooks) — TypeScript SDK with `defineHook()`, typed event payloads for all 5 hook events, response builders, and unit-testable `.handle()` method. Zero dependencies.
+- [SteerPlane](https://github.com/vijaym2k6/SteerPlane) — Installs Claude Code hooks that check every tool call against allow and deny rules before it runs, and stop a session at its spend or token limit. Rules live on a server you run. Also covers Codex, Cursor, Gemini CLI, OpenCode and Copilot CLI. Install: `pip install "steerplane[cli]"`. MIT.
 
 ### Installing Hooks
 
