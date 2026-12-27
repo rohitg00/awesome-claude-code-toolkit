@@ -1273,7 +1273,7 @@ cp templates/claude-md/standard.md CLAUDE.md
 
 ## MCP Configs
 
-Forty-two curated Model Context Protocol server configurations.
+Forty-three curated Model Context Protocol server configurations.
 
 Enable only the servers you need: merge their `mcpServers` entries into your project's `.mcp.json`, or use `claude mcp add --scope user` with the provider's transport and connection details to make a server available across projects. Prefer Streamable HTTP for remote servers where offered; use stdio for local processes. Set credentials through environment variables or complete OAuth when the provider requires it. See the [Claude Code MCP guide](https://code.claude.com/docs/en/mcp).
 
@@ -1307,6 +1307,7 @@ Enable only the servers you need: merge their `mcpServers` entries into your pro
 | PR Verification | [`pr-verification.json`](mcp-configs/pr-verification.json) | GitBills: 14-rule Security X-Ray, raw control-char gate, 24/7 signed peer reviews & bwrap fail->pass proofs |
 | Agent Memory (Memoreal) | [`memory.json`](mcp-configs/memory.json) | Memoreal: deterministic long-term memory and polyglot code intelligence (32 MCP tools) |
 | Skill & MCP Security | [`skill-security.json`](mcp-configs/skill-security.json) | [CanaryCell](https://github.com/redpeak-software/canarycell-action): offline read-only stdio MCP server (`uvx --from canarycell canarycell-mcp`) for auditing `SKILL.md` files and MCP servers before install |
+| Trading Pre-Trade Risk Firewall | [`atlas-risk-guard.json`](mcp-configs/atlas-risk-guard.json) | [Atlas Risk Guard](https://github.com/cezzv0816-max/atlas-risk-guard) (`v2.5.2`, MIT): zero-dependency Python stdlib Fail-Closed pre-trade risk firewall MCP server (`uvx --from atlas-risk-guard==2.5.2 atlas-mcp-server`) and transparent stdio proxy (`atlas-mcp-proxy`) with 14 rules, atomic TOCTOU reservations, and SHA-256 audit chain (Official MCP Registry & Glama Grade A) |
 | Supabase & Next.js Security | [`supabase-nextjs-security.json`](mcp-configs/supabase-nextjs-security.json) | [PatchGuard](https://github.com/zaca-afk/patchguard) by [@zaca-afk](https://github.com/zaca-afk): zero-dep offline stdio MCP server (`npx -y github:zaca-afk/patchguard#616fe85ebc3aa5ff9e897aeb5a2fad0bf6cd402c mcp`, `v0.2.2`) with 5 tools and 25 rules for Supabase RLS, Edge Functions, Next.js auth/webhooks, secrets, and MCP configs |
 | YouTube Research | [`youtube-research.json`](mcp-configs/youtube-research.json) | [Arcmira](https://arcmira.com): YouTube transcript search and monitoring for your AI: exact quotes, full transcripts and speakers. [API docs](https://arcmira.com/docs) |
 | PDF Redaction & Voice Benchmarks | [`pdf-redaction-audit.json`](mcp-configs/pdf-redaction-audit.json) | [Sophon MCP](https://github.com/Sophon-LLC/sophon-mcp) (`v1.0.5`, commit-pinned tarball): zero-dependency read-only MIT MCP server inspecting raw PDF bytes and standard `/FlateDecode` streams (does not decode encrypted, non-FlateDecode, or image-only PDFs; pair with `pdftotext`/visual review) plus querying 16 open voice-agent benchmarks & 25 PDF/OOXML fixtures |
