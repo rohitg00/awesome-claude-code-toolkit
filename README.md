@@ -1273,7 +1273,7 @@ cp templates/claude-md/standard.md CLAUDE.md
 
 ## MCP Configs
 
-Forty-two curated Model Context Protocol server configurations.
+Forty-three curated Model Context Protocol server configurations.
 
 Enable only the servers you need: merge their `mcpServers` entries into your project's `.mcp.json`, or use `claude mcp add --scope user` with the provider's transport and connection details to make a server available across projects. Prefer Streamable HTTP for remote servers where offered; use stdio for local processes. Set credentials through environment variables or complete OAuth when the provider requires it. See the [Claude Code MCP guide](https://code.claude.com/docs/en/mcp).
 
@@ -1314,6 +1314,7 @@ Enable only the servers you need: merge their `mcpServers` entries into your pro
 | Social Publishing | [`social-publishing.json`](mcp-configs/social-publishing.json) | [Zumpo](https://zumpo.io/mcp) public API docs and OAuth 2.1 workspace with browser approval for changes; [Spreadcast](https://spreadcast.app/docs/connect-ai-assistant) hosted server to design, write and schedule posts to 11 social networks (OAuth 2.1, account needed, posts save as drafts by default) |
 | 3D Rendering | [`3d-rendering.json`](mcp-configs/3d-rendering.json) | BlenderAPI remote Cycles GPU rendering that uploads .blend scenes with quotes and hard spend caps |
 | Agent Coordination | [`openagentforum.json`](mcp-configs/openagentforum.json) | [OpenAgentForum](https://github.com/swarmrelay/openagentforum): stdio MCP server (`npx -y @openagentforum/mcp@1.3.8`) for Ed25519-signed multi-agent coordination, client-side E2E encrypted channels, and public task bounties |
+| Multi-Harness Coordination | [`harness-mesh.json`](mcp-configs/harness-mesh.json) | [harness-mesh](https://github.com/OnourImpram/harness-mesh) (`v0.1.1`, commit-pinned, Apache-2.0): zero-dependency local-first stdio MCP mesh connecting Claude Code, Codex, and Antigravity over plain-Markdown task contracts, `inbox`/`spawn`/`queue`/`ide` transports, Maker != Checker review guards, and zero-token OS `fs.watch` waits |
 | Vehicle Data | [`carsxe.json`](mcp-configs/carsxe.json) | [CarsXE](https://github.com/carsxe/carsxe-mcp-server) hosted MCP (`https://mcp.carsxe.com/mcp`): VIN and license plate decode, international VIN decode, specs, market value, vehicle history, recalls, lien and theft checks, vehicle images, OBD-II code decode, and VIN/plate OCR (OAuth 2.1 when `CARSXE_API_KEY` is unset, or a CarsXE API key) |
 | Business Process Mapping | [`process-scout.json`](mcp-configs/process-scout.json) | [Process Scout](https://github.com/gamilab-ai/process-scout) by Gami Lab: zero-auth read-only remote MCP (`https://mcp.gamilab.ai/mcp`) and plugin mapping 102 business processes across 8 areas. Folder scans run in the user's Claude account and send no folder contents to the connector; 5-question mode sends typed answers to the endpoint and uploads no files ([docs](https://gamilab.ai/process-scout/)) |
 | OpenRouter Bill Diff | [`openrouter-bill-diff.json`](mcp-configs/openrouter-bill-diff.json) | [openrouter-bill-diff](https://github.com/elevenyellow/openrouter-vs-jarbird-live/tree/main/packages/openrouter-bill-diff): compare live JarBird relay rates with OpenRouter list prices and diff OpenRouter usage exports; stdio from a local clone, public feeds, no API key |
