@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "iptorch": {
+      "type": "http",
+      "url": "https://iptorch.com/mcp/open",
+      "description": "IPtorch mechanical patent prior-art search across 7.2M+ US utility grants (1976+) and EP publications (Dec 1978+, A1/A2/B1/B2). Read-only search_patents and get_patent_text tools; no account or API key."
+    }
+  }
+}
