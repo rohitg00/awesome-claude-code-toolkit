@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "uno": {
+      "type": "http",
+      "url": "https://console.uno4.dev/api/v1/mcp",
+      "description": "Official Uno hosted Streamable HTTP MCP server (OAuth 2.1 + PKCE S256 + DCR + CIMD) for free static sites, Spark serverless functions, ephemeral Firecracker microVMs, persistent Linux cloud computers (from $5/mo, $10 Americas, + VAT), and Uno Drive S3 storage. Free tier includes 50 cloud hours/mo Instant VMs, static sites, 10 GB storage, and 3 Sparks (no card). Docs: https://github.com/bladerz01/uno-mcp"
+    }
+  }
+}
