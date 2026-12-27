@@ -8,7 +8,7 @@
         "atlas-mcp-server",
         "--standalone-rules-only"
       ],
-      "description": "Zero-dependency Fail-Closed pre-trade risk firewall MCP server & transparent stdio MCP proxy (atlas-mcp-proxy) for AI trading agents. Enforces 14 deterministic risk rules, atomic cross-process TOCTOU reservations, and SHA-256 hash-chained audit logs over local stdio with zero API keys required for --self-test or atlas-redteam-demo."
+      "description": "Launches the standalone least-privilege atlas-mcp-server (check_pre_trade_order, get_gate_status, run_preflight_canary; no trading/withdrawal keys) in --standalone-rules-only mode (or pass --context-file with an authoritative broker snapshot for priced orders). Zero-key check: uvx --from atlas-risk-guard==2.5.2 atlas-mcp-server --self-test. Wrapping a downstream broker MCP in-band via atlas-mcp-proxy requires a separate proxy configuration (see repository docs)."
     }
   }
 }
