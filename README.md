@@ -53,7 +53,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
 - [Templates](#templates) (7)
-- [MCP Configs](#mcp-configs) (42)
+- [MCP Configs](#mcp-configs) (43)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
 - [Companion Apps & GUIs](#companion-apps--guis) (153)
@@ -1273,7 +1273,7 @@ cp templates/claude-md/standard.md CLAUDE.md
 
 ## MCP Configs
 
-Forty-two curated Model Context Protocol server configurations.
+Forty-three curated Model Context Protocol server configurations.
 
 Enable only the servers you need: merge their `mcpServers` entries into your project's `.mcp.json`, or use `claude mcp add --scope user` with the provider's transport and connection details to make a server available across projects. Prefer Streamable HTTP for remote servers where offered; use stdio for local processes. Set credentials through environment variables or complete OAuth when the provider requires it. See the [Claude Code MCP guide](https://code.claude.com/docs/en/mcp).
 
@@ -1301,6 +1301,7 @@ Enable only the servers you need: merge their `mcpServers` entries into your pro
 | Marketing | [`marketing.json`](mcp-configs/marketing.json) | Adspy hosted MCP server for public ad and organic post research (OAuth, paid plan). [Improvado MCP](https://github.com/tekliner/improvado-mcp) for reporting on connected advertising, web analytics and CRM data (OAuth, account required). Use the hostname where you sign in to Improvado. |
 | GoodMemory | [`goodmemory.json`](mcp-configs/goodmemory.json) | [GoodMemory](https://github.com/hjqcan/GoodMemory) — local-first scoped memory with provenance, recall traces, read-only MCP by default, and opt-in governed writeback |
 | Media Generation | [`media-generation.json`](mcp-configs/media-generation.json) | MartLLM image, video, music and speech generation; every call quoted first with a hard maximum, per-key spend limits cap the total (`https://api.martllm.com/mcp/connect`, OAuth 2.1) |
+| AI Images & Video | [`overchat.json`](mcp-configs/overchat.json) | [Overchat](https://overchat.ai/mcp): image and video generation and editing with 60 AI models (`https://api.overchat.ai/mcp`, OAuth 2.1, uses Overchat credits) |
 | Agent Primitives | [`ap.json`](mcp-configs/ap.json) | ap: Rust CLI and MCP server for Tree-sitter AST code maps, symbol-level edits, log filtering, SQLite notes, and session handoff |
 | Code Recon | [`code-recon.json`](mcp-configs/code-recon.json) | [Crawler](https://gitlab.com/YKupriyanov/Crawler): read-only native binary for macOS that maps a folder, returns a symbol with its call sites, or reads a line range (GPLv3, install with Homebrew) |
 | Website Traffic & SEO | [`vaneform.json`](mcp-configs/vaneform.json) | Vaneform hosted MCP (`https://vaneform.com/mcp`): monthly visits, traffic sources, top countries, RDAP/WHOIS, bulk domain compares ([API docs](https://vaneform.com/docs/api)) |
@@ -1387,7 +1388,7 @@ claude-code-toolkit/               712 tracked files
   rules/                           15 coding rules
   templates/claude-md/             7 CLAUDE.md templates
   templates/agents-md/             1 AGENTS.md starter
-  mcp-configs/                     42 server configurations
+  mcp-configs/                     43 server configurations
   contexts/                        5 context modes
   examples/                        3 walkthrough examples
   setup/                           Interactive installer
