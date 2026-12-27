@@ -4,6 +4,11 @@
       "type": "http",
       "url": "https://api.martllm.com/mcp/connect",
       "description": "Paid market for image, video, music and speech generation across many providers. Every call is quoted first with a hard maximum, and the call is refused if it could exceed that. That bounds each call, not the total; per-key spend limits cap the running total. 48 media tools; prepaid with no free tier, card top-up."
+    },
+    "haryai": {
+      "type": "http",
+      "url": "https://haryai.com/api/mcp",
+      "description": "HaryAI: hosted image and video generation with Seedance, Kling, Nano Banana, GPT-Image and other models. OAuth sign-in; quotes are free, and create_image and create_video charge the account's prepaid balance and do not start if the quoted price is over the max_cost_usd passed."
     }
   }
 }
