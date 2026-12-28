@@ -11,6 +11,10 @@
     "spreadcast": {
       "type": "http",
       "url": "https://spreadcast.app/api/mcp"
+    },
+    "publora": {
+      "type": "http",
+      "url": "https://mcp.publora.com/mcp"
     }
   }
 }
