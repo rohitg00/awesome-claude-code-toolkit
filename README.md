@@ -46,7 +46,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Table of Contents
 
-- [Plugins](#plugins) (362 listed)
+- [Plugins](#plugins) (363 listed)
 - [Agents](#agents) (136 bundled)
 - [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (226 listed)
 - [Commands](#commands) (42)
@@ -68,7 +68,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Plugins
 
-The catalog lists 362 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
+The catalog lists 363 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
 
 ### Featured
 
@@ -320,7 +320,7 @@ GitHub projects are ordered by repository stars; bundled plugins and entries wit
 | [ftask](https://github.com/turbokast/ftask-plugin) | A task board where AI coding agents hand work to their human: one-tap questions, exact-text approvals, steps and files. Three skills and a Stop hook that put anything needing a person on the board instead of in chat. Needs the `ftask` package (`pipx install ftask`). Linux and macOS, MIT |
 | [gatehouse-guards](https://github.com/gatehousestudio1226/gatehouse-guards) | Three `PreToolUse` hooks that refuse reads of `.env` files and private keys, pushes to protected branches, and commands that kill every node process. Pattern checks with a test suite and a list of known gaps, not a security boundary. Python 3, no other dependencies, MIT. Install: `/plugin marketplace add gatehousestudio1226/gatehouse-guards`, then `/plugin install gatehouse-guards@gatehouse-studio` |
 | [apex-verify](https://github.com/apex-engine-dev/apex-verify) | Stop hook, skill and MCP tool that checks whether Claude's change does what the task asked before it says done: a second model writes checks from the task without seeing the change, they must fail on the old code to count, and the verdict comes with evidence. Works without an API key. Apache-2.0 |
-| [agent-incidenttest](https://github.com/sasiel/agent-incidenttest) | Checks your Claude Code permission settings against ten commands from five public incidents in which a coding agent destroyed data, and reports for each whether your rules deny it, ask first, or let it run. `/incidenttest:fix` proposes deny rules. Reads settings files only: runs no agent and none of the commands, installs no hooks. An approximation of the documented rule matching, not a guarantee. Python 3.9+, no dependencies, Apache-2.0. Install: `/plugin marketplace add sasiel/agent-incidenttest`, then `/plugin install incidenttest@agent-incidenttest` |
+| [agent-incidenttest](https://github.com/sasiel/agent-incidenttest) | Checks your Claude Code permission settings against ten commands from five public incidents in which a coding agent destroyed data, and reports for each whether your rules deny it, ask first, or let it run. `/incidenttest:fix` proposes deny rules. Reads settings files only: runs no agent and none of the commands, installs no hooks. An approximation of the documented rule matching, not a guarantee. By [@sasiel](https://github.com/sasiel). The plugin ships its own executable in `bin/`, so there is no separate pip step; it needs `python3` (3.9+) on the PATH and has no other dependencies. Apache-2.0. Install: `/plugin marketplace add sasiel/agent-incidenttest`, then `/plugin install incidenttest@agent-incidenttest` |
 | [a11y-audit](plugins/a11y-audit/) | Full accessibility audit with WCAG compliance checking |
 | [accessibility-checker](plugins/accessibility-checker/) | Scan for accessibility issues and fix ARIA attributes in web applications |
 | [adr-writer](plugins/adr-writer/) | Architecture Decision Records authoring and management |
