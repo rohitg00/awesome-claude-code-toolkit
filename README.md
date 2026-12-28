@@ -1084,7 +1084,7 @@ Then invoke in Claude Code:
 
 ## Hooks
 
-Twenty bundled hook scripts cover the eight events configured in [`hooks/hooks.json`](hooks/hooks.json). The table also lists four community scripts.
+Twenty bundled hook scripts cover the eight events configured in [`hooks/hooks.json`](hooks/hooks.json). The table also lists five community scripts.
 
 ### Hook Scripts
 
@@ -1096,6 +1096,7 @@ Twenty bundled hook scripts cover the eight events configured in [`hooks/hooks.j
 | `learning-log.js` | SessionEnd | Extract and save session learnings |
 | `pre-compact.js` | PreCompact | Save important context before compaction |
 | [`smart-approve.py`](hooks/scripts/smart-approve.py) | PreToolUse (Bash) | Decompose compound bash commands (&&, \|\|, ;, \|, $()) into sub-commands and check each against allow/deny patterns (adapted from [claude-hooks](https://github.com/liberzon/claude-hooks)) |
+| [`agent-gate`](https://github.com/mudiadamz/agent-gate) | PreToolUse | Check each matched tool call against one JSON policy file: deny, ask you first, or stay silent so Claude Code's own permission rules still apply. Tools missing from the policy are denied, and an error in the script blocks the call. Not a sandbox: it does not inspect what an approved Bash command does. Python standard library only; reasons are in Indonesian. By [Adam Mudianto](https://mudiadamz.github.io/), MIT |
 | [`prompt-hook.sh`](https://github.com/dotcomjack/claude-session-tint) | UserPromptSubmit | Run a command from the input box with zero model turns by returning `decision:"block"` with `suppressOriginalPrompt`, then exiting 2. Must be wired non-async, since an async hook returns after the prompt has already reached the model. Used to tag a terminal window with a project color |
 | [`retro-daily`](https://github.com/gyanesh-m/retro-daily) | SessionStart | Prints a daily retro at the top of every session — competency grade (0–100, A–F), 14-day efficiency sparklines, year-long contributions heatmap. Also starts a detached, sandboxed `claude -p` background worker (network access to docs.anthropic.com/GitHub) to research weakest metrics and surface findings next session; opt out with `RETRO_DAILY_NO_BACKGROUND_WORKERS=1`, rate-limit via `SCOUT_STALE_DAYS` (default 7). [Demo](https://gyanesh-m.github.io/retro-daily/) · MIT |
 | [`raivana_guard.py`](https://github.com/michaelcgood/raivana) | PreToolUse (mcp__.*) | Refuse the MCP call that would complete the lethal trifecta: once a session has read private data and taken in untrusted input, block the next tool that can send data out. Fails closed |
