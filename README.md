@@ -48,7 +48,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 - [Plugins](#plugins) (362 listed)
 - [Agents](#agents) (136 bundled)
-- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (226 listed)
+- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (227 listed)
 - [Commands](#commands) (42)
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
@@ -770,6 +770,7 @@ GitHub projects are ordered by repository stars; entries without a GitHub reposi
 | [SuperSEO Skills](https://github.com/inhouseseo/superseo-skills) | `/plugin marketplace add inhouseseo/superseo-skills` | 11 SEO skills for page audits, content briefs, article writing, E-E-A-T audits, semantic gap analysis, featured snippets, topic clusters, and link building. Each skill fetches pages and reads top-ranking competitors itself, so no keyword exports are needed. |
 | [anti-ui-slop](https://github.com/uizze/uizze/tree/main/skills/anti-ui-slop) | `npx skills add https://uizze.com --skill anti-ui-slop` | Free MIT skill for UI-specific critique: checks loading, empty, error, responsive, and accessibility states, then runs a hard finish gate without an account. Optional full UIZZE adds live search across 800,000+ real web and iOS screens, design contracts, validation, audits, and rendered critique. |
 | [moyu](https://github.com/uucz/moyu) | `claude skill install --url https://github.com/uucz/moyu --skill moyu` | Anti-over-engineering skill that teaches AI restraint. 5 variants (standard/lite/strict/en/ja), 10 platforms. Benchmarked: 66% code reduction vs baseline |
+| [teach-me-everything](https://github.com/atharva557/teach-me-everything) | `git clone https://github.com/atharva557/teach-me-everything` | Turns any topic or study material (notes, PDFs, slides, past papers) into an interactive study book in one HTML file: three explanation levels, quizzes, spaced-repetition flashcards and simulations. Works in Claude, Claude Code and Codex. MIT |
 | [D3.js Visualization](https://github.com/chrisvoncsefalvay/claude-d3js-skill) | `git clone` | Generate interactive D3.js data visualizations from Claude Code |
 | [x-twitter-scraper](https://github.com/Xquik-dev/x-twitter-scraper) | `npx skills add Xquik-dev/x-twitter-scraper` | X API & Twitter scraper skill for AI coding agents -- tweet search, user lookup, follower extraction, engagement metrics, giveaway draws, trending topics, account monitoring, and 19 extraction tools |
 | [html-anything](https://github.com/clockless-org/html-anything) | `npx skills add clockless-org/html-anything` | Turn any file, folder, URL, or service export (Amazon orders, Kindle highlights, Spotify history, WhatsApp/WeChat, Google Photos Takeout, LinkedIn connections, CSV, PDF, DOCX, logs, GPX, …) into a polished single-file HTML page. Auto picks one of 18 design styles (`teaching`, `timeline-story`, `map-atlas`, `developer`, `living-essay`, `editorial-carousel`, `terminal-cli`, …). Self-contained — inline CSS/JS, no CDN, works offline. [Live gallery](https://clockless-org.github.io/html-anything/examples/) |
