@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "apps66-tools": {
+      "type": "http",
+      "url": "https://apps66.com/api/mcp",
+      "description": "Stateless Streamable HTTP MCP server (no auth required; also available over stdio via npx -y apps66-mcp) with 5 read-only inspection and compliance tools: inspect_game_audio_header (FMOD FSB5, Wwise WEM/BNK, Nintendo BFSTM/BCSTM/BRSTM, CRIWARE HCA/ADX/AWB, XACT XWB, Sony vs Valve VPK up to 64 KB), validate_subtitles (SRT/VTT Netflix/BBC/YouTube QC), audio_loudness_targets (ITU-R BS.1770-4 / EBU R128), check_amazon_flat_file, and route_apps66_tool."
+    }
+  }
+}

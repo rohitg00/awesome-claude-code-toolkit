@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "outprinted": {
+      "command": "npx",
+      "args": ["-y", "outprinted", "mcp"],
+      "description": "Local-first parametric 3D CAD and 3D printing workbench (AGPL-3.0). Coding agents write editable build123d Python models, inspect multi-angle renders, run watertight/thin-wall/overhang/collision checks, slice locally with OrcaSlicer, export STEP/3MF/STL, and prepare Bambu Lab prints. Requires Node.js 22.18+; install once with npx outprinted install or the desktop app from https://outprinted.com."
+    }
+  }
+}

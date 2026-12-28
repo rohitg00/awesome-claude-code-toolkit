@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "crawler": {
+      "command": "crawler",
+      "args": [
+        "--mcp"
+      ],
+      "description": "Read-only local stdio MCP server with one tool, crawl(path, queries): folder map with line numbers, a symbol with its call sites, or a line range. Needs the crawler binary on PATH (macOS 11+, Apple Silicon). No account or API key."
+    }
+  }
+}

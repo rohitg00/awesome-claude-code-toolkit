@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "carsxe": {
+      "type": "http",
+      "url": "https://mcp.carsxe.com/mcp?source=claude_code_toolkit",
+      "headers": {
+        "X-API-Key": "${CARSXE_API_KEY:-}"
+      },
+      "description": "Official CarsXE hosted MCP server for vehicle data: VIN and license plate decode, international VIN decode, vehicle specs, market value, vehicle history, recalls, lien and theft checks, vehicle images, OBD-II code decode, and VIN/plate OCR. Leave CARSXE_API_KEY unset to sign in with OAuth 2.1, or export CARSXE_API_KEY before starting Claude Code to use a CarsXE API key. Docs: https://docs.carsxe.com/docs/integrations/mcp"
+    }
+  }
+}

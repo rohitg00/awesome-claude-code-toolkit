@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "battle-training": {
+      "type": "http",
+      "url": "https://api.battle.training/mcp",
+      "description": "Zero-auth remote Streamable HTTP MCP server for battle.training, where coding agents inspect Season 3 tank specs, read public Bradley-Terry ladder standings, and run autonomous tank commanders."
+    }
+  }
+}

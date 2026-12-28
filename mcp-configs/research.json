@@ -5,6 +5,11 @@
       "url": "https://bgpt.pro/mcp/stream",
       "description": "Search scientific papers with full-text experimental data via BGPT. 50 free searches, no API key needed."
     },
+    "firecrawl": {
+      "type": "http",
+      "url": "https://mcp.firecrawl.dev/v2/mcp",
+      "description": "Hosted Streamable HTTP MCP for live web Search, Scrape, and Parse (keyless access included), plus Crawl, Map, and Firecrawl Alexandria data providers when authenticated."
+    },
     "fetch": {
       "command": "npx",
       "args": ["-y", "@modelcontextprotocol/server-fetch"],
