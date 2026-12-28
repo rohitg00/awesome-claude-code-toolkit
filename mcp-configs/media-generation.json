@@ -4,6 +4,11 @@
       "type": "http",
       "url": "https://api.martllm.com/mcp/connect",
       "description": "Paid market for image, video, music and speech generation across many providers. Every call is quoted first with a hard maximum, and the call is refused if it could exceed that. That bounds each call, not the total; per-key spend limits cap the running total. 48 media tools; prepaid with no free tier, card top-up."
+    },
+    "studiorouter": {
+      "type": "http",
+      "url": "https://api.studiorouter.com/mcp",
+      "description": "Studio Router: generate and edit video, images and audio with models from multiple providers. Compare provider prices and estimate the cost before generating. Browser sign-in on first use, no key in this file. Paid from prepaid credit; no subscription, no markup on generations."
     }
   }
 }
