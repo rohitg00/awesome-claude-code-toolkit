@@ -56,7 +56,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [MCP Configs](#mcp-configs) (42)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
-- [Companion Apps & GUIs](#companion-apps--guis) (153)
+- [Companion Apps & GUIs](#companion-apps--guis) (154)
 - [Ecosystem](#ecosystem) (204)
 - [Setup](#setup)
 - [Resources](#resources) (21)
@@ -1431,6 +1431,7 @@ GitHub projects are ordered by stars; entries without a GitHub repository follow
 | [Poirot](https://github.com/LeonardoCardoso/Poirot) | 218 | macOS app for browsing Claude Code sessions, viewing diffs, and re-running commands. Reads local transcripts, runs offline |
 | [Tempest](https://github.com/tempestai-dev/tempest) | 204 | Tauri-based ADE (Agentic Development Environment) that runs CLI coding agents (Claude Code and others) with 64% fewer tokens; embedded xterm.js terminal, token intelligence, isolated DB branches, and multi-agent session management. Apache-2.0. |
 | [Verre](https://github.com/EveningStudy/verre) | 200 | Lightweight (~14 MB) native Rust + Tauri 2 desktop and web UI (`verre serve`) for Claude Code, Codex, and 20+ stdio ACP coding CLIs. Zero prompt/MCP injection (verifiable via raw JSON wire log per thread), `/btw` side questions, side-by-side linked child sessions (`codex exec`), LAN/Tailscale mobile approvals, and local offline voice input. MIT |
+| [Godbot](https://github.com/renjiegod/godbot) | 166 | Self-hosted workbench by renjiegod for Claude Code and Codex on macOS and Linux. It sends test jobs to a Linux worker and returns reports to the original task card. |
 | [clideck](https://github.com/rustykuntz/clideck) | 161 | WhatsApp-like dashboard for managing AI coding agents (Claude Code, Codex, Gemini CLI, OpenCode) in one browser window. Live status, session resume, autopilot routing between agents, mobile remote |
 | [ccswarm](https://github.com/nwiizo/ccswarm) | 157 | Rust-based multi-agent orchestration with specialized agent pools, Git worktree isolation, 93% token reduction |
 | [Helicon](https://github.com/HarjjotSinghh/helicon) | 123 | Free, MIT-licensed desktop and web client for Muse Code, Meta's terminal coding agent (unofficial, not affiliated with Meta) |
