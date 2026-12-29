@@ -11,6 +11,10 @@
     "spreadcast": {
       "type": "http",
       "url": "https://spreadcast.app/api/mcp"
+    },
+    "postkey": {
+      "type": "http",
+      "url": "https://postkey.pro/mcp"
     }
   }
 }
