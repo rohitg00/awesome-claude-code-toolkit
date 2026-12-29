@@ -56,7 +56,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [MCP Configs](#mcp-configs) (42)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
-- [Companion Apps & GUIs](#companion-apps--guis) (153)
+- [Companion Apps & GUIs](#companion-apps--guis) (154)
 - [Ecosystem](#ecosystem) (204)
 - [Setup](#setup)
 - [Resources](#resources) (21)
@@ -1554,6 +1554,7 @@ GitHub projects are ordered by stars; entries without a GitHub repository follow
 | [Shabash](https://shabash.tech) | — | Free Mac app that lists every Claude Code, Codex and Cursor session, waiting ones first, and gives each agent your team's standards. |
 | [Kanban Pro](https://goodguyapps.com/) | — | Free, closed-source, local-first Markdown project manager for macOS, Windows and Linux. Every ticket is a Markdown file; per-ticket terminals run Claude Code, Codex and other agent CLIs, columns can hand a card to an agent and move it on when the agent finishes (Plan → Build → Review), and a bundled `kp` CLI and MCP server work the same board. No account |
 | [Pocket Screen](https://lp.toybird.com/en/pocket-screen/) | — | macOS utility by Toybird Labs. Its AI Monitor keeps selected Claude Code and Codex conversations visible in resizable, always-on-top Reference Views, helping users follow agent progress and notice when input is needed while working in other apps. Read-only views; replies are made in the original app. Free to try, with optional lifetime or monthly upgrades. |
+| [VibeDeck](https://getvibedeck.com) | — | Elgato Stream Deck plugin for Claude Code, Codex, Cursor, OpenCode, Copilot CLI, and 11 more AI coding agents on macOS and Windows. Live session status keys, one-tap terminal focus, local permission approvals and question/plan answers via bundled Answer profiles or an on-screen card, local voice dictation, 5-hour/weekly quota and burn-rate tracking, plus WSL and SSH remote hosts. 44 actions, no plugin telemetry. Paid ($19 once for 2 computers, free 14-day trial without a card) |
 
 ---
 
