@@ -1,0 +1,28 @@
+{
+  "mcpServers": {
+    "jev-perspective-video-safety-gate-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "github:ldc861117/jev-perspective-video-safety-gate-mcp"
+      ],
+      "description": "Zero-key Perspective API (sunsetting 2026-12-31) drop-in moderation and 300s video safety gate MCP server. Includes 3s zero-dep smoke CLI and Glama v1.0.0 listing. MIT."
+    },
+    "global-b2b-compliance-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "github:ldc861117/global-b2b-compliance-mcp"
+      ],
+      "description": "Zero-key EU VIES VAT, Brazil BCB PTAX FX, US Federal Register tariff, and Mexico DOF compliance MCP server + official n8n workflow #26394. Includes 3s zero-dep smoke CLI and Glama v1.0.0 listing. MIT."
+    },
+    "industrial-compliance-lab-cas-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "github:ldc861117/industrial-compliance-lab-cas-mcp"
+      ],
+      "description": "Zero-key CPSC eFiling accredited lab scope and multi-region CAS chemical compliance MCP server. Includes 3s zero-dep smoke CLI and Glama v1.0.0 listing. MIT."
+    }
+  }
+}
