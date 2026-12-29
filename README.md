@@ -83,6 +83,7 @@ GitHub projects are ordered by repository stars; bundled plugins and entries wit
 
 | Plugin | Description |
 |--------|-------------|
+| [Agent-A](https://github.com/vishal-growth-marketing/Agent-A) | Marketing plugin with 13 skills for research, SEO, content, demand generation and pipeline, plus review roles that log caught mistakes and list what to verify. |
 | [agentmemory](https://github.com/rohitg00/agentmemory) | Persistent, local-first memory for AI coding agents — save a decision in Claude Code and recall it in Codex. 54 MCP tools, 12 auto hooks, 18 skills, zero external DBs. MIT. 31,000+ stars |
 | [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) | Interactive AI engineering curriculum and coding-agent tutor — 542 lessons across 20 phases in Python, TypeScript, Rust, Julia, and Go covering model internals, retrieval pipelines, and agent runtimes. Install: `npx skills add rohitg00/ai-engineering-from-scratch`. MIT. 84,000+ stars |
 | [wshobson/agents](https://github.com/wshobson/agents) | 112 specialized agents, 16 multi-agent workflow orchestrators, 146 skills, 79 tools in 72 focused plugins. 31,300+ stars |
