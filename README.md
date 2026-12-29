@@ -1797,6 +1797,7 @@ Tutorials, guides, and deep-dives on Claude Code.
 | [Best MCP Servers](https://bestmcpservers.ai) | Directory | Directory of MCP servers with tools, auth requirements and install configs for Claude Code, Cursor and VS Code ([GitHub](https://github.com/Partridge12/best-mcp-servers)) |
 | [APITip — Chinese AI Coding CLI, MCP & Agent Skills Guide](https://apitip.com/) | Guide | Chinese developer field guide covering 31 AI coding CLIs (Claude Code, Codex CLI, OpenCode, Cursor), 14 tool comparisons, 26 open-source MCP configs, and 80 Agent Skills (`SKILL.md`) with zero-secret starter templates ([GitHub](https://github.com/usoftglobal/ai-coding-cli-mcp-skills-templates)) |
 | [Vibe Game Publishing — 20-Platform Indie & Web Game Publishing Wiki](https://wiki.lumio.games/) | Reference | 68-page four-language open knowledge base covering review rules, SDK specs, ad monetization, and cross-border tax checklists across 20 global & China game platforms (YouTube Playables, Poki, CrazyGames, itch.io, Steam, WeChat, TikTok), paired with an installable Claude Code & Codex skill ([MIT repo](https://github.com/LumioGames/vibe-game-publishing)) |
+| [Claude 100 — From Beginner to Advanced in 100 Lessons](https://github.com/lsszz2100/Claude_100) | Study Guide | 100-lesson hands-on Claude Code course: from install and the read–edit–verify loop to CLAUDE.md project workflows, Skills, Hooks, MCP, Subagents, Agent Teams, RAG, evals and CI/CD cost control. Korean text, English intro, free to read on WikiDocs (68★, MIT). |
 
 ## Related Awesome Lists
 
