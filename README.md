@@ -48,7 +48,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 - [Plugins](#plugins) (362 listed)
 - [Agents](#agents) (136 bundled)
-- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (226 listed)
+- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (227 listed)
 - [Commands](#commands) (42)
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
@@ -827,6 +827,7 @@ GitHub projects are ordered by repository stars; entries without a GitHub reposi
 | [Cublet](https://github.com/Undertone0809/Cublet) | `npx skills add Undertone0809/Cublet` | macOS APFS disk space analyzer, temporal scan-diff viewer, and standalone Rust MCP cleaner (`brew install undertone0809/tap/cublet-mcp`) for reclaiming 13 developer build caches with active-build `libproc` protection. MIT |
 | [dopedesign](https://github.com/cheesesocrates/dopedesign) | `npx skills add cheesesocrates/dopedesign` | Designs and builds a website from a one-line brief: notes for 17 site types, a bank of layouts, palettes, type and motion, and a phone and desktop self-check. MIT |
 | [rotoscoper](https://github.com/DainoJung/rotoscoper) | `npx skills add DainoJung/rotoscoper` | Rebuild a website from its URL, then measure layout, scroll, hover and intro timing against the original and fix what differs. MIT |
+| [DESIGN:OS SVG Animation](https://github.com/jangtrinh/design-os-svg-animation) | `/plugin marketplace add jangtrinh/design-os-svg-animation` then `/plugin install design-os-svg-animation@design-os-svg-animation` | Deterministic vector animation for AI agents: turns line art into animated SVG and exports 1080p 60 fps video. Free, source-available under PolyForm Shield 1.0.0. |
 | [Obsidian Theme Designer](https://github.com/XiangyuSu611/obsidian-theme-designer) | `git clone https://github.com/XiangyuSu611/obsidian-theme-designer ~/.claude/skills/obsidian-theme-designer` | Design Obsidian themes visually in the browser — style direction, color palette, font showcase, dual light/dark mode preview, and automated font installation. No CSS knowledge needed |
 | [delta-engage](https://github.com/newan2001/delta-engage) | `git clone --depth 1 https://github.com/newan2001/delta-engage.git ~/.claude/skills/delta-engage && cd ~/.claude/skills/delta-engage && ./setup` | Finds demand-side engagement opportunities on Reddit & LinkedIn (buyers, not competitors), classifies intent (buyer/peer/KOL), drafts a comment per post in your voice, and delivers a twice-weekly digest. Cookieless, BYOK. |
 | [rtlify-ai](https://github.com/idanlevi1/rtlify) | `npx rtlify-ai init` | RTL (Right-to-Left) architecture rules for AI coding agents. Teaches logical CSS properties, Tailwind logical classes, bidi text, icon flipping, React Native RTL APIs. Works with Claude Code, Cursor, Copilot, Windsurf, Cline, Gemini CLI, Codex CLI. Zero dependencies. `npx rtlify-ai check` audits violations |
