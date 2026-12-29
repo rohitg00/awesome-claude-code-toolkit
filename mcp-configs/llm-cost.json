@@ -8,6 +8,16 @@
         "llm-prices-mcp"
       ],
       "description": "Look up and compare LLM API costs across 167 models from 23 providers. Ask Claude 'what's the cheapest model for 10k input + 2k output tokens?' or 'compare gpt-4o vs claude-sonnet-4-6 for my workload'. No API key required — pricing data is bundled."
+    },
+    "burnclamp": {
+      "command": "docker",
+      "args": [
+        "run",
+        "-i",
+        "--rm",
+        "ghcr.io/ngrey9/burnclamp:v1.0.0"
+      ],
+      "description": "Local-first, zero-dependency BYOK AI agent and MCP FinOps circuit-breaker with BigInt micro-USD context-bloat X-Ray, Luhn/MOD-97 DLP redaction, and a tamper-evident SHA-256 SQLite WAL ledger (Official MCP Registry: io.github.NGrey9/burnclamp, MIT)."
     }
   }
 }
