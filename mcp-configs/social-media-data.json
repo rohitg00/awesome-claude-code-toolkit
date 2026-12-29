@@ -3,7 +3,7 @@
     "socialscrape": {
       "type": "http",
       "url": "https://api.socialscrape.dev/mcp",
-      "description": "SocialScrape hosted MCP server: read profiles, posts, comments, search results, ad libraries and transcripts from 29 social platforms. Run /mcp to sign in with OAuth, or add an x-api-key header with a SocialScrape key. Successful calls use credits. Add ?platforms=tiktok,reddit to load fewer tools. Docs: https://socialscrape.dev/docs/mcp"
+      "description": "SocialScrape hosted MCP server: read profiles, posts, comments, search results, ad libraries and transcripts from 29 social platforms. Run /mcp to sign in with OAuth, or add an x-api-key header with a SocialScrape key. Successful calls use credits, except repeats served from the cache; failed calls are free. Add ?platforms=tiktok,reddit to load fewer tools. Docs: https://socialscrape.dev/docs/mcp"
     }
   }
 }
