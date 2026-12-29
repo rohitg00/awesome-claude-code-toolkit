@@ -17,7 +17,7 @@
         "--rm",
         "ghcr.io/ngrey9/burnclamp:v1.0.0"
       ],
-      "description": "Local-first, zero-dependency BYOK AI agent and MCP FinOps circuit-breaker with BigInt micro-USD context-bloat X-Ray, Luhn/MOD-97 DLP redaction, and a tamper-evident SHA-256 SQLite WAL ledger (Official MCP Registry: io.github.NGrey9/burnclamp, MIT)."
+      "description": "Local-first, zero-dependency BYOK AI agent and MCP FinOps circuit-breaker exposing budget-status and config-audit MCP tools, with BigInt micro-USD context-bloat X-Ray, Luhn/MOD-97 DLP redaction, and a companion CLI SHA-256 SQLite WAL ledger (Official MCP Registry: io.github.NGrey9/burnclamp, MIT)."
     }
   }
 }
