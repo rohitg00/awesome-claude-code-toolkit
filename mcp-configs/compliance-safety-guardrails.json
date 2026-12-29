@@ -4,25 +4,25 @@
       "command": "npx",
       "args": [
         "-y",
-        "github:ldc861117/jev-perspective-video-safety-gate-mcp"
+        "github:ldc861117/jev-perspective-video-safety-gate-mcp#e206218458bdbb3c714011d2d818a49835cdf00b"
       ],
-      "description": "Zero-key Perspective API (sunsetting 2026-12-31) drop-in moderation and 300s video safety gate MCP server. Includes 3s zero-dep smoke CLI and Glama v1.0.0 listing. MIT."
+      "description": "Zero-key Perspective API (sunsetting 2026-12-31) deterministic text-only moderation pre-filter MCP server (v1.0.0; media inspection requires an API key, duration check applies when durationSeconds is provided). Includes 3s zero-dep smoke CLI and Glama v1.0.0 listing. MIT."
     },
     "global-b2b-compliance-mcp": {
       "command": "npx",
       "args": [
         "-y",
-        "github:ldc861117/global-b2b-compliance-mcp"
+        "github:ldc861117/global-b2b-compliance-mcp#1084d396d8bdfbf98612f4bea47eb2c2971a7ba4"
       ],
-      "description": "Zero-key EU VIES VAT, Brazil BCB PTAX FX, US Federal Register tariff, and Mexico DOF compliance MCP server + official n8n workflow #26394. Includes 3s zero-dep smoke CLI and Glama v1.0.0 listing. MIT."
+      "description": "Zero-key EU VIES VAT, Brazil BCB PTAX FX, US Federal Register tariff, and Mexico DOF compliance MCP server (v1.0.0) + official n8n workflow #26394. Includes 3s zero-dep smoke CLI and Glama v1.0.0 listing. MIT."
     },
     "industrial-compliance-lab-cas-mcp": {
       "command": "npx",
       "args": [
         "-y",
-        "github:ldc861117/industrial-compliance-lab-cas-mcp"
+        "github:ldc861117/industrial-compliance-lab-cas-mcp#ec8cc5a9c9828b0cbdc7bec1a0364caafac6a42c"
       ],
-      "description": "Zero-key CPSC eFiling accredited lab scope and multi-region CAS chemical compliance MCP server. Includes 3s zero-dep smoke CLI and Glama v1.0.0 listing. MIT."
+      "description": "Zero-key multi-region CAS chemical compliance and CPSC eFiling lab-ID lookup MCP server (v1.0.0). Includes 3s zero-dep smoke CLI and Glama v1.0.0 listing. MIT."
     }
   }
 }

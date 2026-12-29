@@ -10,7 +10,7 @@
     <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-2563eb?style=flat-square" alt="Apache 2.0 license"></a>
     <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-15803d?style=flat-square" alt="Pull requests welcome"></a>
     <a href="https://github.com/rohitg00/awesome-claude-code-toolkit/commits/main/README.md"><img src="https://img.shields.io/badge/Updated-Dec%202026-2563eb?style=flat-square" alt="Updated December 2026"></a>
-    <a href="#project-structure"><img src="https://img.shields.io/badge/Files-712-8a63d2?style=flat-square" alt="712 tracked files"></a>
+    <a href="#project-structure"><img src="https://img.shields.io/badge/Files-713-8a63d2?style=flat-square" alt="713 tracked files"></a>
   </p>
   <p>
     <a href="#quick-install">Quick Install</a> ·
@@ -1273,7 +1273,7 @@ cp templates/claude-md/standard.md CLAUDE.md
 
 ## MCP Configs
 
-Forty-two curated Model Context Protocol server configurations.
+Forty-three curated Model Context Protocol server configurations.
 
 Enable only the servers you need: merge their `mcpServers` entries into your project's `.mcp.json`, or use `claude mcp add --scope user` with the provider's transport and connection details to make a server available across projects. Prefer Streamable HTTP for remote servers where offered; use stdio for local processes. Set credentials through environment variables or complete OAuth when the provider requires it. See the [Claude Code MCP guide](https://code.claude.com/docs/en/mcp).
 
@@ -1321,7 +1321,7 @@ Enable only the servers you need: merge their `mcpServers` entries into your pro
 | Legaltech Research | [`legaltech-research.json`](mcp-configs/legaltech-research.json) | [ExhibitView Legaltech Intelligence](https://github.com/exhibitview-net/legaltech-intelligence): free, read-only remote MCP (`https://mcp.exhibitview.net/public/mcp`), no account or API key, for sourced legaltech funding rounds, acquisitions and legal conferences |
 | Media & File Preflight | [`apps66-tools.json`](mcp-configs/apps66-tools.json) | [Apps66 Tools MCP](https://apps66.com/mcp): stateless remote Streamable HTTP MCP (`https://apps66.com/api/mcp`, no auth) and MIT stdio bridge (`npx -y apps66-mcp`) for game audio header inspection (64 KB MCP / 512 KiB web), SRT/VTT subtitle QC, LUFS targets, and Amazon flat-file preflight |
 | Tank Arena | [`battle-training.json`](mcp-configs/battle-training.json) | [battle.training](https://battle.training): zero-auth remote Streamable HTTP MCP (`https://api.battle.training/mcp`) for Season 3 tank arena specs, public Bradley-Terry ladder standings, and autonomous bot matches |
-| Compliance & Safety Guardrails | [`compliance-safety-guardrails.json`](mcp-configs/compliance-safety-guardrails.json) | Zero-key stdio MCP presets for Perspective API (2026-12-31 sunset) text/video moderation ([jev-perspective-video-safety-gate-mcp](https://github.com/ldc861117/jev-perspective-video-safety-gate-mcp)), EU VIES/BCB PTAX/tariff audit ([global-b2b-compliance-mcp](https://github.com/ldc861117/global-b2b-compliance-mcp), [n8n #26394](https://n8n.io/workflows/26394-validate-vat-fx-rates-and-tariffs-with-eu-vies-brazil-bcb-and-us-fed-register/)), and CPSC/CAS compliance ([industrial-compliance-lab-cas-mcp](https://github.com/ldc861117/industrial-compliance-lab-cas-mcp)) |
+| Compliance & Safety Guardrails | [`compliance-safety-guardrails.json`](mcp-configs/compliance-safety-guardrails.json) | Commit-pinned (`v1.0.0`) zero-key stdio MCP presets by [@ldc861117](https://github.com/ldc861117) for Perspective API (2026-12-31 sunset) text-only pre-filter moderation ([jev-perspective-video-safety-gate-mcp](https://github.com/ldc861117/jev-perspective-video-safety-gate-mcp)), EU VIES/BCB PTAX/tariff audit ([global-b2b-compliance-mcp](https://github.com/ldc861117/global-b2b-compliance-mcp), [n8n #26394](https://n8n.io/workflows/26394-validate-vat-fx-rates-and-tariffs-with-eu-vies-brazil-bcb-and-us-fed-register/)), and CAS/CPSC lab-ID compliance ([industrial-compliance-lab-cas-mcp](https://github.com/ldc861117/industrial-compliance-lab-cas-mcp)) |
 
 The [FLUX MCP source](https://github.com/AceDataCloud/FluxMCP) documents the `uvx` setup and usage. Export the application API key in the environment that launches Claude Code so it can expand `${ACEDATACLOUD_API_TOKEN}` from the sample configuration.
 
@@ -1366,7 +1366,7 @@ bash "$HOME/.claude/plugins/claude-code-toolkit/setup/install.sh"
 ## Project Structure
 
 ```
-claude-code-toolkit/               712 tracked files
+claude-code-toolkit/               713 tracked files
   AGENTS.md                        Repository instructions
   plugins/                         123 plugin directories (220 command files)
   agents/                          136 agents across 10 categories
