@@ -46,7 +46,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Table of Contents
 
-- [Plugins](#plugins) (425 listed)
+- [Plugins](#plugins) (426 listed)
 - [Agents](#agents) (136 bundled)
 - [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (291 listed)
 - [Commands](#commands) (42)
@@ -68,7 +68,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Plugins
 
-The catalog lists 425 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
+The catalog lists 426 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
 
 ### Featured
 
@@ -355,6 +355,7 @@ GitHub projects are ordered by repository stars; bundled plugins and entries wit
 | [ettle](https://github.com/darg-labs/ettle) | Robotics programme integration record kept in your git repo: requirements, interfaces between subsystems, hazards, calibrations, test evidence and go/no-go gates that can span projects. The plugin adds the `ettle mcp` server (read tools such as `gate_check` and `programme_status`, plus propose-only writes, including `propose_batch` for records Claude read with its other connectors) and an Agent Skill; every write is a proposal a person approves in a terminal. Needs the `ettle` CLI (Python) on PATH. MIT OR Apache-2.0. Install: `/plugin marketplace add darg-labs/ettle`, then `/plugin install ettle@ettle` |
 | [vehicle-imagery](https://github.com/vehicleimagery/vehicleimagery-plugin) | Car images for dealer websites, marketplaces and leasing platforms: finds a car by brand, model and year, lists its factory paint colors and camera views, and returns a link to the matching image. Four read-only MCP tools plus a skill, local Node.js server without dependencies. Needs an API key, which you get on request (commercial service). Plugin code MIT. Install: `/plugin marketplace add vehicleimagery/vehicleimagery-plugin`, then `/plugin install vehicle-imagery@vehicleimagery` |
 | [reel-review](https://github.com/Mitchell-Monte/reel-review) | Checks every frame of a Short, Reel or TikTok for flashes, stutters, blur and other glitches, then Claude looks at the flagged frames and says what is really wrong. Runs locally with ffmpeg. MIT. Install: `/plugin marketplace add Mitchell-Monte/reel-review`, then `/plugin install reel-review@mitchell-monte` |
+| [ramen-memory](https://github.com/MatthewLeibel/ramen-plugins) | One memory for Claude Code and your other AI apps (Claude, ChatGPT, Gemini CLI): it saves lasting facts with your own words and the date, recalls them when an answer depends on them, and saves a long session so it goes on in a fresh one. Hosted service with a free plan, browser sign-in. Install: `/plugin marketplace add MatthewLeibel/ramen-plugins` then `/plugin install ramen-memory@ramen` |
 | [cc-windows-guards](https://github.com/Marcello00921/cc-windows-guards) | Two `PreToolUse` hooks for the Bash and PowerShell tools, built for Windows first. One resolves the real target of `rm -rf`, `Remove-Item -Recurse`, `rd /s` and similar commands, and denies the call when the path is empty, cannot be resolved, or is outside the project and the temp folder (disposable folders inside any repo, such as `node_modules` and `__pycache__`, stay allowed). The other denies killing processes by name instead of by PID. Python 3.8+, no other dependencies, MIT. Install: `/plugin marketplace add Marcello00921/cc-windows-guards`, then `/plugin install cc-windows-guards@cc-windows-guards` |
 | [art-director](https://github.com/kianp01/art-director) | Art direction for AI-built websites. Has Claude commit to a concept, type pairing, palette and one signature move before it writes code, then runs a scanner that flags common AI-design tells with file and line. 18 directions, 22 palettes, 24 type pairings, no dependencies. Install: `/plugin marketplace add kianp01/art-director` then `/plugin install art-director@art-director`. By [Art Director Pro](https://github.com/kianp01). MIT. |
 | [full-audit](https://github.com/Edy61/full-audit) | Audits a whole project instead of the last diff. Splits the code by feature, accepts a finding only with a concrete input and wrong result, and fixes clear bugs test-first. Three sizes with a fixed limit on helper agents. English and German. Python standard library only, MIT. Install: `/plugin marketplace add edy61/full-audit`, then `/plugin install full-audit@full-audit` |
