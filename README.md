@@ -48,7 +48,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 - [Plugins](#plugins) (424 listed)
 - [Agents](#agents) (136 bundled)
-- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (265 listed)
+- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (266 listed)
 - [Commands](#commands) (42)
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
@@ -1076,6 +1076,7 @@ GitHub projects are ordered by repository stars; entries without a GitHub reposi
 | [boxfor-deploy](https://github.com/boxforai/boxfor) | `npx --yes skills add boxforai/boxfor --skill boxfor-deploy` or `claude mcp add --transport http boxfor 'https://boxfor.ai/mcp?guest=1'` | Deploy Python (FastAPI, Flask), Node.js 22 (Express, WebSockets), SQLite, Dockerfile, GitHub repos, or 16 pre-verified open-source apps (PocketBase, Gitea, Forgejo, Uptime Kuma, n8n) to a live public HTTPS URL in <1s with zero signup, zero CAPTCHA/PoW, and a 72-hour non-sleeping preview. MIT. [Website](https://boxfor.ai) |
 | [ai-cli-doctor](https://github.com/wdc1209/ai-cli-doctor) | `npx skills add wdc1209/ai-cli-doctor` or `uvx --from git+https://github.com/wdc1209/ai-cli-doctor ai-cli-doctor --days 30` | Zero-dependency, 100% offline local telemetry and config auditor (`SKILL.md` + `.claude-plugin/plugin.json`) for Claude Code, OpenAI Codex, and Google Gemini CLI. Scans local `.jsonl` logs and configs in <1s to surface per-call tool-output context bloat, mid-thread `cached_input_tokens` drops with USD cold re-bill estimates, concurrent-tab session unlink risks, and static `CLAUDE.md`/`AGENTS.md`/MCP per-turn token tax. AST-enforced zero network imports, Python 3.10+ stdlib only, MIT. |
 | [Verifeed SkillGuard](https://github.com/formtracklabs/verifeed-apify-integrations/tree/main/skills/verifeed-skillguard) | `npx skills add formtracklabs/verifeed-apify-integrations` | Static pre-install scan of third-party agent skills and MCP server repos, with PASS, WARN or FAIL and file and line evidence |
+| [ai-search-readiness](https://github.com/verpeak/ai-search-json-ld-templates) | `npx skills add verpeak/ai-search-json-ld-templates` | Read-only `curl` checks for `robots.txt` AI crawlers, `/llms.txt`, `/pricing.md`, and JSON-LD Organization/SoftwareApplication/Product/Offer markup (companion SaaS and Shopify starter templates live in the repository root). MIT. |
 | [ClawSec](https://clawsec.cc) | Visit [clawsec.cc](https://clawsec.cc) | Security audit platform for AI agent skills — automated 5-tier assessments, vulnerability detection, and configuration auditing for 33,000+ skills |
 | [ClawSearch](https://clawsearch.cc) | `npm install -g clawsearch` | Security-first skill discovery engine with Trust Score ratings, knowledge graph, and pre-install guard (`clawsearch-guard`) to vet skills before installation |
 | [Claudify](https://claudify.tech) | `npx create-claudify` | Complete operating system for Claude Code with 1,727 skills across 31 categories, 9 specialist agents with persistent memory, 21 slash commands, and automated quality checks |
