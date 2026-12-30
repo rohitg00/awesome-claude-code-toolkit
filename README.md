@@ -53,7 +53,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
 - [Templates](#templates) (7)
-- [MCP Configs](#mcp-configs) (42)
+- [MCP Configs](#mcp-configs) (43)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
 - [Companion Apps & GUIs](#companion-apps--guis) (153)
@@ -1321,6 +1321,7 @@ Enable only the servers you need: merge their `mcpServers` entries into your pro
 | Legaltech Research | [`legaltech-research.json`](mcp-configs/legaltech-research.json) | [ExhibitView Legaltech Intelligence](https://github.com/exhibitview-net/legaltech-intelligence): free, read-only remote MCP (`https://mcp.exhibitview.net/public/mcp`), no account or API key, for sourced legaltech funding rounds, acquisitions and legal conferences |
 | Media & File Preflight | [`apps66-tools.json`](mcp-configs/apps66-tools.json) | [Apps66 Tools MCP](https://apps66.com/mcp): stateless remote Streamable HTTP MCP (`https://apps66.com/api/mcp`, no auth) and MIT stdio bridge (`npx -y apps66-mcp`) for game audio header inspection (64 KB MCP / 512 KiB web), SRT/VTT subtitle QC, LUFS targets, and Amazon flat-file preflight |
 | Tank Arena | [`battle-training.json`](mcp-configs/battle-training.json) | [battle.training](https://battle.training): zero-auth remote Streamable HTTP MCP (`https://api.battle.training/mcp`) for Season 3 tank arena specs, public Bradley-Terry ladder standings, and autonomous bot matches |
+| Buyer Research | [`scout.json`](mcp-configs/scout.json) | [SCOUT MCP](https://github.com/anzy-renlab-ai/scout-mcp): remote Streamable HTTP MCP (`https://scout.renlab.ai/mcp`, zero-key sandbox) for skeptical US buyer pricing/URL roasts, forced-choice A/B showdowns, and pre-deploy `git diff` buyer audits |
 
 The [FLUX MCP source](https://github.com/AceDataCloud/FluxMCP) documents the `uvx` setup and usage. Export the application API key in the environment that launches Claude Code so it can expand `${ACEDATACLOUD_API_TOKEN}` from the sample configuration.
 
