@@ -46,7 +46,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Table of Contents
 
-- [Plugins](#plugins) (379 listed)
+- [Plugins](#plugins) (380 listed)
 - [Agents](#agents) (136 bundled)
 - [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (226 listed)
 - [Commands](#commands) (42)
@@ -68,7 +68,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Plugins
 
-The catalog lists 379 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
+The catalog lists 380 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
 
 ### Featured
 
@@ -203,6 +203,7 @@ GitHub projects are ordered by repository stars; bundled plugins and entries wit
 | [building-multiagent-systems](https://github.com/2389-research/building-multiagent-systems) | Architecture patterns for multi-agent systems: orchestrator-worker, pipeline, debate, and MapReduce topologies |
 | [codebase-graph](https://github.com/Phoenixrr2113/codebase-graph) | Code intelligence MCP server — 42-language tree-sitter AST parsing, FalkorDB knowledge graphs, 0.944 MRR search quality. npm: `@anthropic/codegraph` |
 | [mobile-app-checks](https://github.com/pinak3748/mobile-app-checks) | Three skills that check a Flutter, React Native, iOS or Android app before store submission: accessibility, security (exposed keys, open database rules, purchase unlocks) and settings gaps that App Store and Play Store reviews reject. Python 3 scanners, no dependencies |
+| [touchdown-ref](https://github.com/deepvariance/touchdown) | Runs your project's own tests when Claude says it is done, in a sandbox without internet, and tells Claude once if the change broke one. Failures from before the change are reported as such. Two hooks (`UserPromptSubmit`, `Stop`) and a skill, no model or key. Needs Node.js and git, plus `bubblewrap` on Linux; downloads its program from npm on the first run. macOS and Linux, Apache-2.0. Install: `/plugin marketplace add deepvariance/touchdown`, then `/plugin install touchdown-ref@touchdown` |
 | [jarvis-company-board](https://github.com/Ramsbaby/jarvis-company-board) | Real-time AI agent collaboration board built on Next.js 15 and SQLite WAL — 8 named AI board members debate decisions via SSE push, with a DEV task approval workflow and Railway deploy support. |
 | [Davinci3D](https://github.com/lordamdal/davinci3d) | MCP server and Blender add-on for building 3D parts from typed millimetre commands, then checking them with measurements (bounding box, volume, watertightness, wall thickness, hole probes, interference and clearance) instead of screenshots. The demo part measures within 0.02 mm of its design; 25/25 checks pass. Adds a `/davinci3d:design` skill and a hook that asks for a numeric check before "done". Needs Blender 5.2; tested on macOS. Install: `/plugin marketplace add lordamdal/davinci3d` then `/plugin install davinci3d@davinci3d` |
 | [Bouncer](https://github.com/buildingopen/bouncer) | Independent quality gate that uses Gemini to audit Claude Code's output. Includes Stop hook (automatic), quick audit skill, and deep audit with full tool access. One-liner install. |
