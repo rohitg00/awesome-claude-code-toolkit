@@ -59,7 +59,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Companion Apps & GUIs](#companion-apps--guis) (216)
 - [Ecosystem](#ecosystem) (238)
 - [Setup](#setup)
-- [Resources](#resources) (22)
+- [Resources](#resources) (23)
 - [Related Awesome Lists](#related-awesome-lists) (15)
 - [Star History](#star-history)
 - [Contributing](#contributing)
@@ -2080,6 +2080,7 @@ Tutorials, guides, and deep-dives on Claude Code.
 | [Effective Harnesses for Long-Running Agents](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents) | Guide | Anthropic’s guide to keeping agents productive across multiple context windows |
 | [Auto Mode Engineering](https://www.anthropic.com/engineering/claude-code-auto-mode) | Blog | How Auto Mode's two-layer safety system works under the hood |
 | [Agent-Skills.md](https://agent-skills.md/) | Directory | Searchable index of 70,000+ Agent Skills from public GitHub repositories — full SKILL.md, install command and the other repositories that publish each skill, with a JSON API and llms.txt ([GitHub](https://github.com/futantan/agent-skills.md)) |
+| [Claude 100 — From Beginner to Advanced in 100 Lessons](https://github.com/lsszz2100/Claude_100) | Study Guide | 100-lesson hands-on Claude Code course: from install and the read–edit–verify loop to CLAUDE.md project workflows, Skills, Hooks, MCP, Subagents, Agent Teams, RAG, evals and CI/CD cost control. Korean text, English intro, free to read on WikiDocs (68★, MIT). |
 | [Claude Code Guide](https://claudecodeguide.dev) | Guide | Beginner-friendly guide from first install to daily operating system, zero jargon ([GitHub](https://github.com/mshadmanrahman/claudecode-guide)) |
 | [Claude Code Hooks Mastery](https://github.com/disler/claude-code-hooks-mastery) | Tutorial | Complete mastery guide with production-ready hook scripts |
 | [Vexilo · A field guide to Claude Code](https://vexilo.app/?lang=en) | Field Guide | Visual interactive index — 31 agents · 99 commands · 123 skills · 13 rules, organized around the 5-step workflow (Research → Plan → Test-first → Security → Commit). One-click "Teach Claude this handbook" feeds the whole guide into a local Claude session in 30 seconds. Runs in browser, no install ([companion repo](https://github.com/lilhawk7077/claude-code-resources)) |
