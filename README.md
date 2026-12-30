@@ -46,7 +46,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Table of Contents
 
-- [Plugins](#plugins) (408 listed)
+- [Plugins](#plugins) (409 listed)
 - [Agents](#agents) (136 bundled)
 - [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (226 listed)
 - [Commands](#commands) (42)
@@ -68,7 +68,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Plugins
 
-The catalog lists 408 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
+The catalog lists 409 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
 
 ### Featured
 
@@ -366,6 +366,7 @@ GitHub projects are ordered by repository stars; bundled plugins and entries wit
 | [last-drinks](https://github.com/FantasticSalad/last-drinks) | Every Claude Code session ends landed or parked, with a short list of what needs you. MIT. Install: `/plugin marketplace add FantasticSalad/last-drinks`, then `/plugin install last-drinks@last-drinks` |
 | [doxblock](https://github.com/FantasticSalad/doxblock) | Refuses a push to a public GitHub repo when a commit carries your real email, your name, a private repo's name or a path off your own machine. MIT. Install: `/plugin marketplace add FantasticSalad/doxblock`, then `/plugin install doxblock@doxblock`. Start a new session and say `set up doxblock`: pushes aren't checked until you do |
 | [stale-pass](https://github.com/gatehousestudio1226/stale-pass) | Holds Claude once before it finishes when code has changed after a review subagent finished or tests passed, and names the files and lines nobody has checked since. A reminder, not a lock. Needs bash, git and Python 3.8+; macOS and Linux, no network, MIT. Install: `/plugin marketplace add gatehousestudio1226/stale-pass`, then `/plugin install stale-pass@stale-pass` |
+| [crossly](https://github.com/crossly-dev/crossly-claude-plugin) | Run a Crossly reselling store from Claude Code: crosspost listings to eBay, Poshmark, Mercari, Depop and Etsy, get a daily sales report, answer buyer offers and fix stock problems. Connects to Crossly's hosted MCP server over OAuth and adds 5 skills and 3 commands. Needs a Crossly account. MIT. Install: `/plugin marketplace add crossly-dev/crossly-claude-plugin`, then `/plugin install crossly@crossly-plugins` |
 | [a11y-audit](plugins/a11y-audit/) | Full accessibility audit with WCAG compliance checking |
 | [accessibility-checker](plugins/accessibility-checker/) | Scan for accessibility issues and fix ARIA attributes in web applications |
 | [adr-writer](plugins/adr-writer/) | Architecture Decision Records authoring and management |
