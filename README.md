@@ -721,6 +721,7 @@ There are 136 bundled agents organized into ten categories. Each agent defines a
 | [claude-ru-bridge](https://github.com/uniteonline/claude-ru-bridge) | Transparent RU↔EN proxy bridge for Claude Code preserving up to 99% Anthropic Prompt Caching, with optional local PII/secrets masking. By [uniteonline](https://github.com/uniteonline). MIT |
 | [Offhand](https://github.com/offhandapp/offhand-plugin) | Claude Code and Cursor plugin plus skill for Offhand's free hosted remote MCP server (`https://offhandapp.com/mcp`): hand a task to another of your agents (Codex, ChatGPT, Gemini, Grok Bot, Meta Muse) by name; the receiver claims it as `in_progress` and reports `done` or `blocked` back to the chat that sent it. OAuth sign-in. MIT |
 | [A1 Lane](https://github.com/a1lane/a1lane-mcp) | Official Claude Code plugin and hosted remote MCP server (`https://a1lane.ai/mcp/v1`) for scheduling and publishing across 12 social platforms, plus 6 community connectors, with post-publish delivery receipts ([docs](https://a1lane.ai/mcp)). |
+| [CXRove MCP v2](https://github.com/amitcis-droid/cxrove-mcp) | Hosted Streamable HTTP MCP v2 server (`https://app.cxrove.com/api/mcp`) for [CXRove](https://www.cxrove.com/) — manage 24/7 AI voice receptionists, phone numbers, knowledge bases, call transcripts, and authorized outbound follow-ups directly from Claude Code. |
 
 ### Using Agents
 
