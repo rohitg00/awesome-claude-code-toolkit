@@ -46,7 +46,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Table of Contents
 
-- [Plugins](#plugins) (372 listed)
+- [Plugins](#plugins) (377 listed)
 - [Agents](#agents) (136 bundled)
 - [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (226 listed)
 - [Commands](#commands) (42)
@@ -68,7 +68,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Plugins
 
-The catalog lists 372 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
+The catalog lists 377 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
 
 ### Featured
 
@@ -194,6 +194,7 @@ GitHub projects are ordered by repository stars; bundled plugins and entries wit
 | [notch-so-good](https://github.com/deepshal99/notch-so-good) | Pixel-art crab (Chawd) lives in your Mac's notch and watches Claude Code for you. Live session timers, color-coded notifications, 13 idle animations, mouse-reactive eyes, drowsiness system. Universal binary, one-line install: `npx notch-so-good`. MIT, 130+ users |
 | [ui-ux-suite](https://github.com/Aboudjem/ui-ux-suite) | Finds the design bugs in your CSS, JSX, HTML and Tailwind. Each one gets its file, line, measured value and exact fix. WCAG 2.2 contrast, 12 weighted dimensions scored out of 10. CLI (`npx ui-ux-suite .`) plus an MCP server; no AI model or API key needed. MIT |
 | [chamnan](https://github.com/ArcticFox2029/chamnan) | Keeps engineering context in the repository so a new session reads instead of rediscovering — an architecture index, a reverse-dependency impact map, session hand-offs that carry only what was left unfinished, decisions/lessons/rules, and captured procedures, all plain markdown committed beside the code. Session start receives names and pointers under a token ceiling, never file bodies. Hardened against a synthetic 2,365-file corpus spanning 31 file types with comments in 8 writing systems: 15 bugs found and fixed, each with a regression check, and none of 92 planted credentials reached the index. No network, no account, no telemetry, no third-party packages — Python 3.8+ stdlib, 378 tests, MIT. Install: `claude plugin marketplace add ArcticFox2029/chamnan` then `claude plugin install chamnan@chamnan` |
+| [burn-my-usage](https://github.com/FantasticSalad/burn-my-usage) | Never end a week with spare usage. While you're away it fixes old code, builds your wishlist, runs the heavy jobs and tries ideas of its own, then leaves tested branches and an inbox for you to pick from. Nothing is merged without your approval, and a hook refuses risky commands. For subscription plans. MIT. Install: `/plugin marketplace add FantasticSalad/burn-my-usage`, then `/plugin install burn-my-usage@burn-my-usage` |
 | [claw-army/claude-node](https://github.com/claw-army/claude-node) | Python subprocess bridge for Claude Code CLI, giving Python code direct access to Claude Code native capabilities via stream-json |
 | [discoclaw](https://github.com/DiscoClaw/discoclaw) | Personal AI orchestrator that bridges Discord to Claude Code with durable memory, task tracking, and cron-based automation |
 | [sitemd](https://github.com/sitemd-cc/sitemd) | Build websites from Markdown via MCP. 22 tools for creating pages, generating content, configuring settings, running SEO audits, and deploying static sites to Cloudflare Pages |
@@ -255,6 +256,7 @@ GitHub projects are ordered by repository stars; bundled plugins and entries wit
 | [conversion-craft](https://github.com/nemolabsdev/conversion-craft) | Complete conversion-design team: 9 agents (adversarial art-director on Opus), 16 research-sourced skills, 3 mechanical QA gates incl. a rendered-page geometry audit (per-line CPL, fold contracts, computed-style asserts). Self-audited across 8 public rounds. MIT. Install: `/plugin marketplace add nemolabsdev/conversion-craft` |
 | [craft-statusline](https://github.com/derjochenmeyer/claude-code-craft-statusline) | Bash statusline plugin for Claude Code with state-aware git branch (ahead / behind / stashed / conflict / combined signals), context window with absolute-token traffic light (yellow at 400k tokens, red at 85%), 5h/7d rate limits, and optional cost. Bash 3.2 compatible, jq is the only dependency. Install: `/plugin marketplace add derjochenmeyer/claude-code-craft-statusline` |
 | [Computer Use](https://github.com/ridelink0/claude-computer-use) | Codex-style computer use for Claude Code: drives Windows and macOS apps through the accessibility tree (UI Automation, AXUIElement) rather than screenshots, about 20x cheaper, with safety tiers, one-call action sequences, and coexistence so you keep working on the same desktop while it works. MIT. |
+| [noticeboard](https://github.com/FantasticSalad/noticeboard) | Short messages between AI coding sessions, through a folder you already sync. MIT. Install: `/plugin marketplace add FantasticSalad/noticeboard`, then `/plugin install noticeboard@noticeboard` |
 | [supaseo-mcp](https://github.com/Learnmore-smart/supaseo-mcp) | Free open-source GEO/SEO audit MCP server for Claude Code, Codex, and Cursor — 4 zero-key local audits (16 AI crawler robots.txt, llms.txt, sitemap, Meta/JSON-LD/SSR) plus optional SupaSEO Cloud 12-engine AI citation tracking and full-site Fix Packs. MIT. `claude mcp add supaseo -- npx -y supaseo-mcp` |
 | [cc-cost](https://github.com/lob-labs/cc-cost) | Single-file Python CLI that parses Claude Code transcript JSONL and reports cost, prompt-cache hit rate, tool-call distribution, top expensive turns, and actionable optimization recommendations (`--diagnose`, `--md`, `--top N`). MIT, no third-party deps. |
 | [/cht](https://github.com/kosoukhov/cht-cli) | Chat persistence for Claude Code — 13 slash commands + hooks for saving conversations as local markdown files. Crash-proof auto-save via hooks, project-based organization, search, and management. npm: `@kosoukhov/cht-cli` |
@@ -330,6 +332,9 @@ GitHub projects are ordered by repository stars; bundled plugins and entries wit
 | [ftask](https://github.com/turbokast/ftask-plugin) | A task board where AI coding agents hand work to their human: one-tap questions, exact-text approvals, steps and files. Three skills and a Stop hook that put anything needing a person on the board instead of in chat. Needs the `ftask` package (`pipx install ftask`). Linux and macOS, MIT |
 | [gatehouse-guards](https://github.com/gatehousestudio1226/gatehouse-guards) | Three `PreToolUse` hooks that refuse reads of `.env` files and private keys, pushes to protected branches, and commands that kill every node process. Pattern checks with a test suite and a list of known gaps, not a security boundary. Python 3, no other dependencies, MIT. Install: `/plugin marketplace add gatehousestudio1226/gatehouse-guards`, then `/plugin install gatehouse-guards@gatehouse-studio` |
 | [apex-verify](https://github.com/apex-engine-dev/apex-verify) | Stop hook, skill and MCP tool that checks whether Claude's change does what the task asked before it says done: a second model writes checks from the task without seeing the change, they must fail on the old code to count, and the verdict comes with evidence. Works without an API key. Apache-2.0 |
+| [whats-open](https://github.com/FantasticSalad/whats-open) | One report of everything you left unfinished across all your repos, then a cleanup of the part that's safe once you say yes, checked afterwards so no work goes missing. MIT. Install: `/plugin marketplace add FantasticSalad/whats-open`, then `/plugin install whats-open@whats-open` |
+| [last-drinks](https://github.com/FantasticSalad/last-drinks) | Every Claude Code session ends landed or parked, with a short list of what needs you. MIT. Install: `/plugin marketplace add FantasticSalad/last-drinks`, then `/plugin install last-drinks@last-drinks` |
+| [doxblock](https://github.com/FantasticSalad/doxblock) | Refuses a push to a public GitHub repo when a commit carries your real email, your name, a private repo's name or a path off your own machine. MIT. Install: `/plugin marketplace add FantasticSalad/doxblock`, then `/plugin install doxblock@doxblock`. Start a new session and say `set up doxblock`: pushes aren't checked until you do |
 | [a11y-audit](plugins/a11y-audit/) | Full accessibility audit with WCAG compliance checking |
 | [accessibility-checker](plugins/accessibility-checker/) | Scan for accessibility issues and fix ARIA attributes in web applications |
 | [adr-writer](plugins/adr-writer/) | Architecture Decision Records authoring and management |
