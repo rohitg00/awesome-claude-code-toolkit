@@ -722,6 +722,7 @@ There are 136 bundled agents organized into ten categories. Each agent defines a
 | [Offhand](https://github.com/offhandapp/offhand-plugin) | Claude Code and Cursor plugin plus skill for Offhand's free hosted remote MCP server (`https://offhandapp.com/mcp`): hand a task to another of your agents (Codex, ChatGPT, Gemini, Grok Bot, Meta Muse) by name; the receiver claims it as `in_progress` and reports `done` or `blocked` back to the chat that sent it. OAuth sign-in. MIT |
 | [A1 Lane](https://github.com/a1lane/a1lane-mcp) | Official Claude Code plugin and hosted remote MCP server (`https://a1lane.ai/mcp/v1`) for scheduling and publishing across 12 social platforms, plus 6 community connectors, with post-publish delivery receipts ([docs](https://a1lane.ai/mcp)). |
 | [CXRove MCP v2](https://github.com/amitcis-droid/cxrove-mcp) | Hosted Streamable HTTP MCP v2 server (`https://app.cxrove.com/api/mcp`) for [CXRove](https://www.cxrove.com/) — manage 24/7 AI voice receptionists, phone numbers, knowledge bases, call transcripts, and authorized outbound follow-ups directly from Claude Code. |
+| [the-eye-citation-mcp](https://github.com/lewis-hue/the-eye-citation-mcp) | Zero-dependency MIT stdio MCP server (Python, no API keys) for academic citation auditing: resolves DOIs live against Crossref and OpenAlex, flags retracted papers across Markdown, BibTeX, and LaTeX drafts, checks BibTeX author/year metadata drift, and formats verified APA 7th, IEEE, and BibTeX references |
 
 ### Using Agents
 
