@@ -60,7 +60,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Ecosystem](#ecosystem) (238)
 - [Setup](#setup)
 - [Resources](#resources) (21)
-- [Related Awesome Lists](#related-awesome-lists) (14)
+- [Related Awesome Lists](#related-awesome-lists) (15)
 - [Star History](#star-history)
 - [Contributing](#contributing)
 
@@ -2116,6 +2116,7 @@ GitHub projects are ordered by stars. Star counts are from December 20, 2026.
 | [Awesome AI Startups](https://github.com/nowork-studio/awesome-ai-startups) | 242 | Curated directory of ~440 indie-built AI products (bootstrapped, pre-seed, angel-funded) across 18 categories — AI agents, coding tools, marketing, audio/voice, image/design, video, and more |
 | [Hookstack](https://github.com/steve-magne/hookstack) | 7 | Community catalogue of 90 production-ready Claude Code hooks covering 25 lifecycle events. Browse at hookstack.app, install with `npx hookstack-cli@latest install`. MIT. |
 | [awesome-game-skill](https://github.com/gdfsdjj145/awesome-game-skill) | 6 | 15 MIT-licensed game development skills (`SKILL.md`) for Claude Code, Codex, and Cursor (combat juice, shaders, AI sprite pipelines, puzzle solvers, roguelike math) paired with live browser labs at [gameskill.dev](https://gameskill.dev) |
+| [awesome-ai-agents-templates](https://github.com/VectoreeAI/awesome-ai-agents-templates) | 4 | Curated list of open-source AI agent templates, grouped by what they do, such as coding agents, desktop cowork, RAG, browser agents, and video. MIT. |
 | [the-perfect-orchestrator](https://github.com/daman8271/the-perfect-orchestrator) | 1 | One lead Claude Code session commands N autonomous workers in tmux panes — spawns, briefs, monitors, then adversarially verifies results. Pure bash + tmux, zero daemons, coordination via plain files. Also installable as a plugin shipping the `/orch` skill. MIT |
 
 ---
