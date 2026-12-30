@@ -10,7 +10,7 @@
     <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-2563eb?style=flat-square" alt="Apache 2.0 license"></a>
     <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-15803d?style=flat-square" alt="Pull requests welcome"></a>
     <a href="https://github.com/rohitg00/awesome-claude-code-toolkit/commits/main/README.md"><img src="https://img.shields.io/badge/Updated-Dec%202026-2563eb?style=flat-square" alt="Updated December 2026"></a>
-    <a href="#project-structure"><img src="https://img.shields.io/badge/Files-745-8a63d2?style=flat-square" alt="745 tracked files"></a>
+    <a href="#project-structure"><img src="https://img.shields.io/badge/Files-746-8a63d2?style=flat-square" alt="746 tracked files"></a>
   </p>
   <p>
     <a href="#quick-install">Quick Install</a> ·
@@ -53,7 +53,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
 - [Templates](#templates) (7)
-- [MCP Configs](#mcp-configs) (75)
+- [MCP Configs](#mcp-configs) (76)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
 - [Companion Apps & GUIs](#companion-apps--guis) (216)
@@ -1423,7 +1423,7 @@ cp templates/claude-md/standard.md CLAUDE.md
 
 ## MCP Configs
 
-Seventy-five curated Model Context Protocol server configurations.
+Seventy-six curated Model Context Protocol server configurations.
 
 Enable only the servers you need: merge their `mcpServers` entries into your project's `.mcp.json`, or use `claude mcp add --scope user` with the provider's transport and connection details to make a server available across projects. Prefer Streamable HTTP for remote servers where offered; use stdio for local processes. Set credentials through environment variables or complete OAuth when the provider requires it. See the [Claude Code MCP guide](https://code.claude.com/docs/en/mcp).
 
@@ -1502,6 +1502,7 @@ Enable only the servers you need: merge their `mcpServers` entries into your pro
 | Compliance & Safety Guardrails | [`compliance-safety-guardrails.json`](mcp-configs/compliance-safety-guardrails.json) | Commit-pinned (`v1.0.0`) zero-key stdio MCP presets by [@ldc861117](https://github.com/ldc861117) for Perspective API (2026-12-31 sunset) text-only pre-filter moderation ([jev-perspective-video-safety-gate-mcp](https://github.com/ldc861117/jev-perspective-video-safety-gate-mcp)), EU VIES/BCB PTAX/tariff audit ([global-b2b-compliance-mcp](https://github.com/ldc861117/global-b2b-compliance-mcp), [n8n #26394](https://n8n.io/workflows/26394-validate-vat-fx-rates-and-tariffs-with-eu-vies-brazil-bcb-and-us-fed-register/)), and CAS/CPSC lab-ID compliance ([industrial-compliance-lab-cas-mcp](https://github.com/ldc861117/industrial-compliance-lab-cas-mcp)) |
 | Windows Desktop | [`windows-desktop.json`](mcp-configs/windows-desktop.json) | [AstraDesk](https://github.com/Moresyl/AstraDesk/blob/main/README.en.md) by Moresyl. Inspect session status, windows and UI controls in a Windows child session. Requires the Windows x64 app at its default path. Read-only, no screenshots or input. |
 | MCP Privacy Gateway | [`allowonly.json`](mcp-configs/allowonly.json) | [AllowOnly](https://www.allowonly.com) by AllowOnly ([client manifests](https://github.com/subhahu2/allowonly-plugin)): hosted Streamable HTTP MCP privacy gateway (`https://www.allowonly.com/mcp`, OAuth 2.0 PKCE S256 + RFC 7591 DCR) for scoped access to Gmail, Calendar, Drive, GitHub, Slack, Notion, and more with field-level permissions and outbound filtering |
+| Postgale | [`postgale.json`](mcp-configs/postgale.json) | [Postgale](https://github.com/postgale/postgale-mcp): paid hosted remote MCP server that lets AI agents publish to Instagram (professional), Facebook Pages, Threads, TikTok Business, LinkedIn (personal), WhatsApp Business, Telegram, Discord, Bluesky and Mastodon, with optional human approval |
 | Media & File Preflight | [`apps66-tools.json`](mcp-configs/apps66-tools.json) | [Apps66 Tools MCP](https://apps66.com/mcp): stateless remote Streamable HTTP MCP (`https://apps66.com/api/mcp`, no auth) and MIT stdio bridge (`npx -y apps66-mcp`) for game audio header inspection (64 KB MCP / 512 KiB web), SRT/VTT subtitle QC, LUFS targets, and Amazon flat-file preflight |
 | Tank Arena | [`battle-training.json`](mcp-configs/battle-training.json) | [battle.training](https://battle.training): zero-auth remote Streamable HTTP MCP (`https://api.battle.training/mcp`) for Season 3 tank arena specs, public Bradley-Terry ladder standings, and autonomous bot matches |
 
@@ -1552,7 +1553,7 @@ bash "$HOME/.claude/plugins/claude-code-toolkit/setup/install.sh"
 ## Project Structure
 
 ```
-claude-code-toolkit/               745 tracked files
+claude-code-toolkit/               746 tracked files
   AGENTS.md                        Repository instructions
   plugins/                         123 plugin directories (220 command files)
   agents/                          136 agents across 10 categories
@@ -1574,7 +1575,7 @@ claude-code-toolkit/               745 tracked files
   rules/                           15 coding rules
   templates/claude-md/             7 CLAUDE.md templates
   templates/agents-md/             1 AGENTS.md starter
-  mcp-configs/                     75 server configurations
+  mcp-configs/                     76 server configurations
   contexts/                        5 context modes
   examples/                        3 walkthrough examples
   setup/                           Interactive installer
