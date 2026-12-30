@@ -48,7 +48,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 - [Plugins](#plugins) (424 listed)
 - [Agents](#agents) (136 bundled)
-- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (268 listed)
+- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (269 listed)
 - [Commands](#commands) (42)
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
@@ -1079,6 +1079,7 @@ GitHub projects are ordered by repository stars; entries without a GitHub reposi
 | [ai-search-readiness](https://github.com/verpeak/ai-search-json-ld-templates) | `npx skills add verpeak/ai-search-json-ld-templates` | Read-only `curl` checks for `robots.txt` AI crawlers, `/llms.txt`, `/pricing.md`, and JSON-LD Organization/SoftwareApplication/Product/Offer markup (companion SaaS and Shopify starter templates live in the repository root). MIT. |
 | [datamax-dpl](https://github.com/bitranox/datamax-dpl) | `/plugin marketplace add bitranox/datamax-dpl` then `/plugin install datamax-dpl@datamax-dpl` | Prints labels on Datamax printers: Claude describes the label in JSON, checks that it fits the printer model, previews it as a PNG and sends it. Also prints one label per row of a CSV file, calibrates the printer and explains existing DPL files. Needs uv for the command line it uses. Checked on paper with an Allegro 2 only; the other models follow the 1998 DPL manual. By [bitranox](https://github.com/bitranox). MIT |
 | [bump-tools-mcp](https://github.com/BumpIntoPresent/bump-tools-mcp) | `npx skills add BumpIntoPresent/bump-tools-mcp` | 8 modular Agent Skills (`bump-tools-mcp`, `bump-mastering-release`, `bump-royalty-music-business`, `bump-mix-audio-repair`, `bump-production-songwriting`, `bump-dj-live-stage`, `bump-guitar-hardware-rig`, `bump-promo-clips-editing`) and remote Streamable HTTP MCP server (`https://tools.bump.fm/api/mcp`, free Bump.fm Artist Account OAuth 2.1) covering 36 non-AI audio mastering, LUFS, cover art, stem prep, royalty CSV audit, Spotify bot forensics, DJ/stage rig, tuner, MIDI, and hardware tools. MIT |
+| [shaouai-multi-protocol-api-kit](https://github.com/simonsxxs/shaouai-multi-protocol-api-kit) | `npx skills add simonsxxs/shaouai-multi-protocol-api-kit` | Zero-dependency Python and Node.js CLI (`aiapio-kit`) plus Agent Skill for configuring and verifying multi-protocol AI gateways across Claude Code (`/v1/messages`, preventing `/v1/v1/messages` 404), Codex CLI (`/v1/responses`), Cursor (`/v1/chat/completions`), and async image/video/audio APIs with multimodal cost estimation. Gateway-neutral (`--base-url`) with AIAPIO presets. MIT. |
 | [ClawSec](https://clawsec.cc) | Visit [clawsec.cc](https://clawsec.cc) | Security audit platform for AI agent skills — automated 5-tier assessments, vulnerability detection, and configuration auditing for 33,000+ skills |
 | [ClawSearch](https://clawsearch.cc) | `npm install -g clawsearch` | Security-first skill discovery engine with Trust Score ratings, knowledge graph, and pre-install guard (`clawsearch-guard`) to vet skills before installation |
 | [Claudify](https://claudify.tech) | `npx create-claudify` | Complete operating system for Claude Code with 1,727 skills across 31 categories, 9 specialist agents with persistent memory, 21 slash commands, and automated quality checks |
