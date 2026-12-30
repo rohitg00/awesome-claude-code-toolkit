@@ -46,7 +46,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Table of Contents
 
-- [Plugins](#plugins) (405 listed)
+- [Plugins](#plugins) (406 listed)
 - [Agents](#agents) (136 bundled)
 - [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (226 listed)
 - [Commands](#commands) (42)
@@ -68,7 +68,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Plugins
 
-The catalog lists 405 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
+The catalog lists 406 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
 
 ### Featured
 
@@ -360,6 +360,7 @@ GitHub projects are ordered by repository stars; bundled plugins and entries wit
 | [awesome-seo](https://github.com/karailker/awesome-seo-geo-aio-aeo) | SEO, GEO, AIO and AEO audits of one site at a time. A local crawler reads the sitemap; Search Console, GA4, Bing, Yandex, PageSpeed, CrUX and Merchant Center are optional. Every finding cites a crawl row or a saved API result, and missing sources are listed as missing. Writes to search engines need an approved proposal. 20 skills, 21 commands, 5 MCP servers. Needs Node.js 22.18+ and uv, MIT. Install: `/plugin marketplace add karailker/awesome-seo-geo-aio-aeo`, then `/plugin install awesome-seo@awesome-seo-marketplace` |
 | [lomen-analytics](https://github.com/MrBananKaka123/lomen-agent-plugin) | Website analytics with [Lomen](https://lomenanalytics.com): a hosted, read-only MCP server (OAuth) for questions about a site's visitors, pages and traffic sources, plus two skills that add the tracking script to a project and go through a site's traffic. Needs a Lomen account, free during the public beta, paid plans will follow. Plugin files MIT, the service is not open source. Install: `/plugin marketplace add MrBananKaka123/lomen-agent-plugin`, then `/plugin install lomen-analytics@lomen` |
 | [zhitong-agent-plugins](https://github.com/HUHANWEN09/zhitong-agent-plugins) | Claude Code plugin and hosted Streamable HTTP MCP server (`https://app.xingyuzhitong.com/api/agent/mcp`, OAuth 2.1) for [Content Distributor by ZHITONG](https://app.xingyuzhitong.com) -- draft, adapt, schedule, and publish posts and videos across 15 social platforms (YouTube, TikTok drafts, Instagram, Facebook Pages, Threads, X, LinkedIn, Pinterest, Bluesky, Mastodon, Telegram & more) via official APIs with `dryRun` pre-flight validation and explicit confirmation. MIT (plugin). Install: `/plugin marketplace add HUHANWEN09/zhitong-agent-plugins`, then `/plugin install content-distributor@zhitong` |
+| [LaBDF claude-plugins](https://github.com/LaBDF/claude-plugins) | Three free quota plugins for Claude Code: quota-audit reads your local session logs and shows where the quota went, quota-bar shows the 5-hour and 7-day limits in the status line, guard-lite blocks common hidden print-mode Claude calls started from shell commands. Python 3, MIT. Install: `/plugin marketplace add LaBDF/claude-plugins` |
 | [whats-open](https://github.com/FantasticSalad/whats-open) | One report of everything you left unfinished across all your repos, then a cleanup of the part that's safe once you say yes, checked afterwards so no work goes missing. MIT. Install: `/plugin marketplace add FantasticSalad/whats-open`, then `/plugin install whats-open@whats-open` |
 | [last-drinks](https://github.com/FantasticSalad/last-drinks) | Every Claude Code session ends landed or parked, with a short list of what needs you. MIT. Install: `/plugin marketplace add FantasticSalad/last-drinks`, then `/plugin install last-drinks@last-drinks` |
 | [doxblock](https://github.com/FantasticSalad/doxblock) | Refuses a push to a public GitHub repo when a commit carries your real email, your name, a private repo's name or a path off your own machine. MIT. Install: `/plugin marketplace add FantasticSalad/doxblock`, then `/plugin install doxblock@doxblock`. Start a new session and say `set up doxblock`: pushes aren't checked until you do |
