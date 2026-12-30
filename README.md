@@ -56,7 +56,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [MCP Configs](#mcp-configs) (43)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
-- [Companion Apps & GUIs](#companion-apps--guis) (153)
+- [Companion Apps & GUIs](#companion-apps--guis) (154)
 - [Ecosystem](#ecosystem) (204)
 - [Setup](#setup)
 - [Resources](#resources) (21)
@@ -1547,6 +1547,7 @@ GitHub projects are ordered by stars; entries without a GitHub repository follow
 | [Agent Teams](https://github.com/777genius/agent-teams-ai) | 2,675 | Free desktop app for autonomous AI agent teams across Claude, Codex, and OpenCode. Give high-level commands; agents handle Kanban tasks, messaging, code review, and logs. Supports 200+ models and 75+ LLM providers |
 | [Companion](https://github.com/The-Vibe-Company/companion) | 2,410 | Web & mobile UI for Claude Code & Codex. Launch parallel sessions, stream responses, approve tools, session recovery |
 | [Cate](https://github.com/0-AI-UG/cate) | 2,289 | Open source desktop IDE on an infinite zoomable canvas. Arrange Monaco editors, xterm terminals, embedded browsers, and Claude Code agent panels in spatial workspace instead of tabs. Panels float, dock into splits, or detach into separate windows; layout persists per project. Electron, MIT, macOS/Windows/Linux |
+| [Lody](https://github.com/LodyAI/Lody) | 2,051 | Open-source (Apache-2.0) local-first workspace for Claude Code, Codex, Antigravity, and ACP coding agents across macOS, Windows, Linux, iOS, Android, and web. Parallel Git worktrees, CLI, MCP support, and live team session sharing ([lody.ai](https://lody.ai)) |
 | [chops](https://github.com/Shpigford/chops) | 2,123 | macOS app to browse, edit, and manage skills across Claude Code, Cursor, Codex, Windsurf, and Amp |
 | [Claude-Code-Workflow](https://github.com/catlog22/Claude-Code-Workflow) | 2,112 | JSON-driven multi-agent cadence-team framework with intelligent CLI orchestration (Gemini/Qwen/Codex) |
 | [Alook](https://github.com/alookai/alook) | 1,686 | Open-source team and community chat app (macOS, Windows, Linux, iOS, Android, web) where people collaborate in shared rooms alongside local Claude Code, Codex, and OpenCode sessions with remote mobile control (https://alook.ai). Apache-2.0 |
