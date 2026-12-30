@@ -56,7 +56,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [MCP Configs](#mcp-configs) (43)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
-- [Companion Apps & GUIs](#companion-apps--guis) (180)
+- [Companion Apps & GUIs](#companion-apps--guis) (181)
 - [Ecosystem](#ecosystem) (204)
 - [Setup](#setup)
 - [Resources](#resources) (21)
@@ -1679,6 +1679,7 @@ GitHub projects are ordered by stars; entries without a GitHub repository follow
 | [agent-todo](https://github.com/koven2049/agent-todo) | 2 | Local-first ~3 MB desktop sticky note (Rust + Tauri) and shared `/sync-todo` skill for tracking project stages, completed items, and next steps across Claude Code, Codex, Cursor, Antigravity, OpenCode, Kimi, and ZCode. Incremental updates into local `board.json`/`board.md`, optional SSH two-machine sync, macOS/Windows/Ubuntu. No account, no cloud, no telemetry, MIT. |
 | [Jig Screen](https://github.com/HammaRidgeVentures/jig-ui-macos) | 1 | Free macOS status screen for Claude Code. When the Mac goes idle, it covers every display with a clock and the sessions that are blocked, working or done, and the background photo turns gray when one needs you. Swift, MIT |
 | [deckrail](https://github.com/neuropathogens/deckrail) | 0 | Slack-style terminal sidebar for running many Claude Code sessions in one window. Shows which are working, finished or waiting for you, with starred sessions, custom sections and themes. Sessions keep running when you close it. Python and tmux, macOS and Linux, MIT |
+| [TeamCraft](https://github.com/DiQiTech-AI/teamcraft) | 2 | Local-first, stateful AI software team orchestrator built on Herdr. A CEO agent staffs CTO, developer, designer, tester, and custom specialists on demand across Claude Code, Codex, OpenCode, Antigravity, and local models with disjoint file ownership, read-only verification, SQLite-backed recovery, and a live Web Operations Console (topology, task DAG, milestones, usage & cost savings). Apache-2.0 |
 | [Claude Session Visualizer](https://github.com/anaypaul/claude-session-visualizer) | 1 | Live visualization dashboard for Claude Code sessions with execution trees, token cost tracking, thinking trace exploration, and error debugging |
 | [ThreadTote](https://github.com/lee259/ThreadTote) | 1 | Cross-platform desktop app + CLI/TUI (Rust + Tauri v2) for auto-sync with optional per-file `age` encryption and offline bundle migration of Claude Code and Codex sessions, Git workspaces, skills, memories, and configs across machines via your own Git repo, iCloud, or NAS — zero third-party cloud, preserves session IDs for direct resume. MIT |
 | [claude-session-search](https://github.com/aleducode/cc-search) | 1 | Local full-text search for session history. Indexes prompts, responses, thinking, and tool output into SQLite FTS5; BM25 ranking, resume-from-search, zero dependencies, fully offline. `uvx claude-session-search` |
