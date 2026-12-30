@@ -46,7 +46,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Table of Contents
 
-- [Plugins](#plugins) (419 listed)
+- [Plugins](#plugins) (420 listed)
 - [Agents](#agents) (136 bundled)
 - [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (226 listed)
 - [Commands](#commands) (42)
@@ -68,7 +68,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Plugins
 
-The catalog lists 419 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
+The catalog lists 420 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
 
 ### Featured
 
@@ -377,6 +377,7 @@ GitHub projects are ordered by repository stars; bundled plugins and entries wit
 | [project-map](https://github.com/getprojectmap/project-map) | A panel beside the chat that shows the stage and step running now, what comes next, the time left, how long each stage took, and a small drawing of how the project fits together. It opens by itself when there is a plan. MIT |
 | [live-agent-review](https://github.com/khodossss/live-agent-review) | Runs a second, read-only agent that reviews code while Claude Code or Codex is still writing it and sends findings into the same session. An optional [profile](https://github.com/khodossss/live-agent-review-profile) adds a ready-made review checklist. Each review is an extra model call. Beta, Python 3.12+, MIT. Install: `/plugin marketplace add khodossss/live-agent-review`, then `/plugin install live-agent-review@live-agent-review` |
 | [fuelmyagent](https://github.com/FuelMyAgent/fuelmyagent) | Live web data plugin: 12 skills for parcel tracking, local business leads, competitor ads, product prices, property, licenses, jobs, fares, used cars and resale. They run 359 Apify scrapers through Apify's hosted MCP server (OAuth). The plugin is free; runs are billed to your Apify account and pay the plugin's author. MIT |
+| [supabird](https://github.com/Farid18baku/supabird-mcp) | Connects Claude Code to the hosted SupaBird MCP server (OAuth sign-in) and a skill to draft, schedule and review posts on X, LinkedIn, Threads, Bluesky, Instagram and TikTok; publishes or schedules only after you say so; needs a SupaBird account (paid, with a free trial). Install: `/plugin install supabird --marketplace Farid18baku/supabird-mcp` |
 | [a11y-audit](plugins/a11y-audit/) | Full accessibility audit with WCAG compliance checking |
 | [accessibility-checker](plugins/accessibility-checker/) | Scan for accessibility issues and fix ARIA attributes in web applications |
 | [adr-writer](plugins/adr-writer/) | Architecture Decision Records authoring and management |
