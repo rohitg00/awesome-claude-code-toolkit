@@ -57,7 +57,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
 - [Companion Apps & GUIs](#companion-apps--guis) (216)
-- [Ecosystem](#ecosystem) (221)
+- [Ecosystem](#ecosystem) (222)
 - [Setup](#setup)
 - [Resources](#resources) (21)
 - [Related Awesome Lists](#related-awesome-lists) (14)
@@ -1962,6 +1962,7 @@ Notable projects, directories, and resources across the Claude Code ecosystem. G
 | [ai-agent-desk](https://github.com/HardboundStudio/ai-agent-desk) | 0 | One AI agent at a time on the browser, the test phone or the database. Agents ask before they use it, and the next one waits in a queue. One Python file, with a Claude Code hook. MIT |
 | [glyph-design-kits](https://github.com/sumitttt4/glyph-design-kits) | 0 | 26 free WCAG-checked `DESIGN.md` starter kits, a Claude Code `PostToolUse` anti-slop lint hook (`glyph-lint.mjs`) that blocks default Tailwind colors and raw off-brand hex codes, `glyph-brand`/`glyph-audit` skills, Tailwind v4 tokens, and a remote Streamable HTTP MCP server (`https://glyph.software/mcp`). MIT. Install: `npx glyph-brand init kit-fintech-dark` or offline via `node scripts/install-kit.mjs`. |
 | [use-by](https://github.com/monlex13/use-by) | 0 | Command line to-do folder for leftover Claude and OpenAI API credits. Sends Markdown tasks with files attached, uses the credits that expire first and stops at the balance you enter. Node 20+, no dependencies. By monlex13. MIT |
+| [claude-safe-hooks](https://github.com/chatcode-lab/claude-safe-hooks) | 0 | Zero-dependency Node.js presets, `PreToolUse` exit-2 safety guardrail (blocks root/home deletes, force-push to main/master, `curl \| sh`, `.env`/`~/.ssh`/`*.pem` access, plus custom regex), `PermissionRequest` Telegram/ntfy/webhook phone notifier, and a persistent `tmux` launcher for Claude Code, Codex, OpenCode, and Freehand. MIT |
 | [claude-code-cheat-sheet](https://cc.storyfox.cz/) | — | Complete one-page printable reference — all shortcuts, commands, CLI flags, MCP config, memory, skills, agents. Auto-updated daily from official docs. [EN](https://cc.storyfox.cz/) · [ZH](https://cc.storyfox.cz/zh/) · [JA](https://cc.storyfox.cz/jp/) · [KO](https://cc.storyfox.cz/kr/) |
 | [Not Human Search MCP](https://nothumansearch.ai/) | — | Agent-first search engine for AI-accessible tools — 9,000+ sites indexed. Search by category, check agentic scores, verify MCP endpoints. MCP server at `nothumansearch.ai/mcp`, REST API at `/api/v1/search`. Go. |
 | [AI Dev Jobs MCP](https://aidevboard.com/) | — | AI/ML job board with 5,200+ roles across 260+ companies. Search jobs, filter by tags/salary/location, post listings programmatically. MCP server at `aidevboard.com/mcp`, REST API at `/api/v1/jobs`. Go. |
