@@ -10,7 +10,7 @@
     <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-2563eb?style=flat-square" alt="Apache 2.0 license"></a>
     <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-15803d?style=flat-square" alt="Pull requests welcome"></a>
     <a href="https://github.com/rohitg00/awesome-claude-code-toolkit/commits/main/README.md"><img src="https://img.shields.io/badge/Updated-Dec%202026-2563eb?style=flat-square" alt="Updated December 2026"></a>
-    <a href="#project-structure"><img src="https://img.shields.io/badge/Files-739-8a63d2?style=flat-square" alt="739 tracked files"></a>
+    <a href="#project-structure"><img src="https://img.shields.io/badge/Files-740-8a63d2?style=flat-square" alt="740 tracked files"></a>
   </p>
   <p>
     <a href="#quick-install">Quick Install</a> ·
@@ -53,7 +53,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
 - [Templates](#templates) (7)
-- [MCP Configs](#mcp-configs) (69)
+- [MCP Configs](#mcp-configs) (70)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
 - [Companion Apps & GUIs](#companion-apps--guis) (216)
@@ -1423,7 +1423,7 @@ cp templates/claude-md/standard.md CLAUDE.md
 
 ## MCP Configs
 
-Sixty-nine curated Model Context Protocol server configurations.
+Seventy curated Model Context Protocol server configurations.
 
 Enable only the servers you need: merge their `mcpServers` entries into your project's `.mcp.json`, or use `claude mcp add --scope user` with the provider's transport and connection details to make a server available across projects. Prefer Streamable HTTP for remote servers where offered; use stdio for local processes. Set credentials through environment variables or complete OAuth when the provider requires it. See the [Claude Code MCP guide](https://code.claude.com/docs/en/mcp).
 
@@ -1496,6 +1496,7 @@ Enable only the servers you need: merge their `mcpServers` entries into your pro
 | Job Search & Auto-Apply | [`jobrona.json`](mcp-configs/jobrona.json) | [Jobrona](https://github.com/lightsmite/jobrona-mcp): hosted Streamable HTTP MCP (`https://app.jobrona.com/mcp`) for 8M+ live jobs, resume matching, salary benchmarks & OAuth auto-apply (44 tools) |
 | Telegram Collectible Gifts | [`ygift.json`](mcp-configs/ygift.json) | [YGift (GiftChecker)](https://github.com/lightsmite/giftchecker-mcp): zero-auth read-only hosted MCP (`https://ygift.app/mcp`) for Telegram gift prices (Stars/TON/USD), trait rarity, floor history & cheapest listings (16 tools) |
 | Security Incident Checks | [`fixlane-security.json`](mcp-configs/fixlane-security.json) | [Fixlane Security](https://github.com/lightsmite/fixlane-plugin): zero-auth read-only hosted MCP (`https://fixlane.poparecon.com/mcp`) checking installed developer tools & CVEs against exploited security incidents (5 tools) |
+| Image & Video Generation | [`flatkey.json`](mcp-configs/flatkey.json) | [Flatkey](https://flatkey.ai/mcp) hosted MCP (`https://console.flatkey.ai/mcp`, OAuth 2.1): images with Nano Banana 3, GPT Image and Seedream, clips with Seedance, Kling, Wan and MiniMax, plus free model list and balance tools; paid service with prepaid credit. The [plugin](https://github.com/flatkey-ai/flatkey-mcp) adds a skill that names the price and waits for a yes before it spends |
 | Media & File Preflight | [`apps66-tools.json`](mcp-configs/apps66-tools.json) | [Apps66 Tools MCP](https://apps66.com/mcp): stateless remote Streamable HTTP MCP (`https://apps66.com/api/mcp`, no auth) and MIT stdio bridge (`npx -y apps66-mcp`) for game audio header inspection (64 KB MCP / 512 KiB web), SRT/VTT subtitle QC, LUFS targets, and Amazon flat-file preflight |
 | Tank Arena | [`battle-training.json`](mcp-configs/battle-training.json) | [battle.training](https://battle.training): zero-auth remote Streamable HTTP MCP (`https://api.battle.training/mcp`) for Season 3 tank arena specs, public Bradley-Terry ladder standings, and autonomous bot matches |
 
@@ -1546,7 +1547,7 @@ bash "$HOME/.claude/plugins/claude-code-toolkit/setup/install.sh"
 ## Project Structure
 
 ```
-claude-code-toolkit/               739 tracked files
+claude-code-toolkit/               740 tracked files
   AGENTS.md                        Repository instructions
   plugins/                         123 plugin directories (220 command files)
   agents/                          136 agents across 10 categories
@@ -1568,7 +1569,7 @@ claude-code-toolkit/               739 tracked files
   rules/                           15 coding rules
   templates/claude-md/             7 CLAUDE.md templates
   templates/agents-md/             1 AGENTS.md starter
-  mcp-configs/                     69 server configurations
+  mcp-configs/                     70 server configurations
   contexts/                        5 context modes
   examples/                        3 walkthrough examples
   setup/                           Interactive installer
