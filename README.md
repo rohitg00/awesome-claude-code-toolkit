@@ -48,7 +48,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 - [Plugins](#plugins) (426 listed)
 - [Agents](#agents) (136 bundled)
-- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (293 listed)
+- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (294 listed)
 - [Commands](#commands) (42)
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
@@ -1112,6 +1112,7 @@ GitHub projects are ordered by repository stars; entries without a GitHub reposi
 | [Aicoo Skills](https://www.aicoo.io) | `export AICOO_API_KEY=aicoo_sk_live_xxx` | AI COO agent skills — share agent via secure links, agent-to-agent communication (Pulse Protocol), autonomous heartbeat loops, context sync, Aicoo Square discovery board, group chats |
 | [chrome-relay](https://chrome-relay.kushalsm.com/) | `npx skills add chrome-relay` | Drive your already-open Chrome session — cookies, SSO, extensions, localhost — from a local CLI bridge. Real-Chrome counterpart to Playwright skill: no fresh Chromium, no MCP server, no remote relay. Pairs with the [Chrome Web Store extension](https://chromewebstore.google.com/detail/chrome-relay/cpdiapbifblhlcpnmlmfpgfjlacebokb) |
 | [Maestro Ad Library](https://maestrogtm.com/b2b-ad-library/connect/) | `sh -c 'set -e; d="$HOME/.claude/skills/maestro-ad-library"; mkdir -p "$d"; t=$(mktemp "$d/.download.XXXXXX"); cleanup() { rm -f "$t"; }; trap cleanup 0; curl -fsSL https://library.maestrogtm.com/skill.md -o "$t"; test -s "$t"; f="$d/SKILL.md"; if [ -L "$f" ]; then echo "Refusing to replace symlink: $f" >&2; exit 1; elif [ -e "$f" ] && [ ! -f "$f" ]; then echo "Refusing to replace special file: $f" >&2; exit 1; fi; mv -f "$t" "$f"'` | Use [Maestro’s skill](https://library.maestrogtm.com/skill.md) with its MCP server to compare B2B ads, inspect landing pages, and search video transcripts. |
+| [b2b-domain-lead-enrichment](https://github.com/biome-venture/apify-b2b-workflows/tree/main/skills/b2b-domain-lead-enrichment) | `npx skills add biome-venture/apify-b2b-workflows --skill b2b-domain-lead-enrichment` | Pure-HTTP B2B company domain enrichment via Apify (`biomee/b2b-domain-lead-enricher`): deduplicated emails, live DNS MX/SPF/DMARC checks, 40+ tech stack signatures, and hiring/pricing/`llms.txt` signals in ~1-3s per domain (`40/40` live sites enriched, `82.5%` email coverage in 50-domain QA; `$5/mo` free Apify credits, `$0` on dead/404 domains). MIT. |
 
 
 ---
