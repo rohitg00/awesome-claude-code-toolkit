@@ -56,7 +56,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [MCP Configs](#mcp-configs) (43)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
-- [Companion Apps & GUIs](#companion-apps--guis) (155)
+- [Companion Apps & GUIs](#companion-apps--guis) (156)
 - [Ecosystem](#ecosystem) (204)
 - [Setup](#setup)
 - [Resources](#resources) (21)
@@ -1565,6 +1565,7 @@ GitHub projects are ordered by stars; entries without a GitHub repository follow
 | [usage](https://github.com/aqua5230/usage) | 403 | macOS menu bar and Windows tray tracker for Claude Code, Codex, and Antigravity quota (5h / 7d), tokens, and cost. Claude Code and Codex read statusLine hook output and session JSONL locally — no LLM API calls. HTML reports, 9 visual themes, Homebrew install, 5-language i18n. AGPL-3.0 |
 | [The Claude Protocol](https://github.com/AvivK5498/The-Claude-Protocol) | 348 | Enforcement layer wrapping Claude Code with 13 hooks -- blocks unsafe operations, enforces worktree isolation |
 | [MulmoTerminal](https://github.com/receptron/mulmoterminal) | 297 | Browser terminal for running several Claude Code and Codex sessions at once. Grid of live PTYs colour-coded by state (working / needs input / done), cockpit roster with AI summaries and PR phase, tmux persistence, git worktree isolation with one-click PRs, per-session cost and context readouts, and Web Push to your phone. Local-only, MIT |
+| [Dekko](https://github.com/Aryan-Techie/phonebox-dekko) | 149 | Puts Claude Code and Codex sessions on an old phone or tablet beside your keyboard: the one that waits for you is on top with its question, and a tap brings its window to the front (Ghostty, tmux, herdr; VS Code on a Mac). Shows 5-hour and weekly limits, next to your apps, music and tasks. macOS, Windows and Linux. Runs on PhoneBox. MIT |
 | [antiburn](https://github.com/antiburn/antiburn) | 229 | Free, local desktop app that checks Claude Code sessions for common causes of token burn: sessions too deep, overpowered subagents, broken caching, and unused MCPs, skills, and tools. Also supports Codex, Cursor, Copilot, Pi, and more. Tauri + Rust, MIT |
 | [Poirot](https://github.com/LeonardoCardoso/Poirot) | 218 | macOS app for browsing Claude Code sessions, viewing diffs, and re-running commands. Reads local transcripts, runs offline |
 | [Tempest](https://github.com/tempestai-dev/tempest) | 204 | Tauri-based ADE (Agentic Development Environment) that runs CLI coding agents (Claude Code and others) with 64% fewer tokens; embedded xterm.js terminal, token intelligence, isolated DB branches, and multi-agent session management. Apache-2.0. |
