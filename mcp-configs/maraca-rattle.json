@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "maraca": {
+      "type": "http",
+      "url": "https://maraca.dev/mcp",
+      "description": "Maraca Rattle Package Registry & AnTT Formal Verification MCP: 13 read-only tools for searching 3,533+ formally verified Rattle packages, inspecting AnTT contracts and IO/FFI capabilities, diffing package versions, and checking OSV security advisories. Zero auth or API key required."
+    }
+  }
+}
