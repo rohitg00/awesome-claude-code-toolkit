@@ -46,7 +46,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Table of Contents
 
-- [Plugins](#plugins) (369 listed)
+- [Plugins](#plugins) (370 listed)
 - [Agents](#agents) (136 bundled)
 - [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (226 listed)
 - [Commands](#commands) (42)
@@ -68,7 +68,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Plugins
 
-The catalog lists 369 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
+The catalog lists 370 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
 
 ### Featured
 
@@ -166,6 +166,7 @@ GitHub projects are ordered by repository stars; bundled plugins and entries wit
 | [ccx](https://github.com/AaronWong1999/ccx/tree/main/plugins/ccx) | macOS menu bar app that hands a live task between Claude Code, Codex and Antigravity with its context attached; ships four Claude Code skills (to/from Codex, to/from Antigravity) so a closed 5-hour quota window does not cost the session |
 | [nexus-agents](https://github.com/williamzujkowski/nexus-agents) | Intelligent orchestration platform routing tasks to Claude, Gemini, Codex, and OpenCode via Budget→TOPSIS→LinUCB composite router. 30 MCP tools (orchestrate, consensus voting, research pipelines), 12 expert agents, 17 skills, plugin-native `/agents` + hooks. Install: `/plugin marketplace add williamzujkowski/nexus-agents` |
 | [logic-lens](https://github.com/hyhmrright/logic-lens) | Logic-first code review plugin for Claude Code — detects behavioral bugs via semi-formal execution tracing. Finds logic errors linters and type checkers miss. Structured findings: Premises → Trace → Divergence → Remedy with L1–L6 risk codes. Six skills: logic-review, logic-explain, logic-diff, logic-locate, logic-health, logic-fix-all. |
+| [testbud](https://github.com/zernie/testbud) | Like ESLint and Jest for your Claude Code setup. `npx testbud audit` grades it A to F and finds subagents asking for tools that don't exist, skills that look the same, and agents that can leak your secrets. You can also test that a hook blocks what it should, that a skill fires, and that a `CLAUDE.md` rule changes anything. Install: `/plugin marketplace add zernie/testbud`, then `/plugin install testbud@testbud` |
 | [claude-code-hooks](https://github.com/yurukusa/claude-code-hooks) | 15 production-tested hooks from 160+ hours of autonomous operation. Destructive command blocker, branch guard, syntax check, context monitor, permission auto-approver. Bash, zero deps |
 | [knowledge-graph](https://github.com/hilyfux/knowledge-graph) | Built on Anthropic internal engineering practices and Karpathy's AutoResearch methodology. A zero-dependency, git-native memory layer for Claude Code that persists learned context across sessions. Pure bash, ~3ms/event, privacy-first |
 | [design-mastery](https://github.com/HermeticOrmus/design-mastery-claude-code) | Plugin with 3 agents, 4 commands and 5 skills for visual design: design principles, 11 design movements, reference files on seven designers (Saul Bass, Massimo Vignelli, Dieter Rams, Paula Scher, Josef Müller-Brockmann, David Carson, Paul Rand), brand systems, and a Define, Build, Review, Refine loop for SaaS landing pages. `/design-audit` scores a UI on eight dimensions. MIT. Install: `/plugin marketplace add HermeticOrmus/design-mastery-claude-code`, then `/plugin install design-mastery@design-mastery` |
