@@ -56,7 +56,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [MCP Configs](#mcp-configs) (43)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
-- [Companion Apps & GUIs](#companion-apps--guis) (166)
+- [Companion Apps & GUIs](#companion-apps--guis) (167)
 - [Ecosystem](#ecosystem) (204)
 - [Setup](#setup)
 - [Resources](#resources) (21)
@@ -1632,6 +1632,7 @@ GitHub projects are ordered by stars; entries without a GitHub repository follow
 | [tokburn](https://github.com/lsvishaal/tokburn) | 10 | Local analytics dashboard for Claude Code -- calculates API-equivalent costs, detects waste patterns (repeated reads, floundering, cost outliers), serves web UI + REST API. Zero network calls, zero accounts, zero telemetry. `uvx tokburn serve`. |
 | [Agent Guild](https://github.com/oddessentials/agent-guild) | 10 | Your coding agents, at work on every screen and in a living world. Runs Claude Code, Codex CLI, Antigravity CLI, Grok Build, Docker Agent and your shells on your own computer, and opens them on every screen you own. Agent Guild: The Yard turns every session into a character you can watch, follow and open. Free, AGPL-3.0. [Website](https://agentguild.oddessentials.ai/) |
 | [.tandem](https://github.com/mburaksayici/.tandem) | 4 | Desktop app running Claude Code, Codex, OpenCode and other agents side by side |
+| [CodeBuddy](https://github.com/yasaricli/codebuddy) | 10 | macOS desktop app that gives every Claude Code session its own pixel buddy walking along the bottom of the screen. Click one to open its chat and a terminal, see who is working, waiting or done, and how full each context is. Electron, Apple Silicon, MIT. |
 | [cctally](https://github.com/omrikais/cctally) | 9 | Track Claude Code subscription usage as a weekly $-per-1% trend. Local web dashboard, terminal UI, forecasts, threshold alerts. Apache-2.0, zero telemetry. |
 | [c9s](https://github.com/StefanoGuerrini/c9s) | 9 | Terminal dashboard for Claude Code sessions, inspired by k9s. Shows every session across every project in one view, opens each one in its own tmux window, and surfaces live status (processing / waiting / done) from Claude Code hooks. Single Go binary plus tmux, no daemon, reads `~/.claude/` directly. macOS + Linux, MIT. Homebrew: `brew install stefanoguerrini/tap/c9s`. |
 | [DSH Pocket](https://github.com/jqlong17/dsh-pocket-ios) | 9 | Native SwiftUI iOS/iPadOS client to monitor and control local coding agents (DeepSeek Harness natively, plus Claude Code, Codex, Gemini CLI, and Antigravity via ACP) over LAN, Tailscale, EasyTier, or Cloudflare Tunnel with zero third-party cloud relay. Single DSH host is free forever; multi-host and full ACP is a one-time $9.99 unlock. Open-source host plugin: `npm i -g dsh-pocket-ios`. MIT |
