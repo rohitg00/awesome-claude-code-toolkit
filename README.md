@@ -10,7 +10,7 @@
     <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-2563eb?style=flat-square" alt="Apache 2.0 license"></a>
     <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-15803d?style=flat-square" alt="Pull requests welcome"></a>
     <a href="https://github.com/rohitg00/awesome-claude-code-toolkit/commits/main/README.md"><img src="https://img.shields.io/badge/Updated-Dec%202026-2563eb?style=flat-square" alt="Updated December 2026"></a>
-    <a href="#project-structure"><img src="https://img.shields.io/badge/Files-717-8a63d2?style=flat-square" alt="717 tracked files"></a>
+    <a href="#project-structure"><img src="https://img.shields.io/badge/Files-718-8a63d2?style=flat-square" alt="718 tracked files"></a>
   </p>
   <p>
     <a href="#quick-install">Quick Install</a> ·
@@ -53,7 +53,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
 - [Templates](#templates) (7)
-- [MCP Configs](#mcp-configs) (47)
+- [MCP Configs](#mcp-configs) (48)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
 - [Companion Apps & GUIs](#companion-apps--guis) (216)
@@ -1423,7 +1423,7 @@ cp templates/claude-md/standard.md CLAUDE.md
 
 ## MCP Configs
 
-Forty-seven curated Model Context Protocol server configurations.
+Forty-eight curated Model Context Protocol server configurations.
 
 Enable only the servers you need: merge their `mcpServers` entries into your project's `.mcp.json`, or use `claude mcp add --scope user` with the provider's transport and connection details to make a server available across projects. Prefer Streamable HTTP for remote servers where offered; use stdio for local processes. Set credentials through environment variables or complete OAuth when the provider requires it. See the [Claude Code MCP guide](https://code.claude.com/docs/en/mcp).
 
@@ -1473,6 +1473,7 @@ Enable only the servers you need: merge their `mcpServers` entries into your pro
 | OpenRouter Bill Diff | [`openrouter-bill-diff.json`](mcp-configs/openrouter-bill-diff.json) | [openrouter-bill-diff](https://github.com/elevenyellow/openrouter-vs-jarbird-live/tree/main/packages/openrouter-bill-diff): compare live JarBird relay rates with OpenRouter list prices and diff OpenRouter usage exports; stdio from a local clone, public feeds, no API key |
 | 3D CAD & Printing | [`outprinted.json`](mcp-configs/outprinted.json) | [outprinted](https://github.com/outprinted/outprinted): local-first parametric `build123d` Python CAD, printability checks, OrcaSlicer slicing, STEP/3MF/STL export, and Bambu Lab printing (`npx -y outprinted mcp`, AGPL-3.0) |
 | Legaltech Research | [`legaltech-research.json`](mcp-configs/legaltech-research.json) | [ExhibitView Legaltech Intelligence](https://github.com/exhibitview-net/legaltech-intelligence): free, read-only remote MCP (`https://mcp.exhibitview.net/public/mcp`), no account or API key, for sourced legaltech funding rounds, acquisitions and legal conferences |
+| Mobile App Analytics | [`appcanto.json`](mcp-configs/appcanto.json) | [Appcanto MCP](https://github.com/Younkyum/appcanto-mcp): remote Streamable HTTP MCP (`https://api.appcanto.com/mcp`, Personal Bearer token `act_...` via `APPCANTO_API_KEY`; read-only Finance key recommended) with 21 tools (12 read-only Finance + 9 Admin) to query App Store Connect, Google Play, AdMob, AdSense, and GA4 revenue, installs, ASO keyword ranks, payouts, and user reviews directly from Claude Code ([docs](https://appcanto.com/en)) |
 | Zero-Signup Linux & HTTPS Deploy | [`boxfor.json`](mcp-configs/boxfor.json) | [boxfor.ai](https://boxfor.ai): zero-auth remote Streamable HTTP MCP (`https://boxfor.ai/mcp?guest=1`) and Agent Skill (`skills/boxfor-deploy/SKILL.md` in [boxforai/boxfor](https://github.com/boxforai/boxfor)) for provisioning isolated Ubuntu 24.04 Linux boxes, live `https://<slug>.boxfor.ai` & `wss://` routes, and 16 one-call open-source apps (free 72h non-sleeping preview) |
 | Media & File Preflight | [`apps66-tools.json`](mcp-configs/apps66-tools.json) | [Apps66 Tools MCP](https://apps66.com/mcp): stateless remote Streamable HTTP MCP (`https://apps66.com/api/mcp`, no auth) and MIT stdio bridge (`npx -y apps66-mcp`) for game audio header inspection (64 KB MCP / 512 KiB web), SRT/VTT subtitle QC, LUFS targets, and Amazon flat-file preflight |
 | Tank Arena | [`battle-training.json`](mcp-configs/battle-training.json) | [battle.training](https://battle.training): zero-auth remote Streamable HTTP MCP (`https://api.battle.training/mcp`) for Season 3 tank arena specs, public Bradley-Terry ladder standings, and autonomous bot matches |
@@ -1520,7 +1521,7 @@ bash "$HOME/.claude/plugins/claude-code-toolkit/setup/install.sh"
 ## Project Structure
 
 ```
-claude-code-toolkit/               717 tracked files
+claude-code-toolkit/               718 tracked files
   AGENTS.md                        Repository instructions
   plugins/                         123 plugin directories (220 command files)
   agents/                          136 agents across 10 categories
@@ -1542,7 +1543,7 @@ claude-code-toolkit/               717 tracked files
   rules/                           15 coding rules
   templates/claude-md/             7 CLAUDE.md templates
   templates/agents-md/             1 AGENTS.md starter
-  mcp-configs/                     47 server configurations
+  mcp-configs/                     48 server configurations
   contexts/                        5 context modes
   examples/                        3 walkthrough examples
   setup/                           Interactive installer
