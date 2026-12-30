@@ -46,7 +46,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Table of Contents
 
-- [Plugins](#plugins) (415 listed)
+- [Plugins](#plugins) (416 listed)
 - [Agents](#agents) (136 bundled)
 - [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (226 listed)
 - [Commands](#commands) (42)
@@ -68,7 +68,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Plugins
 
-The catalog lists 415 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
+The catalog lists 416 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
 
 ### Featured
 
@@ -373,6 +373,7 @@ GitHub projects are ordered by repository stars; bundled plugins and entries wit
 | [kmp](https://github.com/underpass-ai/kmp) | Local-first memory for Claude Code and Codex over MCP: decisions, evidence and dates as typed relations in SQLite. Superseded decisions stay readable, and answers cite stored evidence or return UNKNOWN. Apache-2.0. Install: `/plugin marketplace add underpass-ai/kmp@marketplace` then `/plugin install kmp@underpass`, then `/kmp:setup` for the engine, and restart Claude Code |
 | [taskpass](https://github.com/AlimKose/taskpass) | Works through a Markdown plan step by step across many chats: sends the next open step after each answer and hands the work to a fresh context past a set size. Apache-2.0 |
 | [draftland](https://github.com/joozio/draftland-review) | Sends a draft from Claude Code to a link where people edit it and add notes, then waits and carries on with the text they send back. Asks before every upload; the draft is stored on usedraftland.com. No account needed. MIT. |
+| [agent-incidenttest](https://github.com/sasiel/agent-incidenttest) | Checks your Claude Code permission settings against ten commands from five public incidents in which a coding agent destroyed data, and reports for each whether your rules deny it, ask first, or let it run. `/incidenttest:fix` proposes deny rules. Reads settings files only: runs no agent and none of the commands, installs no hooks. An approximation of the documented rule matching, not a guarantee. By [@sasiel](https://github.com/sasiel). The plugin ships its own executable in `bin/`, so there is no separate pip step; it needs `python3` (3.9+) on the PATH and has no other dependencies. Apache-2.0. Install: `/plugin marketplace add sasiel/agent-incidenttest`, then `/plugin install incidenttest@agent-incidenttest` |
 | [a11y-audit](plugins/a11y-audit/) | Full accessibility audit with WCAG compliance checking |
 | [accessibility-checker](plugins/accessibility-checker/) | Scan for accessibility issues and fix ARIA attributes in web applications |
 | [adr-writer](plugins/adr-writer/) | Architecture Decision Records authoring and management |
