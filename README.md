@@ -46,7 +46,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Table of Contents
 
-- [Plugins](#plugins) (420 listed)
+- [Plugins](#plugins) (421 listed)
 - [Agents](#agents) (136 bundled)
 - [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (226 listed)
 - [Commands](#commands) (42)
@@ -68,7 +68,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Plugins
 
-The catalog lists 420 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
+The catalog lists 421 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
 
 ### Featured
 
@@ -378,6 +378,7 @@ GitHub projects are ordered by repository stars; bundled plugins and entries wit
 | [live-agent-review](https://github.com/khodossss/live-agent-review) | Runs a second, read-only agent that reviews code while Claude Code or Codex is still writing it and sends findings into the same session. An optional [profile](https://github.com/khodossss/live-agent-review-profile) adds a ready-made review checklist. Each review is an extra model call. Beta, Python 3.12+, MIT. Install: `/plugin marketplace add khodossss/live-agent-review`, then `/plugin install live-agent-review@live-agent-review` |
 | [fuelmyagent](https://github.com/FuelMyAgent/fuelmyagent) | Live web data plugin: 12 skills for parcel tracking, local business leads, competitor ads, product prices, property, licenses, jobs, fares, used cars and resale. They run 359 Apify scrapers through Apify's hosted MCP server (OAuth). The plugin is free; runs are billed to your Apify account and pay the plugin's author. MIT |
 | [supabird](https://github.com/Farid18baku/supabird-mcp) | Connects Claude Code to the hosted SupaBird MCP server (OAuth sign-in) and a skill to draft, schedule and review posts on X, LinkedIn, Threads, Bluesky, Instagram and TikTok; publishes or schedules only after you say so; needs a SupaBird account (paid, with a free trial). Install: `/plugin install supabird --marketplace Farid18baku/supabird-mcp` |
+| [n8n-invoice-extractor](https://github.com/talyami/n8n-invoice-extractor) | Static linter, n8n 3.0 migration checker, and LLM provider swapper for exported n8n workflow JSONs: checks 14 failure modes (removed n8n 3.0 legacy nodes/modes/helpers, Set v3.x field drops, batch Code node .item crashes, EU comma-decimal corruption, unguarded JSON.parse, missing Google Sheets dedupe, missing HTTP timeouts/max_tokens/auth, and leaked API keys), auto-migrates deterministic n8n 3.0 nodes, and rewrites OpenAI, OpenRouter, Groq, or local/Docker Ollama endpoints. Includes a 4-tool stdio MCP server and Agent Skill (`skills/n8n-workflow-audit/SKILL.md`). Node.js 20+, zero npm dependencies, MIT. Install: `/plugin marketplace add talyami/n8n-invoice-extractor`, then `/plugin install n8n-invoice-extractor@sidehustle-kits` |
 | [a11y-audit](plugins/a11y-audit/) | Full accessibility audit with WCAG compliance checking |
 | [accessibility-checker](plugins/accessibility-checker/) | Scan for accessibility issues and fix ARIA attributes in web applications |
 | [adr-writer](plugins/adr-writer/) | Architecture Decision Records authoring and management |
