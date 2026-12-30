@@ -57,7 +57,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
 - [Companion Apps & GUIs](#companion-apps--guis) (216)
-- [Ecosystem](#ecosystem) (219)
+- [Ecosystem](#ecosystem) (220)
 - [Setup](#setup)
 - [Resources](#resources) (21)
 - [Related Awesome Lists](#related-awesome-lists) (14)
@@ -1960,6 +1960,7 @@ Notable projects, directories, and resources across the Claude Code ecosystem. G
 | [cc-status-line](https://github.com/aryan-arora27/cc-status-line) | 0 | Status line for Claude Code showing model, effort, git branch and uncommitted changes, session cost, prompt cache state, and fixed-size bars for context, 5-hour, and weekly usage, with hints for when to compact or start a new session. Adapts to terminal width. Python 3.8+ standard library only, with an installer and uninstaller. MIT |
 | [llm-api-cost-calculator](https://github.com/Sviche/llm-api-cost-calculator) | 0 | Zero-dependency Node.js CLI and reproducible cost model for estimating Claude Code, Codex CLI, Cursor, and Cline API spend across Anthropic Claude, OpenAI GPT, DeepSeek, and Grok with prompt-cache hit-rate math and live pricing JSON (`node bin/calc.mjs --model claude-opus-5-5 --input 25 --output 4 --cache 70`). MIT. |
 | [ai-agent-desk](https://github.com/HardboundStudio/ai-agent-desk) | 0 | One AI agent at a time on the browser, the test phone or the database. Agents ask before they use it, and the next one waits in a queue. One Python file, with a Claude Code hook. MIT |
+| [glyph-design-kits](https://github.com/sumitttt4/glyph-design-kits) | 0 | 26 free WCAG-checked `DESIGN.md` starter kits, a Claude Code `PostToolUse` anti-slop lint hook (`glyph-lint.mjs`) that blocks default Tailwind colors and raw off-brand hex codes, `glyph-brand`/`glyph-audit` skills, Tailwind v4 tokens, and a remote Streamable HTTP MCP server (`https://glyph.software/mcp`). MIT. Install: `npx glyph-brand init kit-fintech-dark` or offline via `node scripts/install-kit.mjs`. |
 | [claude-code-cheat-sheet](https://cc.storyfox.cz/) | — | Complete one-page printable reference — all shortcuts, commands, CLI flags, MCP config, memory, skills, agents. Auto-updated daily from official docs. [EN](https://cc.storyfox.cz/) · [ZH](https://cc.storyfox.cz/zh/) · [JA](https://cc.storyfox.cz/jp/) · [KO](https://cc.storyfox.cz/kr/) |
 | [Not Human Search MCP](https://nothumansearch.ai/) | — | Agent-first search engine for AI-accessible tools — 9,000+ sites indexed. Search by category, check agentic scores, verify MCP endpoints. MCP server at `nothumansearch.ai/mcp`, REST API at `/api/v1/search`. Go. |
 | [AI Dev Jobs MCP](https://aidevboard.com/) | — | AI/ML job board with 5,200+ roles across 260+ companies. Search jobs, filter by tags/salary/location, post listings programmatically. MCP server at `aidevboard.com/mcp`, REST API at `/api/v1/jobs`. Go. |
