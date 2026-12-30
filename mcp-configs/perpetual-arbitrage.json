@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "marsedge": {
+      "type": "http",
+      "url": "https://marsedge.vip/mcp",
+      "description": "MarsEdge: read-only 1-second perpetual futures spread pairing, 1h-30d directional percentiles, 8h-normalized bilateral funding-carry APR, <=45m FUNDING_TRAP warnings, and 4-leg net PnL simulation across 15 CEX and Perp DEX venues. No account or API key."
+    }
+  }
+}
