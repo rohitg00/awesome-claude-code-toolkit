@@ -46,7 +46,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Table of Contents
 
-- [Plugins](#plugins) (424 listed)
+- [Plugins](#plugins) (425 listed)
 - [Agents](#agents) (136 bundled)
 - [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (291 listed)
 - [Commands](#commands) (42)
@@ -68,7 +68,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Plugins
 
-The catalog lists 424 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
+The catalog lists 425 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
 
 ### Featured
 
@@ -278,6 +278,7 @@ GitHub projects are ordered by repository stars; bundled plugins and entries wit
 | [hivemind](https://github.com/TheSaltisHere/Hivemind) | Mod for the Claude desktop app: a side panel shows running agents, context, cost, usage limits and permissions, 16 light and dark chat styles, and a pixel pet acts out what Claude is doing. MIT. Install: `claude plugin install hivemind --marketplace TheSaltisHere/Hivemind` |
 | [framotion](https://github.com/samiarif02/framotion) | Checks a finished video before it is posted: frozen or black picture, dangerous flashing, weak opening, loudness, silence and size. Says what fails, at which second and how to cure it. Runs on your computer with ffmpeg, no key. Install: `/plugin install framotion --marketplace samiarif02/framotion` |
 | [secrets-mcp](https://github.com/FernandoCelmer/secrets-mcp) | Plugin with three skills (use, add, audit) for the secrets-mcp server: commands run with OS keychain secrets and the output is redacted. Install the Python package first. By [@FernandoCelmer](https://github.com/FernandoCelmer). |
+| [callmedoe](https://github.com/emretheus/callmedoe) | Hides names, addresses, phone numbers, account numbers and other personal data in files, command output and MCP results before Claude reads them, and shows the real words again in the answer and in the files it writes. Uses its own open 140M model on your computer, 23 languages, no cloud service. It can miss things, the README lists the limits. Needs Python 3.10+ and uv, tested on macOS, not on Windows. Apache-2.0. Install: `uv tool install git+https://github.com/emretheus/callmedoe`, then `claude plugin marketplace add emretheus/callmedoe`, then `claude plugin install callmedoe@callmedoe` |
 | [rankcli](https://github.com/integrallis/rankcli) | Technical SEO and AI-search audits for Claude Code: skills (seo-audit, seo-ci-gate, AI crawler checks) plus a local MCP server running 280+ checks on a URL or build folder, with a CI gate that fails on SEO regressions |
 | [him](https://github.com/thehumanintelligence/human-intelligence-memory) | Search what real people told a voice AI about their own lives and quote their exact words. When nobody has covered a subject, leave a question that is asked to the next people. Two skills and a hosted MCP server, no account, nothing runs locally. The record is new and still small. MIT, data under CC BY 4.0. Install: `/plugin marketplace add thehumanintelligence/human-intelligence-memory` then `/plugin install him@human-intelligence` |
 | [my-poor-ai](https://github.com/hicucu/my-poor-ai) | Engineering discipline for AI coding agents — 19 skills (TDD, systematic debugging, brainstorming, plan review), 24 single-responsibility subagents, and 12 slash commands wired by an orchestrator that routes every request through DEBUG/SIMPLE/FULL pipelines and refuses to report "done" without proof. CI-validated agent contracts, adversarially pressure-tested skills. MIT. |
