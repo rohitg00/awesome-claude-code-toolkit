@@ -48,7 +48,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 - [Plugins](#plugins) (424 listed)
 - [Agents](#agents) (136 bundled)
-- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (277 listed)
+- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (278 listed)
 - [Commands](#commands) (42)
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
@@ -1088,6 +1088,7 @@ GitHub projects are ordered by repository stars; entries without a GitHub reposi
 | [ios-design-skills](https://github.com/sapientaste/ios-design-skills) | `npx skills add sapientaste/ios-design-skills` | Two skills for iPhone apps (SwiftUI, Expo, React Native). `/slop-check` measures 11 signs that a screen looks AI-made in light mode, dark mode and large text, then fixes them. `/smooth` adds 24 tested animations with gestures, haptics and Reduce Motion. Needs a Mac with Xcode. MIT |
 | [Social Fetch skills](https://github.com/social-freak-ltd/skills) | `npx skills add social-freak-ltd/skills` | Seven skills for reading public social data through the Social Fetch API or its hosted MCP server: cross-platform topic research, Reddit threads, YouTube transcripts, TikTok, Instagram and LinkedIn. MIT. Needs a Social Fetch account: 100 free credits, then paid. |
 | [CreaseRay](https://github.com/roamloop/creaseray) | `git clone https://github.com/roamloop/creaseray.git .claude/skills/creaseray` | RoamLoop’s local Node.js skill fits a PNG or OBJ to a folded print or a corner display and saves a proof you can open offline. |
+| [eval-driven-optimization](https://github.com/Williamyz123/eval-driven-optimization) | `git clone https://github.com/Williamyz123/eval-driven-optimization.git ~/.claude/skills/eval-driven-optimization` | Lightweight Agent Skill and playbook for eval-driven AI/ML/LLM metric and cost-routing optimization: dual-axis Pareto optimization tree, 4-phase climbing loop with blocking gates, adversarial convergence checks, excluded-row cascade stress testing, stdlib `pareto_check.py` (noise-aware + `--hard` constraints), and JSON-driven `plot_sweep.py`. Works with Claude Code, Codex, and Antigravity. MIT. |
 | [ClawSec](https://clawsec.cc) | Visit [clawsec.cc](https://clawsec.cc) | Security audit platform for AI agent skills — automated 5-tier assessments, vulnerability detection, and configuration auditing for 33,000+ skills |
 | [ClawSearch](https://clawsearch.cc) | `npm install -g clawsearch` | Security-first skill discovery engine with Trust Score ratings, knowledge graph, and pre-install guard (`clawsearch-guard`) to vet skills before installation |
 | [Claudify](https://claudify.tech) | `npx create-claudify` | Complete operating system for Claude Code with 1,727 skills across 31 categories, 9 specialist agents with persistent memory, 21 slash commands, and automated quality checks |
