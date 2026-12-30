@@ -46,7 +46,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Table of Contents
 
-- [Plugins](#plugins) (389 listed)
+- [Plugins](#plugins) (390 listed)
 - [Agents](#agents) (136 bundled)
 - [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (226 listed)
 - [Commands](#commands) (42)
@@ -68,7 +68,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Plugins
 
-The catalog lists 389 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
+The catalog lists 390 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
 
 ### Featured
 
@@ -268,6 +268,7 @@ GitHub projects are ordered by repository stars; bundled plugins and entries wit
 | [ward](https://github.com/whereisdw/ward) | Counts what Claude Code and Codex already did, from their local session logs: secret files touched, keys that reached the model, destructive commands, and network calls. `/ward:audit` runs it and `/ward:daily` shows only what is new since the last check. Read-only scan, keys printed as `[masked]`. Needs the ward CLI. MIT |
 | [guarded-auto-skills](https://github.com/knbtz65v2c-pixel/guarded-auto-skills) | A `PreToolUse` hook that refuses destructive shell commands before they run: `git reset --hard`, forced `git clean`, `git checkout` or `git restore` that discards changes, `git stash drop`, `rm -r` of broad or unreadable targets, `find -delete`, and inline interpreter code that deletes files. Also adds short reminders about known error classes to prompts and ships 43 skills. The README lists every form it catches and the known gaps: pattern checks, not a security boundary. Python 3.11+, standard library only, Apache-2.0. Install: `/plugin marketplace add knbtz65v2c-pixel/guarded-auto-skills`, then `/plugin install guarded-auto-skills@guarded-auto-skills` |
 | [redpact](https://github.com/wo658/redpact) | Runs a repository's own test commands for each agent worktree against isolated copies of its service dependencies, compares failures with the base branch and records logs and a verdict in a work report to review and merge from. One skill that drives a free local app for macOS and Linux, installed separately. Works with Claude Code and Codex. Apache-2.0. Install: `/plugin install redpact --marketplace wo658/redpact` |
+| [gsc-pap](https://github.com/aliarifsoydas/gsc-pap-claude-plugin) | Google Search Console, GA4, Bing Webmaster Tools and PageSpeed for Claude Code: 6 SEO skills (weekly report, quick wins, traffic drop diagnosis, indexing audit, AI search visibility, organic conversions) plus the hosted GSC PAP MCP server, read-only on Google and Bing data. Free, OAuth sign-in with Google. Install: `/plugin marketplace add aliarifsoydas/gsc-pap-claude-plugin` then `/plugin install gsc-pap@gsc-pap` |
 | [noticeboard](https://github.com/FantasticSalad/noticeboard) | Short messages between AI coding sessions, through a folder you already sync. MIT. Install: `/plugin marketplace add FantasticSalad/noticeboard`, then `/plugin install noticeboard@noticeboard` |
 | [supaseo-mcp](https://github.com/Learnmore-smart/supaseo-mcp) | Free open-source GEO/SEO audit MCP server for Claude Code, Codex, and Cursor — 4 zero-key local audits (16 AI crawler robots.txt, llms.txt, sitemap, Meta/JSON-LD/SSR) plus optional SupaSEO Cloud 12-engine AI citation tracking and full-site Fix Packs. MIT. `claude mcp add supaseo -- npx -y supaseo-mcp` |
 | [cc-cost](https://github.com/lob-labs/cc-cost) | Single-file Python CLI that parses Claude Code transcript JSONL and reports cost, prompt-cache hit rate, tool-call distribution, top expensive turns, and actionable optimization recommendations (`--diagnose`, `--md`, `--top N`). MIT, no third-party deps. |
