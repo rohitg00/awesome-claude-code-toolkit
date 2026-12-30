@@ -48,7 +48,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 - [Plugins](#plugins) (424 listed)
 - [Agents](#agents) (136 bundled)
-- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (242 listed)
+- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (243 listed)
 - [Commands](#commands) (42)
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
@@ -941,6 +941,7 @@ GitHub projects are ordered by repository stars; entries without a GitHub reposi
 | [Overnight Worker](https://github.com/fullstackcrew-alpha/skill-overnight-worker) | `git clone https://github.com/fullstackcrew-alpha/skill-overnight-worker` | Autonomous overnight work agent — assign tasks before sleep, get structured results by morning with smart task decomposition, web research, and push notifications |
 | [llm-roundtable](https://github.com/dinhkarate/llm-roundtable) | `npx skills add dinhkarate/llm-roundtable --skill llm-roundtable` | Decision council for unattended runs: when the agent would stop to ask you to choose, approve, or review, six models from five vendors (via the claude, codex, grok, agy, and opencode CLIs) answer blind, cross-examine anonymously, rate each other's evidence 0-2, and cast a weighted vote. No chairman model; ties go to the Fable seat; an undecided council falls back to your safe default. Review mode returns APPROVE/CHANGES/REJECT for plans and PRs. MIT, Python stdlib only. |
 | [svg2lottie (`svg-to-lottie`)](https://github.com/XueHua-s/svg2lottie) | `npx skills add XueHua-s/svg2lottie --skill svg-to-lottie` | Author and edit Lottie v5 JSON animations for web, React Native, and Expo as readable SVG + CSS `@keyframes`, compiled locally via Rust + WebAssembly with zero cloud uploads. MIT. |
+| [Dogflooded](https://github.com/AussieIce/Dogflooded) | `claude mcp add --scope user dogflooded -- uvx dogflooded` | Zero-dependency local MCP server & skill (Python 3.10+ stdlib) reducing AI coding tool-output tokens via AST symbol/signature slicing, live SHA-256 session dedup, zero-target symbol edits with caller signature-drift warnings, connected-app output compression, and AST answer grounding. MIT |
 | [Reepl - LinkedIn Content Creation](https://github.com/reepl-io/skills) | `npx skills add reepl-io/skills` | 18 tools for LinkedIn content management: drafts, publishing, scheduling, voice profiles, contacts, collections, templates, and AI image generation |
 | [traceroot-skills](https://github.com/traceroot-ai/traceroot-skills) | `npx skills add traceroot-ai/traceroot-skills` | Four skills that add traceroot tracing to a Python or TypeScript LLM app, send a first trace, read traces and evaluation runs from the terminal, and write offline evals. Needs a traceroot account or a self-hosted instance. Apache-2.0 |
 | [PreviewShip](https://github.com/blockdancez/PreviewShip) | `npx skills add blockdancez/PreviewShip` | Export Claude Code & Codex conversations to high-fidelity HTML and deploy HTML, Markdown, PDF, or static build output (`dist`/`build`/`out`) to fixed shareable [PreviewShip](https://previewship.com/guides/share-claude-html-artifacts) HTTPS preview URLs (includes `previewship-mcp`) |
