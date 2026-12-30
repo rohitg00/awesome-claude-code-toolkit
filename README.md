@@ -57,7 +57,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
 - [Companion Apps & GUIs](#companion-apps--guis) (216)
-- [Ecosystem](#ecosystem) (209)
+- [Ecosystem](#ecosystem) (210)
 - [Setup](#setup)
 - [Resources](#resources) (21)
 - [Related Awesome Lists](#related-awesome-lists) (14)
@@ -1858,6 +1858,7 @@ Notable projects, directories, and resources across the Claude Code ecosystem. G
 | [openflow](https://github.com/surlymochan/openflow) | 10 | Executable delivery workflows for Claude Code, Codex, and Cursor — YAML phases with code-enforced red/green TDD proof gates via the xflow CLI. Published on npm with SWE-bench Verified results. |
 | [Context-OS](https://github.com/sravan27/context-os) | 10 | Public repo scanner and GitHub Action gate for coding-agent context bloat across Claude Code, Codex, Cursor, and OpenCode |
 | [Cortex](https://github.com/SKULLFIRE07/cortex-memory) | 9 | Persistent AI memory for coding assistants. Auto-captures decisions, patterns, and context across sessions. VSCode extension + CLI + MCP server. Free |
+| [Tricut](https://github.com/S3096/tricut) | 3 | Single zero-CGO Go binary (2 direct deps, zero telemetry, Apache-2.0) for auditing Claude Code, Cursor, Windsurf, OpenCode, Codex, Gemini CLI, and MCP configs: 5-tier Lethal Trifecta attack-graph Min-Cut, 4-hop de-obfuscation, runtime MCP/LLM firewall (Dual-Label IFC, slow-drip, decoy canaries, zero-secret broker, OS sandboxes), built-in read-only `tricut mcp-server`, and a browser Go WASM playground ([playground](https://s3096.github.io/tricut/playground/)). `npx tricut scan --host` |
 | [StackX](https://github.com/nisarg1212/StackX) | 8 | 📇 - Local-first CLI (`npx stackx doctor`) to audit MCP token overhead, detect rule drift in `CLAUDE.md`/`.cursorrules`/`AGENTS.md`, scan `mcp.json` for leaked secrets, switch MCP profiles, and sync editor configs. |
 | [cc-agents-md](https://github.com/GeiserX/cc-agents-md) | 8 | CLI tool and SessionStart hook that loads AGENTS.md files into Claude Code sessions. Walks from CWD to git root, inlines small files, emits read instructions for large ones. Supports mid-session reload, context preservation, custom patterns, and stat-based caching. GPL-3.0 |
 | [claude-kit](https://github.com/luiseiman/claude-kit) | 8 | Configuration factory for Claude Code -- 13 composable stacks, 6 agents, audit scoring, practices pipeline. Bootstraps and maintains .claude/ across projects |
