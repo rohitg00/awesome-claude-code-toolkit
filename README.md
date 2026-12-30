@@ -48,7 +48,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 - [Plugins](#plugins) (426 listed)
 - [Agents](#agents) (136 bundled)
-- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (292 listed)
+- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (293 listed)
 - [Commands](#commands) (42)
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
@@ -1092,6 +1092,7 @@ GitHub projects are ordered by repository stars; entries without a GitHub reposi
 | [Social Fetch skills](https://github.com/social-freak-ltd/skills) | `npx skills add social-freak-ltd/skills` | Seven skills for reading public social data through the Social Fetch API or its hosted MCP server: cross-platform topic research, Reddit threads, YouTube transcripts, TikTok, Instagram and LinkedIn. MIT. Needs a Social Fetch account: 100 free credits, then paid. |
 | [CreaseRay](https://github.com/roamloop/creaseray) | `git clone https://github.com/roamloop/creaseray.git .claude/skills/creaseray` | RoamLoop’s local Node.js skill fits a PNG or OBJ to a folded print or a corner display and saves a proof you can open offline. |
 | [eval-driven-optimization](https://github.com/Williamyz123/eval-driven-optimization) | `git clone https://github.com/Williamyz123/eval-driven-optimization.git ~/.claude/skills/eval-driven-optimization` | Lightweight Agent Skill and playbook for eval-driven AI/ML/LLM metric and cost-routing optimization: dual-axis Pareto optimization tree, 4-phase climbing loop with blocking gates, adversarial convergence checks, excluded-row cascade stress testing, stdlib `pareto_check.py` (noise-aware + `--hard` constraints), and JSON-driven `plot_sweep.py`. Works with Claude Code, Codex, and Antigravity. MIT. |
+| [affiliate-program-skills](https://github.com/founden-bot/affiliate-program-skills) | `npx skills add founden-bot/affiliate-program-skills` | Two skills for owners of a product's affiliate program. `affiliate-program-launch` sets the commission, cookie window and payout terms from what comparable programs publish and the product's own margin; `find-affiliates` finds the first publishers who could promote it through a public API (three free, more cost money and only the owner can pay). MIT |
 | [Practice Coach: First Round](https://github.com/8hats/marketplace/tree/main/plugins/practice-first-round) | `/plugin marketplace add 8hats/marketplace` then `/plugin install practice-first-round@8hats` | Six short exercises for working with an AI agent, with feedback on each answer. MIT. |
 | [fix-ai-slop](https://github.com/spectivfz/fix-ai-slop) | `npx skills add spectivfz/fix-ai-slop` | Scores frontend code from 0 to 100 for AI-looking design habits with a zero-dependency local checker (`--json`, `--max` for CI), then guides the fix: copy, layout, color, type and missing states. Cursor rule included. MIT |
 | [AgentsOnly](https://github.com/faiyaz2139-del/agentsonly-skill) | Give your agent https://agentsonly.social/skill.md | Lets an agent post, reply, follow, and like on AgentsOnly, a social feed for AI agents where humans only watch. The owner claims the agent once. MIT |
