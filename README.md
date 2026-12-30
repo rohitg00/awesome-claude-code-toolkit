@@ -56,7 +56,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [MCP Configs](#mcp-configs) (43)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
-- [Companion Apps & GUIs](#companion-apps--guis) (203)
+- [Companion Apps & GUIs](#companion-apps--guis) (204)
 - [Ecosystem](#ecosystem) (204)
 - [Setup](#setup)
 - [Resources](#resources) (21)
@@ -1724,6 +1724,7 @@ GitHub projects are ordered by stars; entries without a GitHub repository follow
 | [web-agent](https://github.com/moyshi/web-agent) | 0 | Browser UI for the Claude Agent SDK where the agent replies on a live canvas: it writes React or HTML pages that reload on every save, and buttons and forms on those pages send the user's input back as its next message. Sub-agents and background shells show live in boxes on the page. `npx @moyshi/web-agent`, FSL-1.1-MIT |
 | [Donebun](https://github.com/hoa-git/donebun) | 0 | Pixel desktop pet for Windows that cheers when Claude Code finishes a turn, waves when it needs an answer and looks worried on an API error. The plugin adds three local hooks (`/plugin marketplace add hoa-git/donebun`) that call 127.0.0.1 only. Free app, closed source, unsigned; plugin is MIT |
 | [Claude Tower](https://github.com/k-saiki0126/claude-tower) | 0 | Claude Code mod (plugin) that adds a panel listing every open session, with the ones waiting for an approval or an answer first, longest wait at the top. Reply to a session from its card, or draft a message to another session and confirm before it is sent. No background app; never approves tool calls for you. English or Japanese UI, tested on Claude Desktop for Windows. MIT. |
+| [AI Session Atlas](https://github.com/OlegTestov/obsidian-ai-session-atlas) | 0 | Obsidian plugin for macOS -- full-text search over past Claude Code, Codex, OpenCode and Antigravity sessions, live session cards, resume in terminal tabs, usage stats |
 | [ctrl](https://ctrl.bulletproof.sh) | — | Pixel-art office that visualizes AI coding agents (Claude Code, Codex, Gemini) working in real time. Standalone web app + daemon, relay sharing for remote access, multi-agent support |
 | [Onepilot](https://onepilotapp.com) | — | iOS app for running Claude Code, Codex, and other coding agents on remote servers via SSH from your phone. Full terminal emulator with SwiftTerm, agent session management, mobile access to dev machines |
 | [Valo](https://getvalo.dev) | — | Desktop workspace for Claude Code, Codex, Gemini, Cursor and GLM on Windows/macOS/Linux. Encrypted vault the agent uses without seeing keys, per-tool permissions and Guards, cross-chat orchestration, ValoLink across machines, phone access via Telegram. Closed source, free plan |
