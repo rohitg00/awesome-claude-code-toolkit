@@ -48,7 +48,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 - [Plugins](#plugins) (424 listed)
 - [Agents](#agents) (136 bundled)
-- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (274 listed)
+- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (275 listed)
 - [Commands](#commands) (42)
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
@@ -1085,6 +1085,7 @@ GitHub projects are ordered by repository stars; entries without a GitHub reposi
 | [compose-migration-preflight](https://github.com/motsell/compose-migration-preflight) | `npx skills add motsell/compose-migration-preflight` | Read-only Docker Compose migration preflight checklist for moving a service, renaming a project, or splitting a stack: compares normalized Compose JSON configurations (with operator-redacted secrets), physical volume/network naming drift, bind mounts, ports, and health checks. MIT-0. |
 | [humanizer-pro-mcp](https://github.com/khadinakbarlabs/humanizer-pro-mcp) | `/plugin marketplace add khadinakbarlabs/humanizer-pro-mcp` then `/plugin install humanizer-pro@humanizer-pro` | Rewrite text you may edit, check how AI-like it reads, and see your word balance. Uses a hosted server with OAuth sign-in; 500 free words, then paid plans |
 | [remotion-launch-kit](https://github.com/yfdcbigb/remotion-launch-kit) | `git clone https://github.com/yfdcbigb/remotion-launch-kit && cd remotion-launch-kit && npm install` | JSON-driven Remotion 4 starter kit and SKILL.md that renders a 1280x720 SaaS launch teaser MP4 (H.264, yuv420p, +faststart) plus a poster JPG, with a WCAG contrast guard. Works with Claude Code, Cursor and Gemini CLI. MIT |
+| [ios-design-skills](https://github.com/sapientaste/ios-design-skills) | `npx skills add sapientaste/ios-design-skills` | Two skills for iPhone apps (SwiftUI, Expo, React Native). `/slop-check` measures 11 signs that a screen looks AI-made in light mode, dark mode and large text, then fixes them. `/smooth` adds 24 tested animations with gestures, haptics and Reduce Motion. Needs a Mac with Xcode. MIT |
 | [ClawSec](https://clawsec.cc) | Visit [clawsec.cc](https://clawsec.cc) | Security audit platform for AI agent skills — automated 5-tier assessments, vulnerability detection, and configuration auditing for 33,000+ skills |
 | [ClawSearch](https://clawsearch.cc) | `npm install -g clawsearch` | Security-first skill discovery engine with Trust Score ratings, knowledge graph, and pre-install guard (`clawsearch-guard`) to vet skills before installation |
 | [Claudify](https://claudify.tech) | `npx create-claudify` | Complete operating system for Claude Code with 1,727 skills across 31 categories, 9 specialist agents with persistent memory, 21 slash commands, and automated quality checks |
