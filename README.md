@@ -56,7 +56,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [MCP Configs](#mcp-configs) (43)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
-- [Companion Apps & GUIs](#companion-apps--guis) (209)
+- [Companion Apps & GUIs](#companion-apps--guis) (210)
 - [Ecosystem](#ecosystem) (204)
 - [Setup](#setup)
 - [Resources](#resources) (21)
@@ -1746,6 +1746,7 @@ GitHub projects are ordered by stars; entries without a GitHub repository follow
 | [Shabash](https://shabash.tech) | — | Free Mac app that lists every Claude Code, Codex and Cursor session, waiting ones first, and gives each agent your team's standards. |
 | [Kanban Pro](https://goodguyapps.com/) | — | Free, closed-source, local-first Markdown project manager for macOS, Windows and Linux. Every ticket is a Markdown file; per-ticket terminals run Claude Code, Codex and other agent CLIs, columns can hand a card to an agent and move it on when the agent finishes (Plan → Build → Review), and a bundled `kp` CLI and MCP server work the same board. No account |
 | [Tenslo Code](https://tenslo.com/code) | — | Desktop app for macOS, Windows and Linux that runs Claude Code, Codex and other coding agents side by side, each in its own git worktree, and shows which one needs an answer. Free, closed source, no account |
+| [AgentJump](https://agentjump.app/) | — | Mac notch app and status board that shows which Claude Code session is working, done or waiting for you, alongside Codex, Antigravity and your Claude, ChatGPT and Gemini chats. Allow or deny Claude Code permission prompts from the card or an iPhone. Free download, optional Pro subscription. |
 
 ---
 
