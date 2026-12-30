@@ -46,7 +46,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Table of Contents
 
-- [Plugins](#plugins) (384 listed)
+- [Plugins](#plugins) (385 listed)
 - [Agents](#agents) (136 bundled)
 - [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (226 listed)
 - [Commands](#commands) (42)
@@ -68,7 +68,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Plugins
 
-The catalog lists 384 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
+The catalog lists 385 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
 
 ### Featured
 
@@ -246,6 +246,7 @@ GitHub projects are ordered by repository stars; bundled plugins and entries wit
 | [claude-channel-whatsapp](https://github.com/riasistemas/claude-channel-whatsapp) | Official WhatsApp Business Cloud API bridge for Claude Code -- webhooks, OGG Opus audio, allowlist + permission relay scrubbing secrets. NOT Baileys/scraping -- uses Meta's official API with WABA tokens. Apache-2.0, by RIA Systems (verified Meta Tech Provider). Landing: [claude-plugins.riasistemas.com.br/whatsapp](https://claude-plugins.riasistemas.com.br/whatsapp). Install: `/plugin marketplace add riasistemas/claude-plugins` then `/plugin install whatsapp@riasistemas` |
 | [aws-cost-audit](https://github.com/Aboudjem/aws-cost-audit-skill) | Ranks what to cut on your AWS bill, three cuts first. Each price comes from AWS; a figure with no AWS lookup behind it is rejected. Scripts only show what they would change until you add --apply, and save a rollback file first. Install: `/plugin marketplace add Aboudjem/10x` then `/plugin install aws-cost-audit@10x`. MIT |
 | [eliniscan](https://github.com/AlpYenigun/eliniscan) | AI full codebase scanner. Opens a separate Claude session for every file — reads every line, misses nothing. Finds bugs, security, performance issues and auto-fixes. |
+| [toolrator](https://github.com/toolrator/Toolrator) | Open-source search engine and local stdio MCP client for the agent web: gives Claude Code three tools (`search_mcp_ecosystem`, `mcp_server`, `manage_auth`) to find remote MCP sites or resolve a domain directly and call them straight from your machine with no cloud proxy or per-site setup. Blocks local/private network targets by default, keeps OAuth tokens and API keys local, and only shares anonymous call outcomes if approved via the host prompt. Apache-2.0. Install: `/plugin marketplace add toolrator/Toolrator`, then `/plugin install toolrator@toolrator` |
 | [pulse](https://github.com/chsm04/pulse) | Local Channel plugin — push notifications into Claude Code sessions via HTTP POST. No Discord/Slack needed, just curl. Three levels (info/warn/error), source tracking, dedup. |
 | [PUIUX Pilot](https://github.com/PUIUX-Cloud/puiux-pilot) | Auto-configures Claude Code hooks, MCPs, and skills for any project. Scans 95+ project types, selects from 28+ hooks, scores quality (0-100), translates configs across AI tools. Safe: dry-run, atomic writes, backup + rollback. |
 | [TOKEN ZOMBIE](https://github.com/rishavm713-create/token-zombie) | Local-first Claude Code plugin: trims noisy tool output while preserving errors, warns about context growth, saves session handoffs, and adds hook-based guardrails. Trimming runs locally without model calls; Apache-2.0 |
