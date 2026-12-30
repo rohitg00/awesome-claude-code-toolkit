@@ -48,7 +48,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 - [Plugins](#plugins) (424 listed)
 - [Agents](#agents) (136 bundled)
-- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (231 listed)
+- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (232 listed)
 - [Commands](#commands) (42)
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
@@ -855,6 +855,7 @@ GitHub projects are ordered by repository stars; entries without a GitHub reposi
 | [firecrawl/skills](https://github.com/firecrawl/skills) | `npx skills add firecrawl/skills` | Agent skills (`firecrawl-alexandria`, `firecrawl-lead-gen`, `firecrawl-lead-research`, `firecrawl-seo-audit`) for Search, Scrape, Parse, Crawl, Map, Interact, Agent, and Monitor plus data providers in [Firecrawl Alexandria](https://alexandria.firecrawl.dev/categories/developer) |
 | [Markdown to EPUB](https://github.com/smerchek/claude-epub-skill) | `git clone` | Convert markdown files into EPUB ebooks |
 | [naming](https://github.com/glacierphonk/naming) | `git clone https://github.com/glacierphonk/naming ~/.claude/skills/naming` | Metaphor-driven naming for products, SaaS, brands, bots, and open source projects. Produces memorable, meaningful names |
+| [prosode](https://github.com/jordan-gibbs/prosode) | `claude mcp add --transport http prosode https://prosode.dev/v1/mcp` or `git clone https://github.com/jordan-gibbs/prosode` | Two-layer writing-style system pairing a pure pre-RLHF Qwen3.5-9B-Base LoRA trained on 20-200 real samples with an auto-distilled style playbook and NLI semantic fact reranking so Claude drafts emails, PR reviews, Slack replies, and essays in your own writing style without inventing facts. Includes `SKILL.md`, hosted Streamable HTTP MCP (OAuth 2.1), and self-hosted local GPU CLI/stdio MCP. MIT |
 | [Satori](https://github.com/MetcalfSolutions/Satori) | `npx skills add MetcalfSolutions/Satori` | Open-source wisdom companion skill (Apache 2.0) with sub-8 KB Turn-1 load (SKILL.md is 7,719 bytes at v6.5.5), a local SQLite memory vault, and trigger discipline that stays silent during pure coding work |
 | [agent-toolkit](https://github.com/eai-org/agent-toolkit) | `git clone https://github.com/eai-org/agent-toolkit.git && cd agent-toolkit && ./install.sh` | 18 agent-agnostic skills for everyday engineering: a ticket-to-code task workflow (fetch → refine → plan → execute), PR review helpers, skill/doc authoring with token economy, and context & memory hygiene. Plus 9 opt-in rules (git read-only by default, no AI attribution, realistic human-sounding texts). Works with Claude Code, Codex, and any agent via agentwheel. MIT |
 | [mint-threejs-skills](https://github.com/mintdotgg/mint-threejs-skills) | `npx skills add mintdotgg/mint-threejs-skills` | MIT-licensed Three.js & WebGL 3D scene/game development skills paired with CC0 GLB assets and Mint MCP |
