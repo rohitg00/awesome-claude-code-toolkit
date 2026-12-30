@@ -10,7 +10,7 @@
     <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-2563eb?style=flat-square" alt="Apache 2.0 license"></a>
     <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-15803d?style=flat-square" alt="Pull requests welcome"></a>
     <a href="https://github.com/rohitg00/awesome-claude-code-toolkit/commits/main/README.md"><img src="https://img.shields.io/badge/Updated-Dec%202026-2563eb?style=flat-square" alt="Updated December 2026"></a>
-    <a href="#project-structure"><img src="https://img.shields.io/badge/Files-715-8a63d2?style=flat-square" alt="715 tracked files"></a>
+    <a href="#project-structure"><img src="https://img.shields.io/badge/Files-716-8a63d2?style=flat-square" alt="716 tracked files"></a>
   </p>
   <p>
     <a href="#quick-install">Quick Install</a> ·
@@ -53,7 +53,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
 - [Templates](#templates) (7)
-- [MCP Configs](#mcp-configs) (45)
+- [MCP Configs](#mcp-configs) (46)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
 - [Companion Apps & GUIs](#companion-apps--guis) (216)
@@ -1423,7 +1423,7 @@ cp templates/claude-md/standard.md CLAUDE.md
 
 ## MCP Configs
 
-Forty-five curated Model Context Protocol server configurations.
+Forty-six curated Model Context Protocol server configurations.
 
 Enable only the servers you need: merge their `mcpServers` entries into your project's `.mcp.json`, or use `claude mcp add --scope user` with the provider's transport and connection details to make a server available across projects. Prefer Streamable HTTP for remote servers where offered; use stdio for local processes. Set credentials through environment variables or complete OAuth when the provider requires it. See the [Claude Code MCP guide](https://code.claude.com/docs/en/mcp).
 
@@ -1450,6 +1450,7 @@ Enable only the servers you need: merge their `mcpServers` entries into your pro
 | Motion Graphics | [`motion-graphics.json`](mcp-configs/motion-graphics.json) | [NENE Video Claude Motion](https://nene.video/claude-motion): zero-auth remote MCP (`https://mcp.nene.video/mcp`) for 60fps code motion storyboards, snippets, and MP4 / VP9 Alpha export |
 | QuoteMem | [`quotemem.json`](mcp-configs/quotemem.json) | [QuoteMem](https://github.com/QuoteMem/QuoteMem) by Quei retrieves earlier decisions with their source quotes and version history. Requires a [local service](https://github.com/QuoteMem/QuoteMem/blob/main/docs/agents.md) and a chat model API key. |
 | Formal Verification (Rattle) | [`maraca-rattle.json`](mcp-configs/maraca-rattle.json) | [Maraca](https://github.com/apenugon/maraca): free, read-only remote MCP (`https://maraca.dev/mcp`, 13 tools, no auth) for searching 3,533+ formally verified Rattle + AnTT packages, inspecting contracts/capabilities, diffing versions, and checking OSV advisories |
+| Office Documents | [`office-documents.json`](mcp-configs/office-documents.json) | [OfficeAPI](https://github.com/officesdk/OfficeAPI): local stdio server that edits existing PowerPoint, Word and Excel files with Office.js, renders pages to PNG or PDF, and checks slides and Word documents for text overflow; API key required ([setup](https://officeapi.ai/docs/)) |
 | Marketing | [`marketing.json`](mcp-configs/marketing.json) | Adspy hosted MCP server for public ad and organic post research (OAuth, paid plan). [Improvado MCP](https://github.com/tekliner/improvado-mcp) for reporting on connected advertising, web analytics and CRM data (OAuth, account required). Use the hostname where you sign in to Improvado. |
 | GoodMemory | [`goodmemory.json`](mcp-configs/goodmemory.json) | [GoodMemory](https://github.com/hjqcan/GoodMemory) — local-first scoped memory with provenance, recall traces, read-only MCP by default, and opt-in governed writeback |
 | Media Generation | [`media-generation.json`](mcp-configs/media-generation.json) | MartLLM image, video, music and speech generation; every call quoted first with a hard maximum, per-key spend limits cap the total (`https://api.martllm.com/mcp/connect`, OAuth 2.1) |
@@ -1518,7 +1519,7 @@ bash "$HOME/.claude/plugins/claude-code-toolkit/setup/install.sh"
 ## Project Structure
 
 ```
-claude-code-toolkit/               715 tracked files
+claude-code-toolkit/               716 tracked files
   AGENTS.md                        Repository instructions
   plugins/                         123 plugin directories (220 command files)
   agents/                          136 agents across 10 categories
@@ -1540,7 +1541,7 @@ claude-code-toolkit/               715 tracked files
   rules/                           15 coding rules
   templates/claude-md/             7 CLAUDE.md templates
   templates/agents-md/             1 AGENTS.md starter
-  mcp-configs/                     45 server configurations
+  mcp-configs/                     46 server configurations
   contexts/                        5 context modes
   examples/                        3 walkthrough examples
   setup/                           Interactive installer
