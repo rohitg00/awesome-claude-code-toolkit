@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "nocthost": {
+      "type": "http",
+      "url": "https://mcp.nocthost.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${NOCTHOST_API_KEY}"
+      },
+      "description": "Create, list, reboot, and destroy multi-provider cloud servers (Hetzner, Vultr, DigitalOcean, Linode, OVHcloud, and Cherry Servers bare metal including NVIDIA GPUs) from one account and prepaid balance via Streamable HTTP MCP. Official MCP Registry: com.nocthost/mcp. Docs: https://nocthost.com/docs/mcp."
+    }
+  }
+}
