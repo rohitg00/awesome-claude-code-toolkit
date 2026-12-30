@@ -10,7 +10,7 @@
     <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-2563eb?style=flat-square" alt="Apache 2.0 license"></a>
     <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-15803d?style=flat-square" alt="Pull requests welcome"></a>
     <a href="https://github.com/rohitg00/awesome-claude-code-toolkit/commits/main/README.md"><img src="https://img.shields.io/badge/Updated-Dec%202026-2563eb?style=flat-square" alt="Updated December 2026"></a>
-    <a href="#project-structure"><img src="https://img.shields.io/badge/Files-756-8a63d2?style=flat-square" alt="756 tracked files"></a>
+    <a href="#project-structure"><img src="https://img.shields.io/badge/Files-757-8a63d2?style=flat-square" alt="757 tracked files"></a>
   </p>
   <p>
     <a href="#quick-install">Quick Install</a> ·
@@ -53,7 +53,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
 - [Templates](#templates) (7)
-- [MCP Configs](#mcp-configs) (86)
+- [MCP Configs](#mcp-configs) (87)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
 - [Companion Apps & GUIs](#companion-apps--guis) (216)
@@ -1423,7 +1423,7 @@ cp templates/claude-md/standard.md CLAUDE.md
 
 ## MCP Configs
 
-Eighty-six curated Model Context Protocol server configurations.
+Eighty-seven curated Model Context Protocol server configurations.
 
 Enable only the servers you need: merge their `mcpServers` entries into your project's `.mcp.json`, or use `claude mcp add --scope user` with the provider's transport and connection details to make a server available across projects. Prefer Streamable HTTP for remote servers where offered; use stdio for local processes. Set credentials through environment variables or complete OAuth when the provider requires it. See the [Claude Code MCP guide](https://code.claude.com/docs/en/mcp).
 
@@ -1515,6 +1515,7 @@ Enable only the servers you need: merge their `mcpServers` entries into your pro
 | Wikipedia Knowledge & Grounding | [`wikivectors.json`](mcp-configs/wikivectors.json) | [WikiVectors](https://wikivectors.com/docs/mcp): hourly-fresh English Wikipedia search, cited short answers, pages, infobox facts, and tables with CC BY-SA 4.0 revision permalinks via Streamable HTTP (`https://wikivectors.com/mcp/connect`, OAuth 2.1, 1,000 free calls/month) |
 | Video Translation | [`video-translation.json`](mcp-configs/video-translation.json) | [VideoTranslator.org](https://videotranslator.org/docs/mcp): remote Streamable HTTP MCP (`https://videotranslator.org/mcp`, OAuth 2.1, 14 tools) for translating videos up to 2 hours / 2 GB via 64 MB resumable uploads, cue-level subtitle editing across 31 languages, AI dubbing, and MP4 rendering; account and pay-as-you-go credits required (100 free starter credits, free 2-min preview) |
 | AI Images & Video | [`overchat.json`](mcp-configs/overchat.json) | [Overchat](https://overchat.ai/mcp): image and video generation and editing with 60 AI models (`https://api.overchat.ai/mcp`, OAuth 2.1, uses Overchat credits) |
+| Patent Prior-Art Search | [`patent-search.json`](mcp-configs/patent-search.json) | [IPtorch](https://iptorch.com/free-patent-search-connector): free, read-only remote MCP (`https://iptorch.com/mcp/open`), no account or API key, for mechanical patent prior-art search across 6.2M+ US utility grants (1976+) and EP publications (Dec 1978+, A1/A2/B1/B2) |
 
 For a post-deploy check with SafeCLI, substitute your public hostname and actual deployment time in this prompt.
 
@@ -1563,7 +1564,7 @@ bash "$HOME/.claude/plugins/claude-code-toolkit/setup/install.sh"
 ## Project Structure
 
 ```
-claude-code-toolkit/               756 tracked files
+claude-code-toolkit/               757 tracked files
   AGENTS.md                        Repository instructions
   plugins/                         123 plugin directories (220 command files)
   agents/                          136 agents across 10 categories
@@ -1585,7 +1586,7 @@ claude-code-toolkit/               756 tracked files
   rules/                           15 coding rules
   templates/claude-md/             7 CLAUDE.md templates
   templates/agents-md/             1 AGENTS.md starter
-  mcp-configs/                     86 server configurations
+  mcp-configs/                     87 server configurations
   contexts/                        5 context modes
   examples/                        3 walkthrough examples
   setup/                           Interactive installer
