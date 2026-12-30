@@ -56,7 +56,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [MCP Configs](#mcp-configs) (43)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
-- [Companion Apps & GUIs](#companion-apps--guis) (163)
+- [Companion Apps & GUIs](#companion-apps--guis) (164)
 - [Ecosystem](#ecosystem) (204)
 - [Setup](#setup)
 - [Resources](#resources) (21)
@@ -1620,6 +1620,7 @@ GitHub projects are ordered by stars; entries without a GitHub repository follow
 | [Anima](https://github.com/btangonan/anima) | 18 | Native macOS companion for Claude Code. Per-project ASCII familiars, nim token economy, cross-session watcher daemon. Tauri v2 + Rust, 4MB binary |
 | [Gold VM Manager](https://github.com/wbw20000/gold-vm-manager) | 18 | Free open-source macOS GUI for Apple Silicon VMs (Tart): isolated VM sandboxes for Claude Code, Codex and other coding agents, one-click templates, instant rebuilds, multi-agent task dispatch |
 | [KinetAios](https://github.com/phinn/KinetAios) | 17 | Local-first Electron dashboard (GPL-3.0, Windows/macOS) managing Claude Code and Codex as separate desktop conversations -- each conversation resumes its own CLI session, per-session model switching, MCP client & server, skills, SQLite (FTS5) history search; also ships a built-in ReAct engine for direct provider access |
+| [Assieme](https://github.com/MoatCast/assieme) | 13 | Open-source macOS app (Apache-2.0, Apple silicon) that runs Claude Code and Codex agents as a team of pixel-art musicians -- a git worktree for each agent that edits, a read-only reviewer, tests before a merge, and a nudge when an agent makes no progress |
 | [Claude Pet](https://github.com/nikhilagrima/claude-pet) | 15 | Cross-platform desktop mascot for Claude Code. Reacts to hook events, keeps local graph memory per project injected on SessionStart, promotes patterns into SKILL.md, watches GitHub activity. Python + PySide6, MIT |
 | [Cowork MCP](https://github.com/slashman413/cowork) | 12 | Self-hosted, local-first multi-agent task queue, web dashboard, and Streamable HTTP MCP hub (`/mcp`) for Claude Code, Codex, Gemini CLI, and Hermes with async task-ID resumption (`get_task`), rate-limit fallback chains, and isolated git worktrees (v1.0.5, MIT) |
 | [AICraft](https://github.com/Easlie114514/AICraft) | 12 | Desktop AI capability launcher for Windows with Anthropic SDK/Claude API compatibility. Manage LLM Skills, MCP tools, and memory like Minecraft mods. One-click DeepSeek setup, built-in MCP servers, portable exe. MIT. |
