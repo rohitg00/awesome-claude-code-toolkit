@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "allowonly": {
+      "type": "http",
+      "url": "https://www.allowonly.com/mcp",
+      "description": "Privacy gateway for scoped, OAuth-backed remote MCP access to connected apps (Gmail, Google Calendar, Google Drive, GitHub, Slack, Notion, and more) with field-level permissions and outbound privacy filtering. Uses OAuth 2.0 (PKCE S256 + RFC 7591 Dynamic Client Registration); client manifests at https://github.com/subhahu2/allowonly-plugin."
+    }
+  }
+}

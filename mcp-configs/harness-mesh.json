@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "harness-mesh": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "github:OnourImpram/harness-mesh#2bb13b5ee2353a2655240ae1c84a937b7ac5a249",
+        "serve"
+      ],
+      "description": "Local-first, zero-dependency stdio MCP mesh (harness-mesh v0.1.1, Apache-2.0, Node >=22) connecting Claude Code, Codex, and Antigravity over plain-Markdown task contracts, native inbox/spawn/queue/ide transports, Maker != Checker review guards, and zero-token OS fs.watch waits."
+    }
+  }
+}

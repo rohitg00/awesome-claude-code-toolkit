@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "quiet-file-team": {
+      "command": "uvx",
+      "args": ["quiet-file-team-mcp"],
+      "description": "Quiet File Team MCP (https://pandafederation.com/quiet-file-team-mcp/): six offline, read-only tools that explain, configure and check a Quiet File Team, a free Bash kit for several AI bots sharing one computer through files. Tools: explain_method, generate_team_config, generate_early_exit, validate_layout_manifest, draft_workflow, draft_owner_batch. MIT, no network calls, no API key. Requires uv and Python 3.11+."
+    }
+  }
+}

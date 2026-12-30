@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "clayton-secops": {
+      "type": "http",
+      "url": "https://claytoncyber.com/mcp/secops",
+      "description": "Free, zero-auth read-only remote Streamable HTTP MCP server by Clayton Cybersecurity for static SecOps and AI-safety auditing (prompt-injection and SKILL.md scanning, MCP config and OAuth/CIMD linting, secrets/PII hygiene, SQL/DMARC/email/URL triage, IOC defanging, MITRE ATT&CK, and CVSS v4 prioritization) with no API key or payload storage."
+    },
+    "clayton-devsecops": {
+      "type": "http",
+      "url": "https://claytoncyber.com/mcp/devsecops",
+      "description": "Free, zero-auth read-only remote Streamable HTTP MCP server by Clayton Cybersecurity for static DevSecOps and cloud infrastructure auditing (AWS/GCP/Azure IAM and network policies, Kubernetes/RBAC/Helm, Dockerfile/Compose, GitHub Actions/GitLab CI/OIDC trust, Terraform HCL, Postgres RLS, Envoy/Istio mesh, OpenAPI/GraphQL, and TLS/JWT/OIDC configs) with no API key or payload storage."
+    }
+  }
+}

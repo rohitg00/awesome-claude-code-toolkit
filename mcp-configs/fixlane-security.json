@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "fixlane-security": {
+      "type": "http",
+      "url": "https://fixlane.poparecon.com/mcp",
+      "description": "Public read-only MCP server (5 tools, zero auth) checking installed developer software and CVEs against reviewed, actively exploited security incidents with safe fix procedures."
+    }
+  }
+}

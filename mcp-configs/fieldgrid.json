@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "fieldgrid": {
+      "type": "http",
+      "url": "https://fg-api.viewcourier.com/mcp",
+      "description": "FieldGrid Web Data: 18 live read-only tools for Apple App Store, Google Play, Shopify stores and apps, Greenhouse/Lever/Ashby job boards, Y Combinator, Hacker News, Chrome Web Store, and Bluesky. No account or API key required (50 calls/day free)."
+    }
+  }
+}

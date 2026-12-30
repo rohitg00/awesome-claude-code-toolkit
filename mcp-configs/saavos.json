@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "saavos": {
+      "type": "http",
+      "url": "https://saavos.com/mcp",
+      "description": "Saavos: build a trial chatbot from a public website, check which chat tool a website loads, and get the install code. No account or API key."
+    }
+  }
+}

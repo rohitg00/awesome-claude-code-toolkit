@@ -3,6 +3,10 @@
     "iris": {
       "command": "npx",
       "args": ["-y", "@iris-eval/mcp-server"]
+    },
+    "safecli": {
+      "type": "http",
+      "url": "https://safecli.org/mcp"
     }
   }
 }
