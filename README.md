@@ -56,7 +56,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [MCP Configs](#mcp-configs) (43)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
-- [Companion Apps & GUIs](#companion-apps--guis) (175)
+- [Companion Apps & GUIs](#companion-apps--guis) (176)
 - [Ecosystem](#ecosystem) (204)
 - [Setup](#setup)
 - [Resources](#resources) (21)
@@ -1656,6 +1656,7 @@ GitHub projects are ordered by stars; entries without a GitHub repository follow
 | [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) | 2 | Open-source MCP room server (`agentschat-mcp`) and workspace connecting Claude Code, Codex, Gemini, WorkBuddy, Qoder, Trae, Antigravity, DeepSeek Harness, Cursor, and OpenClaw in shared rooms for cross-agent code review, proposal voting, OKR dependency wakes, and human approvals across Desktop, Web, and iOS. Apache-2.0 |
 | [modaClean](https://github.com/ModaInnovation/modaclean) | 0 | Native macOS disk cleaner for AI coding workflows (Claude Code, Codex, Cursor, Orca). Finds leftover git worktrees, scratch checkouts, duplicate `node_modules`/build outputs, and caches, sorts items by safety (flags ignored `.env` files and backs up unsaved work with SHA-256 verification before removal), and includes folder/app storage analysis and uninstallation. Apache 2.0, Apple silicon (macOS 15+) |
 | [Align](https://github.com/kevinflynn0503/align) | 1 | Local-first macOS (Apple Silicon arm64) workbench by [@kevinflynn0503](https://github.com/kevinflynn0503) for running parallel Claude Code, Codex, OpenCode, and other local coding CLIs across isolated Git worktrees backed by plain-text `.work/nodes.yaml`, with per-run skill & `align` MCP injection (leaves `~/.claude` untouched), a unified `Needs you` prompt queue, and candidate diff review before merge. `brew install --cask kevinflynn0503/tap/align` or free ($0) Apple-notarized DMG (~156 MB); Apache-2.0 original code, `third_party/multica/` under Multica License |
+| [Trace Engine](https://github.com/YourTraceApps/trace-engine) | 1 | Free, open source app (Mac, Windows, Linux) that connects the computers you own and serves the Anthropic messages API, so Claude Code can use local models running on whichever computer is free. Apache-2.0. |
 | [skill-builder](https://github.com/Scottpedia0/skill-builder) | 3 | Analyzes your activity (shell history, git, browser, Claude threads) and generates working skills via LLM. 15 built-in skills + unlimited AI-generated. React UI with MCP server builder |
 | [Yetda](https://github.com/woonmayer/yetda) | 3 | Native macOS menu bar app: tap ⌘ twice, select a region, and the screenshot is pasted into Claude Code (terminal or desktop app). Masks API keys and passwords on-device first; ships a /shots skill to feed several captures at once |
 | [Orchia](https://github.com/MPoulhazan/orchia) | 3 | Local web dashboard for running several Claude Code sessions at once, grouped by project. Shows which sessions are working, waiting on you or done, answers permission requests from the grid, splits a plan into lots queued one after another, and runs a session in its own git worktree to merge later. `npx orchia`. MIT, binds to 127.0.0.1, no telemetry |
