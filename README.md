@@ -46,7 +46,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Table of Contents
 
-- [Plugins](#plugins) (398 listed)
+- [Plugins](#plugins) (399 listed)
 - [Agents](#agents) (136 bundled)
 - [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (226 listed)
 - [Commands](#commands) (42)
@@ -68,7 +68,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Plugins
 
-The catalog lists 398 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
+The catalog lists 399 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
 
 ### Featured
 
@@ -353,6 +353,7 @@ GitHub projects are ordered by repository stars; bundled plugins and entries wit
 | [ReelKit Studio](https://github.com/thedestructorrrr/reelkit-studio) | Free, local editor for vertical videos (Reels, Shorts, TikTok): cuts silences, adds word-by-word captions with local Whisper (faster-whisper) in 3 styles, and applies timestamped edits by text or voice ("zoom in at 0:12"). Plugin with 16 MCP tools and a skill; every change shows live in a localhost panel. Uses your own Claude Code session, no API key. A one-line installer sets up Node 20+, FFmpeg and faster-whisper. MIT. Install: `/plugin marketplace add thedestructorrrr/reelkit-studio` then `/plugin install reelkit@reelkit` |
 | [ettle](https://github.com/darg-labs/ettle) | Robotics programme integration record kept in your git repo: requirements, interfaces between subsystems, hazards, calibrations, test evidence and go/no-go gates that can span projects. The plugin adds the `ettle mcp` server (read tools such as `gate_check` and `programme_status`, plus propose-only writes, including `propose_batch` for records Claude read with its other connectors) and an Agent Skill; every write is a proposal a person approves in a terminal. Needs the `ettle` CLI (Python) on PATH. MIT OR Apache-2.0. Install: `/plugin marketplace add darg-labs/ettle`, then `/plugin install ettle@ettle` |
 | [vehicle-imagery](https://github.com/vehicleimagery/vehicleimagery-plugin) | Car images for dealer websites, marketplaces and leasing platforms: finds a car by brand, model and year, lists its factory paint colors and camera views, and returns a link to the matching image. Four read-only MCP tools plus a skill, local Node.js server without dependencies. Needs an API key, which you get on request (commercial service). Plugin code MIT. Install: `/plugin marketplace add vehicleimagery/vehicleimagery-plugin`, then `/plugin install vehicle-imagery@vehicleimagery` |
+| [reel-review](https://github.com/Mitchell-Monte/reel-review) | Checks every frame of a Short, Reel or TikTok for flashes, stutters, blur and other glitches, then Claude looks at the flagged frames and says what is really wrong. Runs locally with ffmpeg. MIT. Install: `/plugin marketplace add Mitchell-Monte/reel-review`, then `/plugin install reel-review@mitchell-monte` |
 | [whats-open](https://github.com/FantasticSalad/whats-open) | One report of everything you left unfinished across all your repos, then a cleanup of the part that's safe once you say yes, checked afterwards so no work goes missing. MIT. Install: `/plugin marketplace add FantasticSalad/whats-open`, then `/plugin install whats-open@whats-open` |
 | [last-drinks](https://github.com/FantasticSalad/last-drinks) | Every Claude Code session ends landed or parked, with a short list of what needs you. MIT. Install: `/plugin marketplace add FantasticSalad/last-drinks`, then `/plugin install last-drinks@last-drinks` |
 | [doxblock](https://github.com/FantasticSalad/doxblock) | Refuses a push to a public GitHub repo when a commit carries your real email, your name, a private repo's name or a path off your own machine. MIT. Install: `/plugin marketplace add FantasticSalad/doxblock`, then `/plugin install doxblock@doxblock`. Start a new session and say `set up doxblock`: pushes aren't checked until you do |
