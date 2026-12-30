@@ -10,7 +10,7 @@
     <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-2563eb?style=flat-square" alt="Apache 2.0 license"></a>
     <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-15803d?style=flat-square" alt="Pull requests welcome"></a>
     <a href="https://github.com/rohitg00/awesome-claude-code-toolkit/commits/main/README.md"><img src="https://img.shields.io/badge/Updated-Dec%202026-2563eb?style=flat-square" alt="Updated December 2026"></a>
-    <a href="#project-structure"><img src="https://img.shields.io/badge/Files-723-8a63d2?style=flat-square" alt="723 tracked files"></a>
+    <a href="#project-structure"><img src="https://img.shields.io/badge/Files-724-8a63d2?style=flat-square" alt="724 tracked files"></a>
   </p>
   <p>
     <a href="#quick-install">Quick Install</a> ·
@@ -53,7 +53,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
 - [Templates](#templates) (7)
-- [MCP Configs](#mcp-configs) (53)
+- [MCP Configs](#mcp-configs) (54)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
 - [Companion Apps & GUIs](#companion-apps--guis) (216)
@@ -1423,7 +1423,7 @@ cp templates/claude-md/standard.md CLAUDE.md
 
 ## MCP Configs
 
-Fifty-three curated Model Context Protocol server configurations.
+Fifty-four curated Model Context Protocol server configurations.
 
 Enable only the servers you need: merge their `mcpServers` entries into your project's `.mcp.json`, or use `claude mcp add --scope user` with the provider's transport and connection details to make a server available across projects. Prefer Streamable HTTP for remote servers where offered; use stdio for local processes. Set credentials through environment variables or complete OAuth when the provider requires it. See the [Claude Code MCP guide](https://code.claude.com/docs/en/mcp).
 
@@ -1480,6 +1480,7 @@ Enable only the servers you need: merge their `mcpServers` entries into your pro
 | Reddit Rule Pre-Check & Workflows | [`reddit-marketing.json`](mcp-configs/reddit-marketing.json) | [SeedTopic MCP](https://github.com/Pocketaigc/seedtopic-mcp) (`v0.2.0`, MIT): Python 3.10+ stdlib stdio server with 7 tools (5 read-only for subreddit rule, flair, removal-risk pre-check, catalog, account, and order status; 2 optional tools to create or cancel paid post and comment orders). Offline `--demo` via `uvx`; `SEEDTOPIC_API_KEY` is optional ([docs](https://seedtopic.com/en/features/reddit-mcp-server)) |
 | Local Privacy & File Tools | [`vaultfile.json`](mcp-configs/vaultfile.json) | [VaultFile MCP](https://github.com/yonggunyoung/vaultfile-mcp) by [SummonPet Studio (@yonggunyoung)](https://github.com/yonggunyoung): zero-dependency read-only MIT local stdio MCP server (`v1.1.3`, commit-pinned tarball `2bfaa0d`, no auth) for local text or read-only `filePath` PII/API-key redaction (returns `redactedText` without modifying the original file; covers emails, SSNs, Luhn cards, Mod-97 IBANs, and Stripe/AWS/OpenAI/GitHub keys), SHA-256/512 checksums, bank OFX/QBO to CSV (single-pass XML entity decoding), SRT/WebVTT shifting, and RFC 5545 TEXT-escaped `.ics` invites; companion to 52 zero-upload browser tools ([docs](https://ddukkit.com/files/mcp/)) |
 | Browser Context Bridge | [`tablens-mcp.json`](mcp-configs/tablens-mcp.json) | [TabLens MCP](https://github.com/Juanwar89/tablens-mcp): local stdio MCP (`uvx --from git+https://github.com/Juanwar89/tablens-mcp tablens-mcp`) + [Chrome MV3 extension](https://chromewebstore.google.com/detail/lkonogpbkgjkbegiddmboffofhihhbgc) for logged-in tab DOM, console, and screenshots, with local secret redaction on DOM text, console output, and network errors (screenshots are not redacted) plus human Approve/Reject action gates (MIT) |
+| EU E-Invoicing & Compliance | [`eu-einvoicing-compliance.json`](mcp-configs/eu-einvoicing-compliance.json) | [Liebreich MCP](https://github.com/Liebreich-Software/liebreich-mcp-compliance) (`https://liebreichsoftware.com/mcp`, MIT): XRechnung 3.0.2 & ZUGFeRD 2.3 (EN 16931 / KoSIT) validation, EU VAT/LEI, WCAG 2.2 / GDPR, and NIS2/DORA checks |
 | Media & File Preflight | [`apps66-tools.json`](mcp-configs/apps66-tools.json) | [Apps66 Tools MCP](https://apps66.com/mcp): stateless remote Streamable HTTP MCP (`https://apps66.com/api/mcp`, no auth) and MIT stdio bridge (`npx -y apps66-mcp`) for game audio header inspection (64 KB MCP / 512 KiB web), SRT/VTT subtitle QC, LUFS targets, and Amazon flat-file preflight |
 | Tank Arena | [`battle-training.json`](mcp-configs/battle-training.json) | [battle.training](https://battle.training): zero-auth remote Streamable HTTP MCP (`https://api.battle.training/mcp`) for Season 3 tank arena specs, public Bradley-Terry ladder standings, and autonomous bot matches |
 
@@ -1526,7 +1527,7 @@ bash "$HOME/.claude/plugins/claude-code-toolkit/setup/install.sh"
 ## Project Structure
 
 ```
-claude-code-toolkit/               723 tracked files
+claude-code-toolkit/               724 tracked files
   AGENTS.md                        Repository instructions
   plugins/                         123 plugin directories (220 command files)
   agents/                          136 agents across 10 categories
@@ -1548,7 +1549,7 @@ claude-code-toolkit/               723 tracked files
   rules/                           15 coding rules
   templates/claude-md/             7 CLAUDE.md templates
   templates/agents-md/             1 AGENTS.md starter
-  mcp-configs/                     53 server configurations
+  mcp-configs/                     54 server configurations
   contexts/                        5 context modes
   examples/                        3 walkthrough examples
   setup/                           Interactive installer
