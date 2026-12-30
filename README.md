@@ -10,7 +10,7 @@
     <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-2563eb?style=flat-square" alt="Apache 2.0 license"></a>
     <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-15803d?style=flat-square" alt="Pull requests welcome"></a>
     <a href="https://github.com/rohitg00/awesome-claude-code-toolkit/commits/main/README.md"><img src="https://img.shields.io/badge/Updated-Dec%202026-2563eb?style=flat-square" alt="Updated December 2026"></a>
-    <a href="#project-structure"><img src="https://img.shields.io/badge/Files-728-8a63d2?style=flat-square" alt="728 tracked files"></a>
+    <a href="#project-structure"><img src="https://img.shields.io/badge/Files-729-8a63d2?style=flat-square" alt="729 tracked files"></a>
   </p>
   <p>
     <a href="#quick-install">Quick Install</a> ·
@@ -53,7 +53,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
 - [Templates](#templates) (7)
-- [MCP Configs](#mcp-configs) (58)
+- [MCP Configs](#mcp-configs) (59)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
 - [Companion Apps & GUIs](#companion-apps--guis) (216)
@@ -1423,7 +1423,7 @@ cp templates/claude-md/standard.md CLAUDE.md
 
 ## MCP Configs
 
-Fifty-eight curated Model Context Protocol server configurations.
+Fifty-nine curated Model Context Protocol server configurations.
 
 Enable only the servers you need: merge their `mcpServers` entries into your project's `.mcp.json`, or use `claude mcp add --scope user` with the provider's transport and connection details to make a server available across projects. Prefer Streamable HTTP for remote servers where offered; use stdio for local processes. Set credentials through environment variables or complete OAuth when the provider requires it. See the [Claude Code MCP guide](https://code.claude.com/docs/en/mcp).
 
@@ -1485,6 +1485,7 @@ Enable only the servers you need: merge their `mcpServers` entries into your pro
 | Model Pricing | [`quickrouter.json`](mcp-configs/quickrouter.json) | [QuickRouter MCP Server](https://github.com/YunSongMax/quickrouter-mcp-server) by YunSongMax — look up rates by billing group and estimate token costs over stdio |
 | AI API & Subscription Pricing | [`ai-pricing-mcp.json`](mcp-configs/ai-pricing-mcp.json) | [Suzhe AI Pricing MCP](https://github.com/suzhe-ai/ai-pricing-mcp): zero-auth read-only remote Streamable HTTP MCP (`https://suzhe.ai/mcp`, `v1.5.0`) and PyPI package (`suzhe-ai-pricing`, MIT/CC BY 4.0) comparing live LLM API token rates (including >272K context-cliff multipliers and Anthropic prompt-cache breakevens), subscription plans, and HTTP 400/429/529 error codes across OpenAI, Anthropic, Google, and DeepSeek |
 | Animated Explainer Video | [`animated-video.json`](mcp-configs/animated-video.json) | [SatuMotion](https://satumotion.com/mcp) ([repo](https://github.com/satuapps/satumotion-mcp)): hosted remote Streamable HTTP MCP (`https://satumotion.com/mcp`, 8 tools) for deterministic 2D, 2.5D, and 3D narrated explainer videos in 16:9 or 9:16 with asset/camera search, storyboard review, credit quoting, and MP4 export; Bearer API key (`SATUMOTION_API_KEY`, 1,000 free evaluation Credits after email verification) |
+| AI Visibility & SEO | [`nameio.json`](mcp-configs/nameio.json) | [NameIO](https://github.com/ludditenoti-maker/nameio-plugin): hosted OAuth 2.1 Streamable HTTP MCP (`https://app.getnameio.com/mcp`, 78 tools; 54 read-only or 78 with write access for saving drafts, keywords, tracking setup, reports, and removing saved items inside NameIO) for ChatGPT/Gemini/Google AI Overviews/Perplexity visibility, Google Search Console, GA4 revenue/lead impact, site crawls, and 32 AI readiness checks; free starter tier (1,000 credits + free GSC/GA4, [setup](https://getnameio.com/docs/mcp)) |
 | Media & File Preflight | [`apps66-tools.json`](mcp-configs/apps66-tools.json) | [Apps66 Tools MCP](https://apps66.com/mcp): stateless remote Streamable HTTP MCP (`https://apps66.com/api/mcp`, no auth) and MIT stdio bridge (`npx -y apps66-mcp`) for game audio header inspection (64 KB MCP / 512 KiB web), SRT/VTT subtitle QC, LUFS targets, and Amazon flat-file preflight |
 | Tank Arena | [`battle-training.json`](mcp-configs/battle-training.json) | [battle.training](https://battle.training): zero-auth remote Streamable HTTP MCP (`https://api.battle.training/mcp`) for Season 3 tank arena specs, public Bradley-Terry ladder standings, and autonomous bot matches |
 
@@ -1531,7 +1532,7 @@ bash "$HOME/.claude/plugins/claude-code-toolkit/setup/install.sh"
 ## Project Structure
 
 ```
-claude-code-toolkit/               728 tracked files
+claude-code-toolkit/               729 tracked files
   AGENTS.md                        Repository instructions
   plugins/                         123 plugin directories (220 command files)
   agents/                          136 agents across 10 categories
@@ -1553,7 +1554,7 @@ claude-code-toolkit/               728 tracked files
   rules/                           15 coding rules
   templates/claude-md/             7 CLAUDE.md templates
   templates/agents-md/             1 AGENTS.md starter
-  mcp-configs/                     58 server configurations
+  mcp-configs/                     59 server configurations
   contexts/                        5 context modes
   examples/                        3 walkthrough examples
   setup/                           Interactive installer
