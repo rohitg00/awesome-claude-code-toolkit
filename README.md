@@ -56,7 +56,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [MCP Configs](#mcp-configs) (43)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
-- [Companion Apps & GUIs](#companion-apps--guis) (215)
+- [Companion Apps & GUIs](#companion-apps--guis) (216)
 - [Ecosystem](#ecosystem) (204)
 - [Setup](#setup)
 - [Resources](#resources) (21)
@@ -1752,6 +1752,7 @@ GitHub projects are ordered by stars; entries without a GitHub repository follow
 | [Briareus](https://briareus.argonixy.com/) | — | Mac app that keeps several Claude accounts open side by side, each in its own window. Moves Claude Code sessions between accounts, stops a session from using quota on two accounts, ties a client's folders to one account, and makes a monthly report per client. macOS 12 or later. Closed source, 7-day trial, then $19 once |
 | [Jabi](https://jabi.app/guides/claude-code-screenshot) | — | Shows Claude Code's screenshots and designs on your phone, on your tablet or in the browser. You draw on them and talk, and Claude gets your marks, close-ups and notes back through a hosted MCP server with OAuth |
 | [VibeDeck](https://getvibedeck.com) | — | Elgato Stream Deck plugin for Claude Code, Codex, Cursor, OpenCode, Copilot CLI, and 11 more AI coding agents on macOS and Windows. Live session status keys, one-tap terminal focus, local permission approvals and question/plan answers via bundled Answer profiles or an on-screen card, local voice dictation, 5-hour/weekly quota and burn-rate tracking, plus WSL and SSH remote hosts. 44 actions, no plugin telemetry. Paid ($19 once for 2 computers, free 14-day trial without a card) |
+| [Folia for Mac](https://www.foliapad.com/) | — | Markdown editor by Maclean-D for working on `CLAUDE.md` and other project notes alongside a Claude chat via the Claude Agent ACP adapter. Paid, with a 3-day trial. |
 
 ---
 
