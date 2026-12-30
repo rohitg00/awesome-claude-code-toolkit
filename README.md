@@ -48,7 +48,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 - [Plugins](#plugins) (424 listed)
 - [Agents](#agents) (136 bundled)
-- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (233 listed)
+- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (234 listed)
 - [Commands](#commands) (42)
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
@@ -868,6 +868,7 @@ GitHub projects are ordered by repository stars; entries without a GitHub reposi
 | [oxid](https://github.com/ops0-ai/oxid) | `brew install ops0-ai/tap/oxid && git clone https://github.com/ops0-ai/oxid && mkdir -p ~/.claude/skills && cp -r oxid/integrations/claude-code/oxid ~/.claude/skills/` | Plan and apply Terraform and OpenTofu through oxid with per-resource locks, stale-plan refusal, run history with who and why, and SQL over state. Apache-2.0 |
 | [Blueprint](https://github.com/imbue-ai/blueprint) | `npx skills add imbue-ai/blueprint` | Planning copilot for coding agents — explores your codebase, asks clarifying questions with multiple-choice answers, then generates a structured markdown plan any agent can execute in one shot. Agent-agnostic: Claude Code, Codex CLI, Gemini CLI, and others via [skills.sh](https://skills.sh) |
 | [Emuly](https://github.com/codewarnab/emuly) | `npx skills add https://emuly.xyz --skill emuly-playbook` | Run and drive free cloud Android emulators in your own GitHub Codespaces: start phones, install APKs, tap, read the screen, take screenshots and stream video over an HTTP API and CLI. MIT |
+| [VibeFather](https://github.com/liyupi/vibefather) | `npx skills add https://vibefather.ai` | 1,100+ live-demo website templates, interactive UI components, 60fps motion effects, and 80 DESIGN.md systems with remote MCP (`https://mcp.vibefather.ai`), CLI, and shadcn/ui registry. MIT. [Website](https://vibefather.ai) |
 | [buyer-eval](https://github.com/salespeak-ai/buyer-eval-skill) | `git clone https://github.com/salespeak-ai/buyer-eval-skill ~/.claude/skills/buyer-eval-skill` | Structured, evidence-based B2B software vendor evaluation — researches your company, asks domain-expert questions, engages vendor AI agents via the Salespeak Frontdoor API, scores vendors across 7 dimensions with evidence transparency, produces comparative scorecards with demo prep questions |
 | [Karpathy Guidelines](https://github.com/swarmclawai/andrej-karpathy-skills) | `npx @swarmclawai/andrej-karpathy-skills --agent claude --dest .` | Karpathy-inspired coding-agent guidelines packaged for Claude Code, Codex, Cursor, Gemini CLI, OpenCode, OpenClaw, Windsurf, Aider, Copilot, and AGENTS.md-compatible agents |
 | [claude-code-eyes](https://github.com/fcavalcantirj/claude-code-eyes) | `git clone https://github.com/fcavalcantirj/claude-code-eyes ~/.claude/skills/claude-code-eyes` | Give Claude Code eyes — look at real hardware, displays, and wiring through a camera (Android IP Webcam, Pi cam, or any snapshot URL) to visually verify a rendered panel or check wiring before power-on. Catches bugs that live on the glass, not in the logs. ~100 lines of bash, MIT, one-command setup. |
