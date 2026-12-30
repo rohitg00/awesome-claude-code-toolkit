@@ -56,7 +56,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [MCP Configs](#mcp-configs) (43)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
-- [Companion Apps & GUIs](#companion-apps--guis) (198)
+- [Companion Apps & GUIs](#companion-apps--guis) (199)
 - [Ecosystem](#ecosystem) (204)
 - [Setup](#setup)
 - [Resources](#resources) (21)
@@ -1719,6 +1719,7 @@ GitHub projects are ordered by stars; entries without a GitHub repository follow
 | [PasteFlow](https://github.com/benceabel69/pasteflow) | 0 | Clipboard and screenshot history for macOS, with a Windows beta. Find an earlier screenshot by the words in it, draw on it, and paste it into the terminal as a file path, which Claude Code shows as `[Image #1]`. Its plugin opens your newest screenshot when you ask for it: `/plugin install pasteflow --marketplace benceabel69/pasteflow`. App free and closed source, plugin MIT |
 | [Gitika](https://github.com/pantafive/gitika) | 0 | macOS menu bar app that wakes idle Claude Code and Codex sessions on reviews, comments and failed checks of the GitHub pull requests they work on, through an MCP server and hooks. Also shows the GitHub and GitLab notifications that need you. MIT |
 | [zhann](https://github.com/oguzhan-yildirim/zhann) | 0 | Visual multi-agent workflow canvas, MCP conductor, and compiler for Claude Code (plus Codex, Cursor, Antigravity, and Gemini CLI). Models permission bubbles, zero-context blind judge panels, hard pass/fail score gates with plateau/regression rollback, human checkpoints, 7 built-in templates, and shareable `#flow` URLs. Interactive browser playground, 217 passing tests, zero telemetry, MIT. Run with `npx -y zhann studio` |
+| [ContextGuard](https://github.com/kestrellabs-eu/contextguard) | 0 | VS Code, Cursor, and Windsurf extension with local-only analysis and zero telemetry: free live status-bar token counting and one-click `.claudeignore`/`.cursorignore` generation, plus workspace context bloat mapping, git-diff cost estimation, and `mcp.json`/secret linting with a one-time Pro license (Pro activation requires an online Polar license check). MIT-licensed, also published on [Open VSX](https://open-vsx.org/extension/kestrel-labs/contextguard) |
 | [ctrl](https://ctrl.bulletproof.sh) | — | Pixel-art office that visualizes AI coding agents (Claude Code, Codex, Gemini) working in real time. Standalone web app + daemon, relay sharing for remote access, multi-agent support |
 | [Onepilot](https://onepilotapp.com) | — | iOS app for running Claude Code, Codex, and other coding agents on remote servers via SSH from your phone. Full terminal emulator with SwiftTerm, agent session management, mobile access to dev machines |
 | [Valo](https://getvalo.dev) | — | Desktop workspace for Claude Code, Codex, Gemini, Cursor and GLM on Windows/macOS/Linux. Encrypted vault the agent uses without seeing keys, per-tool permissions and Guards, cross-chat orchestration, ValoLink across machines, phone access via Telegram. Closed source, free plan |
