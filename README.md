@@ -46,7 +46,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Table of Contents
 
-- [Plugins](#plugins) (370 listed)
+- [Plugins](#plugins) (371 listed)
 - [Agents](#agents) (136 bundled)
 - [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (226 listed)
 - [Commands](#commands) (42)
@@ -68,7 +68,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Plugins
 
-The catalog lists 370 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
+The catalog lists 371 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
 
 ### Featured
 
@@ -175,6 +175,7 @@ GitHub projects are ordered by repository stars; bundled plugins and entries wit
 | [claude-channel-instagram](https://github.com/riasistemas/claude-channel-instagram) | Instagram Graph API bridge for Claude Code -- comments, DMs, comment-to-DM bootstrap, audio transcription, pluggable extensions system. Official Meta API (no scraping). Apache-2.0, by RIA Systems (verified Meta Tech Provider). Landing: [claude-plugins.riasistemas.com.br/instagram](https://claude-plugins.riasistemas.com.br/instagram). Install: `/plugin marketplace add riasistemas/claude-plugins` then `/plugin install instagram@riasistemas` |
 | [deadweight](https://github.com/msertdev/deadweight) | Measures what your Claude Code setup adds to every request before you type, from your own session transcripts, and attributes it to each plugin, skill, MCP server and hook. `fix` disables unused plugins and hides unused skills, `scope` keeps plugins and skills used in only a few projects on just there (MCP servers it only advises on); backed up and undoable. Single Rust binary, no network. `cargo install deadweight` |
 | [pulser](https://github.com/whynowlab/pulser) | Diagnostic CLI for Claude Code SKILL.md files — scans 8 rules, auto-classifies, prescribes fixes with templates, --fix with rollback |
+| [LumioAgentSpec](https://github.com/LumioGames/LumioAgentSpec) | Spec-driven multi-agent project governance plugin that stores project rules, append-only ADRs, plans, and task cards in `.spec/` so context persists across Claude Code, Codex, Cursor, Copilot, and OpenCode. Ships 6 methodology skills, a read-only `reviewer` subagent, `/lumio:init` & `/lumio:lint` commands, `SessionStart`/`PreToolUse` hooks (`inject-rules` and `guard-commit`/`spec-lint`), and deterministic `closeout-gate` diff tiering. Node >=20, zero runtime dependencies, MIT. Install: `claude plugin marketplace add LumioGames/LumioAgentSpec && claude plugin install lumio@lumioagentspec` (or `npx plugins add LumioGames/LumioAgentSpec`). |
 | [simmer](https://github.com/2389-research/simmer) | Iterative artifact refinement using judge subagents that score against user-defined criteria across multiple rounds |
 | [ejentum-mcp](https://github.com/ejentum/ejentum-mcp) | Reasoning Harness for agentic AI: 4 MCP tools (reasoning, code, anti-deception, memory) over 679 engineered cognitive operations. Each call returns a structured scaffold the calling LLM ingests before its first token. Catches sycophancy, hallucination, and reasoning decay before they emerge. Companion `skills/` directory ships SKILL.md files for autonomous routing in Claude Code. MIT, free tier 100 calls. |
 | [fractal](https://github.com/rmolines/fractal) | Recursive project management plugin. Decomposes any goal into verifiable predicates, works on the riskiest unknown first. Features `/fractal:run` (idempotent state machine), `/fractal:init`, `/fractal:patch`, dry run mode, and incremental decomposition with re-evaluation. |
