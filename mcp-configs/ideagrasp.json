@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "idea-grasp": {
+      "type": "http",
+      "url": "https://app.ideagrasp.io/mcp",
+      "description": "Official Idea Grasp hosted Streamable HTTP MCP server (OAuth 2.1 + PKCE, or Bearer IDEAGRASP_API_KEY; also available over stdio via npx -y ideagrasp-mcp, uvx ideagrasp-mcp, or Docker ideagrasp/ideagrasp-mcp) with 83 AI video (Kling 4.5, Seedance 2.6, Google Veo 3.1), 8K/transparent image (Nano Banana 3, GPT Image 2), ElevenLabs v4 voiceover & cloning, music (Lyria 3.5, Mureka v9.5), FFmpeg editing/captions, and Tripo3D/Meshy .GLB 3D tools. Read-only list_models and estimate_generation cost 0 credits; pay-as-you-go with up to 100 free starter credits and automatic credit refunds on failed renders. Setup: https://ideagrasp.io/connect"
+    }
+  }
+}

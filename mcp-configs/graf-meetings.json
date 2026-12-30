@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "graf": {
+      "type": "http",
+      "url": "https://rec.2brain.pro/mcp",
+      "description": "Official read-only OAuth 2.1 remote MCP server for GRAF meeting summaries, action items, speaker-attributed transcripts, and cross-meeting search. Authenticate via browser OAuth (PKCE + DCR, no API keys). Official MCP Registry: pro.2brain.rec/graf. Docs: https://rec.2brain.pro/help/mcp"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "ygift": {
+      "type": "http",
+      "url": "https://ygift.app/mcp",
+      "description": "Public read-only MCP server (16 tools, zero auth) for Telegram collectible gift prices in Stars, TON & USD, trait rarity, floor history, sales, market movers, and cheapest live listings."
+    }
+  }
+}

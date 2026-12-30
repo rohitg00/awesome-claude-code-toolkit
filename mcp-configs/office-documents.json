@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "officeapi": {
+      "command": "officeapi",
+      "args": [
+        "mcp"
+      ],
+      "env": {
+        "OFFICEAPI_API_KEY": "${OFFICEAPI_API_KEY}"
+      }
+    }
+  }
+}

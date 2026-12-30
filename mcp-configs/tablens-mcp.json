@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "tablens": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "git+https://github.com/Juanwar89/tablens-mcp",
+        "tablens-mcp"
+      ],
+      "env": {
+        "TABLENS_HOST": "127.0.0.1",
+        "TABLENS_PORT": "${TABLENS_PORT:-38471}",
+        "TABLENS_TOKEN": "${TABLENS_TOKEN}"
+      },
+      "description": "Opt-in Chrome MV3 + zero-dependency Python stdio MCP bridge to inspect already-logged-in Chrome tabs with local secret redaction on DOM/console text and human Approve/Reject gates for clicks and fills. Export TABLENS_TOKEN from the Chrome extension popup (and set TABLENS_PORT per concurrent session if needed)."
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "mirtung-b2b-intel": {
+      "command": "npx",
+      "args": ["-y", "mirtung-b2b-intel-mcp"],
+      "env": {
+        "APIFY_TOKEN": "${APIFY_TOKEN}"
+      },
+      "description": "Mirtung Labs B2B Intelligence MCP (MIT): EU TED & UK public procurement tenders, US SEC EDGAR (10-K, 8-K, Form 4, 13F, startup Form D), OpenAlex/arXiv/PubMed academic RAG, and Yahoo Finance via 256MB pure-HTTP Apify Actors."
+    }
+  }
+}

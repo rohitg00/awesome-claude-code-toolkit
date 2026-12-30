@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "eventtia": {
+      "type": "http",
+      "url": "https://connect-mcp.eventtia.com/mcp",
+      "description": "Official hosted Eventtia MCP server (51 tools) to manage events, attendees, registrations, agendas, check-ins and payments on Eventtia from Claude Code or another MCP client. OAuth 2.1 sign-in in the browser with dynamic client registration; an Eventtia account is required. Docs: https://www.eventtia.com/mcp-server/"
+    }
+  }
+}

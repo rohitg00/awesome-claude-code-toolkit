@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "12happy": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "12happy-mcp"
+      ],
+      "env": {
+        "TWELVEHAPPY_API_KEY": "${TWELVEHAPPY_API_KEY}"
+      },
+      "description": "12happy uptime monitoring: list monitors and incidents, read uptime and response times, add or pause monitors and, on paid plans, start a maintenance window for a deploy. Needs a 12happy API key; a read-only key can't change anything."
+    }
+  }
+}
