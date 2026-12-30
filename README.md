@@ -10,7 +10,7 @@
     <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-2563eb?style=flat-square" alt="Apache 2.0 license"></a>
     <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-15803d?style=flat-square" alt="Pull requests welcome"></a>
     <a href="https://github.com/rohitg00/awesome-claude-code-toolkit/commits/main/README.md"><img src="https://img.shields.io/badge/Updated-Dec%202026-2563eb?style=flat-square" alt="Updated December 2026"></a>
-    <a href="#project-structure"><img src="https://img.shields.io/badge/Files-753-8a63d2?style=flat-square" alt="753 tracked files"></a>
+    <a href="#project-structure"><img src="https://img.shields.io/badge/Files-754-8a63d2?style=flat-square" alt="754 tracked files"></a>
   </p>
   <p>
     <a href="#quick-install">Quick Install</a> ·
@@ -53,7 +53,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
 - [Templates](#templates) (7)
-- [MCP Configs](#mcp-configs) (83)
+- [MCP Configs](#mcp-configs) (84)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
 - [Companion Apps & GUIs](#companion-apps--guis) (216)
@@ -1423,7 +1423,7 @@ cp templates/claude-md/standard.md CLAUDE.md
 
 ## MCP Configs
 
-Eighty-three curated Model Context Protocol server configurations.
+Eighty-four curated Model Context Protocol server configurations.
 
 Enable only the servers you need: merge their `mcpServers` entries into your project's `.mcp.json`, or use `claude mcp add --scope user` with the provider's transport and connection details to make a server available across projects. Prefer Streamable HTTP for remote servers where offered; use stdio for local processes. Set credentials through environment variables or complete OAuth when the provider requires it. See the [Claude Code MCP guide](https://code.claude.com/docs/en/mcp).
 
@@ -1512,6 +1512,7 @@ Enable only the servers you need: merge their `mcpServers` entries into your pro
 | Tank Arena | [`battle-training.json`](mcp-configs/battle-training.json) | [battle.training](https://battle.training): zero-auth remote Streamable HTTP MCP (`https://api.battle.training/mcp`) for Season 3 tank arena specs, public Bradley-Terry ladder standings, and autonomous bot matches |
 | Video Clipping | [`video-clipping.json`](mcp-configs/video-clipping.json) | [Marly Studio](https://marly.studio/): hosted Streamable HTTP MCP (`https://marly.studio/api/mcp`, scoped bearer token from [settings](https://marly.studio/settings)) with 10 tools and 2 resources to clip Twitch/Kick VODs and uploaded videos into captioned 9:16 vertical MP4s at source FPS up to 60 (3h/week free with Google; [server card](https://marly.studio/.well-known/mcp/server-card.json)) |
 | Video & Image Generation | [`magic-hour.json`](mcp-configs/magic-hour.json) | [Magic Hour](https://magichour.ai/mcp) hosted Streamable HTTP MCP (`https://mcp.magichour.ai/`): image-to-video, face swap, lip sync, video translation, image editing, voice and music; OAuth sign-in, uses Magic Hour credits ([docs](https://docs.magichour.ai/integration/model-context-protocol)) |
+| Wikipedia Knowledge & Grounding | [`wikivectors.json`](mcp-configs/wikivectors.json) | [WikiVectors](https://wikivectors.com/docs/mcp): hourly-fresh English Wikipedia search, cited short answers, pages, infobox facts, and tables with CC BY-SA 4.0 revision permalinks via Streamable HTTP (`https://wikivectors.com/mcp/connect`, OAuth 2.1, 1,000 free calls/month) |
 
 For a post-deploy check with SafeCLI, substitute your public hostname and actual deployment time in this prompt.
 
@@ -1560,7 +1561,7 @@ bash "$HOME/.claude/plugins/claude-code-toolkit/setup/install.sh"
 ## Project Structure
 
 ```
-claude-code-toolkit/               753 tracked files
+claude-code-toolkit/               754 tracked files
   AGENTS.md                        Repository instructions
   plugins/                         123 plugin directories (220 command files)
   agents/                          136 agents across 10 categories
@@ -1582,7 +1583,7 @@ claude-code-toolkit/               753 tracked files
   rules/                           15 coding rules
   templates/claude-md/             7 CLAUDE.md templates
   templates/agents-md/             1 AGENTS.md starter
-  mcp-configs/                     83 server configurations
+  mcp-configs/                     84 server configurations
   contexts/                        5 context modes
   examples/                        3 walkthrough examples
   setup/                           Interactive installer
