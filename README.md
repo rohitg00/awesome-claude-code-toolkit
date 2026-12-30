@@ -56,7 +56,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [MCP Configs](#mcp-configs) (43)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
-- [Companion Apps & GUIs](#companion-apps--guis) (208)
+- [Companion Apps & GUIs](#companion-apps--guis) (209)
 - [Ecosystem](#ecosystem) (204)
 - [Setup](#setup)
 - [Resources](#resources) (21)
@@ -1745,6 +1745,7 @@ GitHub projects are ordered by stars; entries without a GitHub repository follow
 | [AgentGrid](https://agentgrid.sh) | — | Infinite zoomable canvas desktop app (Electron, macOS/Linux/Windows) for orchestrating multiple Claude Code agents in parallel. A master orchestrator pane spawns role-based workers (builder, QA, reviewer) over an MCP tool surface, each in its own git worktree. Integrated terminals and Playwright-driven browser panes live on the same canvas. Also runs the OpenAI Codex SDK. Free tier available |
 | [Shabash](https://shabash.tech) | — | Free Mac app that lists every Claude Code, Codex and Cursor session, waiting ones first, and gives each agent your team's standards. |
 | [Kanban Pro](https://goodguyapps.com/) | — | Free, closed-source, local-first Markdown project manager for macOS, Windows and Linux. Every ticket is a Markdown file; per-ticket terminals run Claude Code, Codex and other agent CLIs, columns can hand a card to an agent and move it on when the agent finishes (Plan → Build → Review), and a bundled `kp` CLI and MCP server work the same board. No account |
+| [Tenslo Code](https://tenslo.com/code) | — | Desktop app for macOS, Windows and Linux that runs Claude Code, Codex and other coding agents side by side, each in its own git worktree, and shows which one needs an answer. Free, closed source, no account |
 
 ---
 
