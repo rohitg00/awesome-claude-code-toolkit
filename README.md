@@ -10,7 +10,7 @@
     <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-2563eb?style=flat-square" alt="Apache 2.0 license"></a>
     <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-15803d?style=flat-square" alt="Pull requests welcome"></a>
     <a href="https://github.com/rohitg00/awesome-claude-code-toolkit/commits/main/README.md"><img src="https://img.shields.io/badge/Updated-Dec%202026-2563eb?style=flat-square" alt="Updated December 2026"></a>
-    <a href="#project-structure"><img src="https://img.shields.io/badge/Files-761-8a63d2?style=flat-square" alt="761 tracked files"></a>
+    <a href="#project-structure"><img src="https://img.shields.io/badge/Files-762-8a63d2?style=flat-square" alt="762 tracked files"></a>
   </p>
   <p>
     <a href="#quick-install">Quick Install</a> ·
@@ -53,7 +53,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
 - [Templates](#templates) (7)
-- [MCP Configs](#mcp-configs) (91)
+- [MCP Configs](#mcp-configs) (92)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
 - [Companion Apps & GUIs](#companion-apps--guis) (218)
@@ -1529,6 +1529,7 @@ Enable only the servers you need: merge their `mcpServers` entries into your pro
 | Social Media Data | [`social-media-data.json`](mcp-configs/social-media-data.json) | [SocialScrape](https://socialscrape.dev) hosted MCP (`https://api.socialscrape.dev/mcp`): profiles, posts, comments, search, ad libraries and transcripts from 29 social platforms; OAuth or API key, 100 free credits, then paid |
 | CI Runs & Logs | [`zipline.json`](mcp-configs/zipline.json) | [Zipline](https://zipline.fast/docs/mcp) hosted MCP (`https://zipline.fast/mcp`): list GitHub Actions runs on Zipline's runners, read job logs, rerun jobs, cancel runs and check costs (OAuth through GitHub, account required, closed source) |
 | Job search | [`freshremoteroles.json`](mcp-configs/freshremoteroles.json) | [FreshRemoteRoles](https://freshremoteroles.com/developers/mcp#connect): Jobs checked for fully remote work, directly from company career pages |
+| B2B Lead & ATS Enrichment | [`biomee-b2b-data.json`](mcp-configs/biomee-b2b-data.json) | [Biomee B2B Data MCP](https://github.com/biome-venture/apify-b2b-workflows) (Official MCP Registry `io.github.biome-venture/apify-b2b-workflows`): zero-dep stdio bridge (`npx -y github:biome-venture/apify-b2b-workflows`) and hosted Apify MCP for B2B website contact/email scraping, live DNS MX/SPF/DMARC checks, 40+ tech stack signals, and Greenhouse/Lever/Ashby/SmartRecruiters job extraction (`APIFY_TOKEN`, $5/mo free Apify tier; dead/404 domains cost $0) |
 
 For a post-deploy check with SafeCLI, substitute your public hostname and actual deployment time in this prompt.
 
@@ -1577,7 +1578,7 @@ bash "$HOME/.claude/plugins/claude-code-toolkit/setup/install.sh"
 ## Project Structure
 
 ```
-claude-code-toolkit/               761 tracked files
+claude-code-toolkit/               762 tracked files
   AGENTS.md                        Repository instructions
   plugins/                         123 plugin directories (220 command files)
   agents/                          136 agents across 10 categories
@@ -1599,7 +1600,7 @@ claude-code-toolkit/               761 tracked files
   rules/                           15 coding rules
   templates/claude-md/             7 CLAUDE.md templates
   templates/agents-md/             1 AGENTS.md starter
-  mcp-configs/                     91 server configurations
+  mcp-configs/                     92 server configurations
   contexts/                        5 context modes
   examples/                        3 walkthrough examples
   setup/                           Interactive installer
