@@ -46,7 +46,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Table of Contents
 
-- [Plugins](#plugins) (393 listed)
+- [Plugins](#plugins) (394 listed)
 - [Agents](#agents) (136 bundled)
 - [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (226 listed)
 - [Commands](#commands) (42)
@@ -68,7 +68,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Plugins
 
-The catalog lists 393 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
+The catalog lists 394 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
 
 ### Featured
 
@@ -278,6 +278,7 @@ GitHub projects are ordered by repository stars; bundled plugins and entries wit
 | [hivemind](https://github.com/TheSaltisHere/Hivemind) | Mod for the Claude desktop app: a side panel shows running agents, context, cost, usage limits and permissions, 16 light and dark chat styles, and a pixel pet acts out what Claude is doing. MIT. Install: `claude plugin install hivemind --marketplace TheSaltisHere/Hivemind` |
 | [framotion](https://github.com/samiarif02/framotion) | Checks a finished video before it is posted: frozen or black picture, dangerous flashing, weak opening, loudness, silence and size. Says what fails, at which second and how to cure it. Runs on your computer with ffmpeg, no key. Install: `/plugin install framotion --marketplace samiarif02/framotion` |
 | [secrets-mcp](https://github.com/FernandoCelmer/secrets-mcp) | Plugin with three skills (use, add, audit) for the secrets-mcp server: commands run with OS keychain secrets and the output is redacted. Install the Python package first. By [@FernandoCelmer](https://github.com/FernandoCelmer). |
+| [rankcli](https://github.com/integrallis/rankcli) | Technical SEO and AI-search audits for Claude Code: skills (seo-audit, seo-ci-gate, AI crawler checks) plus a local MCP server running 280+ checks on a URL or build folder, with a CI gate that fails on SEO regressions |
 | [my-poor-ai](https://github.com/hicucu/my-poor-ai) | Engineering discipline for AI coding agents — 19 skills (TDD, systematic debugging, brainstorming, plan review), 24 single-responsibility subagents, and 12 slash commands wired by an orchestrator that routes every request through DEBUG/SIMPLE/FULL pipelines and refuses to report "done" without proof. CI-validated agent contracts, adversarially pressure-tested skills. MIT. |
 | [Skillpack Forge](https://github.com/guorunjie/skillpack-forge) | Zero-dependency CLI that compiles one `skillpack.yaml` into AGENTS.md, CLAUDE.md, Claude/Codex Skills, Cursor rules, GitHub Copilot instructions, MCP resources, and MCPB bundles. Keeps AI coding-agent context synchronized across tools. |
 | [krittika](https://github.com/somuai/krittika) | Proof-driven anti-slop PR harness with AST gates, git-worktree Red-on-Base -> Green-on-Patch proofs, and multi-harness skills |
