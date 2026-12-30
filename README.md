@@ -48,7 +48,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 - [Plugins](#plugins) (424 listed)
 - [Agents](#agents) (136 bundled)
-- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (239 listed)
+- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (240 listed)
 - [Commands](#commands) (42)
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
@@ -910,6 +910,7 @@ GitHub projects are ordered by repository stars; entries without a GitHub reposi
 | [dopedesign](https://github.com/cheesesocrates/dopedesign) | `npx skills add cheesesocrates/dopedesign` | Designs and builds a website from a one-line brief: notes for 17 site types, a bank of layouts, palettes, type and motion, and a phone and desktop self-check. MIT |
 | [rotoscoper](https://github.com/DainoJung/rotoscoper) | `npx skills add DainoJung/rotoscoper` | Rebuild a website from its URL, then measure layout, scroll, hover and intro timing against the original and fix what differs. MIT |
 | [DESIGN:OS SVG Animation](https://github.com/jangtrinh/design-os-svg-animation) | `/plugin marketplace add jangtrinh/design-os-svg-animation` then `/plugin install design-os-svg-animation@design-os-svg-animation` | Deterministic vector animation for AI agents: turns line art into animated SVG and exports 1080p 60 fps video. Free, source-available under PolyForm Shield 1.0.0. |
+| [igotchu](https://github.com/abhijeeth12/igotchu) | `npx skills add abhijeeth12/igotchu --all` | Evidence-gated security, technical SEO/GEO, and production-readiness audit skill across 12 domains (218 checks, local RAG, pre-audit research, blind verification, SARIF 2.1.0). MIT. [Docs](https://abhijeeth12.github.io/igotchu/) |
 | [Obsidian Theme Designer](https://github.com/XiangyuSu611/obsidian-theme-designer) | `git clone https://github.com/XiangyuSu611/obsidian-theme-designer ~/.claude/skills/obsidian-theme-designer` | Design Obsidian themes visually in the browser — style direction, color palette, font showcase, dual light/dark mode preview, and automated font installation. No CSS knowledge needed |
 | [delta-engage](https://github.com/newan2001/delta-engage) | `git clone --depth 1 https://github.com/newan2001/delta-engage.git ~/.claude/skills/delta-engage && cd ~/.claude/skills/delta-engage && ./setup` | Finds demand-side engagement opportunities on Reddit & LinkedIn (buyers, not competitors), classifies intent (buyer/peer/KOL), drafts a comment per post in your voice, and delivers a twice-weekly digest. Cookieless, BYOK. |
 | [rtlify-ai](https://github.com/idanlevi1/rtlify) | `npx rtlify-ai init` | RTL (Right-to-Left) architecture rules for AI coding agents. Teaches logical CSS properties, Tailwind logical classes, bidi text, icon flipping, React Native RTL APIs. Works with Claude Code, Cursor, Copilot, Windsurf, Cline, Gemini CLI, Codex CLI. Zero dependencies. `npx rtlify-ai check` audits violations |
