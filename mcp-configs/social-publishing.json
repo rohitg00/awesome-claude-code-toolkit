@@ -27,6 +27,10 @@
         "SONGGUO_TOKEN": "${SONGGUO_TOKEN}"
       },
       "description": "Songguo Board (https://songguo.lzkz.top/agents) local stdio MCP server: offline WeChat Official Account Markdown formatting (14 themes) and multi-platform copy validation work with zero login; setting SONGGUO_TOKEN unlocks remote analytics and draft-only syndication (never auto-publishes)."
+    },
+    "publora": {
+      "type": "http",
+      "url": "https://mcp.publora.com/mcp"
     }
   }
 }
