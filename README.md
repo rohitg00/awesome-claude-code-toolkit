@@ -46,7 +46,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Table of Contents
 
-- [Plugins](#plugins) (382 listed)
+- [Plugins](#plugins) (383 listed)
 - [Agents](#agents) (136 bundled)
 - [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (226 listed)
 - [Commands](#commands) (42)
@@ -68,7 +68,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Plugins
 
-The catalog lists 382 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
+The catalog lists 383 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
 
 ### Featured
 
@@ -211,6 +211,7 @@ GitHub projects are ordered by repository stars; bundled plugins and entries wit
 | [debian-packaging-agent-skill](https://github.com/cosgroveb/debian-packaging-agent-skill) | Debian packaging skill covering debhelper, debian/rules, package metadata, lintian, and multi-binary packages for Ruby (gem2deb), Python (pybuild), Rust (debcargo), and Go (dh-golang). Loads language-specific reference docs on demand. Apache 2.0 |
 | [oncebitten](https://github.com/bcmyguest/oncebitten) | Tell Claude once which command you don't want run and what to use instead, and a hook stops it the next time. Shows you what a rule catches and misses before you turn it on. Early days, and not a sandbox. Rust, Apache-2.0. Install: `/plugin marketplace add bcmyguest/oncebitten`, then `/plugin install oncebitten@oncebitten` |
 | [fusen](https://github.com/souvikinator/fusen) | Agent-agnostic, collaborative comment layer on top of artifacts and HTML reports. Your team comments on the page with you, you ask, and the same Claude Code session fixes the file and replies. Install: `/plugin install fusen --marketplace souvikinator/fusen`, plus the fusen program itself (macOS, Linux). MIT. By souvikinator |
+| [keelboard](https://github.com/innovestrum/keelboard) | A small board on your own computer where your AI agents ask and you decide. The questions of all your Claude Code sessions wait on one local page; answer there or in the chat, the first answer counts, and the agent goes on. Hooks, a local stdio MCP server and two skills; at the first start it downloads its program, 5 to 8 MB, from its GitHub release. No account. macOS and Linux, MIT |
 | [getburnd](https://github.com/garvitsurana271/burnd) | Local-first cost-control CLI for Claude Code. Reads `~/.claude/projects/*.jsonl`, identifies 8 leak patterns (verbose context, tool loops, large file re-reads), prints savings estimates, generates a shareable report URL. MIT, zero telemetry. |
 | [idle-timing](https://github.com/clankercode/claude-inject-idle-time) | Injects hidden timing context (local time with UTC offset, idle seconds since last reply, previous-turn duration) into every user prompt so the model knows how long the conversation has been paused. Ships a statusline fragment for a live elapsed-time readout and a visible `[after Xm Ys]` note when you return from >10s idle. 57 tests, dual Unlicense/CC0. |
 | [leapfrog-mcp](https://github.com/anthonybono21-cloud/leapfrog) | Multi-session browser MCP server -- 15 parallel isolated Chromium sessions so multiple Claude Code terminals can browse simultaneously. 37 tools for navigation, extraction, interaction, network interception, and session profiles. 797 tests. Install: `npx -y leapfrog-mcp` |
