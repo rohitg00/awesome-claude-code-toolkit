@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "freshremoteroles": {
+      "type": "http",
+      "url": "https://freshremoteroles.com/mcp"
+    }
+  }
+}
