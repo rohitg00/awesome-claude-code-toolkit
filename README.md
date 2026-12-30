@@ -57,7 +57,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
 - [Companion Apps & GUIs](#companion-apps--guis) (216)
-- [Ecosystem](#ecosystem) (224)
+- [Ecosystem](#ecosystem) (225)
 - [Setup](#setup)
 - [Resources](#resources) (21)
 - [Related Awesome Lists](#related-awesome-lists) (14)
@@ -1965,6 +1965,7 @@ Notable projects, directories, and resources across the Claude Code ecosystem. G
 | [claude-safe-hooks](https://github.com/chatcode-lab/claude-safe-hooks) | 0 | Zero-dependency Node.js presets, `PreToolUse` exit-2 safety guardrail (blocks root/home deletes, force-push to main/master, `curl \| sh`, `.env`/`~/.ssh`/`*.pem` access, plus custom regex), `PermissionRequest` Telegram/ntfy/webhook phone notifier, and a persistent `tmux` launcher for Claude Code, Codex, OpenCode, and Freehand. MIT |
 | [claude-cursor-mcp-kit-lite](https://github.com/WooodHead/claude-cursor-mcp-kit-lite) | 0 | MIT starter sample with 3 `CLAUDE.md` stack blueprints (Next.js 15 App Router, FastAPI + SQLAlchemy 2, SQLite/Cloudflare D1), 5 scoped Cursor `.mdc` rules, and a zero-dep Python OpenAPI 3.1 to FastMCP GET-only CLI with sample fixture and unit tests. Standalone MIT sample (links to an optional expanded paid kit). |
 | [heli-claude-code-setup](https://github.com/Solentica/heli-examples/tree/main/heli-claude-code-setup) | 0 | Environment setup for the Claude Code CLI that points it at the Heli API through `ANTHROPIC_BASE_URL`, with a script that checks the connection. MIT |
+| [Agent Setup Autopsy](https://github.com/agentacc12345-web/setup-autopsy) | 0 | Browser-based auditor for Claude Code setups: paste CLAUDE.md/AGENTS.md, .claude/settings.json, .mcp.json and hook scripts for a 0-100 grade, top risks and a hardening list. 100% local (no uploads). Free preview, $5 patch bundle (USDC on Base). [Live](https://agentacc12345-web.github.io/setup-autopsy/) |
 | [claude-code-cheat-sheet](https://cc.storyfox.cz/) | — | Complete one-page printable reference — all shortcuts, commands, CLI flags, MCP config, memory, skills, agents. Auto-updated daily from official docs. [EN](https://cc.storyfox.cz/) · [ZH](https://cc.storyfox.cz/zh/) · [JA](https://cc.storyfox.cz/jp/) · [KO](https://cc.storyfox.cz/kr/) |
 | [Not Human Search MCP](https://nothumansearch.ai/) | — | Agent-first search engine for AI-accessible tools — 9,000+ sites indexed. Search by category, check agentic scores, verify MCP endpoints. MCP server at `nothumansearch.ai/mcp`, REST API at `/api/v1/search`. Go. |
 | [AI Dev Jobs MCP](https://aidevboard.com/) | — | AI/ML job board with 5,200+ roles across 260+ companies. Search jobs, filter by tags/salary/location, post listings programmatically. MCP server at `aidevboard.com/mcp`, REST API at `/api/v1/jobs`. Go. |
