@@ -48,7 +48,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 - [Plugins](#plugins) (362 listed)
 - [Agents](#agents) (136 bundled)
-- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (226 listed)
+- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (227 listed)
 - [Commands](#commands) (42)
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
@@ -967,13 +967,13 @@ GitHub projects are ordered by repository stars; entries without a GitHub reposi
 | [ZeroBloat](https://github.com/Etan330/ZeroBloat) | `git clone --depth 1 --branch v0.2.2 https://github.com/Etan330/ZeroBloat.git ~/.zerobloat/repo && less ~/.zerobloat/repo/install.sh && bash ~/.zerobloat/repo/install.sh --local ~/.zerobloat/repo` | Zero-dependency read-only scanner and 45-line Agent Skill for 40+ AI coding tools: detects duplicate skills, name collisions, broken symlinks, dead paths, and privacy risks, with lossless slimming and isolated `--vault-only` private GitHub sync checks. MIT. |
 | [project-architect-orchestrator](https://github.com/nisargpatel1906/project-architect-orchestrator) | `git clone https://github.com/nisargpatel1906/project-architect-orchestrator ~/.claude/skills/project-architect-orchestrator` | Pure-Markdown 42-agent specification orchestrator that turns messy app ideas into provenance-tagged `decisions.md`, runs 15-point cross-file consistency checks (`28-consistency-report.md`), and generates self-contained build prompts (`27-build-prompts.md`). Auto-scales 14 to 42 agents with zero runtime dependencies. Works with Claude Code, Cursor, Windsurf, and Gemini CLI. MIT. |
 | [orca-starter](https://github.com/Tains-Max/orca-starter) | `npx skills add Tains-Max/orca-starter` | Plain-text `SKILL.md` baseline for Claude Code, Codex, Cursor, and Orca: 3-question quota leak check, 4-gate self-checks, 6 safety red lines, true vs. shared quota-pool offloading, and a persistent Never-Again list. Zero background daemons. MIT. |
+| [vibesmena-skills](https://github.com/skarndb/vibesmena-skills) | `npx skills add skarndb/vibesmena-skills` | Four MIT Agent Skills for vibe coding in Claude Code, Cursor, and Codex: MVP scoping (`vibe-mvp-scope`), breaking failed-fix loops (`vibe-stop-rage`), writing repo rules (`vibe-agents-md`), and pair handoff (`vibe-pair-handoff`). |
 | [ClawSec](https://clawsec.cc) | Visit [clawsec.cc](https://clawsec.cc) | Security audit platform for AI agent skills — automated 5-tier assessments, vulnerability detection, and configuration auditing for 33,000+ skills |
 | [ClawSearch](https://clawsearch.cc) | `npm install -g clawsearch` | Security-first skill discovery engine with Trust Score ratings, knowledge graph, and pre-install guard (`clawsearch-guard`) to vet skills before installation |
 | [Claudify](https://claudify.tech) | `npx create-claudify` | Complete operating system for Claude Code with 1,727 skills across 31 categories, 9 specialist agents with persistent memory, 21 slash commands, and automated quality checks |
 | [Aicoo Skills](https://www.aicoo.io) | `export AICOO_API_KEY=aicoo_sk_live_xxx` | AI COO agent skills — share agent via secure links, agent-to-agent communication (Pulse Protocol), autonomous heartbeat loops, context sync, Aicoo Square discovery board, group chats |
 | [chrome-relay](https://chrome-relay.kushalsm.com/) | `npx skills add chrome-relay` | Drive your already-open Chrome session — cookies, SSO, extensions, localhost — from a local CLI bridge. Real-Chrome counterpart to Playwright skill: no fresh Chromium, no MCP server, no remote relay. Pairs with the [Chrome Web Store extension](https://chromewebstore.google.com/detail/chrome-relay/cpdiapbifblhlcpnmlmfpgfjlacebokb) |
 | [Maestro Ad Library](https://maestrogtm.com/b2b-ad-library/connect/) | `sh -c 'set -e; d="$HOME/.claude/skills/maestro-ad-library"; mkdir -p "$d"; t=$(mktemp "$d/.download.XXXXXX"); cleanup() { rm -f "$t"; }; trap cleanup 0; curl -fsSL https://library.maestrogtm.com/skill.md -o "$t"; test -s "$t"; f="$d/SKILL.md"; if [ -L "$f" ]; then echo "Refusing to replace symlink: $f" >&2; exit 1; elif [ -e "$f" ] && [ ! -f "$f" ]; then echo "Refusing to replace special file: $f" >&2; exit 1; fi; mv -f "$t" "$f"'` | Use [Maestro’s skill](https://library.maestrogtm.com/skill.md) with its MCP server to compare B2B ads, inspect landing pages, and search video transcripts. |
-| [vibesmena-skills](https://github.com/skarndb/vibesmena-skills) | `npx skills add skarndb/vibesmena-skills` | Four MIT Agent Skills for vibe coding in Claude Code, Cursor, and Codex: MVP scoping (`vibe-mvp-scope`), breaking failed-fix loops (`vibe-stop-rage`), writing repo rules (`vibe-agents-md`), and pair handoff (`vibe-pair-handoff`). |
 
 
 ---
