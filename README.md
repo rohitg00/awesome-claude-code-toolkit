@@ -56,7 +56,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [MCP Configs](#mcp-configs) (43)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
-- [Companion Apps & GUIs](#companion-apps--guis) (212)
+- [Companion Apps & GUIs](#companion-apps--guis) (213)
 - [Ecosystem](#ecosystem) (204)
 - [Setup](#setup)
 - [Resources](#resources) (21)
@@ -1749,6 +1749,7 @@ GitHub projects are ordered by stars; entries without a GitHub repository follow
 | [AgentJump](https://agentjump.app/) | — | Mac notch app and status board that shows which Claude Code session is working, done or waiting for you, alongside Codex, Antigravity and your Claude, ChatGPT and Gemini chats. Allow or deny Claude Code permission prompts from the card or an iPhone. Free download, optional Pro subscription. |
 | [Pushary](https://pushary.com/docs/agents/guides/claude-code) | — | iPhone and Android app that lets you answer Claude Code when you are away from the keyboard. Hooks send each permission it stops on to your lock screen. Miss the push and Pushary can call your phone number, read the request aloud and take a spoken yes or no. Also works with Codex, Gemini CLI, Cursor and others. Paid, 3-day trial |
 | [Momo](https://momowrite.com) | — | Native Swift & AppKit macOS Markdown editor and viewer for AI coding folders (Claude Code, Codex, Cursor). Attach inline comments to Markdown, code, local HTML previews, images, or PDFs and hand them to agents over local MCP; auto-discovers local sessions across 34 AI tools (metadata only) for one-click resume. Paid ($19.99 launch / $29.99 reg., one-time), 7-day free trial |
+| [Briareus](https://briareus.argonixy.com/) | — | Mac app that keeps several Claude accounts open side by side, each in its own window. Moves Claude Code sessions between accounts, stops a session from using quota on two accounts, ties a client's folders to one account, and makes a monthly report per client. macOS 12 or later. Closed source, 7-day trial, then $19 once |
 
 ---
 
