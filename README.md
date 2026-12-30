@@ -57,7 +57,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
 - [Companion Apps & GUIs](#companion-apps--guis) (216)
-- [Ecosystem](#ecosystem) (205)
+- [Ecosystem](#ecosystem) (206)
 - [Setup](#setup)
 - [Resources](#resources) (21)
 - [Related Awesome Lists](#related-awesome-lists) (14)
@@ -1805,6 +1805,7 @@ Notable projects, directories, and resources across the Claude Code ecosystem. G
 | [GAAI Framework](https://github.com/Fr-e-d/GAAI-framework) | 164 | Drop-in governance layer (.gaai/ folder) -- backlog authorization, cross-session memory, decision tracking, QA gates, autonomous delivery daemon. Claude Code + Cursor + Codex CLI + Gemini CLI |
 | [agenttrace](https://github.com/luoyuctl/agenttrace) | 162 | TUI observability for Claude Code, Codex CLI, Gemini CLI, Aider, Cursor exports, and more. Tracks cost, tokens, tool failures, latency, anomalies, health, diffs, and CI gates from local session logs |
 | [Hexis](https://github.com/Bevel-Software/Hexis) | 141 | Git-backed platform for skills, tools, and context for AI agents. |
+| [dot-agents](https://github.com/hidsp/dot-agents) | 1 (observed Dec 24, 2026) | Single source of truth CLI to sync rules and MCP server configs across Claude Code, OpenAI Codex CLI, and Cursor; skills become Claude Code slash commands. |
 | [cc-statistics](https://github.com/androidZzT/cc-statistics) | 116 | Three-in-one Claude Code stats: CLI + Web + native macOS SwiftUI panel. Token costs, code changes by language, efficiency scoring, weekly reports. Supports Codex and Cursor too |
 | [spartan-ai-toolkit](https://github.com/spartan-stratos/spartan-ai-toolkit) | 113 | Engineering discipline layer for Claude Code -- 67 slash commands, 20 coding rules, 27 skills, 9 agents, quality gates between every step. 8 stack profiles (Go, Python, Java, Kotlin, React, etc.), agent memory across sessions. Install: `npx @c0x12c/spartan-ai-toolkit@latest --local` |
 | [AgenTopology](https://github.com/agentopology/agentopology) | 107 | Declarative language and CLI for multi-agent orchestration -- define agents, flows, gates, hooks, group chats in one `.at` file, scaffold to 7 platforms, interactive visualizer. Apache 2.0 |
