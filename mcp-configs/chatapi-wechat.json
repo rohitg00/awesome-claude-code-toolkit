@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "chatapi-wechat": {
+      "type": "http",
+      "url": "https://chatapi.site/mcp",
+      "description": "Remote Streamable HTTP MCP server for personal WeChat messaging and automation (40 tools for texts, images, files, contacts, group conversations, history sync, QR login, and webhooks) with OAuth 2.1 PKCE + DCR authentication."
+    }
+  }
+}
