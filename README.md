@@ -57,7 +57,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
 - [Companion Apps & GUIs](#companion-apps--guis) (216)
-- [Ecosystem](#ecosystem) (216)
+- [Ecosystem](#ecosystem) (217)
 - [Setup](#setup)
 - [Resources](#resources) (21)
 - [Related Awesome Lists](#related-awesome-lists) (14)
@@ -1918,6 +1918,7 @@ Notable projects, directories, and resources across the Claude Code ecosystem. G
 | [claude-init](https://github.com/horiastanxd/claude-init) | 1 | One command generates AI context files -- CLAUDE.md, AGENTS.md, Cursor/Windsurf/Cline/Continue/Kilo Code/Trae rules, GEMINI.md, Copilot, Aider, Junie, Warp -- from a single repo scan. Runs as a CLI or MCP server, 100% local. `npx @horiastanxd/claude-init` |
 | [OneDroid Indie](https://github.com/OneDro1d/onedroid-indie) | 1 | Keeps a signed, append-only record of each Claude Code session on your machine and checks what the agent says against it at the end of the turn. A claim the record disproves, such as "all tests pass" after a failed run, goes back to the agent to correct. One Go binary for Linux and macOS, no telemetry, Apache-2.0. `brew install --cask OneDro1d/tap/onedroid`, then `onedroid init --claude` |
 | [HalfToken](https://github.com/mertdurukan/halftoken) | 0 | One command (`npx halftoken`) that turns off 20 rarely used tools and the bundled skills and sets the `Concise` output style. Measured on SWE-bench: 39% lower cost with Sonnet 5.6, 20% with Opus 5.6. All 2,791 runs are in the repo. `npx halftoken undo` reverts it. MIT |
+| [clio](https://github.com/linhn0617/clio) | 1 | Local full-text search over Claude Code conversation history (Codex and Antigravity opt-in). Indexed sessions stay searchable after Claude Code deletes their transcripts. CLI, MCP server, resume commands, session-start recall and file-history hooks. Single Go binary, SQLite FTS5, no LLM calls. MIT |
 | [agent-sync](https://github.com/LittlePeter52012/agent-sync) | 0 | Local-first CLI to sync Skills, shared MCP definitions, and managed rules from one private Hub across Claude Code, Codex, Cursor, Antigravity, Gemini CLI, and OpenCode. Zero third-party deps, dry-run preview, AGPL-3.0-only. [agenttools.cc](https://agenttools.cc) |
 | [agent-watchdog](https://github.com/LittlePeter52012/agent-watchdog) | 0 | Lease-based cross-agent supervision CLI and portable SKILL.md for Claude Code, Codex, Cursor, Antigravity, Gemini CLI, and OpenCode. Pairs turn-completion hooks with a local read-only probe for disconnects/stalls and queues reminders when a draft is detected. Stdlib-only Python, AGPL-3.0-only. [agenttools.cc](https://agenttools.cc) |
 | [expert-dispatch](https://github.com/simonsysun/expert-dispatch) | 0 | Specialist Dispatch Pattern -- let cheap AI assistants delegate complex tasks to Claude Code CLI. Bash adapter with run/resume/review workflow, session continuity, per-project directories, and structured JSON output. Designed to be called by another AI system |
