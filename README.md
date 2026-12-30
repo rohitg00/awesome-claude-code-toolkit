@@ -57,7 +57,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
 - [Companion Apps & GUIs](#companion-apps--guis) (216)
-- [Ecosystem](#ecosystem) (228)
+- [Ecosystem](#ecosystem) (229)
 - [Setup](#setup)
 - [Resources](#resources) (21)
 - [Related Awesome Lists](#related-awesome-lists) (14)
@@ -1969,6 +1969,7 @@ Notable projects, directories, and resources across the Claude Code ecosystem. G
 | [claude-env-shield](https://github.com/imueyimeniimueyimeni305/claude-env-shield) | 0 | Cross-platform Python 3.9+ CLI and local web dashboard (`ces`) for Claude & Claude Code local environment hygiene: read-only 0–100 health audit (`ces doctor`), residue audit (`ces audit`), `permissions.deny` directory isolation, isolated Chrome/Edge/Firefox profile launcher, multi-slot identity switching, and fail-closed OS firewall/Clash kill-switch helpers (Windows, macOS, Linux). Zero telemetry, MIT. |
 | [token-receipt](https://github.com/oaklm/token-receipt) | 0 | Prints a receipt for the tokens that Claude Code and Codex used on your computer: what they cost at API prices and what the same tokens cost with other models. Reads local logs only, opens no network connection and has no dependencies (`npx github:oaklm/token-receipt`, Node.js 20+). By OakLM, which sells some of the compared models. MIT. |
 | [OakLM](https://oaklm.com/with/claude-code) | — | Hosted API for DeepSeek, GLM, Kimi, GPT and other text models for Claude Code, Codex and OpenCode. Its launcher starts each of them with one command, such as `oak claude` for Claude Code, and leaves your own settings alone. Anthropic Messages, OpenAI Responses and Chat Completions. Paid with prepaid credit or a 30-day plan. [Docs](https://oaklm.com/docs). [Pricing](https://oaklm.com/pricing). |
+| [make-no-deployment-mistakes](https://github.com/magestican/make-no-deployment-mistakes) | 0 | Claude Code plugin and pre-push hook that remembers which tests broke in a repo lately and runs up to 12 of them, for 60 seconds at most, before a push, a pull request or a deploy. CI stays the full check. Stops Claude and names the test when one is still red. Plain Node, no dependencies. MIT |
 | [claude-code-cheat-sheet](https://cc.storyfox.cz/) | — | Complete one-page printable reference — all shortcuts, commands, CLI flags, MCP config, memory, skills, agents. Auto-updated daily from official docs. [EN](https://cc.storyfox.cz/) · [ZH](https://cc.storyfox.cz/zh/) · [JA](https://cc.storyfox.cz/jp/) · [KO](https://cc.storyfox.cz/kr/) |
 | [Not Human Search MCP](https://nothumansearch.ai/) | — | Agent-first search engine for AI-accessible tools — 9,000+ sites indexed. Search by category, check agentic scores, verify MCP endpoints. MCP server at `nothumansearch.ai/mcp`, REST API at `/api/v1/search`. Go. |
 | [AI Dev Jobs MCP](https://aidevboard.com/) | — | AI/ML job board with 5,200+ roles across 260+ companies. Search jobs, filter by tags/salary/location, post listings programmatically. MCP server at `aidevboard.com/mcp`, REST API at `/api/v1/jobs`. Go. |
