@@ -48,7 +48,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 - [Plugins](#plugins) (424 listed)
 - [Agents](#agents) (136 bundled)
-- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (226 listed)
+- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (227 listed)
 - [Commands](#commands) (42)
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
@@ -824,6 +824,7 @@ GitHub projects are ordered by repository stars; entries without a GitHub reposi
 | [free-llm-apis](https://www.skills.sh/mnfst/awesome-free-llm-apis/free-llm-apis) | `npx skills add https://github.com/mnfst/awesome-free-llm-apis --skill free-llm-apis` | Assists with choosing an LLM provider with a permanent free tier and configuring the API key |
 | [claude-ads](https://github.com/AgriciDaniel/claude-ads) | `git clone https://github.com/AgriciDaniel/claude-ads` | Multi-platform ad audit — Google/Meta/LinkedIn/TikTok/Microsoft, 225+ checks, 18 skills. MIT |
 | [avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing) | `git clone https://github.com/conorbronsdon/avoid-ai-writing ~/.claude/skills/avoid-ai-writing` | AI writing pattern detection and rewriting (21 categories, 43 replacements) |
+| [Wondel.ai Skills](https://github.com/wondelai/skills) | `npx skills add wondelai/skills --all --global` | 67 skills that apply methods from well-known business, design and engineering books to your own product: product strategy, UX, marketing, sales, code quality and architecture. MIT |
 | [n8n-skills](https://github.com/czlonkowski/n8n-skills) | `git clone` | 7 complementary skills for building production-ready n8n workflows. Covers 525+ nodes, 2,653+ templates. 3,400+ stars |
 | [linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | `/plugin marketplace add sergebulaev/linkedin-skills` | 10 LinkedIn marketing skills: viral hook formulas, comment drafting, pre-publish algorithm audit, AI-tell humanizer, profile optimizer, content planner, thread engagement |
 | [md2wechat](https://github.com/geekjourneyx/md2wechat-skill) | See [README](https://github.com/geekjourneyx/md2wechat-skill) | WeChat public account publishing skill for Claude Code. 43 layout modules, 40+ themes, AI image generation, push drafts to WeChat directly from Claude Code. |
