@@ -56,7 +56,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [MCP Configs](#mcp-configs) (91)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
-- [Companion Apps & GUIs](#companion-apps--guis) (218)
+- [Companion Apps & GUIs](#companion-apps--guis) (219)
 - [Ecosystem](#ecosystem) (238)
 - [Setup](#setup)
 - [Resources](#resources) (31)
@@ -1831,6 +1831,7 @@ GitHub projects are ordered by stars; entries without a GitHub repository follow
 | [Jabi](https://jabi.app/guides/claude-code-screenshot) | — | Shows Claude Code's screenshots and designs on your phone, on your tablet or in the browser. You draw on them and talk, and Claude gets your marks, close-ups and notes back through a hosted MCP server with OAuth |
 | [VibeDeck](https://getvibedeck.com) | — | Elgato Stream Deck plugin for Claude Code, Codex, Cursor, OpenCode, Copilot CLI, and 11 more AI coding agents on macOS and Windows. Live session status keys, one-tap terminal focus, local permission approvals and question/plan answers via bundled Answer profiles or an on-screen card, local voice dictation, 5-hour/weekly quota and burn-rate tracking, plus WSL and SSH remote hosts. 44 actions, no plugin telemetry. Paid ($19 once for 2 computers, free 14-day trial without a card) |
 | [Folia for Mac](https://www.foliapad.com/) | — | Markdown editor by Maclean-D for working on `CLAUDE.md` and other project notes alongside a Claude chat via the Claude Agent ACP adapter. Paid, with a 3-day trial. |
+| [Vibe Typer](https://vibetyper.com/blog/claude-code-voice-typing) | — | Voice typing app by Abram Industries for speaking your Claude Code prompts. Press a hotkey, talk, and it types what you said, cleaned up by its own model, into the Claude Code prompt, including when Claude Code runs over SSH, in a container or on an API key. For Mac, Windows and Linux. Free to start, no card. Pro from $8 a month billed annually |
 
 ---
 
