@@ -46,7 +46,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Table of Contents
 
-- [Plugins](#plugins) (371 listed)
+- [Plugins](#plugins) (372 listed)
 - [Agents](#agents) (136 bundled)
 - [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (226 listed)
 - [Commands](#commands) (42)
@@ -68,7 +68,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Plugins
 
-The catalog lists 371 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
+The catalog lists 372 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
 
 ### Featured
 
@@ -186,6 +186,7 @@ GitHub projects are ordered by repository stars; bundled plugins and entries wit
 | [rubi](https://github.com/YURIBEDRAN/rubi) | Knowledge graph and context manager: compacts early with handoffs, maps the code with PageRank, stores decisions and gotchas in a temporal graph and recalls them on every prompt. Measured in a 90-session A/B benchmark. |
 | [ai-notify](https://github.com/Helias/ai-notify) | Sound alerts when Claude Code, Codex, or opencode finish or need attention — only when the terminal is unfocused. Linux, macOS, and Windows, hook-based, one-command install |
 | [cc-safe-setup](https://github.com/yurukusa/cc-safe-setup) | One command (`npx cc-safe-setup`) to install 6 essential safety hooks in 10 seconds. Zero dependencies |
+| [jevmory](https://github.com/romiluz13/jevmory) | Local memory for Claude Code and Codex where every fact is a verbatim quote with a calibrated confidence, plus an audit that marks memory-file lines as keep, stale, wrong or unsupported. Grading calls TypeSafe's Jev and is off until you turn it on. By [Rom Iluz](https://github.com/romiluz13). MIT. Install: `/plugin marketplace add romiluz13/jevmory`, then `/plugin install jevmory@jevmory` |
 | [the-pragmatic-pm](https://github.com/marfoerst/the-pragmatic-pm) | PM leadership toolkit with 43 skills, 5 agents, 4 workflows. Covers PRD generation, OKR lifecycle, pricing, AI pricing, positioning, sales enablement, and quarterly planning. |
 | [tailtest](https://github.com/avansaber/tailtest) | Automatically generates and runs tests for every file Claude Code creates or modifies. PostToolUse hook detects changes, generates scenarios, runs them, and surfaces failures. 8 languages (Python, TypeScript, JavaScript, Go, Ruby, PHP, Java, Rust). Zero config, zero commands. |
 | [continuous-improvement](https://github.com/naimkatiman/continuous-improvement) | Hooks and skills for coding agents: refuses destructive commands and blind edits, keeps a local log of tool calls, and loads saved lessons at session start. |
