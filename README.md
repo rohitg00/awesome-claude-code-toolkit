@@ -46,7 +46,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Table of Contents
 
-- [Plugins](#plugins) (406 listed)
+- [Plugins](#plugins) (407 listed)
 - [Agents](#agents) (136 bundled)
 - [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (226 listed)
 - [Commands](#commands) (42)
@@ -68,7 +68,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Plugins
 
-The catalog lists 406 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
+The catalog lists 407 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
 
 ### Featured
 
@@ -361,6 +361,7 @@ GitHub projects are ordered by repository stars; bundled plugins and entries wit
 | [lomen-analytics](https://github.com/MrBananKaka123/lomen-agent-plugin) | Website analytics with [Lomen](https://lomenanalytics.com): a hosted, read-only MCP server (OAuth) for questions about a site's visitors, pages and traffic sources, plus two skills that add the tracking script to a project and go through a site's traffic. Needs a Lomen account, free during the public beta, paid plans will follow. Plugin files MIT, the service is not open source. Install: `/plugin marketplace add MrBananKaka123/lomen-agent-plugin`, then `/plugin install lomen-analytics@lomen` |
 | [zhitong-agent-plugins](https://github.com/HUHANWEN09/zhitong-agent-plugins) | Claude Code plugin and hosted Streamable HTTP MCP server (`https://app.xingyuzhitong.com/api/agent/mcp`, OAuth 2.1) for [Content Distributor by ZHITONG](https://app.xingyuzhitong.com) -- draft, adapt, schedule, and publish posts and videos across 15 social platforms (YouTube, TikTok drafts, Instagram, Facebook Pages, Threads, X, LinkedIn, Pinterest, Bluesky, Mastodon, Telegram & more) via official APIs with `dryRun` pre-flight validation and explicit confirmation. MIT (plugin). Install: `/plugin marketplace add HUHANWEN09/zhitong-agent-plugins`, then `/plugin install content-distributor@zhitong` |
 | [LaBDF claude-plugins](https://github.com/LaBDF/claude-plugins) | Three free quota plugins for Claude Code: quota-audit reads your local session logs and shows where the quota went, quota-bar shows the 5-hour and 7-day limits in the status line, guard-lite blocks common hidden print-mode Claude calls started from shell commands. Python 3, MIT. Install: `/plugin marketplace add LaBDF/claude-plugins` |
+| [warmr](https://github.com/krug-mikhail/warmr-mcp) | Schedule posts on Instagram, TikTok, LinkedIn and YouTube through [Warmr](https://warmr.pt-pro.ch/en/ai-assistant): 2 skills and a hosted MCP server (OAuth sign-in, no API key). A first call only returns the exact post, account and time; the second has to repeat them. Also reads statistics and answers Instagram comments. Needs a Warmr account (the free plan includes the server). No hooks. Install: `/plugin marketplace add krug-mikhail/warmr-mcp`, then `/plugin install warmr@warmr` |
 | [whats-open](https://github.com/FantasticSalad/whats-open) | One report of everything you left unfinished across all your repos, then a cleanup of the part that's safe once you say yes, checked afterwards so no work goes missing. MIT. Install: `/plugin marketplace add FantasticSalad/whats-open`, then `/plugin install whats-open@whats-open` |
 | [last-drinks](https://github.com/FantasticSalad/last-drinks) | Every Claude Code session ends landed or parked, with a short list of what needs you. MIT. Install: `/plugin marketplace add FantasticSalad/last-drinks`, then `/plugin install last-drinks@last-drinks` |
 | [doxblock](https://github.com/FantasticSalad/doxblock) | Refuses a push to a public GitHub repo when a commit carries your real email, your name, a private repo's name or a path off your own machine. MIT. Install: `/plugin marketplace add FantasticSalad/doxblock`, then `/plugin install doxblock@doxblock`. Start a new session and say `set up doxblock`: pushes aren't checked until you do |
