@@ -48,7 +48,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 - [Plugins](#plugins) (424 listed)
 - [Agents](#agents) (136 bundled)
-- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (230 listed)
+- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (231 listed)
 - [Commands](#commands) (42)
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
@@ -844,6 +844,7 @@ GitHub projects are ordered by repository stars; entries without a GitHub reposi
 | [svgdiagram](https://github.com/tonyzedginidze/svgdiagram) | `claude mcp add svgdiagram -- npx -y --allow-remote=root --package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.4.0/svgdiagram-ai-0.4.0.tgz svgdiagram-ai mcp` | 1,073 publication-grade editable SVG diagram templates across 27 categories and 15 languages — local Node/Bun CLI, stdio MCP server, Agent Skill, and JS SDK with real font measurement and embedded WOFF2 glyphs (zero API keys, zero headless browser). AGPL-3.0 with unrestricted commercial output rights. [Website](https://svgdiagram.ai). 360+ stars |
 | [teach-me-everything](https://github.com/atharva557/teach-me-everything) | `git clone https://github.com/atharva557/teach-me-everything` | Turns any topic or study material (notes, PDFs, slides, past papers) into an interactive study book in one HTML file: three explanation levels, quizzes, spaced-repetition flashcards and simulations. Works in Claude, Claude Code and Codex. MIT |
 | [moyu](https://github.com/uucz/moyu) | `claude skill install --url https://github.com/uucz/moyu --skill moyu` | Anti-over-engineering skill that teaches AI restraint. 5 variants (standard/lite/strict/en/ja), 10 platforms. Benchmarked: 66% code reduction vs baseline |
+| [claude-ready](https://github.com/shifulegend/claude-ready) | `/plugin marketplace add shifulegend/claude-ready` then `/plugin install repo-config-audit@repo-setup-tools` | Audits a repo and scaffolds a lean CLAUDE.md, path-scoped .claude/rules/, and .claude/settings.json permissions and hooks, after a read-only gap report and approval. MIT. 291 stars |
 | [D3.js Visualization](https://github.com/chrisvoncsefalvay/claude-d3js-skill) | `git clone` | Generate interactive D3.js data visualizations from Claude Code |
 | [x-twitter-scraper](https://github.com/Xquik-dev/x-twitter-scraper) | `npx skills add Xquik-dev/x-twitter-scraper` | X API & Twitter scraper skill for AI coding agents -- tweet search, user lookup, follower extraction, engagement metrics, giveaway draws, trending topics, account monitoring, and 19 extraction tools |
 | [html-anything](https://github.com/clockless-org/html-anything) | `npx skills add clockless-org/html-anything` | Turn any file, folder, URL, or service export (Amazon orders, Kindle highlights, Spotify history, WhatsApp/WeChat, Google Photos Takeout, LinkedIn connections, CSV, PDF, DOCX, logs, GPX, …) into a polished single-file HTML page. Auto picks one of 18 design styles (`teaching`, `timeline-story`, `map-atlas`, `developer`, `living-essay`, `editorial-carousel`, `terminal-cli`, …). Self-contained — inline CSS/JS, no CDN, works offline. [Live gallery](https://clockless-org.github.io/html-anything/examples/) |
