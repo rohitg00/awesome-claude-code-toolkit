@@ -56,7 +56,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [MCP Configs](#mcp-configs) (43)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
-- [Companion Apps & GUIs](#companion-apps--guis) (170)
+- [Companion Apps & GUIs](#companion-apps--guis) (171)
 - [Ecosystem](#ecosystem) (204)
 - [Setup](#setup)
 - [Resources](#resources) (21)
@@ -1647,6 +1647,7 @@ GitHub projects are ordered by stars; entries without a GitHub repository follow
 | [Holm](https://github.com/tony-sha/holm) | 4 | Native SwiftUI + Rust A2UI & MCP UI shell for Claude Code and Codex on macOS 15+ & iOS 18+. Pops floating 880x760 bidirectional command panels for click-to-pin visual QA (`ArtifactCanvas`), layered topology DAGs (`NodeGraph`), timing/cost waterfalls (`IntervalTrack`), custom choice cards, `CodeDiff`/`LogStream`/`JsonTree`, Ghost Sandbox Preview, and `⌘⇧T` Time Machine. Local-first, zero telemetry; `brew install --cask tony-sha/tap/holm`, `npx -y holm-mcp`, `npx skills add tony-sha/holm`, MIT |
 | [cc-token-status](https://github.com/jayson-jia-dev/cc-token-status) | 5 | macOS menu bar dashboard for Claude Code. Shows live plan limits (5h/7d), costs, tokens, trends, model breakdown, user level system, and multi-machine iCloud sync. 5 languages, dark/light mode. Single Python file, auto-updates |
 | [ContextFlow](https://github.com/PengheLiu/ContextFlow) | 5 | Open-source, local-first Chrome web highlighter & reading workbench + Electron desktop companion that invokes Claude Code (default read-only Safe Mode), Codex, OpenCode & 5 other local agents beside any live webpage against your authorized Obsidian/SiYuan/Markdown notes vault |
+| [Mogup](https://github.com/icons8/mogup) | 2 | Desktop 3D mockup editor (macOS, Windows, Linux) that runs on your own Claude Code, Codex or Gemini CLI. Describe the product shot in chat, then adjust objects, artwork, materials, light and camera by hand and export PNG or JPG. Apache 2.0. |
 | [claude-workspace-snapshot](https://github.com/REMvisual/claude-workspace-snapshot) | 4 | Snapshot and restore live Claude Code sessions as named, color-coded Windows Terminal tabs. Detects running sessions via process inspection and .jsonl file activity. Windows only |
 | [docker-claude-code](https://github.com/gw0/docker-claude-code) | 4 | Run Claude Code in an isolated Docker container with multi-profile support, security hardening, best-practice defaults, a set of pre-installed plugin/skill bundles and remote dev support. Drop-in replacement for `claude` — a simple shell alias is all it takes. |
 | [Savrion](https://github.com/savrion-app/savrion) | 4 | Free, open-source desktop app that runs Claude Code, Codex, OpenCode and other agents side by side, each task in its own copy of the project. Diff review with comments, undo, and a warning when two tasks change the same lines. Windows beta, macOS/Linux preview. Apache-2.0 |
