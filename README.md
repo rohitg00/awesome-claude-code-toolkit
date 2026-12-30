@@ -56,7 +56,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [MCP Configs](#mcp-configs) (43)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
-- [Companion Apps & GUIs](#companion-apps--guis) (157)
+- [Companion Apps & GUIs](#companion-apps--guis) (158)
 - [Ecosystem](#ecosystem) (204)
 - [Setup](#setup)
 - [Resources](#resources) (21)
@@ -1592,6 +1592,7 @@ GitHub projects are ordered by stars; entries without a GitHub repository follow
 | [AI Memory Reader](https://github.com/nvwalj/ai-memory-reader) | 51 | Native macOS & iOS app for browsing and editing AI agent memory files. Auto-detects directories for Claude Code (`~/.claude`), OpenClaw, Codex, Cursor, Gemini, Continue, Aider, and GitHub Copilot. SwiftUI + MarkdownUI rendering, sidebar tree, in-page find (⌘F), edit mode with auto-save (⌘E), URL scheme + CLI (`aimr`) for agent integration. GPL-3.0 |
 | [claude-threads](https://github.com/anneschuth/claude-threads) | 49 | Slack and Mattermost bot that streams Claude Code sessions into threads. Teammates reply to steer, approve tool use with emoji reactions, one session per thread with resume after restart |
 | [ccdeck](https://github.com/BarganConstantin/ccdeck) | 44 | Open-source local dashboard and terminal UI for Claude Code and Codex sessions. Prioritizes sessions waiting for input, opens session terminals, and tracks costs, quota and multiple accounts. AGPL-3.0 |
+| [BoxZ Office](https://github.com/Atomheart-Father/BOXZ-Office) | 24 | One back office for Claude Code, Codex, OpenCode, Pi, Antigravity and DeepSeek Harness on a Mac. Sessions keep project roles, write to each other and hand work over for review; every job, version and return reason stays on one record, and Skills and MCP servers are switched in one place. MIT |
 | [Belay](https://github.com/PerfectoWeb/Belay) | 42 | Menu bar app that keeps the Mac awake while Claude Code and other agents run, then lets it sleep when they finish. Auto-detects Claude Code, Codex, Copilot CLI, Cline. Source-available, no telemetry |
 | [aimux](https://github.com/Digital-Threads/aimux) | 41 | Local orchestrator for multiple Claude Code subscriptions. Shared agents/skills/commands with isolated auth, plus cross-profile session resume so a different subscription can continue the same conversation when you hit a rate limit. |
 | [Superagent](https://github.com/pungme/superagent-desktop) | 41 | Open-source macOS desktop app giving Claude Code and Codex a real browser to navigate and drive, an iOS Simulator to install and screenshot apps in, and a phone companion app + relay for remote monitoring. Electron + SwiftUI, MIT |
