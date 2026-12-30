@@ -56,7 +56,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [MCP Configs](#mcp-configs) (43)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
-- [Companion Apps & GUIs](#companion-apps--guis) (156)
+- [Companion Apps & GUIs](#companion-apps--guis) (157)
 - [Ecosystem](#ecosystem) (204)
 - [Setup](#setup)
 - [Resources](#resources) (21)
@@ -1580,6 +1580,7 @@ GitHub projects are ordered by stars; entries without a GitHub repository follow
 | [WhereMyTokens](https://github.com/jeongwookie/WhereMyTokens) | 91 | Windows system tray app for monitoring Claude Code token usage in real time. Per-session token counts, costs, context window progress, rate limit bars (5h/1w), activity heatmaps, and model breakdowns. Registers as a Claude Code statusLine plugin for live data without polling. Windows only |
 | [Untether](https://github.com/littlebearapps/untether) | 81 | Telegram bridge for Claude Code (and 5 other AI agents). Send tasks by voice or text, stream progress, approve changes with inline buttons from your phone |
 | [Sillage](https://github.com/MarlBurroW/sillage) | 81 | Self-hosted, mobile-first web UI that drives the native Claude Code and Codex CLIs on your own machine. Sessions that outlive the client, full-text search over every conversation, an IDE panel (file explorer, editor, diffs, terminal), worktrees, a board the agents read through its own MCP server, and an installable PWA with push. Single Docker container. TypeScript, MIT |
+| [Orchbee](https://github.com/i-need-token/orchbee) | 68 | Runs Claude Code and other coding agent CLIs side by side, and lets Claude Code start and direct other agents. MIT; Windows, macOS, Linux |
 | [YYLO](https://github.com/yylo-dev/yylo) | 69 | Orchestrator that runs CLI coding agents (Claude Code, Codex, Gemini CLI) on a Kanban board, each task in an isolated git worktree behind a gated merge queue. MIT, `npm i -g @yylo/cli` |
 | [Meridian](https://github.com/Undermove/meridian-browser) | 67 | Open-source (MIT) Arc-style Chromium browser for macOS and Windows with a Claude Code workbench and a built-in MCP server: Claude Code, Codex or Cursor drive your real logged-in tabs, and Mission Control shows every agent session and its context use |
 | [Threadlines](https://github.com/Threadlines/threadlines) | 66 | Desktop app for macOS, Windows and Linux that runs Claude Code, Codex, OpenCode, Grok Build and other coding agents. Several agents can share one thread, each thread can have its own git worktree, and pull requests, CI checks and a browser sit beside the chat. Electron, MIT |
