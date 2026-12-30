@@ -60,7 +60,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Ecosystem](#ecosystem) (204)
 - [Setup](#setup)
 - [Resources](#resources) (21)
-- [Related Awesome Lists](#related-awesome-lists) (14)
+- [Related Awesome Lists](#related-awesome-lists) (15)
 - [Star History](#star-history)
 - [Contributing](#contributing)
 
