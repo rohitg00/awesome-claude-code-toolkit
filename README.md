@@ -48,7 +48,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 - [Plugins](#plugins) (424 listed)
 - [Agents](#agents) (136 bundled)
-- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (245 listed)
+- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (246 listed)
 - [Commands](#commands) (42)
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
@@ -957,6 +957,7 @@ GitHub projects are ordered by repository stars; entries without a GitHub reposi
 | [postgres-steward-mcp skills](https://github.com/a-lafon/postgres-steward-mcp/tree/main/skills) | `npx -y postgres-steward-mcp setup` | Four PostgreSQL DBA workflows on the read-only tools of the Postgres Steward MCP server: slow query, index audit, live incident, migration review. MIT |
 | [ProfileCraft](https://github.com/PerrinYong/profile-craft) | `npx skills add PerrinYong/profile-craft` (skill only); full visual audit: `git clone https://github.com/PerrinYong/profile-craft && cd profile-craft && npm install && npx playwright install chromium` | Agent Skill and Playwright visual auditor by PerrinYong to structure (`Identity -> Promise -> Proof -> Action`), render, and verify GitHub Profile READMEs and SVG portfolios across Desktop/Mobile x Dark/Light viewports for broken images and horizontal overflow (MIT) |
 | [swarm-it](https://github.com/B1lli/swarm-it) | `git clone https://github.com/B1lli/swarm-it.git && mkdir -p ~/.claude/skills && cp -R swarm-it/skills/swarm-it ~/.claude/skills/` | Host-safe, ROI-ranked multi-agent scheduler and skill (pure Python 3.9+ stdlib, zero dependencies, MIT) for Claude Code, Codex CLI, Gemini CLI, and custom pools — `speed` makespan and `quota` expiring-harvest modes, 2D `(compute, disk)` host probes, 6 parallel safety gates, 30m/50m pacing, and 0-token A/B simulation evals. |
+| [Depot](https://github.com/depot/skills) | `npx skills add depot/skills` | Four skills for working with Depot: container builds with `depot build` and `depot bake`, GitHub Actions runners, Depot CI, and CLI setup |
 | [tetri](https://github.com/tetri-app/agent-plugin) | `/plugin marketplace add tetri-app/agent-plugin` | Multi-currency personal finance skill and hosted OAuth 2.1 MCP server (`api.tetri.app/mcp`) for accounts, budgets, taxes, and net worth forecasts |
 | [mockatoo](https://github.com/mockatoo/connectors/tree/main/skills/mockatoo) | `npx skills add mockatoo/connectors --skill mockatoo` | Test OAuth sign-in (Google, GitHub, Apple, Microsoft and more) in local dev, CI and Playwright against a mock provider, so Claude can finish logins without real accounts or CAPTCHAs. Better Auth and Auth.js. MIT. |
 | [aidex](https://github.com/yacb2/aidex) | `git clone https://github.com/yacb2/aidex && cd aidex && ./install.sh` | Organizes a Claude Code setup: a single symlinked skill store, a `.context/` convention for project knowledge, and 16 skills covering plans, decisions, audits, backlog, and durable multi-phase agent execution, plus an auditor for context bloat, broken symlinks, and stale docs. MIT. |
