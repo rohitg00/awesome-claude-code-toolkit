@@ -57,7 +57,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
 - [Companion Apps & GUIs](#companion-apps--guis) (216)
-- [Ecosystem](#ecosystem) (233)
+- [Ecosystem](#ecosystem) (234)
 - [Setup](#setup)
 - [Resources](#resources) (21)
 - [Related Awesome Lists](#related-awesome-lists) (14)
@@ -1974,6 +1974,7 @@ Notable projects, directories, and resources across the Claude Code ecosystem. G
 | [AgentCost Local](https://github.com/longint2/agentcost-local) | 0 | Zero-dependency offline Python CLI, terminal `--watch` monitor, and self-contained HTML report for local Claude Code (including nested subagents), Codex, and Antigravity session logs. Deduplicates nested forks and repeated snapshots, audits coverage with `--check`, and compares API-equivalent cost against subscription fees with no accounts or uploads. Run with `uvx --from git+https://github.com/longint2/agentcost-local agentcost` or Python 3.9+ stdlib. By [longint2](https://github.com/longint2). MIT |
 | [start-vibing-stacks](https://github.com/0x57-1/start-vibing-stacks) | 0 | CLI (`npx start-vibing-stacks`) that detects 8 stacks and configures Claude Code alongside Codex CLI, Cursor, Kimi, and Grok without touching app code. Ships semver-versioned skills, `<1ms` local prompt routing, idempotent `migrate --apply`, offline `svs doctor`, same-worktree file leases, and zero-dep cross-CLI peer wake-up via `svs-peers` MCP. MIT. |
 | [AgentShunt](https://github.com/Smartkamel/agentshunt) | 0 | Local DevTools proxy and runtime firewall for Claude Code, Codex, and Gemini CLI. Pinpoints prompt cache breaks and MCP tool schema drift, scrubs `.env` secrets outbound while restoring placeholders inside streamed SSE responses, trips a circuit breaker on repeated tool loops, and ships an offline JSONL session auditor (`npx agentshunt audit --share`). By AgentShunt Contributors ([Smartkamel](https://github.com/Smartkamel)). Zero runtime dependencies, MIT. |
+| [agent-quota-governor](https://github.com/kutuplabs/agent-quota-governor) | 0 | Checks the remaining Claude Code and Codex quota before a scheduled run, then starts the job, falls back to another model or exits with 75 to retry later. `npm install -g agent-quota-governor`. By [Kutup Labs](https://github.com/kutuplabs). |
 | [claude-code-cheat-sheet](https://cc.storyfox.cz/) | — | Complete one-page printable reference — all shortcuts, commands, CLI flags, MCP config, memory, skills, agents. Auto-updated daily from official docs. [EN](https://cc.storyfox.cz/) · [ZH](https://cc.storyfox.cz/zh/) · [JA](https://cc.storyfox.cz/jp/) · [KO](https://cc.storyfox.cz/kr/) |
 | [Not Human Search MCP](https://nothumansearch.ai/) | — | Agent-first search engine for AI-accessible tools — 9,000+ sites indexed. Search by category, check agentic scores, verify MCP endpoints. MCP server at `nothumansearch.ai/mcp`, REST API at `/api/v1/search`. Go. |
 | [AI Dev Jobs MCP](https://aidevboard.com/) | — | AI/ML job board with 5,200+ roles across 260+ companies. Search jobs, filter by tags/salary/location, post listings programmatically. MCP server at `aidevboard.com/mcp`, REST API at `/api/v1/jobs`. Go. |
