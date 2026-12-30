@@ -46,7 +46,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Table of Contents
 
-- [Plugins](#plugins) (401 listed)
+- [Plugins](#plugins) (402 listed)
 - [Agents](#agents) (136 bundled)
 - [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (226 listed)
 - [Commands](#commands) (42)
@@ -68,7 +68,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Plugins
 
-The catalog lists 401 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
+The catalog lists 402 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
 
 ### Featured
 
@@ -356,6 +356,7 @@ GitHub projects are ordered by repository stars; bundled plugins and entries wit
 | [reel-review](https://github.com/Mitchell-Monte/reel-review) | Checks every frame of a Short, Reel or TikTok for flashes, stutters, blur and other glitches, then Claude looks at the flagged frames and says what is really wrong. Runs locally with ffmpeg. MIT. Install: `/plugin marketplace add Mitchell-Monte/reel-review`, then `/plugin install reel-review@mitchell-monte` |
 | [cc-windows-guards](https://github.com/Marcello00921/cc-windows-guards) | Two `PreToolUse` hooks for the Bash and PowerShell tools, built for Windows first. One resolves the real target of `rm -rf`, `Remove-Item -Recurse`, `rd /s` and similar commands, and denies the call when the path is empty, cannot be resolved, or is outside the project and the temp folder (disposable folders inside any repo, such as `node_modules` and `__pycache__`, stay allowed). The other denies killing processes by name instead of by PID. Python 3.8+, no other dependencies, MIT. Install: `/plugin marketplace add Marcello00921/cc-windows-guards`, then `/plugin install cc-windows-guards@cc-windows-guards` |
 | [art-director](https://github.com/kianp01/art-director) | Art direction for AI-built websites. Has Claude commit to a concept, type pairing, palette and one signature move before it writes code, then runs a scanner that flags common AI-design tells with file and line. 18 directions, 22 palettes, 24 type pairings, no dependencies. Install: `/plugin marketplace add kianp01/art-director` then `/plugin install art-director@art-director`. By [Art Director Pro](https://github.com/kianp01). MIT. |
+| [full-audit](https://github.com/Edy61/full-audit) | Audits a whole project instead of the last diff. Splits the code by feature, accepts a finding only with a concrete input and wrong result, and fixes clear bugs test-first. Three sizes with a fixed limit on helper agents. English and German. Python standard library only, MIT. Install: `/plugin marketplace add edy61/full-audit`, then `/plugin install full-audit@full-audit` |
 | [whats-open](https://github.com/FantasticSalad/whats-open) | One report of everything you left unfinished across all your repos, then a cleanup of the part that's safe once you say yes, checked afterwards so no work goes missing. MIT. Install: `/plugin marketplace add FantasticSalad/whats-open`, then `/plugin install whats-open@whats-open` |
 | [last-drinks](https://github.com/FantasticSalad/last-drinks) | Every Claude Code session ends landed or parked, with a short list of what needs you. MIT. Install: `/plugin marketplace add FantasticSalad/last-drinks`, then `/plugin install last-drinks@last-drinks` |
 | [doxblock](https://github.com/FantasticSalad/doxblock) | Refuses a push to a public GitHub repo when a commit carries your real email, your name, a private repo's name or a path off your own machine. MIT. Install: `/plugin marketplace add FantasticSalad/doxblock`, then `/plugin install doxblock@doxblock`. Start a new session and say `set up doxblock`: pushes aren't checked until you do |
