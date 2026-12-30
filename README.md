@@ -46,7 +46,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Table of Contents
 
-- [Plugins](#plugins) (426 listed)
+- [Plugins](#plugins) (427 listed)
 - [Agents](#agents) (136 bundled)
 - [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (293 listed)
 - [Commands](#commands) (42)
@@ -507,6 +507,7 @@ GitHub projects are ordered by repository stars; bundled plugins and entries wit
 | [worktable](plugins/worktable/) | Create shared Docs, structured Records, interactive HTML tools, and review annotations through the Worktable MCP server. |
 | [Shipvela](plugins/shipvela/README.md) | Static website publishing through OAuth/MCP with owner approval, status and logs; MIT client plugin, requires a hosted-service account (free tier available) |
 | [VibeTest](https://vibetest.cloud) | Claude Code plugin that tests the app you just changed: it explores the feature, writes test scenarios, runs them in a real browser (Android and iOS too) and records each run, then a separate reviewer that never saw the code decides pass or fail from the recording. Closed source; 3 quick tests and 1 full test free with no card, then a paid plan. By Adel Sarrami. Install: [docs](https://vibetest.cloud/docs/#install) |
+| [gemini-pro-mcp](https://github.com/Muzaqil555/gemini-pro-mcp) | MCP server, skill and six commands that let Claude Code ask Gemini for diff reviews, second opinions and web research through the Antigravity CLI, or hand tasks to Jules; MIT, requires the Antigravity CLI signed in to a Google account |
 
 ### Installing a Plugin
 
