@@ -57,7 +57,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
 - [Companion Apps & GUIs](#companion-apps--guis) (216)
-- [Ecosystem](#ecosystem) (208)
+- [Ecosystem](#ecosystem) (209)
 - [Setup](#setup)
 - [Resources](#resources) (21)
 - [Related Awesome Lists](#related-awesome-lists) (14)
@@ -1844,6 +1844,7 @@ Notable projects, directories, and resources across the Claude Code ecosystem. G
 | [Proxy Workbench](https://github.com/DavidVoitenko/proxy-workbench) | 20 | Desktop app, CLI and local API (MIT) that collects HTTP/SOCKS proxies from 100+ public lists or your own file, checks each one with a real request to your target site and serves the working ones on one rotating local port. Ships a local stdio MCP server (18 tools, read-only by default) so Claude Code can read pool, gateway and job status; [setup](https://github.com/DavidVoitenko/proxy-workbench/blob/main/docs/mcp-status.md) |
 | [Superaligned](https://github.com/superaligned-to/superaligned) | 9 | Self-hosted memory shared by Claude Code, Codex, Cursor and other MCP clients. Hooks save and look up memories during a session. Rust and PostgreSQL, MIT |
 | [Lians](https://github.com/Lians-ai/Lians) | 19 | Local-first MCP memory for Claude Code and other agents. SQLite-backed cross-session recall, point-in-time queries, inspect/correct/delete tools. Apache-2.0. `uvx --from 'lians-sdk[mcp]' lians-mcp` |
+| [Veilway](https://github.com/TheBlindM/Veilway) | 11 | Self-hosted single-container (Rust + SQLite, Apache-2.0) secretless infrastructure gateway for Claude Code, Codex, and Cursor: opens authenticated `127.0.0.1` tunnels so unmodified `psql`, `mysql`, `redis-cli`, `curl`, and `ssh` work without exposing passwords or SSH keys in `.env` or LLM context, with 1-prompt blind SSH client onboarding, default-off SFTP guardrails, out-of-band `veilway tty` `sudo` popups, and live SQL/SSH replay |
 | [git-parsec](https://github.com/erishforG/git-parsec) | 16 | Git worktree lifecycle manager — gives each AI agent an isolated workspace tied to issue tickets (Jira, GitHub Issues, GitLab). No index.lock conflicts in parallel workflows |
 | [ap (agent-primitives)](https://github.com/xgbtxy/ap) | 16 | Rust CLI and MCP server (`ap mcp`) for Tree-sitter AST code mapping, symbol-level reads and edits, output filtering, SQLite memory, and session handoff. MIT licensed. |
 | [Wiggum CLI](https://github.com/federiconeri/wiggum-cli) | 16 | Open-source AI agent that scans codebases (80+ tech), generates specs through AI interviews, and runs autonomous Ralph loops via Claude Code or Codex. Agent mode ships GitHub issues end-to-end with priority-aware scheduling and auto-merge |
