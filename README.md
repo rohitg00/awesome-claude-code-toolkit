@@ -57,7 +57,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
 - [Companion Apps & GUIs](#companion-apps--guis) (216)
-- [Ecosystem](#ecosystem) (204)
+- [Ecosystem](#ecosystem) (205)
 - [Setup](#setup)
 - [Resources](#resources) (21)
 - [Related Awesome Lists](#related-awesome-lists) (14)
@@ -1799,6 +1799,7 @@ Notable projects, directories, and resources across the Claude Code ecosystem. G
 | [cog](https://github.com/marciopuga/cog) | 376 | Cognitive architecture for Claude Code -- persistent memory, self-reflection, and foresight via plain-text conventions. Zero dependencies, just CLAUDE.md + markdown files |
 | [Claudoscope](https://github.com/cordwainersmith/claudoscope) | 283 | Native macOS menu bar app for Claude Code session analytics. Token/cost tracking, full-text search, real-time secret detection, config health linting (44 rules). Reads local JSONL files, fully offline, zero telemetry. Swift/SwiftUI, Homebrew install |
 | [skills-manager](https://github.com/shenysun/skills-manager) | 225 | Local hub CLI for Claude Code / Cursor / Codex skills — install, `audit security --strict`, overlap/description lint, `trigger test --fixtures` for CI. `npx skills-manager-cli` |
+| [Plex AI](https://github.com/pnetcloud/plex-ai) | 187 | Configures specialist agents, per-role model profiles and structured handoffs for Claude Code, Codex, and Antigravity |
 | [aisw](https://github.com/burakdede/aisw) | 173 | Switch Claude Code, Codex CLI, Gemini CLI and Antigravity CLI accounts with named profiles in one command. Docs: [aiswitcher.dev](https://aiswitcher.dev). MIT |
 | [AIRIS MCP Gateway](https://github.com/agiletec-inc/airis-mcp-gateway) | 170 | Docker-based MCP multiplexer that aggregates 60+ tools behind 7 meta-tools, reducing context token usage by 97%. One command to start, auto-enables servers on demand |
 | [GAAI Framework](https://github.com/Fr-e-d/GAAI-framework) | 164 | Drop-in governance layer (.gaai/ folder) -- backlog authorization, cross-session memory, decision tracking, QA gates, autonomous delivery daemon. Claude Code + Cursor + Codex CLI + Gemini CLI |
