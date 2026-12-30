@@ -46,7 +46,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Table of Contents
 
-- [Plugins](#plugins) (395 listed)
+- [Plugins](#plugins) (396 listed)
 - [Agents](#agents) (136 bundled)
 - [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (226 listed)
 - [Commands](#commands) (42)
@@ -68,7 +68,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Plugins
 
-The catalog lists 395 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
+The catalog lists 396 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
 
 ### Featured
 
@@ -350,6 +350,7 @@ GitHub projects are ordered by repository stars; bundled plugins and entries wit
 | [ftask](https://github.com/turbokast/ftask-plugin) | A task board where AI coding agents hand work to their human: one-tap questions, exact-text approvals, steps and files. Three skills and a Stop hook that put anything needing a person on the board instead of in chat. Needs the `ftask` package (`pipx install ftask`). Linux and macOS, MIT |
 | [gatehouse-guards](https://github.com/gatehousestudio1226/gatehouse-guards) | Three `PreToolUse` hooks that refuse reads of `.env` files and private keys, pushes to protected branches, and commands that kill every node process. Pattern checks with a test suite and a list of known gaps, not a security boundary. Python 3, no other dependencies, MIT. Install: `/plugin marketplace add gatehousestudio1226/gatehouse-guards`, then `/plugin install gatehouse-guards@gatehouse-studio` |
 | [apex-verify](https://github.com/apex-engine-dev/apex-verify) | Stop hook, skill and MCP tool that checks whether Claude's change does what the task asked before it says done: a second model writes checks from the task without seeing the change, they must fail on the old code to count, and the verdict comes with evidence. Works without an API key. Apache-2.0 |
+| [ReelKit Studio](https://github.com/thedestructorrrr/reelkit-studio) | Free, local editor for vertical videos (Reels, Shorts, TikTok): cuts silences, adds word-by-word captions with local Whisper (faster-whisper) in 3 styles, and applies timestamped edits by text or voice ("zoom in at 0:12"). Plugin with 16 MCP tools and a skill; every change shows live in a localhost panel. Uses your own Claude Code session, no API key. A one-line installer sets up Node 20+, FFmpeg and faster-whisper. MIT. Install: `/plugin marketplace add thedestructorrrr/reelkit-studio` then `/plugin install reelkit@reelkit` |
 | [whats-open](https://github.com/FantasticSalad/whats-open) | One report of everything you left unfinished across all your repos, then a cleanup of the part that's safe once you say yes, checked afterwards so no work goes missing. MIT. Install: `/plugin marketplace add FantasticSalad/whats-open`, then `/plugin install whats-open@whats-open` |
 | [last-drinks](https://github.com/FantasticSalad/last-drinks) | Every Claude Code session ends landed or parked, with a short list of what needs you. MIT. Install: `/plugin marketplace add FantasticSalad/last-drinks`, then `/plugin install last-drinks@last-drinks` |
 | [doxblock](https://github.com/FantasticSalad/doxblock) | Refuses a push to a public GitHub repo when a commit carries your real email, your name, a private repo's name or a path off your own machine. MIT. Install: `/plugin marketplace add FantasticSalad/doxblock`, then `/plugin install doxblock@doxblock`. Start a new session and say `set up doxblock`: pushes aren't checked until you do |
