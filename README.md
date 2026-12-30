@@ -56,7 +56,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [MCP Configs](#mcp-configs) (43)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
-- [Companion Apps & GUIs](#companion-apps--guis) (169)
+- [Companion Apps & GUIs](#companion-apps--guis) (170)
 - [Ecosystem](#ecosystem) (204)
 - [Setup](#setup)
 - [Resources](#resources) (21)
@@ -1644,6 +1644,7 @@ GitHub projects are ordered by stars; entries without a GitHub repository follow
 | [iris](https://github.com/itzenata/iris-tui) | 6 | Live terminal supervisor (TUI) for every active Claude Code session -- per-session status, model, tokens, estimated cost with an aggregate counter, live activity feed, tool-usage histogram, and one-pane approve/deny of pending tool calls via a PreToolUse hook. Rust, MIT. |
 | [Lookout](https://github.com/nimrod-teich/lookout) | 6 | VS Code side-bar board of every Claude Code, Codex, and Copilot session (panel, VS Code Chat, or terminal) -- what each one needs you for, one-key jump to its tab or terminal, search across all conversations, per-agent usage limits in the status bar. Reads only what the agents write on disk; no hooks, credentials, or network. MIT |
 | [CC View](https://github.com/Ethanzyc/cc-view) | 6 | macOS menubar app that aggregates all Claude Code sessions across terminals — status overview, command palette (⌥Space), token stats, precise terminal tab focus, system notifications. Tauri 2 + Vue 3 |
+| [Holm](https://github.com/tony-sha/holm) | 4 | Native SwiftUI + Rust A2UI & MCP UI shell for Claude Code and Codex on macOS 15+ & iOS 18+. Pops floating 880x760 bidirectional command panels for click-to-pin visual QA (`ArtifactCanvas`), layered topology DAGs (`NodeGraph`), timing/cost waterfalls (`IntervalTrack`), custom choice cards, `CodeDiff`/`LogStream`/`JsonTree`, Ghost Sandbox Preview, and `⌘⇧T` Time Machine. Local-first, zero telemetry; `brew install --cask tony-sha/tap/holm`, `npx -y holm-mcp`, `npx skills add tony-sha/holm`, MIT |
 | [cc-token-status](https://github.com/jayson-jia-dev/cc-token-status) | 5 | macOS menu bar dashboard for Claude Code. Shows live plan limits (5h/7d), costs, tokens, trends, model breakdown, user level system, and multi-machine iCloud sync. 5 languages, dark/light mode. Single Python file, auto-updates |
 | [ContextFlow](https://github.com/PengheLiu/ContextFlow) | 5 | Open-source, local-first Chrome web highlighter & reading workbench + Electron desktop companion that invokes Claude Code (default read-only Safe Mode), Codex, OpenCode & 5 other local agents beside any live webpage against your authorized Obsidian/SiYuan/Markdown notes vault |
 | [claude-workspace-snapshot](https://github.com/REMvisual/claude-workspace-snapshot) | 4 | Snapshot and restore live Claude Code sessions as named, color-coded Windows Terminal tabs. Detects running sessions via process inspection and .jsonl file activity. Windows only |
