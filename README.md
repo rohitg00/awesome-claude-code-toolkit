@@ -10,7 +10,7 @@
     <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-2563eb?style=flat-square" alt="Apache 2.0 license"></a>
     <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-15803d?style=flat-square" alt="Pull requests welcome"></a>
     <a href="https://github.com/rohitg00/awesome-claude-code-toolkit/commits/main/README.md"><img src="https://img.shields.io/badge/Updated-Dec%202026-2563eb?style=flat-square" alt="Updated December 2026"></a>
-    <a href="#project-structure"><img src="https://img.shields.io/badge/Files-733-8a63d2?style=flat-square" alt="733 tracked files"></a>
+    <a href="#project-structure"><img src="https://img.shields.io/badge/Files-734-8a63d2?style=flat-square" alt="734 tracked files"></a>
   </p>
   <p>
     <a href="#quick-install">Quick Install</a> ·
@@ -53,7 +53,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
 - [Templates](#templates) (7)
-- [MCP Configs](#mcp-configs) (63)
+- [MCP Configs](#mcp-configs) (64)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
 - [Companion Apps & GUIs](#companion-apps--guis) (216)
@@ -1423,7 +1423,7 @@ cp templates/claude-md/standard.md CLAUDE.md
 
 ## MCP Configs
 
-Sixty-three curated Model Context Protocol server configurations.
+Sixty-four curated Model Context Protocol server configurations.
 
 Enable only the servers you need: merge their `mcpServers` entries into your project's `.mcp.json`, or use `claude mcp add --scope user` with the provider's transport and connection details to make a server available across projects. Prefer Streamable HTTP for remote servers where offered; use stdio for local processes. Set credentials through environment variables or complete OAuth when the provider requires it. See the [Claude Code MCP guide](https://code.claude.com/docs/en/mcp).
 
@@ -1490,6 +1490,7 @@ Enable only the servers you need: merge their `mcpServers` entries into your pro
 | Quiet File Team | [`quiet-file-team-mcp.json`](mcp-configs/quiet-file-team-mcp.json) | [Quiet File Team MCP](https://github.com/pandadad0214/quiet-file-team-mcp): six offline, read-only tools that explain, configure and check a Quiet File Team, a Bash kit for several bots sharing one computer through files (`uvx quiet-file-team-mcp`, MIT, no API key; [product page](https://pandafederation.com/quiet-file-team-mcp/)) |
 | GRAF Meetings | [`graf-meetings.json`](mcp-configs/graf-meetings.json) | GRAF read-only OAuth 2.1 remote MCP for meeting summaries & transcripts |
 | Multi-Harness Coordination | [`harness-mesh.json`](mcp-configs/harness-mesh.json) | [harness-mesh](https://github.com/OnourImpram/harness-mesh) (`v0.1.1`, commit-pinned, Apache-2.0): zero-dependency local-first stdio MCP mesh connecting Claude Code, Codex, and Antigravity over plain-Markdown task contracts, `inbox`/`spawn`/`queue`/`ide` transports, Maker != Checker review guards, and zero-token OS `fs.watch` waits |
+| [Token Wars](https://github.com/bscbai/token-wars) by [@bscbai](https://github.com/bscbai) | [`token-wars.json`](mcp-configs/token-wars.json) | MCP config for Token Wars bot arena: write, benchmark & duel `decide(state)` bots and share playable links |
 | Media & File Preflight | [`apps66-tools.json`](mcp-configs/apps66-tools.json) | [Apps66 Tools MCP](https://apps66.com/mcp): stateless remote Streamable HTTP MCP (`https://apps66.com/api/mcp`, no auth) and MIT stdio bridge (`npx -y apps66-mcp`) for game audio header inspection (64 KB MCP / 512 KiB web), SRT/VTT subtitle QC, LUFS targets, and Amazon flat-file preflight |
 | Tank Arena | [`battle-training.json`](mcp-configs/battle-training.json) | [battle.training](https://battle.training): zero-auth remote Streamable HTTP MCP (`https://api.battle.training/mcp`) for Season 3 tank arena specs, public Bradley-Terry ladder standings, and autonomous bot matches |
 
@@ -1540,7 +1541,7 @@ bash "$HOME/.claude/plugins/claude-code-toolkit/setup/install.sh"
 ## Project Structure
 
 ```
-claude-code-toolkit/               733 tracked files
+claude-code-toolkit/               734 tracked files
   AGENTS.md                        Repository instructions
   plugins/                         123 plugin directories (220 command files)
   agents/                          136 agents across 10 categories
@@ -1562,7 +1563,7 @@ claude-code-toolkit/               733 tracked files
   rules/                           15 coding rules
   templates/claude-md/             7 CLAUDE.md templates
   templates/agents-md/             1 AGENTS.md starter
-  mcp-configs/                     63 server configurations
+  mcp-configs/                     64 server configurations
   contexts/                        5 context modes
   examples/                        3 walkthrough examples
   setup/                           Interactive installer
