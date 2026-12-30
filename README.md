@@ -10,7 +10,7 @@
     <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-2563eb?style=flat-square" alt="Apache 2.0 license"></a>
     <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-15803d?style=flat-square" alt="Pull requests welcome"></a>
     <a href="https://github.com/rohitg00/awesome-claude-code-toolkit/commits/main/README.md"><img src="https://img.shields.io/badge/Updated-Dec%202026-2563eb?style=flat-square" alt="Updated December 2026"></a>
-    <a href="#project-structure"><img src="https://img.shields.io/badge/Files-726-8a63d2?style=flat-square" alt="726 tracked files"></a>
+    <a href="#project-structure"><img src="https://img.shields.io/badge/Files-727-8a63d2?style=flat-square" alt="727 tracked files"></a>
   </p>
   <p>
     <a href="#quick-install">Quick Install</a> ·
@@ -53,7 +53,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
 - [Templates](#templates) (7)
-- [MCP Configs](#mcp-configs) (56)
+- [MCP Configs](#mcp-configs) (57)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
 - [Companion Apps & GUIs](#companion-apps--guis) (216)
@@ -1423,7 +1423,7 @@ cp templates/claude-md/standard.md CLAUDE.md
 
 ## MCP Configs
 
-Fifty-six curated Model Context Protocol server configurations.
+Fifty-seven curated Model Context Protocol server configurations.
 
 Enable only the servers you need: merge their `mcpServers` entries into your project's `.mcp.json`, or use `claude mcp add --scope user` with the provider's transport and connection details to make a server available across projects. Prefer Streamable HTTP for remote servers where offered; use stdio for local processes. Set credentials through environment variables or complete OAuth when the provider requires it. See the [Claude Code MCP guide](https://code.claude.com/docs/en/mcp).
 
@@ -1483,6 +1483,7 @@ Enable only the servers you need: merge their `mcpServers` entries into your pro
 | EU E-Invoicing & Compliance | [`eu-einvoicing-compliance.json`](mcp-configs/eu-einvoicing-compliance.json) | [Liebreich MCP](https://github.com/Liebreich-Software/liebreich-mcp-compliance) (`https://liebreichsoftware.com/mcp`, MIT): XRechnung 3.0.2 & ZUGFeRD 2.3 (EN 16931 / KoSIT) validation, EU VAT/LEI, WCAG 2.2 / GDPR, and NIS2/DORA checks |
 | Uptime Monitoring | [`uptime-monitoring.json`](mcp-configs/uptime-monitoring.json) | [12happy](https://www.12hpy.com/mcp) ([source](https://github.com/12happyhq/12happy-mcp)): local stdio MCP server (`npx -y 12happy-mcp`, MIT) with 15 tools to list monitors and incidents, read uptime and response times, add or pause monitors and, on paid plans, start a maintenance window for a deploy; needs a 12happy account and API key (the free plan includes one key), and a read-only key can't change anything |
 | Model Pricing | [`quickrouter.json`](mcp-configs/quickrouter.json) | [QuickRouter MCP Server](https://github.com/YunSongMax/quickrouter-mcp-server) by YunSongMax — look up rates by billing group and estimate token costs over stdio |
+| AI API & Subscription Pricing | [`ai-pricing-mcp.json`](mcp-configs/ai-pricing-mcp.json) | [Suzhe AI Pricing MCP](https://github.com/suzhe-ai/ai-pricing-mcp): zero-auth read-only remote Streamable HTTP MCP (`https://suzhe.ai/mcp`, `v1.5.0`) and PyPI package (`suzhe-ai-pricing`, MIT/CC BY 4.0) comparing live LLM API token rates (including >272K context-cliff multipliers and Anthropic prompt-cache breakevens), subscription plans, and HTTP 400/429/529 error codes across OpenAI, Anthropic, Google, and DeepSeek |
 | Media & File Preflight | [`apps66-tools.json`](mcp-configs/apps66-tools.json) | [Apps66 Tools MCP](https://apps66.com/mcp): stateless remote Streamable HTTP MCP (`https://apps66.com/api/mcp`, no auth) and MIT stdio bridge (`npx -y apps66-mcp`) for game audio header inspection (64 KB MCP / 512 KiB web), SRT/VTT subtitle QC, LUFS targets, and Amazon flat-file preflight |
 | Tank Arena | [`battle-training.json`](mcp-configs/battle-training.json) | [battle.training](https://battle.training): zero-auth remote Streamable HTTP MCP (`https://api.battle.training/mcp`) for Season 3 tank arena specs, public Bradley-Terry ladder standings, and autonomous bot matches |
 
@@ -1529,7 +1530,7 @@ bash "$HOME/.claude/plugins/claude-code-toolkit/setup/install.sh"
 ## Project Structure
 
 ```
-claude-code-toolkit/               726 tracked files
+claude-code-toolkit/               727 tracked files
   AGENTS.md                        Repository instructions
   plugins/                         123 plugin directories (220 command files)
   agents/                          136 agents across 10 categories
@@ -1551,7 +1552,7 @@ claude-code-toolkit/               726 tracked files
   rules/                           15 coding rules
   templates/claude-md/             7 CLAUDE.md templates
   templates/agents-md/             1 AGENTS.md starter
-  mcp-configs/                     56 server configurations
+  mcp-configs/                     57 server configurations
   contexts/                        5 context modes
   examples/                        3 walkthrough examples
   setup/                           Interactive installer
