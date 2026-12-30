@@ -10,7 +10,7 @@
     <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-2563eb?style=flat-square" alt="Apache 2.0 license"></a>
     <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-15803d?style=flat-square" alt="Pull requests welcome"></a>
     <a href="https://github.com/rohitg00/awesome-claude-code-toolkit/commits/main/README.md"><img src="https://img.shields.io/badge/Updated-Dec%202026-2563eb?style=flat-square" alt="Updated December 2026"></a>
-    <a href="#project-structure"><img src="https://img.shields.io/badge/Files-742-8a63d2?style=flat-square" alt="742 tracked files"></a>
+    <a href="#project-structure"><img src="https://img.shields.io/badge/Files-743-8a63d2?style=flat-square" alt="743 tracked files"></a>
   </p>
   <p>
     <a href="#quick-install">Quick Install</a> ·
@@ -53,7 +53,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
 - [Templates](#templates) (7)
-- [MCP Configs](#mcp-configs) (72)
+- [MCP Configs](#mcp-configs) (73)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
 - [Companion Apps & GUIs](#companion-apps--guis) (216)
@@ -1423,7 +1423,7 @@ cp templates/claude-md/standard.md CLAUDE.md
 
 ## MCP Configs
 
-Seventy-two curated Model Context Protocol server configurations.
+Seventy-three curated Model Context Protocol server configurations.
 
 Enable only the servers you need: merge their `mcpServers` entries into your project's `.mcp.json`, or use `claude mcp add --scope user` with the provider's transport and connection details to make a server available across projects. Prefer Streamable HTTP for remote servers where offered; use stdio for local processes. Set credentials through environment variables or complete OAuth when the provider requires it. See the [Claude Code MCP guide](https://code.claude.com/docs/en/mcp).
 
@@ -1499,6 +1499,7 @@ Enable only the servers you need: merge their `mcpServers` entries into your pro
 | Image & Video Generation | [`flatkey.json`](mcp-configs/flatkey.json) | [Flatkey](https://flatkey.ai/mcp) hosted MCP (`https://console.flatkey.ai/mcp`, OAuth 2.1): images with Nano Banana 3, GPT Image and Seedream, clips with Seedance, Kling, Wan and MiniMax, plus free model list and balance tools; paid service with prepaid credit. The [plugin](https://github.com/flatkey-ai/flatkey-mcp) adds a skill that names the price and waits for a yes before it spends |
 | Web Data & App Stores | [`fieldgrid.json`](mcp-configs/fieldgrid.json) | [FieldGrid](https://fieldgrid-mcp.pages.dev): zero-auth read-only remote Streamable HTTP MCP (`https://fg-api.viewcourier.com/mcp`) with 18 live tools for Apple App Store, Google Play, Shopify stores & apps, Greenhouse/Lever/Ashby job boards, Y Combinator, Hacker News, Chrome Web Store, and Bluesky (50 calls/day free, optional Pro key; [GitHub](https://github.com/fieldgridapi/fieldgrid-mcp), [Playground](https://fieldgrid-mcp.pages.dev/playground)) |
 | AI Video, Image & Audio | [`ideagrasp.json`](mcp-configs/ideagrasp.json) | [Idea Grasp](https://github.com/ideagrasp/ideagrasp-mcp): hosted Streamable HTTP MCP (`https://app.ideagrasp.io/mcp`, OAuth 2.1 or API key) and zero-dep MIT stdio bridges (`npx -y ideagrasp-mcp`, `uvx ideagrasp-mcp`) with 83 AI video (Kling 4.5, Seedance 2.6, Veo 3.1), 8K image, ElevenLabs voice, music, editing, and 3D `.GLB` tools; read-only `estimate_generation` costs 0 credits, pay-as-you-go with up to 100 free starter credits ([setup](https://ideagrasp.io/connect)) |
+| Compliance & Safety Guardrails | [`compliance-safety-guardrails.json`](mcp-configs/compliance-safety-guardrails.json) | Commit-pinned (`v1.0.0`) zero-key stdio MCP presets by [@ldc861117](https://github.com/ldc861117) for Perspective API (2026-12-31 sunset) text-only pre-filter moderation ([jev-perspective-video-safety-gate-mcp](https://github.com/ldc861117/jev-perspective-video-safety-gate-mcp)), EU VIES/BCB PTAX/tariff audit ([global-b2b-compliance-mcp](https://github.com/ldc861117/global-b2b-compliance-mcp), [n8n #26394](https://n8n.io/workflows/26394-validate-vat-fx-rates-and-tariffs-with-eu-vies-brazil-bcb-and-us-fed-register/)), and CAS/CPSC lab-ID compliance ([industrial-compliance-lab-cas-mcp](https://github.com/ldc861117/industrial-compliance-lab-cas-mcp)) |
 | Media & File Preflight | [`apps66-tools.json`](mcp-configs/apps66-tools.json) | [Apps66 Tools MCP](https://apps66.com/mcp): stateless remote Streamable HTTP MCP (`https://apps66.com/api/mcp`, no auth) and MIT stdio bridge (`npx -y apps66-mcp`) for game audio header inspection (64 KB MCP / 512 KiB web), SRT/VTT subtitle QC, LUFS targets, and Amazon flat-file preflight |
 | Tank Arena | [`battle-training.json`](mcp-configs/battle-training.json) | [battle.training](https://battle.training): zero-auth remote Streamable HTTP MCP (`https://api.battle.training/mcp`) for Season 3 tank arena specs, public Bradley-Terry ladder standings, and autonomous bot matches |
 
@@ -1549,7 +1550,7 @@ bash "$HOME/.claude/plugins/claude-code-toolkit/setup/install.sh"
 ## Project Structure
 
 ```
-claude-code-toolkit/               742 tracked files
+claude-code-toolkit/               743 tracked files
   AGENTS.md                        Repository instructions
   plugins/                         123 plugin directories (220 command files)
   agents/                          136 agents across 10 categories
@@ -1571,7 +1572,7 @@ claude-code-toolkit/               742 tracked files
   rules/                           15 coding rules
   templates/claude-md/             7 CLAUDE.md templates
   templates/agents-md/             1 AGENTS.md starter
-  mcp-configs/                     72 server configurations
+  mcp-configs/                     73 server configurations
   contexts/                        5 context modes
   examples/                        3 walkthrough examples
   setup/                           Interactive installer
