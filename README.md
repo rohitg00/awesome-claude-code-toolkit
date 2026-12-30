@@ -46,7 +46,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Table of Contents
 
-- [Plugins](#plugins) (414 listed)
+- [Plugins](#plugins) (415 listed)
 - [Agents](#agents) (136 bundled)
 - [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (226 listed)
 - [Commands](#commands) (42)
@@ -68,7 +68,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Plugins
 
-The catalog lists 414 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
+The catalog lists 415 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
 
 ### Featured
 
@@ -372,6 +372,7 @@ GitHub projects are ordered by repository stars; bundled plugins and entries wit
 | [openingsfirst-mcp](https://github.com/arpitpatel25/openingsfirst-mcp) | Job search from Claude Code: new jobs from employers' own career pages in the US and India, résumé tailoring, application prep and follow-ups. 20 skills, 9 commands and a hosted MCP server (OAuth sign-in; closed source, one full application free, then a paid membership). Nothing is submitted or sent without your yes. Plugin MIT. Install: `/plugin install openingsfirst --marketplace arpitpatel25/openingsfirst-mcp` |
 | [kmp](https://github.com/underpass-ai/kmp) | Local-first memory for Claude Code and Codex over MCP: decisions, evidence and dates as typed relations in SQLite. Superseded decisions stay readable, and answers cite stored evidence or return UNKNOWN. Apache-2.0. Install: `/plugin marketplace add underpass-ai/kmp@marketplace` then `/plugin install kmp@underpass`, then `/kmp:setup` for the engine, and restart Claude Code |
 | [taskpass](https://github.com/AlimKose/taskpass) | Works through a Markdown plan step by step across many chats: sends the next open step after each answer and hands the work to a fresh context past a set size. Apache-2.0 |
+| [draftland](https://github.com/joozio/draftland-review) | Sends a draft from Claude Code to a link where people edit it and add notes, then waits and carries on with the text they send back. Asks before every upload; the draft is stored on usedraftland.com. No account needed. MIT. |
 | [a11y-audit](plugins/a11y-audit/) | Full accessibility audit with WCAG compliance checking |
 | [accessibility-checker](plugins/accessibility-checker/) | Scan for accessibility issues and fix ARIA attributes in web applications |
 | [adr-writer](plugins/adr-writer/) | Architecture Decision Records authoring and management |
