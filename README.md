@@ -46,7 +46,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Table of Contents
 
-- [Plugins](#plugins) (368 listed)
+- [Plugins](#plugins) (369 listed)
 - [Agents](#agents) (136 bundled)
 - [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (226 listed)
 - [Commands](#commands) (42)
@@ -68,7 +68,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Plugins
 
-The catalog lists 368 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
+The catalog lists 369 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
 
 ### Featured
 
@@ -160,6 +160,7 @@ GitHub projects are ordered by repository stars; bundled plugins and entries wit
 | [Data Olympus](https://github.com/knaisoma/data-olympus) | Governance-grade project knowledge MCP server and CLI for Claude Code and other coding agents. Reviewed rules, proposals, validity windows, and supersession-aware retrieval keep durable context auditable. |
 | [fable-baton](https://github.com/realgarit/fable-baton) | Makes Fable 5 the orchestrator: Fable keeps judgment, tiered Opus/Sonnet/Haiku subagents do the labor, and hooks enforce the delegation (per-prompt reminder plus a deterministic inline-call counter with a CI functional test). MIT. |
 | [weft](https://github.com/dioptx/weft) | Deterministic workflow tracking with event-sourced state — templates with skill chains, bounded loops, and per-step tool guards. Hooks block out-of-order tool calls; state survives compaction via an append-only event log. Stdlib-only Python core, 191 tests, MIT. Install: `/plugin marketplace add dioptx/weft` |
+| [claude-code-privacy-guard](https://github.com/datumbrain/claude-code-privacy-guard) | Hooks that keep secrets and PII out of Claude's context. Blocks prompts containing API keys or email addresses, guards tool calls that would read `.env` files, SSH keys or cloud credentials (MCP tools included), and redacts secrets from tool output before Claude sees it. About 200 gitleaks rules plus `.env` and high-entropy checks. Runs locally, no telemetry, MIT. Install: `/plugin marketplace add datumbrain/claude-code-privacy-guard`, then `/plugin install claude-code-privacy-guard@datumbrain-plugins` |
 | [claudebase](https://github.com/rohithzr/claudebase) | Back up, restore, and sync your Claude Code config (settings, skills, agents, hooks, rules, memory, MCP) to a private GitHub repo. Named profiles, secret scanning, multi-machine conflict detection, automatic backups. 158 tests |
 | [readanydoc](https://github.com/arpitpatel25/ReadAnyDoc) | Open-source document parser as a Claude Code plugin: an MCP server (`parse_document`, `extract_fields`) plus a skill that tells Claude when to use it. Reads PDFs, scans, photos and Office files with a vision model on your own API key; returns Markdown, or JSON Schema fields with citations. Apache-2.0. Install: `/plugin marketplace add arpitpatel25/ReadAnyDoc`, then `/plugin install readanydoc@readanydoc` |
 | [ccx](https://github.com/AaronWong1999/ccx/tree/main/plugins/ccx) | macOS menu bar app that hands a live task between Claude Code, Codex and Antigravity with its context attached; ships four Claude Code skills (to/from Codex, to/from Antigravity) so a closed 5-hour quota window does not cost the session |
