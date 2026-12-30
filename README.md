@@ -48,7 +48,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 - [Plugins](#plugins) (424 listed)
 - [Agents](#agents) (136 bundled)
-- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (258 listed)
+- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (259 listed)
 - [Commands](#commands) (42)
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
@@ -1069,6 +1069,7 @@ GitHub projects are ordered by repository stars; entries without a GitHub reposi
 | [project-architect-orchestrator](https://github.com/nisargpatel1906/project-architect-orchestrator) | `git clone https://github.com/nisargpatel1906/project-architect-orchestrator ~/.claude/skills/project-architect-orchestrator` | Pure-Markdown 42-agent specification orchestrator that turns messy app ideas into provenance-tagged `decisions.md`, runs 15-point cross-file consistency checks (`28-consistency-report.md`), and generates self-contained build prompts (`27-build-prompts.md`). Auto-scales 14 to 42 agents with zero runtime dependencies. Works with Claude Code, Cursor, Windsurf, and Gemini CLI. MIT. |
 | [orca-starter](https://github.com/Tains-Max/orca-starter) | `npx skills add Tains-Max/orca-starter` | Plain-text `SKILL.md` baseline for Claude Code, Codex, Cursor, and Orca: 3-question quota leak check, 4-gate self-checks, 6 safety red lines, true vs. shared quota-pool offloading, and a persistent Never-Again list. Zero background daemons. MIT. |
 | [Tenderline.uk UK Public Procurement](https://github.com/vividanalyticsuk/tenderline-ai-integrations) | `/plugin marketplace add vividanalyticsuk/tenderline-ai-integrations` then `/plugin install tenderline@tenderline` ([setup guide](https://tenderline.uk/ai-assistant)) | 4 MIT skills (`find-tenders`, `bid-no-bid`, `buyer-research`, `win-analysis`) + read-only hosted UK public procurement MCP server (`https://mcp.tenderline.uk/mcp`, Streamable HTTP, OAuth 2.1, Official Registry `uk.tenderline/supplier-mcp`). |
+| [find-repeated-clicks](https://github.com/capmasa/mimet-public/tree/main/skills/find-repeated-clicks) | `npx skills add capmasa/mimet-public` or `/plugin marketplace add capmasa/mimet-public` then `/plugin install mimet@mimet` | Finds controls that visitors click again and again in a click or session export, traces each one to a line in your repo, and proposes the smallest fix without applying it. Bundled counting script uses only the Python standard library and reads one local file; no account needed. Synthetic practice data included. MIT |
 | [ClawSec](https://clawsec.cc) | Visit [clawsec.cc](https://clawsec.cc) | Security audit platform for AI agent skills — automated 5-tier assessments, vulnerability detection, and configuration auditing for 33,000+ skills |
 | [ClawSearch](https://clawsearch.cc) | `npm install -g clawsearch` | Security-first skill discovery engine with Trust Score ratings, knowledge graph, and pre-install guard (`clawsearch-guard`) to vet skills before installation |
 | [Claudify](https://claudify.tech) | `npx create-claudify` | Complete operating system for Claude Code with 1,727 skills across 31 categories, 9 specialist agents with persistent memory, 21 slash commands, and automated quality checks |
