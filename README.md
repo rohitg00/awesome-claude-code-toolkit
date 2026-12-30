@@ -48,7 +48,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 - [Plugins](#plugins) (424 listed)
 - [Agents](#agents) (136 bundled)
-- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (279 listed)
+- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (280 listed)
 - [Commands](#commands) (42)
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
@@ -1090,6 +1090,7 @@ GitHub projects are ordered by repository stars; entries without a GitHub reposi
 | [CreaseRay](https://github.com/roamloop/creaseray) | `git clone https://github.com/roamloop/creaseray.git .claude/skills/creaseray` | RoamLoop’s local Node.js skill fits a PNG or OBJ to a folded print or a corner display and saves a proof you can open offline. |
 | [eval-driven-optimization](https://github.com/Williamyz123/eval-driven-optimization) | `git clone https://github.com/Williamyz123/eval-driven-optimization.git ~/.claude/skills/eval-driven-optimization` | Lightweight Agent Skill and playbook for eval-driven AI/ML/LLM metric and cost-routing optimization: dual-axis Pareto optimization tree, 4-phase climbing loop with blocking gates, adversarial convergence checks, excluded-row cascade stress testing, stdlib `pareto_check.py` (noise-aware + `--hard` constraints), and JSON-driven `plot_sweep.py`. Works with Claude Code, Codex, and Antigravity. MIT. |
 | [Practice Coach: First Round](https://github.com/8hats/marketplace/tree/main/plugins/practice-first-round) | `/plugin marketplace add 8hats/marketplace` then `/plugin install practice-first-round@8hats` | Six short exercises for working with an AI agent, with feedback on each answer. MIT. |
+| [fix-ai-slop](https://github.com/spectivfz/fix-ai-slop) | `npx skills add spectivfz/fix-ai-slop` | Scores frontend code from 0 to 100 for AI-looking design habits with a zero-dependency local checker (`--json`, `--max` for CI), then guides the fix: copy, layout, color, type and missing states. Cursor rule included. MIT |
 | [ClawSec](https://clawsec.cc) | Visit [clawsec.cc](https://clawsec.cc) | Security audit platform for AI agent skills — automated 5-tier assessments, vulnerability detection, and configuration auditing for 33,000+ skills |
 | [ClawSearch](https://clawsearch.cc) | `npm install -g clawsearch` | Security-first skill discovery engine with Trust Score ratings, knowledge graph, and pre-install guard (`clawsearch-guard`) to vet skills before installation |
 | [Claudify](https://claudify.tech) | `npx create-claudify` | Complete operating system for Claude Code with 1,727 skills across 31 categories, 9 specialist agents with persistent memory, 21 slash commands, and automated quality checks |
