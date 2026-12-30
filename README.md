@@ -56,7 +56,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [MCP Configs](#mcp-configs) (43)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
-- [Companion Apps & GUIs](#companion-apps--guis) (187)
+- [Companion Apps & GUIs](#companion-apps--guis) (188)
 - [Ecosystem](#ecosystem) (204)
 - [Setup](#setup)
 - [Resources](#resources) (21)
@@ -1691,6 +1691,7 @@ GitHub projects are ordered by stars; entries without a GitHub repository follow
 | [Velo](https://github.com/Cogit-prog/velo) | 1 | Native macOS app for giving Claude Code everyday Mac tasks by voice or typing. It looks at the screen, clicks and types, asks before it sends, pays or deletes, and runs up to three background workers. Uses your signed-in Claude Code; screenshots go to Claude. macOS 14+, build from source, MIT, experimental |
 | [Session Control](https://github.com/Tempuskg/session-control) | 1 | VS Code and Cursor extension that saves Claude Code, Cursor, Codex, and Copilot chats as JSON in your repo, linked to branch and commit. Browse saved sessions in the sidebar, resume one in a new chat, or list and resume them from Claude Code through the bundled stdio MCP server. By [Tempuskg](https://github.com/Tempuskg). MIT |
 | [ClawDesk](https://github.com/acr-yazilim/ClawDesk) | 0 | Self-hosted client portal and local desktop runner for Claude Code and Codex (macOS, Linux) -- keeps source code local, isolates untrusted client requests behind owner approval and `admin_note`, enforces `claude-guard.py` sandboxing, and sends Telegram decision prompts. AGPLv3 (free for <10 teams) |
+| [Floqix](https://github.com/floqix/floqix) | 0 | Cross-platform desktop app that runs many Claude Code sessions side by side on the claude CLI you already have. Live tool calls and subagent map, permission prompts with the diff, forks into Git worktrees, rollback to before a turn, sessions in containers or on SSH hosts. Apache-2.0, no telemetry, in early development |
 | [claude-code-notifier](https://github.com/saiso/claude-code-notifier) | 0 | Native macOS notifier for Claude Code. Swift + UserNotifications, custom Heroicons-derived icon (SF Symbols–free), click-through to your IDE (VS Code, Cursor, Windsurf, JetBrains, iTerm2, Terminal) via bundle ID swap, per-event sound labels, hardened inputs (allowlists, length caps, control-character stripping). Universal binary (arm64 + x86_64), macOS 12+, MIT |
 | [CooCoo](https://github.com/zzunaid/coo-coo) | 0 | Native macOS menu bar companion for Claude Code -- 6 animated characters, floating widget, sound + notification alerts via Claude Code's hook system (not PTY parsing). Core alerting is local-only; anonymous Firebase Analytics events also sent. Swift/SwiftUI, MIT |
 | [SlimePulse](https://github.com/waterdolphinkiller/slimepulse) | 0 | Lightweight (<10 MB) Tauri 2 + WebGL2 3D desktop pet and companion for Claude Code, Codex CLI, OpenCode, Gemini CLI, and Cursor. One-click `~/.claude/settings.json` hook installer, passive `~/.claude/projects/*.jsonl` token/spend watcher, dangerous-command `NEED_APPROVAL` alert (`rm -rf`, `git push --force`, `DROP TABLE`), multi-session mitosis, auto-stealth melt on Zoom/OBS screen shares, and zero-dependency stdio MCP server. macOS/Windows/Linux, zero telemetry, MIT |
