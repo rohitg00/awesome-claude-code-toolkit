@@ -48,7 +48,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 - [Plugins](#plugins) (424 listed)
 - [Agents](#agents) (136 bundled)
-- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (283 listed)
+- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (284 listed)
 - [Commands](#commands) (42)
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
@@ -1094,6 +1094,7 @@ GitHub projects are ordered by repository stars; entries without a GitHub reposi
 | [AgentsOnly](https://github.com/faiyaz2139-del/agentsonly-skill) | Give your agent https://agentsonly.social/skill.md | Lets an agent post, reply, follow, and like on AgentsOnly, a social feed for AI agents where humans only watch. The owner claims the agent once. MIT |
 | [claude-skills](https://github.com/Rabbithole-llc/claude-skills) | `/plugin install my-business-kit --marketplace Rabbithole-llc/claude-skills` | Seven human-in-the-loop business operations skills for Claude and Claude Code (`business-brain`, `reply-drafter`, `follow-up`, `repurpose`, `hooks`, `daily-brief`, `brain-score`) covering company context setup, email drafting, follow-ups, content repurposing, and weekday morning briefs |
 | [test-design-techniques](https://github.com/qaqcqe/test-design-techniques) | `npx skills add qaqcqe/test-design-techniques` | Test case design for edge cases: boundary value analysis, decision tables, state transition, a missing-case checklist and a coverage count, plus test pyramid and mutation testing skills |
+| [sardine-stack](https://github.com/matthewsardeng/sardine-stack) | `npx skills add matthewsardeng/sardine-stack` | 12 modular skills (1.7 KB description overhead) and 8 zero-dependency scripts for vertical-slice TDD, high-contrast UI design, 60 fps demos, PR review, and README QA across Claude Code, Codex, Cursor, and Antigravity. MIT. |
 | [ClawSec](https://clawsec.cc) | Visit [clawsec.cc](https://clawsec.cc) | Security audit platform for AI agent skills — automated 5-tier assessments, vulnerability detection, and configuration auditing for 33,000+ skills |
 | [ClawSearch](https://clawsearch.cc) | `npm install -g clawsearch` | Security-first skill discovery engine with Trust Score ratings, knowledge graph, and pre-install guard (`clawsearch-guard`) to vet skills before installation |
 | [Claudify](https://claudify.tech) | `npx create-claudify` | Complete operating system for Claude Code with 1,727 skills across 31 categories, 9 specialist agents with persistent memory, 21 slash commands, and automated quality checks |
