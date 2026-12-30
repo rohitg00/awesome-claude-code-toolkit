@@ -10,7 +10,7 @@
     <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-2563eb?style=flat-square" alt="Apache 2.0 license"></a>
     <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-15803d?style=flat-square" alt="Pull requests welcome"></a>
     <a href="https://github.com/rohitg00/awesome-claude-code-toolkit/commits/main/README.md"><img src="https://img.shields.io/badge/Updated-Dec%202026-2563eb?style=flat-square" alt="Updated December 2026"></a>
-    <a href="#project-structure"><img src="https://img.shields.io/badge/Files-735-8a63d2?style=flat-square" alt="735 tracked files"></a>
+    <a href="#project-structure"><img src="https://img.shields.io/badge/Files-736-8a63d2?style=flat-square" alt="736 tracked files"></a>
   </p>
   <p>
     <a href="#quick-install">Quick Install</a> ·
@@ -53,7 +53,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
 - [Templates](#templates) (7)
-- [MCP Configs](#mcp-configs) (65)
+- [MCP Configs](#mcp-configs) (66)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
 - [Companion Apps & GUIs](#companion-apps--guis) (216)
@@ -1423,7 +1423,7 @@ cp templates/claude-md/standard.md CLAUDE.md
 
 ## MCP Configs
 
-Sixty-five curated Model Context Protocol server configurations.
+Sixty-six curated Model Context Protocol server configurations.
 
 Enable only the servers you need: merge their `mcpServers` entries into your project's `.mcp.json`, or use `claude mcp add --scope user` with the provider's transport and connection details to make a server available across projects. Prefer Streamable HTTP for remote servers where offered; use stdio for local processes. Set credentials through environment variables or complete OAuth when the provider requires it. See the [Claude Code MCP guide](https://code.claude.com/docs/en/mcp).
 
@@ -1492,6 +1492,7 @@ Enable only the servers you need: merge their `mcpServers` entries into your pro
 | Multi-Harness Coordination | [`harness-mesh.json`](mcp-configs/harness-mesh.json) | [harness-mesh](https://github.com/OnourImpram/harness-mesh) (`v0.1.1`, commit-pinned, Apache-2.0): zero-dependency local-first stdio MCP mesh connecting Claude Code, Codex, and Antigravity over plain-Markdown task contracts, `inbox`/`spawn`/`queue`/`ide` transports, Maker != Checker review guards, and zero-token OS `fs.watch` waits |
 | [Token Wars](https://github.com/bscbai/token-wars) by [@bscbai](https://github.com/bscbai) | [`token-wars.json`](mcp-configs/token-wars.json) | MCP config for Token Wars bot arena: write, benchmark & duel `decide(state)` bots and share playable links |
 | Website Builder | [`website-builder.json`](mcp-configs/website-builder.json) | [iter0](https://iter0.com/mcp): remote Streamable HTTP MCP (`https://iter0.com/api/mcp`, OAuth or API key) to research competitors, compare three design directions, edit sections, and export HTML, ZIP, or GitHub PRs |
+| Multi-Tenant SQL Reporting | [`kaizen.json`](mcp-configs/kaizen.json) | [Kaizen MCP Server](https://github.com/kaizen-ai-systems/mcp-server) by Kaizen AI Systems (MIT): multi-arch OCI stdio server (`ghcr.io/kaizen-ai-systems/mcp-server:0.27.1`, Official MCP Registry `io.github.kaizen-ai-systems/mcp-server`) for tenant-isolated PostgreSQL and MySQL reporting with short-lived tenant-only tokens (`kzt_v1.`) and VPC SQL-only mode |
 | Media & File Preflight | [`apps66-tools.json`](mcp-configs/apps66-tools.json) | [Apps66 Tools MCP](https://apps66.com/mcp): stateless remote Streamable HTTP MCP (`https://apps66.com/api/mcp`, no auth) and MIT stdio bridge (`npx -y apps66-mcp`) for game audio header inspection (64 KB MCP / 512 KiB web), SRT/VTT subtitle QC, LUFS targets, and Amazon flat-file preflight |
 | Tank Arena | [`battle-training.json`](mcp-configs/battle-training.json) | [battle.training](https://battle.training): zero-auth remote Streamable HTTP MCP (`https://api.battle.training/mcp`) for Season 3 tank arena specs, public Bradley-Terry ladder standings, and autonomous bot matches |
 
@@ -1542,7 +1543,7 @@ bash "$HOME/.claude/plugins/claude-code-toolkit/setup/install.sh"
 ## Project Structure
 
 ```
-claude-code-toolkit/               735 tracked files
+claude-code-toolkit/               736 tracked files
   AGENTS.md                        Repository instructions
   plugins/                         123 plugin directories (220 command files)
   agents/                          136 agents across 10 categories
@@ -1564,7 +1565,7 @@ claude-code-toolkit/               735 tracked files
   rules/                           15 coding rules
   templates/claude-md/             7 CLAUDE.md templates
   templates/agents-md/             1 AGENTS.md starter
-  mcp-configs/                     65 server configurations
+  mcp-configs/                     66 server configurations
   contexts/                        5 context modes
   examples/                        3 walkthrough examples
   setup/                           Interactive installer
