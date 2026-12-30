@@ -48,7 +48,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 - [Plugins](#plugins) (424 listed)
 - [Agents](#agents) (136 bundled)
-- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (232 listed)
+- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (233 listed)
 - [Commands](#commands) (42)
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
@@ -861,6 +861,7 @@ GitHub projects are ordered by repository stars; entries without a GitHub reposi
 | [mint-threejs-skills](https://github.com/mintdotgg/mint-threejs-skills) | `npx skills add mintdotgg/mint-threejs-skills` | MIT-licensed Three.js & WebGL 3D scene/game development skills paired with CC0 GLB assets and Mint MCP |
 | [claude-code-marketing-skills](https://github.com/cognyai/claude-code-marketing-skills) | `git clone https://github.com/cognyai/claude-code-marketing-skills ~/.claude/skills/claude-code-marketing-skills` | AI-powered marketing skills — SEO Audit, Landing Page Review, Competitor Analysis, Ad Copy Writer, Lead Qualification. Free, no account required. Works with Claude Code, Cursor, Windsurf |
 | [SocialClaw](https://github.com/ndesv21/socialclaw) | `npx skills add ndesv21/socialclaw` | Schedule and publish social media posts across 13 platforms (X, LinkedIn profile + page, Instagram Business + standalone, Facebook Pages, TikTok, Discord, Telegram, YouTube, Reddit, WordPress, Pinterest) via the SocialClaw API. One workspace API key for campaigns, media upload, schedule validation, and run analytics. MIT. |
+| [claude-defender](https://github.com/gouzikit/claude-defender) | px skills add gouzikit/claude-defender | Zero-dependency Node.js CLI and Agent Skill for multi-account Claude Code anti-ban & isolation across Windows, macOS, and Linux — Fail-Closed proxy exit gate, zero-CDP OS-level PID-tree isolated browser (passes Google OAuth), dedicated single-port double-hop bridge, workspace sandbox PreToolUse hooks, IPv4-only / DNS / WebRTC leak audits, and local/Docker/VM/VPS installers. MIT, 100+ stars |
 | [handoff](https://github.com/dazuiba/handoff) | `uv tool install handoff-cli && handoff init` | Cross-agent dispatcher: delegate tasks to DeepSeek V4, Codex, or Opus from inside Claude Code |
 | [claude-handoff](https://github.com/REMvisual/claude-handoff) | `git clone https://github.com/REMvisual/claude-handoff ~/.claude/skills/handoff` | Cross-session handoff system with chain tracking, context summaries, and structured work continuity between Claude Code sessions |
 | [agentkit-seo](https://github.com/agentkit-seo/agentkit-seo) | `npx agentkit-seo install --provider claude-code` | AI agent skill for auditing and optimizing GitHub profiles and repositories. Covers bio, pinned repos, README structure, topics, Copilot instructions, and language stats. |
