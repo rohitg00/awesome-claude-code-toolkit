@@ -46,7 +46,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Table of Contents
 
-- [Plugins](#plugins) (403 listed)
+- [Plugins](#plugins) (404 listed)
 - [Agents](#agents) (136 bundled)
 - [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (226 listed)
 - [Commands](#commands) (42)
@@ -68,7 +68,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Plugins
 
-The catalog lists 403 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
+The catalog lists 404 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
 
 ### Featured
 
@@ -358,6 +358,7 @@ GitHub projects are ordered by repository stars; bundled plugins and entries wit
 | [art-director](https://github.com/kianp01/art-director) | Art direction for AI-built websites. Has Claude commit to a concept, type pairing, palette and one signature move before it writes code, then runs a scanner that flags common AI-design tells with file and line. 18 directions, 22 palettes, 24 type pairings, no dependencies. Install: `/plugin marketplace add kianp01/art-director` then `/plugin install art-director@art-director`. By [Art Director Pro](https://github.com/kianp01). MIT. |
 | [full-audit](https://github.com/Edy61/full-audit) | Audits a whole project instead of the last diff. Splits the code by feature, accepts a finding only with a concrete input and wrong result, and fixes clear bugs test-first. Three sizes with a fixed limit on helper agents. English and German. Python standard library only, MIT. Install: `/plugin marketplace add edy61/full-audit`, then `/plugin install full-audit@full-audit` |
 | [awesome-seo](https://github.com/karailker/awesome-seo-geo-aio-aeo) | SEO, GEO, AIO and AEO audits of one site at a time. A local crawler reads the sitemap; Search Console, GA4, Bing, Yandex, PageSpeed, CrUX and Merchant Center are optional. Every finding cites a crawl row or a saved API result, and missing sources are listed as missing. Writes to search engines need an approved proposal. 20 skills, 21 commands, 5 MCP servers. Needs Node.js 22.18+ and uv, MIT. Install: `/plugin marketplace add karailker/awesome-seo-geo-aio-aeo`, then `/plugin install awesome-seo@awesome-seo-marketplace` |
+| [lomen-analytics](https://github.com/MrBananKaka123/lomen-agent-plugin) | Website analytics with [Lomen](https://lomenanalytics.com): a hosted, read-only MCP server (OAuth) for questions about a site's visitors, pages and traffic sources, plus two skills that add the tracking script to a project and go through a site's traffic. Needs a Lomen account, free during the public beta, paid plans will follow. Plugin files MIT, the service is not open source. Install: `/plugin marketplace add MrBananKaka123/lomen-agent-plugin`, then `/plugin install lomen-analytics@lomen` |
 | [whats-open](https://github.com/FantasticSalad/whats-open) | One report of everything you left unfinished across all your repos, then a cleanup of the part that's safe once you say yes, checked afterwards so no work goes missing. MIT. Install: `/plugin marketplace add FantasticSalad/whats-open`, then `/plugin install whats-open@whats-open` |
 | [last-drinks](https://github.com/FantasticSalad/last-drinks) | Every Claude Code session ends landed or parked, with a short list of what needs you. MIT. Install: `/plugin marketplace add FantasticSalad/last-drinks`, then `/plugin install last-drinks@last-drinks` |
 | [doxblock](https://github.com/FantasticSalad/doxblock) | Refuses a push to a public GitHub repo when a commit carries your real email, your name, a private repo's name or a path off your own machine. MIT. Install: `/plugin marketplace add FantasticSalad/doxblock`, then `/plugin install doxblock@doxblock`. Start a new session and say `set up doxblock`: pushes aren't checked until you do |
