@@ -46,7 +46,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Table of Contents
 
-- [Plugins](#plugins) (387 listed)
+- [Plugins](#plugins) (388 listed)
 - [Agents](#agents) (136 bundled)
 - [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (226 listed)
 - [Commands](#commands) (42)
@@ -68,7 +68,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Plugins
 
-The catalog lists 387 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
+The catalog lists 388 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
 
 ### Featured
 
@@ -266,6 +266,7 @@ GitHub projects are ordered by repository stars; bundled plugins and entries wit
 | [craft-statusline](https://github.com/derjochenmeyer/claude-code-craft-statusline) | Bash statusline plugin for Claude Code with state-aware git branch (ahead / behind / stashed / conflict / combined signals), context window with absolute-token traffic light (yellow at 400k tokens, red at 85%), 5h/7d rate limits, and optional cost. Bash 3.2 compatible, jq is the only dependency. Install: `/plugin marketplace add derjochenmeyer/claude-code-craft-statusline` |
 | [Computer Use](https://github.com/ridelink0/claude-computer-use) | Codex-style computer use for Claude Code: drives Windows and macOS apps through the accessibility tree (UI Automation, AXUIElement) rather than screenshots, about 20x cheaper, with safety tiers, one-call action sequences, and coexistence so you keep working on the same desktop while it works. MIT. |
 | [ward](https://github.com/whereisdw/ward) | Counts what Claude Code and Codex already did, from their local session logs: secret files touched, keys that reached the model, destructive commands, and network calls. `/ward:audit` runs it and `/ward:daily` shows only what is new since the last check. Read-only scan, keys printed as `[masked]`. Needs the ward CLI. MIT |
+| [guarded-auto-skills](https://github.com/knbtz65v2c-pixel/guarded-auto-skills) | A `PreToolUse` hook that refuses destructive shell commands before they run: `git reset --hard`, forced `git clean`, `git checkout` or `git restore` that discards changes, `git stash drop`, `rm -r` of broad or unreadable targets, `find -delete`, and inline interpreter code that deletes files. Also adds short reminders about known error classes to prompts and ships 43 skills. The README lists every form it catches and the known gaps: pattern checks, not a security boundary. Python 3.11+, standard library only, Apache-2.0. Install: `/plugin marketplace add knbtz65v2c-pixel/guarded-auto-skills`, then `/plugin install guarded-auto-skills@guarded-auto-skills` |
 | [noticeboard](https://github.com/FantasticSalad/noticeboard) | Short messages between AI coding sessions, through a folder you already sync. MIT. Install: `/plugin marketplace add FantasticSalad/noticeboard`, then `/plugin install noticeboard@noticeboard` |
 | [supaseo-mcp](https://github.com/Learnmore-smart/supaseo-mcp) | Free open-source GEO/SEO audit MCP server for Claude Code, Codex, and Cursor — 4 zero-key local audits (16 AI crawler robots.txt, llms.txt, sitemap, Meta/JSON-LD/SSR) plus optional SupaSEO Cloud 12-engine AI citation tracking and full-site Fix Packs. MIT. `claude mcp add supaseo -- npx -y supaseo-mcp` |
 | [cc-cost](https://github.com/lob-labs/cc-cost) | Single-file Python CLI that parses Claude Code transcript JSONL and reports cost, prompt-cache hit rate, tool-call distribution, top expensive turns, and actionable optimization recommendations (`--diagnose`, `--md`, `--top N`). MIT, no third-party deps. |
