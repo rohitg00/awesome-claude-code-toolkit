@@ -1831,6 +1831,7 @@ GitHub projects are ordered by stars; entries without a GitHub repository follow
 | [Jabi](https://jabi.app/guides/claude-code-screenshot) | — | Shows Claude Code's screenshots and designs on your phone, on your tablet or in the browser. You draw on them and talk, and Claude gets your marks, close-ups and notes back through a hosted MCP server with OAuth |
 | [VibeDeck](https://getvibedeck.com) | — | Elgato Stream Deck plugin for Claude Code, Codex, Cursor, OpenCode, Copilot CLI, and 11 more AI coding agents on macOS and Windows. Live session status keys, one-tap terminal focus, local permission approvals and question/plan answers via bundled Answer profiles or an on-screen card, local voice dictation, 5-hour/weekly quota and burn-rate tracking, plus WSL and SSH remote hosts. 44 actions, no plugin telemetry. Paid ($19 once for 2 computers, free 14-day trial without a card) |
 | [Folia for Mac](https://www.foliapad.com/) | — | Markdown editor by Maclean-D for working on `CLAUDE.md` and other project notes alongside a Claude chat via the Claude Agent ACP adapter. Paid, with a 3-day trial. |
+| [Roque](https://roque.run/) | — | Free desktop app for macOS, Windows and Linux that runs Claude Code, Codex, Antigravity, OpenCode and Devin in one workspace. Project notes stay attached to the code and every agent can read them. Closed source, in public preview |
 
 ---
 
