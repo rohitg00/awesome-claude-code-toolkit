@@ -56,7 +56,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [MCP Configs](#mcp-configs) (43)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
-- [Companion Apps & GUIs](#companion-apps--guis) (181)
+- [Companion Apps & GUIs](#companion-apps--guis) (182)
 - [Ecosystem](#ecosystem) (204)
 - [Setup](#setup)
 - [Resources](#resources) (21)
@@ -1685,6 +1685,7 @@ GitHub projects are ordered by stars; entries without a GitHub repository follow
 | [claude-session-search](https://github.com/aleducode/cc-search) | 1 | Local full-text search for session history. Indexes prompts, responses, thinking, and tool output into SQLite FTS5; BM25 ranking, resume-from-search, zero dependencies, fully offline. `uvx claude-session-search` |
 | [Rota](https://github.com/wiltodelta/rota) | 1 | Native macOS menu bar scheduler and session inbox for Claude Code, Codex, Grok Build, Antigravity, and shell commands. Supports interactive Claude Code sessions with computer use, Claude Desktop schedule import, mid-run steering, question cards, and a local `rota mcp` server. Swift + AppKit/SwiftUI, macOS 15+ (Apple silicon), Apache-2.0 |
 | [AkiTTY](https://github.com/defai-digital/akitty) | 1 | Native macOS terminal by DEFAI with detachable local and SSH workspaces and an opt-in review sheet for supported Claude Code Bash permission requests. MIT. |
+| [Coding Agent Inspector](https://github.com/ionionascu/coding-agent-inspector) | 0 | Local web UI for inspecting Claude Code, Codex CLI and custom agents. Rebuilds Claude Code and Codex sessions live from the OpenTelemetry they export: every prompt, model call, tool call and subagent, as a list, a graph and a flow diagram, with tokens and Claude Code cost. An optional local proxy records the model calls themselves, also from custom agents that use the Anthropic Messages, OpenAI Responses or Chat Completions API. Marks Claude Code tool calls that reuse a URL, path or token from untrusted content such as a fetched page. Single Rust binary for macOS, Linux and Windows. Alpha, MIT |
 | [claude-code-notifier](https://github.com/saiso/claude-code-notifier) | 0 | Native macOS notifier for Claude Code. Swift + UserNotifications, custom Heroicons-derived icon (SF Symbols–free), click-through to your IDE (VS Code, Cursor, Windsurf, JetBrains, iTerm2, Terminal) via bundle ID swap, per-event sound labels, hardened inputs (allowlists, length caps, control-character stripping). Universal binary (arm64 + x86_64), macOS 12+, MIT |
 | [CooCoo](https://github.com/zzunaid/coo-coo) | 0 | Native macOS menu bar companion for Claude Code -- 6 animated characters, floating widget, sound + notification alerts via Claude Code's hook system (not PTY parsing). Core alerting is local-only; anonymous Firebase Analytics events also sent. Swift/SwiftUI, MIT |
 | [SlimePulse](https://github.com/waterdolphinkiller/slimepulse) | 0 | Lightweight (<10 MB) Tauri 2 + WebGL2 3D desktop pet and companion for Claude Code, Codex CLI, OpenCode, Gemini CLI, and Cursor. One-click `~/.claude/settings.json` hook installer, passive `~/.claude/projects/*.jsonl` token/spend watcher, dangerous-command `NEED_APPROVAL` alert (`rm -rf`, `git push --force`, `DROP TABLE`), multi-session mitosis, auto-stealth melt on Zoom/OBS screen shares, and zero-dependency stdio MCP server. macOS/Windows/Linux, zero telemetry, MIT |
