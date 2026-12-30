@@ -48,7 +48,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 - [Plugins](#plugins) (424 listed)
 - [Agents](#agents) (136 bundled)
-- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (272 listed)
+- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (273 listed)
 - [Commands](#commands) (42)
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
@@ -1083,6 +1083,7 @@ GitHub projects are ordered by repository stars; entries without a GitHub reposi
 | [super-fast-agent-browser](https://github.com/lazyboy1234/super-fast-agent-browser) | `npm i -g --allow-git=root github:lazyboy1234/super-fast-agent-browser`, then `npx skills add lazyboy1234/super-fast-agent-browser -g` ([install guide](https://github.com/lazyboy1234/super-fast-agent-browser#install)) | Zero-dependency Node.js CLI and single-tool stdio MCP server (`superfast`) that drives real Chrome over CDP in batched steps and returns compact page diffs with monotonic element handles (507-token skill). MIT |
 | [color-cycling](https://github.com/kundan121/color-cycling) | `npx skills add kundan121/color-cycling` | Your coding agent paints a pixel scene and animates it by cycling the palette. Needs Python 3.10+ and Pillow. MIT |
 | [compose-migration-preflight](https://github.com/motsell/compose-migration-preflight) | `npx skills add motsell/compose-migration-preflight` | Read-only Docker Compose migration preflight checklist for moving a service, renaming a project, or splitting a stack: compares normalized Compose JSON configurations (with operator-redacted secrets), physical volume/network naming drift, bind mounts, ports, and health checks. MIT-0. |
+| [humanizer-pro-mcp](https://github.com/khadinakbarlabs/humanizer-pro-mcp) | `/plugin marketplace add khadinakbarlabs/humanizer-pro-mcp` then `/plugin install humanizer-pro@humanizer-pro` | Rewrite text you may edit, check how AI-like it reads, and see your word balance. Uses a hosted server with OAuth sign-in; 500 free words, then paid plans |
 | [ClawSec](https://clawsec.cc) | Visit [clawsec.cc](https://clawsec.cc) | Security audit platform for AI agent skills — automated 5-tier assessments, vulnerability detection, and configuration auditing for 33,000+ skills |
 | [ClawSearch](https://clawsearch.cc) | `npm install -g clawsearch` | Security-first skill discovery engine with Trust Score ratings, knowledge graph, and pre-install guard (`clawsearch-guard`) to vet skills before installation |
 | [Claudify](https://claudify.tech) | `npx create-claudify` | Complete operating system for Claude Code with 1,727 skills across 31 categories, 9 specialist agents with persistent memory, 21 slash commands, and automated quality checks |
