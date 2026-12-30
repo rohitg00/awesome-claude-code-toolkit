@@ -57,7 +57,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
 - [Companion Apps & GUIs](#companion-apps--guis) (216)
-- [Ecosystem](#ecosystem) (235)
+- [Ecosystem](#ecosystem) (236)
 - [Setup](#setup)
 - [Resources](#resources) (21)
 - [Related Awesome Lists](#related-awesome-lists) (14)
@@ -1997,6 +1997,7 @@ Notable projects, directories, and resources across the Claude Code ecosystem. G
 | [Pairloom](https://pairloomai.com) | — | Task handoffs between Claude Code and Codex over MCP. The agent being left drafts decisions, failed approaches, changed files, and next steps; a person reviews and sends the draft before the other agent can read it. Hosted, closed source. First handoff free, then $8.99/month with a 3-month minimum. |
 | [QuestionPunk](https://www.questionpunk.com/features/mcp-server) | — | Hosted survey and AI interview MCP server. Claude Code can draft a study, edit its questions, publish it when you ask, and read responses, reports and cross-tabs. OAuth sign-in. Remote endpoint: `https://app.questionpunk.com/api/v1` |
 | [Codelux](https://codelux.io/en/) | — | Hosted multi-protocol AI API gateway for Claude Code, Codex CLI, Gemini CLI, Cursor, and OpenCode with native Anthropic Messages, OpenAI Responses, and Gemini endpoints, plus free browser-local [Config Generator](https://codelux.io/en/tools/config-generator/) and [Token Cost Calculator](https://codelux.io/en/tools/token-cost-calculator/). [Claude Code Setup](https://codelux.io/en/agents/claude-code/). [Models & Pricing](https://codelux.io/en/models/). |
+| [WhenReset & Claude Weekly Pacing (T Salon)](https://www.tsalon.tech/en/whenreset/claude-weekly-pacing/) | — | Free zero-login Claude Code 5-hour rolling window recovery calculator, weekly limit pacing diagnostic, live quota reset radar + remote MCP server, and team seat + token budget calculator |
 
 ---
 
