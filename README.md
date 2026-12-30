@@ -56,7 +56,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [MCP Configs](#mcp-configs) (43)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
-- [Companion Apps & GUIs](#companion-apps--guis) (177)
+- [Companion Apps & GUIs](#companion-apps--guis) (178)
 - [Ecosystem](#ecosystem) (204)
 - [Setup](#setup)
 - [Resources](#resources) (21)
@@ -1664,6 +1664,7 @@ GitHub projects are ordered by stars; entries without a GitHub repository follow
 | [ClaudeVoice](https://github.com/sunlinhua-dotcom/claudevoice) | 3 | Global voice + phone-push notifications for Claude Code. Hooks (Stop/Notification/SubagentStop) announce which session finished or needs input, across every project. macOS-first, free (Edge TTS, no API key), zero-dependency Node, MIT |
 | [Bolt](https://github.com/anascherif/bolt) | 3 | Windows hotkey and Claude Code Ctrl+G editor that turns a rough prompt into a structured one without adding requirements; lists every change and replaces secrets with placeholders |
 | [porchlight](https://github.com/aakiev/porchlight) | 2 | Windows tray app that keeps `claude remote-control` running in the background, so Claude Code on the PC stays reachable from the Claude mobile app. Auto-restart, autostart at sign-in, keep-awake, optional lid-closed mode, LED status icon. Agent skill and Claude Code plugin, MIT |
+| [Claude Launcher](https://github.com/BaranDev/claude-code-launcher) | 3 | Terminal app that puts every Claude Code chat from every project in one list and opens the one you pick in its own folder. Runs many chats in tabs or side by side and warns you before Claude Code deletes an old one. Windows, macOS and Linux. Unofficial. |
 | [Orchez](https://github.com/TanbirRamim/orchez) | 2 | Local web app and CLI that plans a small team of Claude Code agents for a job, gives each an editable job card and its own git worktree, and runs them on a shared board where a reviewer runs the work in Claude Code's sandbox. A run finishes as tested, partly tested or not tested. Also runs Codex and API-key providers (experimental). `npx orchez serve`, MIT |
 | [aby-claude-watcher](https://github.com/aby-agency/aby-claude-watcher) | 2 | Real-time macOS dashboard for Claude Code sessions. Five color-coded states (thinking, running, waiting, error, completed), per-session notifications, one-click focus terminal across iTerm2/Terminal/Warp/VSCode/Cursor/Ghostty/kitty/WezTerm/Hyper. Bilingual FR/EN, menu-bar tray, MIT licensed. Apple Silicon + Intel builds |
 | [Dario Paint](https://github.com/Claude-Mem/dario-paint) | 2 | Local web editor for Claude Code skills. Opens a SKILL.md as a notebook page; paint over a section and Claude rewrites it as a plain brief or as the principle behind it, with stamps to erase, promote and demote. Edits copies, never the installed skill. Bun, MIT |
