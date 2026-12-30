@@ -56,7 +56,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [MCP Configs](#mcp-configs) (91)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
-- [Companion Apps & GUIs](#companion-apps--guis) (218)
+- [Companion Apps & GUIs](#companion-apps--guis) (219)
 - [Ecosystem](#ecosystem) (238)
 - [Setup](#setup)
 - [Resources](#resources) (31)
@@ -1654,6 +1654,7 @@ GitHub projects are ordered by stars; entries without a GitHub repository follow
 | [OctoAlly](https://github.com/ai-genius-automations/octoally) | 104 | AI coding session orchestration dashboard -- multi-agent hive-mind via RuFlo, Whisper voice dictation, tmux session persistence, built-in git source control, Electron desktop app |
 | [ctop](https://github.com/aakashadesara/ctop) | 96 | htop for AI coding agents. Monitor Claude Code and Codex CLI sessions with real-time CPU, memory, token usage, context window tracking, and cost estimates. Zero dependencies, pure Node.js |
 | [OneBrain Rooms](https://github.com/0xTaoZ/onebrain-rooms) | 95 | Local-first macOS desktop workspace (Tauri + Rust) where Claude Code, Codex, and Gemini collaborate in one room, review each other's diffs, and share git-tracked Markdown memory (`AGENTS.md` convention). Runs on existing CLI subscriptions (no API keys) with per-agent read cursors cutting input tokens by 80.9% versus full-history rereading in a fixed 100-turn replay. Apache-2.0 |
+| [Koru](https://github.com/koruworks/mono) | 92 | Open-source (MPL-2.0) desktop workspace where bots run on your own Claude Code subscription and work with your notes, docs, and tasks, with approvals you set. Also supports Codex, Antigravity, Grok Build, and Muse Code. Bots run on Windows and Apple-silicon Macs. |
 | [WhereMyTokens](https://github.com/jeongwookie/WhereMyTokens) | 91 | Windows system tray app for monitoring Claude Code token usage in real time. Per-session token counts, costs, context window progress, rate limit bars (5h/1w), activity heatmaps, and model breakdowns. Registers as a Claude Code statusLine plugin for live data without polling. Windows only |
 | [Untether](https://github.com/littlebearapps/untether) | 81 | Telegram bridge for Claude Code (and 5 other AI agents). Send tasks by voice or text, stream progress, approve changes with inline buttons from your phone |
 | [Sillage](https://github.com/MarlBurroW/sillage) | 81 | Self-hosted, mobile-first web UI that drives the native Claude Code and Codex CLIs on your own machine. Sessions that outlive the client, full-text search over every conversation, an IDE panel (file explorer, editor, diffs, terminal), worktrees, a board the agents read through its own MCP server, and an installable PWA with push. Single Docker container. TypeScript, MIT |
