@@ -56,7 +56,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [MCP Configs](#mcp-configs) (43)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
-- [Companion Apps & GUIs](#companion-apps--guis) (167)
+- [Companion Apps & GUIs](#companion-apps--guis) (168)
 - [Ecosystem](#ecosystem) (204)
 - [Setup](#setup)
 - [Resources](#resources) (21)
@@ -1636,6 +1636,7 @@ GitHub projects are ordered by stars; entries without a GitHub repository follow
 | [cctally](https://github.com/omrikais/cctally) | 9 | Track Claude Code subscription usage as a weekly $-per-1% trend. Local web dashboard, terminal UI, forecasts, threshold alerts. Apache-2.0, zero telemetry. |
 | [c9s](https://github.com/StefanoGuerrini/c9s) | 9 | Terminal dashboard for Claude Code sessions, inspired by k9s. Shows every session across every project in one view, opens each one in its own tmux window, and surfaces live status (processing / waiting / done) from Claude Code hooks. Single Go binary plus tmux, no daemon, reads `~/.claude/` directly. macOS + Linux, MIT. Homebrew: `brew install stefanoguerrini/tap/c9s`. |
 | [DSH Pocket](https://github.com/jqlong17/dsh-pocket-ios) | 9 | Native SwiftUI iOS/iPadOS client to monitor and control local coding agents (DeepSeek Harness natively, plus Claude Code, Codex, Gemini CLI, and Antigravity via ACP) over LAN, Tailscale, EasyTier, or Cloudflare Tunnel with zero third-party cloud relay. Single DSH host is free forever; multi-host and full ACP is a one-time $9.99 unlock. Open-source host plugin: `npm i -g dsh-pocket-ios`. MIT |
+| [Notchme](https://github.com/capybara-brain346/notchme) | 0 | macOS notch app that shows Claude Code, Codex, Gemini CLI, Antigravity CLI, OpenCode and Pi sessions. Allow or deny Claude Code commands, answer its questions and approve its plans from the notch; what you can answer for other agents varies. No account, no analytics. Swift, MIT |
 | [AI Usage Menu](https://github.com/navbuildz/ai-usage-menu) | 7 | Native macOS menu bar app for Claude Code and Codex plan limits (5h session, weekly, per-model). Reads the numbers from `/usage` and local Codex session logs, with no cookie, token or API key, plus a pace line and Dock gauge. MIT |
 | [Wudland](https://github.com/joexk1/wudland) | 7 | iPhone pixel-art village showing Claude Code, Codex, and opencode sessions as villagers: working, waiting for input, or done. End-to-end encrypted via ntfy; [MIT plugins](https://github.com/joexk1/wudland-plugins), GPL-3.0 app. iOS app in App Store review |
 | [KANBAII](https://github.com/martinmsaavedra/kanbaii) | 6 | AI-native kanban board for Claude Code — plan visually, track progress, let AI execute. Sequential engine (Ralph), parallel multi-agent (Teams), cost tracking, real-time dashboard. `npx kanbaii start` |
