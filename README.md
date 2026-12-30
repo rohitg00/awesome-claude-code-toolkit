@@ -57,7 +57,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
 - [Companion Apps & GUIs](#companion-apps--guis) (216)
-- [Ecosystem](#ecosystem) (214)
+- [Ecosystem](#ecosystem) (215)
 - [Setup](#setup)
 - [Resources](#resources) (21)
 - [Related Awesome Lists](#related-awesome-lists) (14)
@@ -1904,6 +1904,7 @@ Notable projects, directories, and resources across the Claude Code ecosystem. G
 | [Claude Limit Saver](https://github.com/aaqilmohamedkt/claude-limit-saver) | 2 | Zero-dependency Rust CLI that compresses prompts/context locally, estimates tokens, summarizes long chats, and tracks usage budgets so Claude limits last longer. MIT, on crates.io (`cargo install claude-limit-saver`), no network/API key. |
 | [mcp-nap](https://github.com/ashuwhy/mcp-nap) | 2 | Wraps local stdio MCP servers and starts them only when a tool is called. Four idle npx servers went from 1124 MB to 8 MB per session. uvx mcp-nap setup. MIT |
 | [autosplit](https://github.com/magestican/claude-code-autosplit) | 2 | Hooks that watch session size, ask Claude for a written handoff before compaction, and continue the remaining work in a fresh session. Plain Node, no dependencies. MIT. |
+| [agent-rules-guard](https://github.com/antoninalewicka/agent-rules-guard) | 2 | Go linter and pre-commit hook for AI instruction files (`CLAUDE.md`, `AGENTS.md`, `SKILL.md` and `.cursorrules`). Flags hidden Unicode, Bidi overrides, HTML comments, unsafe shell pipes and hardcoded secrets. Works offline with text, JSON or SARIF output and includes a GitHub Action. MIT. |
 | [Claude Command Center](https://github.com/tuning-labs-oss/claude-command-center) | 1 | Production-tested workspace template with session hooks, structured memory (4 types), multi-domain routing, daily task tracking, and interactive /setup onboarding. 6 domain templates, pre-commit safety, example skills |
 | [cc-tempo](https://github.com/O0000-code/cc-tempo) | 1 | Claude Code statusline with wall-clock active work time, SubAgent speedup ratio, /clear-resilient PID timer, code-churn sparkline with trend arrow, and multi-instance detection. Bash + TypeScript, MIT. |
 | [devhelm-mcp-server](https://github.com/devhelmhq/mcp-server) | 1 | Uptime monitoring, incident management, alerting, and dependency status via MCP. Manage monitors, query third-party service health, and configure alert channels. PyPI: `devhelm-mcp-server`. [Docs](https://docs.devhelm.io) |
