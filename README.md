@@ -57,7 +57,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
 - [Companion Apps & GUIs](#companion-apps--guis) (216)
-- [Ecosystem](#ecosystem) (231)
+- [Ecosystem](#ecosystem) (232)
 - [Setup](#setup)
 - [Resources](#resources) (21)
 - [Related Awesome Lists](#related-awesome-lists) (14)
@@ -1972,6 +1972,7 @@ Notable projects, directories, and resources across the Claude Code ecosystem. G
 | [make-no-deployment-mistakes](https://github.com/magestican/make-no-deployment-mistakes) | 0 | Claude Code plugin and pre-push hook that remembers which tests broke in a repo lately and runs up to 12 of them, for 60 seconds at most, before a push, a pull request or a deploy. CI stays the full check. Stops Claude and names the test when one is still red. Plain Node, no dependencies. MIT |
 | [Flint OS](https://github.com/R7lab/flint-os) | 0 | Zero-dependency Python 3.10+ stdlib survival OS for autonomous AI agents (works with Claude Code, Codex, Gemini CLI, Cursor, OpenCode). Ships a 5-law `AGENTS.md` constitution, deterministic cortisol/lease drive (`flint drive`), zero-token sentinel (`flint sentinel --once`), `STATE.md` sync/rotation to prevent compaction drift, and an allowlist-only `state.json` exporter. MIT. [Live ledger](https://r7ai.xyz/flint) |
 | [AgentCost Local](https://github.com/longint2/agentcost-local) | 0 | Zero-dependency offline Python CLI, terminal `--watch` monitor, and self-contained HTML report for local Claude Code (including nested subagents), Codex, and Antigravity session logs. Deduplicates nested forks and repeated snapshots, audits coverage with `--check`, and compares API-equivalent cost against subscription fees with no accounts or uploads. Run with `uvx --from git+https://github.com/longint2/agentcost-local agentcost` or Python 3.9+ stdlib. By [longint2](https://github.com/longint2). MIT |
+| [start-vibing-stacks](https://github.com/0x57-1/start-vibing-stacks) | 0 | CLI (`npx start-vibing-stacks`) that detects 8 stacks and configures Claude Code alongside Codex CLI, Cursor, Kimi, and Grok without touching app code. Ships semver-versioned skills, `<1ms` local prompt routing, idempotent `migrate --apply`, offline `svs doctor`, same-worktree file leases, and zero-dep cross-CLI peer wake-up via `svs-peers` MCP. MIT. |
 | [claude-code-cheat-sheet](https://cc.storyfox.cz/) | — | Complete one-page printable reference — all shortcuts, commands, CLI flags, MCP config, memory, skills, agents. Auto-updated daily from official docs. [EN](https://cc.storyfox.cz/) · [ZH](https://cc.storyfox.cz/zh/) · [JA](https://cc.storyfox.cz/jp/) · [KO](https://cc.storyfox.cz/kr/) |
 | [Not Human Search MCP](https://nothumansearch.ai/) | — | Agent-first search engine for AI-accessible tools — 9,000+ sites indexed. Search by category, check agentic scores, verify MCP endpoints. MCP server at `nothumansearch.ai/mcp`, REST API at `/api/v1/search`. Go. |
 | [AI Dev Jobs MCP](https://aidevboard.com/) | — | AI/ML job board with 5,200+ roles across 260+ companies. Search jobs, filter by tags/salary/location, post listings programmatically. MCP server at `aidevboard.com/mcp`, REST API at `/api/v1/jobs`. Go. |
