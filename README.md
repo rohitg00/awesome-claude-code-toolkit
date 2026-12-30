@@ -59,7 +59,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Companion Apps & GUIs](#companion-apps--guis) (216)
 - [Ecosystem](#ecosystem) (238)
 - [Setup](#setup)
-- [Resources](#resources) (29)
+- [Resources](#resources) (30)
 - [Related Awesome Lists](#related-awesome-lists) (15)
 - [Star History](#star-history)
 - [Contributing](#contributing)
@@ -2105,6 +2105,7 @@ Tutorials, guides, and deep-dives on Claude Code.
 | [CheaperTokens](https://cheapertokens.com) | Directory | Live API pricing, 7-day inference TTFT, and 2-turn prompt-cache benchmark across 21 official and third-party gateways for Claude Code and Codex, backed by a daily MIT open-data snapshot ([GitHub](https://github.com/lauzhihao/cheapertokens-index)) |
 | [What's New in AI Coding Tools](https://lidnight.app/en/intel/coding/) | Reference | Latest versions of Claude Code, Codex, Gemini CLI, OpenCode and six other coding tools, with notes on what changed and what to do. Refreshed several times a day from official sources, no login |
 | [HarnessMap](https://harnessmap.dev) | Directory | Independent directory comparing 50 AI coding harnesses, agents, IDEs, and MCP tools across MCP, Agent Skills, AGENTS.md, and verified pricing. |
+| [Claude Code Hooks: Deterministic Rules for a Non-Deterministic Agent](https://alexi.sh/en/posts/claude-code-hooks) | Guide | Why hooks are the one part of the harness that always fires, and how to use PreToolUse and other hook points in settings.json to block or shape tool calls |
 
 ## Related Awesome Lists
 
