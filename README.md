@@ -59,7 +59,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Companion Apps & GUIs](#companion-apps--guis) (216)
 - [Ecosystem](#ecosystem) (238)
 - [Setup](#setup)
-- [Resources](#resources) (24)
+- [Resources](#resources) (25)
 - [Related Awesome Lists](#related-awesome-lists) (15)
 - [Star History](#star-history)
 - [Contributing](#contributing)
@@ -2085,6 +2085,7 @@ Tutorials, guides, and deep-dives on Claude Code.
 | [Claude Code Hooks Mastery](https://github.com/disler/claude-code-hooks-mastery) | Tutorial | Complete mastery guide with production-ready hook scripts |
 | [MCPMails Open Directory](https://mcpmails.com/directory) | Directory | Free, zero-paywall directory of 450+ MCP servers, Agent Skills (`SKILL.md`), plugins, and HTTP x402 APIs with public JSON, RSS, and `/directory/llms.txt` feeds ([GitHub](https://github.com/FlicLabs/awesome-mcp-and-skills)) |
 | [Vexilo · A field guide to Claude Code](https://vexilo.app/?lang=en) | Field Guide | Visual interactive index — 31 agents · 99 commands · 123 skills · 13 rules, organized around the 5-step workflow (Research → Plan → Test-first → Security → Commit). One-click "Teach Claude this handbook" feeds the whole guide into a local Claude session in 30 seconds. Runs in browser, no install ([companion repo](https://github.com/lilhawk7077/claude-code-resources)) |
+| [3R Harness](https://github.com/cypher256/3r-harness) | Guide | Methodology for cross-provider orchestration: Claude Code builds, GPT and Gemini review, and people judge the plan instead of the code |
 | [Claude Code Changelog (Chinese)](https://xianshulaoshi.github.io/claude-code-changelog-cn/) | Reference | Auto-updated Chinese translation of Anthropic's official Claude Code changelog (450+ versions) with AI-extracted release highlights, categorized details, topic/monthly archives, and RSS feed ([GitHub](https://github.com/xianshulaoshi/claude-code-changelog-cn)) |
 | [A home for your mind: the AI harness that powers up your work](https://waldo.vanderlore.de/blog/personal-ai-operating-system/) | Guide | Five steps from a chat window to a Claude Code setup that knows your work, remembers decisions and runs on its own |
 | [Claude Code Cheat Sheet (coding-cheatsheet.com)](https://coding-cheatsheet.com/) | Reference | Searchable quick reference for Claude Code commands, configuration, MCP servers, workflows, shortcuts, and common errors |
