@@ -46,7 +46,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Table of Contents
 
-- [Plugins](#plugins) (363 listed)
+- [Plugins](#plugins) (364 listed)
 - [Agents](#agents) (136 bundled)
 - [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (226 listed)
 - [Commands](#commands) (42)
@@ -68,7 +68,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Plugins
 
-The catalog lists 363 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
+The catalog lists 364 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
 
 ### Featured
 
@@ -123,6 +123,7 @@ GitHub projects are ordered by repository stars; bundled plugins and entries wit
 | [taskade](https://github.com/taskade/mcp) | Official Taskade plugin: the hosted Taskade MCP server (`https://www.taskade.com/mcp`, OAuth) and agent skills to work with projects, tasks, AI agents and automations, and to send a Taskade Genesis app build to Taskade EVE. Works on every Taskade plan with a daily call limit. MIT. Install: `/plugin marketplace add taskade/mcp` then `/plugin install taskade@taskade` |
 | [firmable-gtm-skills](https://github.com/Firmable/firmable-mcp-gtm-skills) | Plugin marketplace with 22 B2B sales and prospecting skills (account intel, prospecting, CRM hygiene, market planning) built on Firmable data. |
 | [skills-janitor](https://github.com/khendzel/skills-janitor) | Audit, usage-track and swipe-triage your Claude Code + Codex skills — honest always-loaded vs on-demand token costs. 5 commands, zero dependencies. |
+| [cc10x](https://github.com/romiluz13/cc10x) | Claude Code plugin that routes a request to a build, debug, review, plan or QA workflow run by specialist subagents, and writes each run's intent, evidence and verdicts to files so it can resume after compaction. By [Rom Iluz](https://github.com/romiluz13). MIT. Install: `/plugin marketplace add romiluz13/cc10x`, then `/plugin install cc10x@cc10x` |
 | [claude-rank](https://github.com/Houseofmvps/claude-rank) | SEO/GEO/AEO audit plugin — tells you why AI won't cite your site, then auto-fixes robots.txt, sitemap.xml, llms.txt, and JSON-LD. 170+ rules across 10 scanners, zero config |
 | [whatsapp-claude-plugin](https://github.com/Rich627/whatsapp-claude-plugin) | WhatsApp channel plugin for Claude Code -- connects as a linked device via Baileys v7 with bidirectional messaging, full media support, voice transcription, permission relay, and access control |
 | [cup](https://github.com/krodak/clickup-cli) | ClickUp CLI for AI agents with task management, sprints, and time tracking |
