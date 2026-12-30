@@ -56,7 +56,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [MCP Configs](#mcp-configs) (43)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
-- [Companion Apps & GUIs](#companion-apps--guis) (168)
+- [Companion Apps & GUIs](#companion-apps--guis) (169)
 - [Ecosystem](#ecosystem) (204)
 - [Setup](#setup)
 - [Resources](#resources) (21)
@@ -1639,6 +1639,7 @@ GitHub projects are ordered by stars; entries without a GitHub repository follow
 | [Notchme](https://github.com/capybara-brain346/notchme) | 0 | macOS notch app that shows Claude Code, Codex, Gemini CLI, Antigravity CLI, OpenCode and Pi sessions. Allow or deny Claude Code commands, answer its questions and approve its plans from the notch; what you can answer for other agents varies. No account, no analytics. Swift, MIT |
 | [AI Usage Menu](https://github.com/navbuildz/ai-usage-menu) | 7 | Native macOS menu bar app for Claude Code and Codex plan limits (5h session, weekly, per-model). Reads the numbers from `/usage` and local Codex session logs, with no cookie, token or API key, plus a pace line and Dock gauge. MIT |
 | [Wudland](https://github.com/joexk1/wudland) | 7 | iPhone pixel-art village showing Claude Code, Codex, and opencode sessions as villagers: working, waiting for input, or done. End-to-end encrypted via ntfy; [MIT plugins](https://github.com/joexk1/wudland-plugins), GPL-3.0 app. iOS app in App Store review |
+| [Shannon Atlast](https://github.com/royjulien/shannon-atlast) | 0 | Native macOS app (Swift, WebKit) that fuses your AI CLIs and your browser: Claude Code, Codex, Grok Build and Gemini CLI side by side, in a readable chat. Each project keeps its own browser profile, so parallel sessions stay in the right account. Needs macOS 26. MIT |
 | [KANBAII](https://github.com/martinmsaavedra/kanbaii) | 6 | AI-native kanban board for Claude Code — plan visually, track progress, let AI execute. Sequential engine (Ralph), parallel multi-agent (Teams), cost tracking, real-time dashboard. `npx kanbaii start` |
 | [iris](https://github.com/itzenata/iris-tui) | 6 | Live terminal supervisor (TUI) for every active Claude Code session -- per-session status, model, tokens, estimated cost with an aggregate counter, live activity feed, tool-usage histogram, and one-pane approve/deny of pending tool calls via a PreToolUse hook. Rust, MIT. |
 | [Lookout](https://github.com/nimrod-teich/lookout) | 6 | VS Code side-bar board of every Claude Code, Codex, and Copilot session (panel, VS Code Chat, or terminal) -- what each one needs you for, one-key jump to its tab or terminal, search across all conversations, per-agent usage limits in the status bar. Reads only what the agents write on disk; no hooks, credentials, or network. MIT |
