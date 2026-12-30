@@ -14,6 +14,11 @@
       "type": "http",
       "url": "https://ai.improvado.io/experimental/agent/api/mcp-customer/v1/invoke/",
       "description": "Hosted Improvado MCP server for querying connected advertising, web analytics and CRM data to compare campaign performance across channels. Requires an Improvado account and OAuth sign-in. If you use a different Improvado sign-in domain, replace ai.improvado.io with that domain and keep the path."
+    },
+    "askserp": {
+      "type": "http",
+      "url": "https://mcp.askserp.com/mcp",
+      "description": "Hosted AskSERP MCP server (askserp.com) for your own Google Search Console, Google Analytics 4 and Bing Webmaster data. OAuth sign-in with Google in the browser. Closed source; 15 free lookups in total, then a one-time payment. It can also submit sitemaps and send page addresses to Bing and IndexNow when asked."
     }
   }
 }
