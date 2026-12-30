@@ -48,7 +48,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 - [Plugins](#plugins) (424 listed)
 - [Agents](#agents) (136 bundled)
-- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (287 listed)
+- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (288 listed)
 - [Commands](#commands) (42)
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
@@ -1098,6 +1098,7 @@ GitHub projects are ordered by repository stars; entries without a GitHub reposi
 | [MemBridge](https://github.com/longint2/membridge) | `npx skills add longint2/membridge` | Inspect, audit, and sync native coding-agent memories across Claude Code (`CLAUDE.md` and project memory files), Codex, Antigravity, OpenCode, Cursor, Windsurf, and Gemini CLI with zero external DB or LLM token cost: includes a local web dashboard (`127.0.0.1`), secret redaction, managed-block sync with backups, and `membridge doctor` bloat checks. By [longint2](https://github.com/longint2). MIT |
 | [ozon-wildberries-skills](https://github.com/mpdata-dev/ozon-wildberries-skills) | `npx skills add mpdata-dev/ozon-wildberries-skills` | Competitor prices, search positions and review complaints on the Ozon and Wildberries marketplaces. Needs an MPData account. MIT |
 | [tidybytetools/agent-skills](https://github.com/tidybytetools/agent-skills) | `npx skills add tidybytetools/agent-skills` | Seven MIT-licensed Agent Skills for JSON repair, Markdown RAG chunking, plain-writing rules, and token-cost reduction (with sample outputs and CI tests) |
+| [vibesmena-skills](https://github.com/skarndb/vibesmena-skills) | `npx skills add skarndb/vibesmena-skills` | Four MIT Agent Skills for vibe coding in Claude Code, Cursor, and Codex: MVP scoping (`vibe-mvp-scope`), breaking failed-fix loops (`vibe-stop-rage`), writing repo rules (`vibe-agents-md`), and pair handoff (`vibe-pair-handoff`). |
 | [ClawSec](https://clawsec.cc) | Visit [clawsec.cc](https://clawsec.cc) | Security audit platform for AI agent skills — automated 5-tier assessments, vulnerability detection, and configuration auditing for 33,000+ skills |
 | [ClawSearch](https://clawsearch.cc) | `npm install -g clawsearch` | Security-first skill discovery engine with Trust Score ratings, knowledge graph, and pre-install guard (`clawsearch-guard`) to vet skills before installation |
 | [Claudify](https://claudify.tech) | `npx create-claudify` | Complete operating system for Claude Code with 1,727 skills across 31 categories, 9 specialist agents with persistent memory, 21 slash commands, and automated quality checks |
