@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "netapi": {
+      "type": "http",
+      "url": "https://mcp.netapi.com/mcp/public",
+      "description": "Hosted read-only MCP server for newly registered domains, phishing and attacking IP checks, Top 1M ranks and TLD, registrar and DNS provider statistics. No authentication required. Queried names and IPs go to NetAPI. Docs at https://netapi.com/help/mcp/"
+    }
+  }
+}

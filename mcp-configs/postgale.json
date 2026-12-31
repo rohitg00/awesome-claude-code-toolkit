@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "postgale": {
+      "type": "http",
+      "url": "https://postgale.com/mcp",
+      "description": "Postgale is a paid hosted remote MCP server for publishing to social and messaging accounts that the user connects. It uses Streamable HTTP with OAuth 2.1 or an API key, and supports optional human approval before posts go live."
+    }
+  }
+}

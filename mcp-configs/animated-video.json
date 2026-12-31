@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "satumotion": {
+      "type": "http",
+      "url": "https://satumotion.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${SATUMOTION_API_KEY}"
+      },
+      "description": "SatuMotion hosted remote Streamable HTTP MCP server (8 tools) for deterministic 2D, 2.5D, and 3D narrated animated explainer videos in landscape (16:9) or portrait (9:16) up to 4K 60fps: search 26,482+ animated assets and 1,200 camera presets, create storyboards, quote Credits, and render MP4 exports. Export SATUMOTION_API_KEY (minted stm_live_... key from satumotion.com/dashboard; 1,000 free evaluation Credits after email verification). Docs: https://satumotion.com/mcp"
+    }
+  }
+}

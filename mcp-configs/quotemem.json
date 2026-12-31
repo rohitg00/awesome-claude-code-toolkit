@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "quotemem": {
+      "command": "quotemem-mcp",
+      "args": [],
+      "description": "Look up earlier decisions with source quotes and inspect previous versions. Install with npm install -g quotemem, then configure and start the local service with a chat model API key."
+    }
+  }
+}

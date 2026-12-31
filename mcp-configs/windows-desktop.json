@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "astradesk": {
+      "type": "stdio",
+      "command": "${LOCALAPPDATA}\\Programs\\AstraDesk\\app\\AstraDesk.exe",
+      "args": [
+        "mcp",
+        "--read-only",
+        "--only",
+        "astradesk_status,astradesk_windows,astradesk_elements"
+      ]
+    }
+  }
+}

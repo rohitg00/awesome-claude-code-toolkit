@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "overchat": {
+      "type": "http",
+      "url": "https://api.overchat.ai/mcp",
+      "description": "Generate and edit images and videos with 60 AI models on the hosted Overchat server. OAuth 2.1 sign-in with an Overchat account; works on the free plan, and images and videos use Overchat credits."
+    }
+  }
+}
