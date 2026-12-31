@@ -1450,6 +1450,7 @@ Enable only the servers you need: merge their `mcpServers` entries into your pro
 | Security | [`security.json`](mcp-configs/security.json) | Ghidra reverse engineering, Snyk vulnerability scanning, airgap microVM sandbox, QuorumProof DNS and rounding checks and RDS cost estimates (submitted domains are sent to QuorumProof) |
 | Design | [`design.json`](mcp-configs/design.json) | Figma design context, Blender 3D automation, Fontsona brand fonts and type presets (hosted, OAuth sign-in) |
 | Reference Image Editing | [`reference-image-editing.json`](mcp-configs/reference-image-editing.json) | FLUX reference-image edits and original-task lookup through the metered Ace Data Cloud API |
+| AI Video, Image & Voice Generation | [`ai-video-image-generation.json`](mcp-configs/ai-video-image-generation.json) | [GenMagic](https://genmagic.co/claude-code) hosted Remote MCP (`https://genmagic.co/api/mcp/connect`, OAuth 2.1 or API key) for 460+ video, image, SVG, voice, and music models on one pay-as-you-go balance ($0 failed renders) |
 | Workflow Automation | [`workflow-automation.json`](mcp-configs/workflow-automation.json) | n8n workflow builder, Pipedream integration |
 | Mobile | [`mobile.json`](mcp-configs/mobile.json) | Android ADB automation, Xcode build tools |
 | Finance | [`finance.json`](mcp-configs/finance.json) | Helium news/markets/options, Chart Library pattern intelligence, [Equibles](https://equibles.com/mcp) SEC filings, call transcripts and 13F/insider holdings, Points & Stays travel fine-print, Fetch, Memory |
