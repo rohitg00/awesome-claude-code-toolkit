@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "causivo-brain": {
+      "type": "http",
+      "url": "https://www.causivo.ai/api/brain/mcp",
+      "headers": {
+        "Authorization": "Bearer ${CAUSIVO_BRAIN_API_KEY}"
+      }
+    }
+  }
+}
