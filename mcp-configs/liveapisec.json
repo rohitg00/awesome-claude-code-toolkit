@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "liveapisec": {
+      "type": "http",
+      "url": "https://api.liveapisec.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${LIVEAPISEC_API_KEY}"
+      },
+      "description": "MCP server for the LiveAPISec Developer API: run and read API security scans from AI agents (projects, scans, findings, CI verdict, compliance mapping and certificates). Read-only by default; write tools (start_scan, start_hacker_scan, ask) require scope and opt-in. Developer plan is free (read-only); Hacker Mode is dev/staging only. Official MCP Registry: io.github.LiveApiSec/liveapisec-mcp. Local stdio: uvx --from liveapisec-mcp liveapisec-mcp. Docs: https://liveapisec.com/docs#mcp."
+    }
+  }
+}
