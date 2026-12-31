@@ -5,7 +5,7 @@
       "args": [
         "/path/to/reify-agent-skill/mcp/reify_mcp_server.py"
       ],
-      "description": "Local stdio MCP server (29 tools, zero cloud/API keys) for the deterministic C++23 3D game engine Reify v0.3.0: scaffold, build, replay .aei3 tapes, causal diagnostics (why-invisible, why-ignored, inspect), and gate verification (receipt.sha256). Requires the Reify v0.3.0 SDK installed locally (macOS: brew install reify-engine/tap/reify; Linux x86_64/macOS: https://github.com/reify-engine/reify/releases/tag/v0.3.0). Official MCP Registry: io.github.reify-engine/reify."
+      "description": "Local stdio MCP server (29 tools, zero cloud/API keys) for Reify v0.3.0 by Moonsun Kim: scaffold, build, replay .aei3 tapes, causal diagnostics (why-invisible, why-ignored, inspect), and receipt.sha256 gate verification. Setup: (1) install Reify v0.3.0 SDK (macOS: brew install reify-engine/tap/reify; Linux/macOS tarballs: https://github.com/reify-engine/reify/releases/tag/v0.3.0), (2) git clone https://github.com/reify-engine/reify-agent-skill and replace /path/to/reify-agent-skill in args with your local clone path (or use Official MCP Registry io.github.reify-engine/reify)."
     }
   }
 }
