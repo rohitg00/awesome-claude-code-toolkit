@@ -1831,7 +1831,7 @@ GitHub projects are ordered by stars; entries without a GitHub repository follow
 | [Jabi](https://jabi.app/guides/claude-code-screenshot) | — | Shows Claude Code's screenshots and designs on your phone, on your tablet or in the browser. You draw on them and talk, and Claude gets your marks, close-ups and notes back through a hosted MCP server with OAuth |
 | [VibeDeck](https://getvibedeck.com) | — | Elgato Stream Deck plugin for Claude Code, Codex, Cursor, OpenCode, Copilot CLI, and 11 more AI coding agents on macOS and Windows. Live session status keys, one-tap terminal focus, local permission approvals and question/plan answers via bundled Answer profiles or an on-screen card, local voice dictation, 5-hour/weekly quota and burn-rate tracking, plus WSL and SSH remote hosts. 44 actions, no plugin telemetry. Paid ($19 once for 2 computers, free 14-day trial without a card) |
 | [Folia for Mac](https://www.foliapad.com/) | — | Markdown editor by Maclean-D for working on `CLAUDE.md` and other project notes alongside a Claude chat via the Claude Agent ACP adapter. Paid, with a 3-day trial. |
-| [SteadyBar](https://clane.app/steadybar/) | — | Free, closed-source Mac menu bar app by Clane. Lists Claude Code and Codex sessions, shows which app or session is filling the memory, warns when one keeps growing, and lets you pause or end it before the Mac freezes. |
+| [SteadyBar](https://clane.app/steadybar/) | — | Free, closed-source Mac menu bar app by Clane. Lists Claude Code and Codex sessions, shows memory use for apps and Claude Code sessions, warns when one keeps growing, and lets you pause or end it before the Mac freezes. |
 
 ---
 
