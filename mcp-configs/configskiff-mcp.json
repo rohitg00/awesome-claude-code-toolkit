@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "configskiff": {
+      "command": "npx",
+      "args": ["-y", "configskiff-mcp@1.0.0", "serve", "${CONFIGSKIFF_REGISTRY_DIR}"],
+      "description": "ConfigSkiff MCP (https://neant.tv/tools/configskiff-mcp): zero-dependency offline CLI and read-only local stdio MCP server that reads a local Antigravity mcp_config.json and previews a Codex config.toml block with only selected tools and no credential transfer. MIT."
+    }
+  }
+}
