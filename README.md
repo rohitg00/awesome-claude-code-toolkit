@@ -507,6 +507,7 @@ GitHub projects are ordered by repository stars; bundled plugins and entries wit
 | [worktable](plugins/worktable/) | Create shared Docs, structured Records, interactive HTML tools, and review annotations through the Worktable MCP server. |
 | [Shipvela](plugins/shipvela/README.md) | Static website publishing through OAuth/MCP with owner approval, status and logs; MIT client plugin, requires a hosted-service account (free tier available) |
 | [VibeTest](https://vibetest.cloud) | Claude Code plugin that tests the app you just changed: it explores the feature, writes test scenarios, runs them in a real browser (Android and iOS too) and records each run, then a separate reviewer that never saw the code decides pass or fail from the recording. Closed source; 3 quick tests and 1 full test free with no card, then a paid plan. By Adel Sarrami. Install: [docs](https://vibetest.cloud/docs/#install) |
+| [giggy-speech](https://github.com/giggy-ai/giggy-mcp) | Remote Streamable HTTP MCP plugin and agent skill for text-to-speech across 230+ languages and recorded-audio transcription. Signs in via OAuth 2.0 under `/mcp` or uses a Giggy API key (`ai.giggy/speech`). |
 
 ### Installing a Plugin
 
