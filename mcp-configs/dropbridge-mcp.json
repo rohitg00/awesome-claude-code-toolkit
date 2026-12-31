@@ -5,7 +5,7 @@
       "args": ["-y", "dropbridge-mcp@1.1.1"],
       "env": {
         "DROPBRIDGE_ALLOWED_ROOTS": "${DROPBRIDGE_ALLOWED_ROOTS}",
-        "DROPBRIDGE_AUDIT_LOG": "${DROPBRIDGE_AUDIT_LOG}"
+        "DROPBRIDGE_AUDIT_LOG": "${DROPBRIDGE_AUDIT_LOG:-}"
       },
       "description": "DropBridge MCP (https://neant.tv/tools/dropbridge-mcp): zero-dependency, sandbox-jailed local stdio MCP server for browser file uploads, native file-chooser interception, and HTML5 drag-and-drop over official Chrome DevTools Protocol (CDP), with canonical realpath jailing, magic-byte sniffing, pixel spec validation, and SHA-256 JSONL audit logs. MIT."
     }
