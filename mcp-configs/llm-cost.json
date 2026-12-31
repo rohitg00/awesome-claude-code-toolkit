@@ -20,14 +20,13 @@
       "description": "Local-first, zero-dependency BYOK AI agent and MCP FinOps circuit-breaker exposing budget-status and config-audit MCP tools, with BigInt micro-USD context-bloat X-Ray, Luhn/MOD-97 DLP redaction, and a companion CLI SHA-256 SQLite WAL ledger (Official MCP Registry: io.github.NGrey9/burnclamp, MIT)."
     },
     "promptbill": {
-      "command": "docker",
+      "command": "npx",
       "args": [
-        "run",
-        "-i",
-        "--rm",
-        "ghcr.io/danielneuron/promptbill:1.8.0"
+        "-y",
+        "git+https://github.com/danielneuron/promptbill.git#c36b3d307cbf61cfe4cc7da5e1127a8245decbbc",
+        "mcp"
       ],
-      "description": "Local-first, zero-dependency AI coding cost attribution & client invoice MCP server across Claude Code, Codex CLI, Gemini CLI, Cline & Roo Code logs: scans per-Git-repo spend (with reasoning/thought breakdown and worktree mapping) and exports PDF/CSV/Xero/QuickBooks invoices locally (Official MCP Registry: io.github.danielneuron/promptbill, MIT)."
+      "description": "Local-first, zero-dependency AI coding cost attribution & client invoice MCP server (v1.8.0, pinned to commit c36b3d3, MIT) across local Claude Code, Codex CLI, Gemini CLI, Cline & Roo Code logs: scans per-Git-repo spend on the host (with reasoning/thought breakdown and atomic worktree mapping) and writes PDF/CSV/Xero/QuickBooks invoices directly to the host filesystem (Node.js >= 18; no Docker/platform limits; Official MCP Registry: io.github.danielneuron/promptbill)."
     }
   }
 }
