@@ -4,14 +4,14 @@
       "command": "npx",
       "args": [
         "-y",
-        "@sontoriyama/mcp-code-mode@2.41.0",
+        "@sontoriyama/mcp-code-mode@2.42.1",
         "--serve-mcp",
         "--catalog-limit",
         "0",
         "--mcp-config",
         "<absolute-path-to-upstreams.json>"
       ],
-      "description": "Zero-dependency MCP gateway (Node >= 20 / Bun) that collapses upstream MCP catalogs into 5 static tools with lazy-spawn (~57 MiB RSS), offset/grep/BM25 spill search, Level B ESM plugins (apiVersion: 1), and shared HTTP gateway (--http-token, 0600 lockfile). Governance enabled by default: secret redaction and destructiveHint blocking; opt-in: --policy readonly, --sandbox quickjs, and --audit-log <file> (HMAC NDJSON receipts). Setup required: move your other upstream MCP servers into a separate JSON file, replace <absolute-path-to-upstreams.json> with that file's absolute path in --mcp-config, and omit this code-mode entry from that file so the gateway does not load itself (or merge it into .mcp.json without --mcp-config and run_code exposes no upstream tools, printing a [codemode] no upstreams configured warning at startup)."
+      "description": "Zero-dependency MCP gateway (Node >= 20 / Bun) that collapses upstream MCP catalogs into 5 static tools with lazy-spawn (~57 MiB RSS), offset/grep/BM25 spill search, Level B ESM plugins (apiVersion: 1), and shared HTTP gateway (--http-token, 0600 lockfile). Governance enabled by default: secret redaction and destructiveHint blocking; opt-in: --policy readonly, --sandbox quickjs, and --audit-log <file> (HMAC NDJSON receipts). Setup required: move your other upstream MCP servers into a separate JSON file, replace <absolute-path-to-upstreams.json> with that file's absolute path in --mcp-config, and omit this code-mode entry from that file so the gateway does not load itself (or merge it into .mcp.json without --mcp-config and run_code exposes no upstream tools, printing a [codemode] no upstreams configured warning at startup). Move only compatible upstreams into that file: stdio servers, or HTTP/SSE servers whose provider authenticates with environment-backed headers (e.g. \"Authorization\": \"Bearer ${env:PROVIDER_TOKEN}\" when the provider supports it); servers that rely on Claude Code's interactive OAuth flow (e.g. Zipline) keep working only in Claude Code's own MCP configuration, so leave them there. Since 2.42.1 the gateway expands environment references (${env:VAR}, ${VAR}, $VAR) in a stdio server's command, args, and cwd at spawn time and fails closed when a referenced variable is unset; on earlier versions resolve those paths to literal values or keep that server directly in Claude Code. Keep credentials only in env or headers as environment references, never as literal secrets in this JSON."
     }
   }
 }
