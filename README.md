@@ -48,7 +48,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 - [Plugins](#plugins) (426 listed)
 - [Agents](#agents) (136 bundled)
-- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (293 listed)
+- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (294 listed)
 - [Commands](#commands) (42)
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
@@ -1106,6 +1106,7 @@ GitHub projects are ordered by repository stars; entries without a GitHub reposi
 | [agentpulse-office-mcp](https://github.com/lang-d/agentpulse-office-mcp) | `git clone https://github.com/lang-d/agentpulse-office-mcp.git` then configure `node index.js` (or `.mcpb` bundle) | Zero-dependency local MCP server & `SKILL.md` for native editable `.pptx`, safe `.xlsx`, Word OMML math `.docx`, OpenAPI specs & SQL/Prisma/DBML data dictionaries. |
 | [startup-directory-launch](https://github.com/indiedirs/free-startup-directories) | `npx skills add indiedirs/free-startup-directories` | MIT-licensed startup directory launch skill bundling 50 startup and launch directories with dated verification records (JSON/CSV) and a zero-dependency Python 3.11+ unauthenticated listing verifier (`noindex`/`none`, page-level `nofollow`, `rel`, and login-wall redirect detection). Runs locally with zero signup or API keys. |
 | [automatio-web-research](https://github.com/automatio-co/agent-skills) | `npx skills add automatio-co/agent-skills` | Hands web research to a separate Automatio agent and brings back its written answer; also web search, page reading and screenshots. Needs an Automatio API key (calls cost credits, free to start). MIT |
+| [lantern-series anime skills](https://github.com/logan-7743/lantern-series/tree/main/skills) | `git clone` | Three skills for stills-plus-code anime: write a shootable script, build a scene (drawn keyframes, mouth patches, TTS voices, synthesized sound, captions, ffmpeg render, no AI video), and review a render shot by shot before anyone sees it. MIT |
 | [ClawSec](https://clawsec.cc) | Visit [clawsec.cc](https://clawsec.cc) | Security audit platform for AI agent skills — automated 5-tier assessments, vulnerability detection, and configuration auditing for 33,000+ skills |
 | [ClawSearch](https://clawsearch.cc) | `npm install -g clawsearch` | Security-first skill discovery engine with Trust Score ratings, knowledge graph, and pre-install guard (`clawsearch-guard`) to vet skills before installation |
 | [Claudify](https://claudify.tech) | `npx create-claudify` | Complete operating system for Claude Code with 1,727 skills across 31 categories, 9 specialist agents with persistent memory, 21 slash commands, and automated quality checks |
