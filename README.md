@@ -46,7 +46,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Table of Contents
 
-- [Plugins](#plugins) (426 listed)
+- [Plugins](#plugins) (427 listed)
 - [Agents](#agents) (136 bundled)
 - [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (293 listed)
 - [Commands](#commands) (42)
@@ -383,6 +383,7 @@ GitHub projects are ordered by repository stars; bundled plugins and entries wit
 | [n8n-invoice-extractor](https://github.com/talyami/n8n-invoice-extractor) | Static linter, n8n 3.0 migration checker, and LLM provider swapper for exported n8n workflow JSONs: checks 14 failure modes (removed n8n 3.0 legacy nodes/modes/helpers, Set v3.x field drops, batch Code node .item crashes, EU comma-decimal corruption, unguarded JSON.parse, missing Google Sheets dedupe, missing HTTP timeouts/max_tokens/auth, and leaked API keys), auto-migrates deterministic n8n 3.0 nodes, and rewrites OpenAI, OpenRouter, Groq, or local/Docker Ollama endpoints. Includes a 4-tool stdio MCP server and Agent Skill (`skills/n8n-workflow-audit/SKILL.md`). Node.js 20+, zero npm dependencies, MIT. Install: `/plugin marketplace add talyami/n8n-invoice-extractor`, then `/plugin install n8n-invoice-extractor@sidehustle-kits` |
 | [driftogram](https://github.com/shobhitverma/driftogram) | Reads your Claude Code session history on your own machine and opens a local page: what you use it for as a tree of topics, sessions with cost, the prompts you keep retyping, why actions failed, and what changed this week. Search by meaning, and optional insights from a local model. `uvx driftogram`, or a plugin that keeps the store current at session start. Nothing is uploaded. Python, Apache-2.0. |
 | [frontier-mode](https://github.com/bhaweshtibrewal/frontier-mode) | One skill and ten standard-library hooks that size every ask, brief helper agents with short task cards, save context in `.crew/` and save state before and after compaction. Each hook has an off switch. Apache-2.0. |
+| [claude-addons](https://github.com/ZYAILLC/claude-addons) | Plugin marketplace and UI mods for Claude Code (`zy-quota` 5-hour/7-day limit ring gauge and `zy-themes` painted & animated chat backdrops). TypeScript, Apache-2.0. Install: `/plugin marketplace add ZYAILLC/claude-addons`, then `/plugin install <name>@claude-addons`. |
 | [a11y-audit](plugins/a11y-audit/) | Full accessibility audit with WCAG compliance checking |
 | [accessibility-checker](plugins/accessibility-checker/) | Scan for accessibility issues and fix ARIA attributes in web applications |
 | [adr-writer](plugins/adr-writer/) | Architecture Decision Records authoring and management |
