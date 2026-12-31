@@ -59,7 +59,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Companion Apps & GUIs](#companion-apps--guis) (218)
 - [Ecosystem](#ecosystem) (238)
 - [Setup](#setup)
-- [Resources](#resources) (31)
+- [Resources](#resources) (32)
 - [Related Awesome Lists](#related-awesome-lists) (15)
 - [Star History](#star-history)
 - [Contributing](#contributing)
