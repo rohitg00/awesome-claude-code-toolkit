@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "tianji-ziwei": {
+      "type": "http",
+      "url": "https://tianji-ziwei-a26.pages.dev/mcp",
+      "description": "Free, zero-auth read-only remote Streamable HTTP MCP server for deterministic Chinese lunar-solar calendar math, Zi Wei Dou Shu 12-palace birth chart calculation (including 1986-1991 China DST and early/late Zi hour handling), 2027 annual transits, compatibility checks, and I Ching 64-hexagram casting. MIT open-source skill & docs: https://github.com/xuejinwei97/tianji-ziwei-skill"
+    }
+  }
+}
