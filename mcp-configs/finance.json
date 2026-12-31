@@ -15,6 +15,11 @@
       "url": "https://mcp.equibles.com/mcp",
       "description": "Stock market data hosted by Equibles: financial statements, full-text search across SEC filings with line citations, earnings call transcripts, 13F and insider holdings, congressional trades, short interest and prices. Browser sign-in (OAuth) or an API key. Free plan: 100 requests a day, no credit card; real-time quotes and option chains need a paid plan. Most tools read data; portfolio, watchlist and feedback tools write to your own account."
     },
+    "aikstockdata": {
+      "type": "http",
+      "url": "https://mcp.aikstockdata.com/mcp",
+      "description": "AI K-Stock Data (aikstockdata): free, keyless Streamable HTTP MCP for Korean listed companies (KOSPI, KOSDAQ, KONEX) — 12 read-only tools for T+1 settled closing prices, DART disclosures with HH:MM receipt times and session, preliminary and regular earnings, PER(TTM)/PBR, daily price history and rankings. Also serves open JSON/CSV datasets and an OpenAPI 3.1 spec; data is licensed for non-commercial use with attribution. No account or API key."
+    },
     "points-and-stays": {
       "type": "streamable-http",
       "url": "https://pointsandstays-mcp.team-f86.workers.dev/mcp",
