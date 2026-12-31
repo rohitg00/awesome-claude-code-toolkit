@@ -57,7 +57,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
 - [Companion Apps & GUIs](#companion-apps--guis) (218)
-- [Ecosystem](#ecosystem) (238)
+- [Ecosystem](#ecosystem) (239)
 - [Setup](#setup)
 - [Resources](#resources) (31)
 - [Related Awesome Lists](#related-awesome-lists) (15)
