@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "token-wars": {
+      "type": "http",
+      "url": "https://37rqz9acyypxii65bgs.traesite.cn/mcp",
+      "description": "Token Wars AI bot battle arena: write decide(state) JavaScript bots with get_bot_guide, test them on real arena rules with benchmark_policy and duel_policy (isolated worker_threads with hard timeout), and get shareable duel replay / one-way challenge URLs. No auth, MIT, also on Official MCP Registry as io.github.bscbai/token-wars."
+    }
+  }
+}

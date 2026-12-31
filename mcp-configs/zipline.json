@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "zipline": {
+      "type": "http",
+      "url": "https://zipline.fast/mcp",
+      "description": "Zipline: GitHub Actions runs, job logs, reruns, cancels and costs on Zipline's hosted Linux runners. Needs a Zipline account, OAuth sign-in through GitHub."
+    }
+  }
+}

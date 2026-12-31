@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "jobrona": {
+      "type": "http",
+      "url": "https://app.jobrona.com/mcp",
+      "description": "Search 8M+ live jobs, match resumes, benchmark salaries, and auto-apply via OAuth 2.1 DCR (44 tools; public read tools work without sign-in)."
+    }
+  }
+}
