@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "code-mode": {
+      "command": "npx",
+      "args": ["-y", "@sontoriyama/mcp-code-mode", "--serve-mcp", "--catalog-limit", "0"],
+      "description": "Zero-dependency MCP gateway (Node >= 20 / Bun) that collapses upstream MCP catalogs into 5 static tools with lazy-spawn (~57 MiB RSS), offset/grep/BM25 spill search, Level B ESM plugins (apiVersion: 1), shared HTTP gateway (--http-token, 0600 lockfile), and fail-closed governance (secret redaction, destructiveHint blocking, readonly policy, HMAC audit log)."
+    }
+  }
+}
