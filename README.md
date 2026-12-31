@@ -59,7 +59,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Companion Apps & GUIs](#companion-apps--guis) (218)
 - [Ecosystem](#ecosystem) (238)
 - [Setup](#setup)
-- [Resources](#resources) (31)
+- [Resources](#resources) (32)
 - [Related Awesome Lists](#related-awesome-lists) (15)
 - [Star History](#star-history)
 - [Contributing](#contributing)
@@ -2118,6 +2118,7 @@ Tutorials, guides, and deep-dives on Claude Code.
 | [HarnessMap](https://harnessmap.dev) | Directory | Independent directory comparing 50 AI coding harnesses, agents, IDEs, and MCP tools across MCP, Agent Skills, AGENTS.md, and verified pricing. |
 | [Claude Code Hooks: Deterministic Rules for a Non-Deterministic Agent](https://alexi.sh/en/posts/claude-code-hooks) | Guide | Why hooks are the one part of the harness that always fires, and how to use PreToolUse and other hook points in settings.json to block or shape tool calls |
 | [MCP Stack](https://mcp-stack-directory.vercel.app) | Directory | Searchable directory of 63 MCP servers with GitHub stars, documented transports, authentication notes and setup commands |
+| [Claude Code says done, but a background task is still running](https://stillcuriouscat.com/claude-code-background-tasks-done/) | Guide | Why "done" on screen can be early, and how `claude agents --json` shows busy or idle. Tested on 2.1.352. |
 
 ## Related Awesome Lists
 
