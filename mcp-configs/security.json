@@ -24,10 +24,10 @@
       "command": "npx",
       "args": [
         "-y",
-        "git+https://github.com/danielneuron/auditdeck.git#ec12d3ced141e3f6112de404f6252c2c60d469fa",
+        "git+https://github.com/danielneuron/auditdeck.git#c4d5d8d5b7a9e9e5e04138c5a40362d2eef6ddc9",
         "mcp"
       ],
-      "description": "Local-first, zero-dependency 5-pillar Git repository & masked-secret auditor MCP server (v1.1.0, pinned to commit ec12d3c, MIT): audits secrets, lockfiles, CI/tests, Git bus-factor, and handover docs on the host and writes Markdown reports and 2-page watermarked PDFs locally (Jira/Linear-ready CSV exports and white-label 3-page handover PDFs with remediation roadmap & sign-off require a Pro/Agency license; Node.js >= 18; Official MCP Registry: io.github.danielneuron/auditdeck)."
+      "description": "Local-first, zero-dependency 5-pillar Git repository & masked-secret auditor MCP server (v1.2.0, pinned to commit c4d5d8d, MIT): audits secrets, lockfiles, CI/tests, Git bus-factor, and handover docs on the host with explicit scan-coverage reporting (never certifies partial/truncated scans clean) and exclusive collision-safe Markdown/2-page watermarked PDF exports (Jira/Linear-ready CSV exports and white-label 3-page handover PDFs with remediation roadmap & sign-off require a Pro/Agency license; Node.js >= 18; Official MCP Registry: io.github.danielneuron/auditdeck)."
     }
   }
 }
