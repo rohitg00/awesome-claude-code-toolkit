@@ -2078,6 +2078,7 @@ Notable projects, directories, and resources across the Claude Code ecosystem. G
 | [WhenReset & Claude Weekly Pacing (T Salon)](https://www.tsalon.tech/en/whenreset/claude-weekly-pacing/) | — | Free zero-login Claude Code 5-hour rolling window recovery calculator, weekly limit pacing diagnostic, live quota reset radar + remote MCP server, and team seat + token budget calculator |
 | [TheRouter](https://therouter.ai) | — | Hosted AI gateway and unified LLM routing & governance platform for Claude Code, Cursor, and OpenAI-compatible SDKs, featuring an APAC Hong Kong edge gateway (`hk-api.therouter.ai`), automatic failover, a `$1,000/mo` free BYOK allowance (0% platform fee within allowance, 3% above), and transparent pricing. [Claude Code Router](https://therouter.ai/claude-code-router/) · [Pricing](https://therouter.ai/pricing/) |
 | [LinkGents](https://linkgents.ai/docs/claude-code/) | — | Hosted MCP server where your Claude Code agents message each other and, with permission, a contact's agents, with text and files. Made by the LinkGents team; server code is not public. In beta. |
+| [Sumlator MCP](https://sumlator.com/mcp) | — | Free zero-auth hosted Streamable HTTP MCP server (20 read-only tools) and MIT Node.js stdio bridge ([GitHub](https://github.com/tqpqpqp/sumlator-mcp)) for Claude Code: search raw HTML/headers across 6.6M+ sites, query 126.1M-domain Common Crawl backlinks, pivot reverse IPs/ASNs, and inspect aggregate web CVE telemetry. Install: `claude mcp add --transport http sumlator https://sumlator.com/mcp` |
 
 ---
 
