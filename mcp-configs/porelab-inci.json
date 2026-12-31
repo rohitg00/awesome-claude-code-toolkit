@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "porelab-inci": {
+      "command": "npx",
+      "args": [
+        "porelab-inci-mcp-server@1.0.0"
+      ],
+      "description": "PoreLab (https://noncomedogenicchecker.com/) zero-dependency local stdio MCP server (MIT): screens cosmetic INCI ingredient lists across 912 canonical rules and 863 aliases with FDA/EU 1%-line weighting for comedogenic, fungal-acne (Malassezia), pregnancy, and barrier-irritant risk. Zero API keys; ingredient evaluation runs offline after startup."
+    }
+  }
+}
