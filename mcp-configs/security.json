@@ -19,6 +19,15 @@
       "type": "http",
       "url": "https://quorumproof.com/mcp",
       "description": "Hosted read-only MCP server for DNS and DMARC checks, C# and SQL Server rounding comparisons, and AWS RDS Extended Support cost estimates. No authentication required. Submitted domains go to QuorumProof. Docs at https://quorumproof.com/docs/"
+    },
+    "auditdeck": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "git+https://github.com/danielneuron/auditdeck.git#ec12d3ced141e3f6112de404f6252c2c60d469fa",
+        "mcp"
+      ],
+      "description": "Local-first, zero-dependency 5-pillar Git repository & masked-secret auditor MCP server (v1.1.0, pinned to commit ec12d3c, MIT): audits secrets, lockfiles, CI/tests, Git bus-factor, and handover docs on the host and writes Markdown reports and 2-page watermarked PDFs locally (Jira/Linear-ready CSV exports and white-label 3-page handover PDFs with remediation roadmap & sign-off require a Pro/Agency license; Node.js >= 18; Official MCP Registry: io.github.danielneuron/auditdeck)."
     }
   }
 }
