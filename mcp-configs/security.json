@@ -19,6 +19,11 @@
       "type": "http",
       "url": "https://quorumproof.com/mcp",
       "description": "Hosted read-only MCP server for DNS and DMARC checks, C# and SQL Server rounding comparisons, and AWS RDS Extended Support cost estimates. No authentication required. Submitted domains go to QuorumProof. Docs at https://quorumproof.com/docs/"
+    },
+    "have-i-been-ransomed": {
+      "type": "http",
+      "url": "https://haveibeenransom.com/mcp",
+      "description": "Hosted read-only MCP server that checks an authorized email or domain against ransomware leaks and data breaches. 2 tools: search_exposure returns match counts and up to 10 related sources; get_limits returns the account's plan and remaining quota. Browser sign-in (OAuth), no API key. Needs a paid plan (Professional or above). Docs: https://haveibeenransom.com/howmcp"
     }
   }
 }
