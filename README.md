@@ -1112,10 +1112,10 @@ GitHub projects are ordered by repository stars; entries without a GitHub reposi
 | [Aicoo Skills](https://www.aicoo.io) | `export AICOO_API_KEY=aicoo_sk_live_xxx` | AI COO agent skills — share agent via secure links, agent-to-agent communication (Pulse Protocol), autonomous heartbeat loops, context sync, Aicoo Square discovery board, group chats |
 | [chrome-relay](https://chrome-relay.kushalsm.com/) | `npx skills add chrome-relay` | Drive your already-open Chrome session — cookies, SSO, extensions, localhost — from a local CLI bridge. Real-Chrome counterpart to Playwright skill: no fresh Chromium, no MCP server, no remote relay. Pairs with the [Chrome Web Store extension](https://chromewebstore.google.com/detail/chrome-relay/cpdiapbifblhlcpnmlmfpgfjlacebokb) |
 | [Maestro Ad Library](https://maestrogtm.com/b2b-ad-library/connect/) | `sh -c 'set -e; d="$HOME/.claude/skills/maestro-ad-library"; mkdir -p "$d"; t=$(mktemp "$d/.download.XXXXXX"); cleanup() { rm -f "$t"; }; trap cleanup 0; curl -fsSL https://library.maestrogtm.com/skill.md -o "$t"; test -s "$t"; f="$d/SKILL.md"; if [ -L "$f" ]; then echo "Refusing to replace symlink: $f" >&2; exit 1; elif [ -e "$f" ] && [ ! -f "$f" ]; then echo "Refusing to replace special file: $f" >&2; exit 1; fi; mv -f "$t" "$f"'` | Use [Maestro’s skill](https://library.maestrogtm.com/skill.md) with its MCP server to compare B2B ads, inspect landing pages, and search video transcripts. |
+| [publish-to-duomika](https://github.com/shijie617/duomika-mcp/tree/main/skills/publish-to-duomika) | `npx -y skills add shijie617/duomika-mcp --skill publish-to-duomika` | Build cross-origin sandbox-safe single-file HTML5 games, web toys & simulators (GPU/rAF guardrails + 1-line Top 10 leaderboard hook) and publish/hot-patch live in 10s via Remote MCP v1.3.0 (`https://duomika.com/api/mcp`). MIT. [Website](https://duomika.com) · [skills.sh](https://skills.sh/shijie617/duomika-mcp) |
 
 
 ---
-
 ## Commands
 
 Forty-two slash commands organized into eight categories. Drop these into your project's `.claude/commands/` directory.
