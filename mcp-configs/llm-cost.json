@@ -26,7 +26,7 @@
         "git+https://github.com/danielneuron/promptbill.git#c36b3d307cbf61cfe4cc7da5e1127a8245decbbc",
         "mcp"
       ],
-      "description": "Local-first, zero-dependency AI coding cost attribution & client invoice MCP server (v1.8.0, pinned to commit c36b3d3, MIT) across local Claude Code, Codex CLI, Gemini CLI, Cline & Roo Code logs: scans per-Git-repo spend on the host (with reasoning/thought breakdown and atomic worktree mapping) and writes PDF/CSV/Xero/QuickBooks invoices directly to the host filesystem (Node.js >= 18; no Docker/platform limits; Official MCP Registry: io.github.danielneuron/promptbill)."
+      "description": "Local-first, zero-dependency AI coding cost attribution & client invoice MCP server (v1.8.0, pinned to commit c36b3d3, MIT) across local Claude Code, Codex CLI, Gemini CLI, Cline & Roo Code logs: scans per-Git-repo spend on the host (reasoning/thought breakdown, atomic worktree mapping) and writes Repo Summary CSV & watermarked PDF invoices locally (unwatermarked PDFs, Page 2 audit appendix, and Xero/QuickBooks CSV exports require a Pro/Agency license; Node.js >= 18; Official MCP Registry: io.github.danielneuron/promptbill)."
     }
   }
 }
