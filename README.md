@@ -1223,7 +1223,7 @@ Then invoke in Claude Code:
 
 ## Hooks
 
-Twenty bundled hook scripts cover the eight events configured in [`hooks/hooks.json`](hooks/hooks.json). The table also lists eight community scripts.
+Twenty bundled hook scripts cover the eight events configured in [`hooks/hooks.json`](hooks/hooks.json). The table also lists nine community scripts.
 
 ### Hook Scripts
 
@@ -1257,7 +1257,7 @@ Twenty bundled hook scripts cover the eight events configured in [`hooks/hooks.j
 | `stop-check.js` | Stop | Remind to run tests if code was modified |
 | `notification-log.js` | Notification | Log notifications for later review |
 | `prompt-check.js` | UserPromptSubmit | Detect vague prompts, suggest clarification |
-| [`aftermath`](https://github.com/ostapondo/agent-aftermath) | SessionStart, PostToolUse and PostToolUseFailure (Bash, Edit, Write), Stop | Compare the computer before and after a session, and ask Claude once to clean up or explain the dotfile changes, packages, processes and git worktrees it left behind. Never deletes anything by itself. Python, Linux and macOS |
+| [`aftermath`](https://github.com/ostapondo/agent-aftermath) | SessionStart, PostToolUse and PostToolUseFailure (Bash, Edit, Write), Stop | Compare the computer before and after a session, and ask Claude once to clean up or explain the dotfile changes, packages, processes and git worktrees it left behind. Never deletes anything by itself. Python, Linux and macOS. By [ostapondo](https://github.com/ostapondo), MIT |
 
 ### Related SDKs
 
