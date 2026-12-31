@@ -18,6 +18,16 @@
         "ghcr.io/ngrey9/burnclamp:v1.0.0"
       ],
       "description": "Local-first, zero-dependency BYOK AI agent and MCP FinOps circuit-breaker exposing budget-status and config-audit MCP tools, with BigInt micro-USD context-bloat X-Ray, Luhn/MOD-97 DLP redaction, and a companion CLI SHA-256 SQLite WAL ledger (Official MCP Registry: io.github.NGrey9/burnclamp, MIT)."
+    },
+    "promptbill": {
+      "command": "docker",
+      "args": [
+        "run",
+        "-i",
+        "--rm",
+        "ghcr.io/danielneuron/promptbill:1.8.0"
+      ],
+      "description": "Local-first, zero-dependency AI coding cost attribution & client invoice MCP server across Claude Code, Codex CLI, Gemini CLI, Cline & Roo Code logs: scans per-Git-repo spend (with reasoning/thought breakdown and worktree mapping) and exports PDF/CSV/Xero/QuickBooks invoices locally (Official MCP Registry: io.github.danielneuron/promptbill, MIT)."
     }
   }
 }
