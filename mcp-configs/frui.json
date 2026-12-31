@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "frui": {
+      "type": "http",
+      "url": "https://frui.co/mcp",
+      "description": "Hosted remote Frui MCP server (Streamable HTTP, OAuth 2.1, co.frui/frui in the official MCP Registry) to create, update, and share live interactive web apps with saved data, role-based views, file uploads, 1-click undo, and ZIP export. Bringing your own AI via MCP uses 0 Frui credits; Frui also offers built-in AI inside the workspace. Companion Claude Code plugin: https://github.com/nicholasfrui/frui-plugin. Docs: https://frui.co/docs"
+    }
+  }
+}
