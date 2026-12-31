@@ -1443,7 +1443,7 @@ Enable only the servers you need: merge their `mcpServers` entries into your pro
 | Full Stack | [`fullstack.json`](mcp-configs/fullstack.json) | Filesystem, GitHub, Postgres, Redis, Puppeteer |
 | Kubernetes | [`kubernetes.json`](mcp-configs/kubernetes.json) | kubectl-mcp-server, Docker, GitHub |
 | Data Science | [`data-science.json`](mcp-configs/data-science.json) | Jupyter, SQLite, PostgreSQL, Filesystem |
-| Frontend | [`frontend.json`](mcp-configs/frontend.json) | Puppeteer, Figma, Storybook |
+| Frontend | [`frontend.json`](mcp-configs/frontend.json) | Puppeteer, Figma, Storybook, [Magic UI](https://github.com/magicuidesign/mcp) by [@beaubhp](https://github.com/beaubhp) |
 | Crypto / DeFi | [`crypto-defi.json`](mcp-configs/crypto-defi.json) | defi-mcp, Filesystem, Fetch, Memory |
 | Research | [`research.json`](mcp-configs/research.json) | BGPT scientific papers, Firecrawl hosted Keyless MCP (`https://mcp.firecrawl.dev/v2/mcp`), Brave Search, Fetch, Memory, Filesystem |
 | Observability | [`observability.json`](mcp-configs/observability.json) | Iris eval & observability for agent tracing, quality evaluation, and cost tracking. [SafeCLI](https://safecli.org/docs/agents) for post-deploy DNS and HTTPS checks. Its `check_website` tool sends one public hostname to SafeCLI and requires no API key. |
