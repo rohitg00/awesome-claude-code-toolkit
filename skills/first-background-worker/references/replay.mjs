@@ -8,25 +8,30 @@ const cwd = process.argv[2]
 assert(cwd && isAbsolute(cwd), 'Pass the absolute path to the fresh invoice-worker directory')
 const files = readdirSync(join(cwd, 'first-job'))
 assert(!files.some(name => name.startsWith('requests.sqlite')), 'Use a fresh example. Keep the existing queue intact.')
-const input = readFileSync(join(cwd, 'sample.json'))
-assert.deepEqual(JSON.parse(input), [50, 75, 125])
+
+// The fixed key and sample file stand in for the app's saved draft.
+function readSample() {
+  const bytes = readFileSync(join(cwd, 'sample.json'))
+  assert.deepEqual(JSON.parse(bytes), [50, 75, 125])
+  return bytes
+}
 
 const worker = 'first-job/worker.mjs'
 const id = 'invoice-1'
-function run(action, bytes = input) {
+function run(action, bytes = readSample()) {
   const args = action === 'summary' ? [worker, action] : [worker, action, id]
   return JSON.parse(execFileSync(process.execPath, args, { cwd, input: bytes, timeout: 15000 }))
 }
 
 // Discard the receipt. Recover using only the original key and input.
 execFileSync(process.execPath, [worker, 'request', id], {
-  cwd, input, stdio: ['pipe', 'ignore', 'inherit'], timeout: 15000
+  cwd, input: readSample(), stdio: ['pipe', 'ignore', 'inherit'], timeout: 15000
 })
 const pending = { id, status: 'pending' }
 assert.deepEqual(run('confirm'), pending)
 
 // A successful comparison can report a conflict even when the process exits 0.
-const reformatted = Buffer.concat([input, Buffer.from('\n')])
+const reformatted = Buffer.concat([readSample(), Buffer.from('\n')])
 assert.deepEqual(run('confirm', reformatted), { id, status: 'conflict' })
 assert.deepEqual(run('confirm'), pending)
 

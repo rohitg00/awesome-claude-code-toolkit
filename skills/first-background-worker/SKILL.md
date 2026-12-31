@@ -20,9 +20,9 @@ Trace the route to the slow function. Find the request deadline, the required co
 
 ## Move one report out of the request
 
-1. Authorize the caller. Before the first export POST, persist a stable key for this export under the signed-in account. Make it recoverable after the tab closes. For example, let the customer reopen a saved export draft with the same key.
+1. Authorize the caller. Before the first export POST, save a private, account-scoped draft on the server with a stable key, the exact input (or an immutable reference to it) and the job version. Keep that revision available after the tab closes.
 2. Commit the owner, key, immutable input and job version together. Let workers claim that row directly, or write an outbox entry in the same transaction and have a relay retry delivery to the queue. Deduplicate repeated deliveries by owner and key.
-3. Return HTTP 202 and a status URL after commit. Reuse the receipt on a matching retry. Return 409 if the input or version differs. If the reply is missing, recover the key and look up the original submission with the original input. Stop if you can’t tell whether it committed.
+3. Return HTTP 202 and a status URL after commit. Reuse the receipt on a matching retry. Return 409 if the input or version differs. If the reply is missing, recheck access and look up the submission using the saved draft. Stop if the original draft is unavailable or you can’t tell whether it committed.
 4. Move the slow function to a separate process. Use the queue's claim and retry mechanism. Publish the result under a stable identity and record success only after the output is readable. Make external effects idempotent since a worker can stop between writing and acknowledging.
 5. Authorize every status and download request. Reopen the page with the same job ID. Show pending, a useful failure or the saved result.
 
@@ -30,7 +30,7 @@ Trace the route to the slow function. Find the request deadline, the required co
 
 Get permission to test on a disposable queue with synthetic data. Keep the test separate from real work.
 
-Stop the submitting process after commit, before any queue notification or response. Close the tab. Sign back in, recover the key and check the original input. Restart any relay and verify a worker can claim the job without a second POST. Try conflicting input and verify the first request is intact. Finish it, restart the reader and check for one stored result. In the app, also test an unauthorized reader and interrupt the worker after writing output but before acknowledgement.
+Stop the submitting process after commit, before any queue notification or response. Close the tab. Sign back in from a fresh session with no form state. Reopen the original draft and check its key, input and version. Restart any relay and verify a worker can claim the job without a second POST. Try conflicting input and verify the first request is intact. Finish it, restart the reader and check for one stored result. In the app, also test an unauthorized reader and interrupt the worker after writing output but before acknowledgement.
 
 ### Optional local example
 
@@ -46,4 +46,4 @@ Review the generated report, worker and job definition under `invoice-worker/` a
 node references/replay.mjs "/absolute/path/to/invoice-worker"
 ```
 
-Expect one stored result for three amounts totaling 250 cents. The example compares exact input bytes, so even a formatting change conflicts. The check discards a receipt and uses separate processes. It leaves the sample available for inspection. Stop on failure and preserve the folder. Report which checks ran and which still need the real app, including authorization and recovery after writing output but before acknowledgement.
+Expect one stored result for three amounts totaling 250 cents. The example compares exact input bytes, so even a formatting change conflicts. The check discards a receipt and reopens `sample.json` to confirm the original request in a separate process. It leaves the sample available for inspection. Stop on failure and preserve the folder. Report which checks ran and which still need the real app, including authorization and recovery after writing output but before acknowledgement.
