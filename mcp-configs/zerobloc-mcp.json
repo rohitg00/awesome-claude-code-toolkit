@@ -4,12 +4,10 @@
       "command": "npx",
       "args": [
         "-y",
-        "https://github.com/GeoffreyKnobloch/zerobloc-mcp/releases/download/v1.2.0/zerobloc-mcp-1.2.0.tgz",
-        "serve",
-        "--workspace",
-        "${ZEROBLOC_WORKSPACE_ROOT}"
+        "https://github.com/GeoffreyKnobloch/zerobloc-mcp/releases/download/v1.2.1/zerobloc-mcp.tgz",
+        "serve"
       ],
-      "description": "ZeroBloc MCP v1.2.0 (https://neant.tv/tools/zerobloc-mcp): zero-dependency local stdio MCP server and CLI (18 tools) for browser game development with 6 playable 3D and offline 2D starters with mobile touch, level reachability prover, offline PBR/sprite PNG and WAV SFX/music synthesizers, pure-JS GLB inspector, muted headless Chrome vision playtester, and 1-click itch.io ZIP / .mcpb export. MIT."
+      "description": "ZeroBloc MCP v1.2.1 by NEANT TV (https://neant.tv/tools/zerobloc-mcp): zero-dependency local stdio MCP server and CLI (18 tools) for browser game development with 6 playable 3D and offline 2D starters with mobile touch, level reachability prover, offline PBR/sprite PNG and WAV SFX/music synthesizers, pure-JS GLB inspector, muted headless Chrome vision playtester, and 1-click itch.io game jam ZIP / .mcpb export. MIT."
     }
   }
 }
