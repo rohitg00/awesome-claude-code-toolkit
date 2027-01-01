@@ -1264,7 +1264,7 @@ Then invoke in Claude Code:
 
 ## Hooks
 
-Twenty bundled hook scripts cover the eight events configured in [`hooks/hooks.json`](hooks/hooks.json). The table also lists nine community scripts.
+Twenty bundled hook scripts cover the eight events configured in [`hooks/hooks.json`](hooks/hooks.json). The table also lists ten community scripts.
 
 ### Hook Scripts
 
@@ -1299,6 +1299,7 @@ Twenty bundled hook scripts cover the eight events configured in [`hooks/hooks.j
 | `notification-log.js` | Notification | Log notifications for later review |
 | `prompt-check.js` | UserPromptSubmit | Detect vague prompts, suggest clarification |
 | [`aftermath`](https://github.com/ostapondo/agent-aftermath) | SessionStart, PostToolUse and PostToolUseFailure (Bash, Edit, Write), Stop | Compare the computer before and after a session, and ask Claude once to clean up or explain the dotfile changes, packages, processes and git worktrees it left behind. Never deletes anything by itself. Python, Linux and macOS. By [ostapondo](https://github.com/ostapondo), MIT |
+| [`agent-ship-guard`](https://github.com/Richard-Ewing/agent-ship-guard) | Stop, Git pre-commit | Zero-dependency Node.js 20+ Stop Hook and pre-commit scanner catching hardcoded secrets (Stripe, Anthropic, OpenAI, Google, GitHub, AWS, Cloudflare, Supabase service-role JWTs, PEM keys), silent `catch {}` mock fallbacks, and AI-slop copy. Supports `--json`, `--sarif` (SARIF 2.1.0), and `.shipguardignore`, and fails closed on missing target paths. Runs locally with zero LLM calls. Install: `npx agent-ship-guard --init-hooks`. By [Richard Ewing](https://github.com/Richard-Ewing), MIT |
 
 ### Related SDKs
 
