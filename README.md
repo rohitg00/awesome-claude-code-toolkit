@@ -48,7 +48,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 - [Plugins](#plugins) (426 listed)
 - [Agents](#agents) (136 bundled)
-- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (293 listed)
+- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (294 listed)
 - [Commands](#commands) (42)
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
@@ -855,6 +855,7 @@ GitHub projects are ordered by repository stars; entries without a GitHub reposi
 | [Product Manager Skills](https://github.com/Digidai/product-manager-skills) | `clawhub install product-manager-skills` | Senior PM agent with 6 knowledge domains, 12 templates, and 30+ frameworks covering discovery, strategy, delivery, SaaS metrics, PM career coaching (IC to CPO), and AI product craft |
 | [Infrasity-Labs/dev-gtm-claude-skills](https://github.com/Infrasity-Labs/dev-gtm-claude-skills) | `npx skills add Infrasity-Labs/dev-gtm-claude-skills` | Open-source, cross-platform agent skills for Claude Code and agentskills.io-compatible platforms. These skills are for SEO, GEO (Generative Engine Optimization), AI discoverability, and developer marketing. |
 | [firecrawl/skills](https://github.com/firecrawl/skills) | `npx skills add firecrawl/skills` | Agent skills (`firecrawl-alexandria`, `firecrawl-lead-gen`, `firecrawl-lead-research`, `firecrawl-seo-audit`) for Search, Scrape, Parse, Crawl, Map, Interact, Agent, and Monitor plus data providers in [Firecrawl Alexandria](https://alexandria.firecrawl.dev/categories/developer) |
+| [ah-xhs-cover-title](https://github.com/ahang008/ah-xhs-cover-title) | `git clone https://github.com/ahang008/ah-xhs-cover-title ~/.claude/skills/ah-xhs-cover-title` | MIT-licensed Chinese short-video and social post (Xiaohongshu, Douyin, Bilibili, YouTube) title and 3-line cover copy generator routing 8 hook frameworks, 6 content tracks, and 85 traceable case formulas (`SKILL.md` + bundled `data/` references, zero runtime dependencies). |
 | [Markdown to EPUB](https://github.com/smerchek/claude-epub-skill) | `git clone` | Convert markdown files into EPUB ebooks |
 | [naming](https://github.com/glacierphonk/naming) | `git clone https://github.com/glacierphonk/naming ~/.claude/skills/naming` | Metaphor-driven naming for products, SaaS, brands, bots, and open source projects. Produces memorable, meaningful names |
 | [prosode](https://github.com/jordan-gibbs/prosode) | `claude mcp add --transport http prosode https://prosode.dev/v1/mcp` or `git clone https://github.com/jordan-gibbs/prosode` | Two-layer writing-style system pairing a pure pre-RLHF Qwen3.5-9B-Base LoRA trained on 20-200 real samples with an auto-distilled style playbook and NLI semantic fact reranking so Claude drafts emails, PR reviews, Slack replies, and essays in your own writing style without inventing facts. Includes `SKILL.md`, hosted Streamable HTTP MCP (OAuth 2.1), and self-hosted local GPU CLI/stdio MCP. MIT |
