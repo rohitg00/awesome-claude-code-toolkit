@@ -56,7 +56,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [MCP Configs](#mcp-configs) (92)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
-- [Companion Apps & GUIs](#companion-apps--guis) (222)
+- [Companion Apps & GUIs](#companion-apps--guis) (223)
 - [Ecosystem](#ecosystem) (238)
 - [Setup](#setup)
 - [Resources](#resources) (31)
@@ -1679,6 +1679,7 @@ GitHub projects are ordered by stars; entries without a GitHub repository follow
 | [Kanban Code](https://github.com/langwatch/kanban-code) | 350 | Kanban board for running several Claude Code sessions in parallel on macOS and Windows. Each card links a session to its git worktree, tmux terminals, and GitHub PR, and moves between columns as the session works, waits, or opens a PR. Apache-2.0 |
 | [Koru](https://github.com/koruworks/mono) | 92 | Open-source (MPL-2.0) desktop workspace where bots run on your own Claude Code subscription and work with your notes, docs, and tasks, with approvals you set. Also supports Codex, Antigravity, Grok Build, and Muse Code. Bots run on Windows and Apple-silicon Macs. |
 | [Autark](https://github.com/teydra/OpenAutark) | 64 | Free, open-source (Apache-2.0) desktop app by Teydra Lab for Windows, macOS and Linux, where a manager agent hands work to specialist agents running on Claude Code or Codex on your own PC, with chats, tasks and schedules |
+| [Session Terminal](https://github.com/PKSaaS/session-terminal) | 5 | Free open-source Mac app for Claude Code and Codex -- all past chats in one searchable list, tabs, saved agents that run on a schedule, voice input, file drag and drop |
 | [MyAgents](https://github.com/hAcKlyc/MyAgents) | 600+ | Open-source, local-first desktop AI agent workbench (Tauri 2 + Rust, macOS 13+ / Windows 10+, [myagents.io](https://myagents.io)). Runs Claude Code alongside built-in Claude SDK, DeepSeek, Codex, and Antigravity CLI with cross-runtime context handoff, zero-token Command Detector task scheduling, MCP tools, unified desktop + IM routing, and local Record notes/transcription. Apache-2.0 |
 | [amux](https://github.com/mixpeek/amux) | 596 | Open-source agent multiplexer for running dozens of parallel Claude Code sessions with web dashboard, self-healing watchdog, kanban board, agent-to-agent REST API, and mobile PWA. Single Python file |
 | [PokeTokenBar](https://github.com/chattymin/PokeTokenBar) | 588 | macOS menu bar app that reads local Claude Code, Codex & Gemini CLI logs to show today's token usage and official 5h/weekly limits — and turns that usage into a collectible companion that hatches, evolves through its real line, and fills a Pokédex. KO/EN/JA UI, MIT |
