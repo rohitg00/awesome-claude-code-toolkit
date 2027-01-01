@@ -2078,6 +2078,7 @@ Notable projects, directories, and resources across the Claude Code ecosystem. G
 | [WhenReset & Claude Weekly Pacing (T Salon)](https://www.tsalon.tech/en/whenreset/claude-weekly-pacing/) | — | Free zero-login Claude Code 5-hour rolling window recovery calculator, weekly limit pacing diagnostic, live quota reset radar + remote MCP server, and team seat + token budget calculator |
 | [TheRouter](https://therouter.ai) | — | Hosted AI gateway and unified LLM routing & governance platform for Claude Code, Cursor, and OpenAI-compatible SDKs, featuring an APAC Hong Kong edge gateway (`hk-api.therouter.ai`), automatic failover, a `$1,000/mo` free BYOK allowance (0% platform fee within allowance, 3% above), and transparent pricing. [Claude Code Router](https://therouter.ai/claude-code-router/) · [Pricing](https://therouter.ai/pricing/) |
 | [LinkGents](https://linkgents.ai/docs/claude-code/) | — | Hosted MCP server where your Claude Code agents message each other and, with permission, a contact's agents, with text and files. Made by the LinkGents team; server code is not public. In beta. |
+| [Model.sale](https://model.sale/claude-code) | — | Prepaid API gateway for Claude Code (Anthropic Messages) and OpenAI-compatible tools such as Codex CLI and Cursor. Pay per token from $5, $0.50 test credit with Google or Telegram sign-in. Independent reseller, closed source. |
 
 ---
 
