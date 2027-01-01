@@ -18,6 +18,16 @@
         "ghcr.io/ngrey9/burnclamp:v1.0.0"
       ],
       "description": "Local-first, zero-dependency BYOK AI agent and MCP FinOps circuit-breaker exposing budget-status and config-audit MCP tools, with BigInt micro-USD context-bloat X-Ray, Luhn/MOD-97 DLP redaction, and a companion CLI SHA-256 SQLite WAL ledger (Official MCP Registry: io.github.NGrey9/burnclamp, MIT)."
+    },
+    "reduce-ai-costs": {
+      "command": "node",
+      "args": [
+        "${REDUCE_AI_COSTS_DIR}/mcp.mjs",
+        "--root",
+        "${REDUCE_AI_COSTS_ROOT}",
+        "--scan-only"
+      ],
+      "description": "Offline inventory of model IDs, SDKs and features. Set REDUCE_AI_COSTS_DIR to a trusted checkout of cheaper-inference/reduce-ai-costs and REDUCE_AI_COSTS_ROOT to the resolved app directory. Use absolute paths and Node.js 18.3+. Call analyze_ai_costs with {} to list models using streaming or tools. Treat unconfirmed_default as a fallback. For dynamic IDs, verify the deployed model and supply a nonsecret mapping to the separate CLI with --scan-only --model-map models.json."
     }
   }
 }
