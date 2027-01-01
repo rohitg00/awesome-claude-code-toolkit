@@ -48,7 +48,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 - [Plugins](#plugins) (439 listed)
 - [Agents](#agents) (136 bundled)
-- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (298 listed)
+- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (299 listed)
 - [Commands](#commands) (42)
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
@@ -1126,6 +1126,7 @@ GitHub projects are ordered by repository stars; entries without a GitHub reposi
 | [startup-directory-launch](https://github.com/indiedirs/free-startup-directories) | `npx skills add indiedirs/free-startup-directories` | MIT-licensed startup directory launch skill bundling 50 startup and launch directories with dated verification records (JSON/CSV) and a zero-dependency Python 3.11+ unauthenticated listing verifier (`noindex`/`none`, page-level `nofollow`, `rel`, and login-wall redirect detection). Runs locally with zero signup or API keys. |
 | [automatio-web-research](https://github.com/automatio-co/agent-skills) | `npx skills add automatio-co/agent-skills` | Hands web research to a separate Automatio agent and brings back its written answer; also web search, page reading and screenshots. Needs an Automatio API key (calls cost credits, free to start). MIT |
 | [usability-audit](https://github.com/artursopelnik/usability-audit-skill) | `npx skills add artursopelnik/usability-audit-skill` | Usability audit of live websites based on ISO 9241-110: walks visitor tasks to the end, finds words missing from the menu, and gives evidence and a severity for every finding. Includes a re-audit of earlier reports. MIT |
+| [bangla-humanizer](https://github.com/mdanikhasan-me/bangla-humanizer) | `npx skills add mdanikhasan-me/bangla-humanizer` | Rewrites robotic Bengali AI text and Banglish into natural Bangladeshi Bangla (`bn-BD`) across casual, professional, and formal registers, with five reference guides, a deterministic Python punctuation and script checker, and an MCP server. MIT. [Docs](https://mdanikhasan-me.github.io/bangla-humanizer/) |
 | [ClawSec](https://clawsec.cc) | Visit [clawsec.cc](https://clawsec.cc) | Security audit platform for AI agent skills — automated 5-tier assessments, vulnerability detection, and configuration auditing for 33,000+ skills |
 | [ClawSearch](https://clawsearch.cc) | `npm install -g clawsearch` | Security-first skill discovery engine with Trust Score ratings, knowledge graph, and pre-install guard (`clawsearch-guard`) to vet skills before installation |
 | [Claudify](https://claudify.tech) | `npx create-claudify` | Complete operating system for Claude Code with 1,727 skills across 31 categories, 9 specialist agents with persistent memory, 21 slash commands, and automated quality checks |
