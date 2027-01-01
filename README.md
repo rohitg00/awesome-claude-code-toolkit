@@ -57,7 +57,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
 - [Companion Apps & GUIs](#companion-apps--guis) (230)
-- [Ecosystem](#ecosystem) (238)
+- [Ecosystem](#ecosystem) (239)
 - [Setup](#setup)
 - [Resources](#resources) (31)
 - [Related Awesome Lists](#related-awesome-lists) (15)
@@ -1920,6 +1920,7 @@ Notable projects, directories, and resources across the Claude Code ecosystem. G
 | [claude-supermemory](https://github.com/supermemoryai/claude-supermemory) | 2,813 | Persistent memory across sessions using Supermemory |
 | [myclaude](https://github.com/stellarlinkco/myclaude) | 2,751 | Multi-agent orchestration routing to Claude Code, Codex, Gemini, and OpenCode |
 | [Concord MCP](https://github.com/Get-Concord-AI/concord-mcp) | 2,302 | Cross-harness messaging and shared task state for Claude Code, Codex, Cursor, Gemini CLI, and Grok Build via MCP. npm: `@concord-ai/concord-mcp`. MIT |
+| [deepclaude](https://github.com/aattaran/deepclaude) | 2,299 | Local HTTP proxy and CLI wrapper that routes Claude Code's `/v1/messages` agent loop to DeepSeek, OpenRouter, Fireworks, or other Anthropic-compatible backends with live mid-session switching (`/_proxy/mode`), usage normalization, thinking-block cleanup, and per-backend cost tracking. MIT |
 | [caliber](https://github.com/caliber-ai-org/ai-setup) | 1,330 | CLI that fingerprints projects and generates AI agent configs (CLAUDE.md, skills, AGENTS.md). Scores quality, auto-refreshes, supports Claude Code + Cursor + Codex |
 | [claude-code-mcp](https://github.com/steipete/claude-code-mcp) | 1,315 | Run Claude Code as a one-shot MCP server -- an agent in your agent |
 | [ccmanager](https://github.com/kbwo/ccmanager) | 1,291 | Session manager supporting 8 coding agents with smart auto-approval |
