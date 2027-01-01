@@ -33,9 +33,9 @@
       "command": "npx",
       "args": [
         "-y",
-        "nerdkit-mcp"
+        "github:JangYS0/nerdkit-mcp#f2530723a3886487d0d3168ede5f6c0f2ab9067f"
       ],
-      "description": "Zero-dependency MIT local stdio MCP server for scrubbing Chrome HAR 1.2 credentials (headers, cookies[], OAuth query codes, JSON body refresh tokens), analyzing PostgreSQL EXPLAIN (BUFFERS, FORMAT JSON) disk-spill hotspots, and sizing local LLM GPU VRAM with zero external network calls."
+      "description": "Zero-dependency MIT stdio MCP server (runs locally after initial GitHub package fetch) for scrubbing common Chrome HAR 1.2 secrets (headers, cookies, OAuth/auth_code query & hash tokens, postData.params/form/JSON/plain-text tokens — inspect output for custom fields before sharing), analyzing PostgreSQL EXPLAIN JSON hotspots, and sizing local LLM GPU VRAM."
     }
   }
 }
