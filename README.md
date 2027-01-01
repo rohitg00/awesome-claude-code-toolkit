@@ -10,7 +10,7 @@
     <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-2563eb?style=flat-square" alt="Apache 2.0 license"></a>
     <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-15803d?style=flat-square" alt="Pull requests welcome"></a>
     <a href="https://github.com/rohitg00/awesome-claude-code-toolkit/commits/main/README.md"><img src="https://img.shields.io/badge/Updated-Dec%202026-2563eb?style=flat-square" alt="Updated December 2026"></a>
-    <a href="#project-structure"><img src="https://img.shields.io/badge/Files-761-8a63d2?style=flat-square" alt="761 tracked files"></a>
+    <a href="#project-structure"><img src="https://img.shields.io/badge/Files-762-8a63d2?style=flat-square" alt="762 tracked files"></a>
   </p>
   <p>
     <a href="#quick-install">Quick Install</a> ·
@@ -48,12 +48,12 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 - [Plugins](#plugins) (439 listed)
 - [Agents](#agents) (136 bundled)
-- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (317 listed)
+- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (318 listed)
 - [Commands](#commands) (42)
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
 - [Templates](#templates) (7)
-- [MCP Configs](#mcp-configs) (91)
+- [MCP Configs](#mcp-configs) (92)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
 - [Companion Apps & GUIs](#companion-apps--guis) (218)
@@ -1145,6 +1145,7 @@ GitHub projects are ordered by repository stars; entries without a GitHub reposi
 | [OnPlusOne Skills](https://github.com/raghavraja5-ops/onplusone-skills) | `npx skills add raghavraja5-ops/onplusone-skills` | Open-source MIT SKILL.md library of 22 skills for Founder's Office, EIR, and 0-to-1 GTM operators. |
 | [cre-lease-reading](https://github.com/hellorealize/cre-ai-skills-sample) | `/plugin marketplace add hellorealize/cre-ai-skills-sample` then `/plugin install pere-cre-lease-reading@cre-ai-skills-sample` | Reads commercial real estate leases with amendments, citing page and section for every term and flagging conflicts. Apache-2.0 |
 | [build-ios-app](https://github.com/allen-hsu/build-ios-app) | `npx skills add allen-hsu/build-ios-app` | Builds a whole SwiftUI iPhone app from an idea or a plan without opening Xcode: project, core logic with tests, screens, one-time purchase, UI tests in the simulator, translations and App Store pictures. Needs a Mac with Xcode. MIT |
+| [lxmone-multimodal](https://github.com/wyun100/lxmone-mcp-server/tree/main/skills/lxmone-multimodal) | `npx skills add wyun100/lxmone-mcp-server` (skill); optional MCP server setup: `claude mcp add --transport http lxmone https://lxmone.xyz/mcp --header 'Authorization: Bearer ${LXMONE_API_KEY}'` or [`mcp-configs/lxmone.json`](mcp-configs/lxmone.json) | Companion Claude Code Agent Skill and MIT MCP server (`v0.3.1`, remote Streamable HTTP + `npx -y lxmone-mcp-server` stdio) for zero-auth real-time USD pricing and live catalog discovery (no header needed), plus Bearer-authenticated (`Authorization: Bearer ${LXMONE_API_KEY}`) pay-as-you-go multimodal AI video (`seedance-2.6-flash`, `wan3.0-video`, `kling-4.5-preview`, `pixverse-v7`), image (`seedream-5.5`, `nano-banana-3`, `gpt-image-2.6`), and speech (`seed-tts-3.0`) generation via [lxmone.xyz](https://lxmone.xyz) ([source](https://github.com/wyun100/lxmone-mcp-server)). MIT |
 | [ClawSec](https://clawsec.cc) | Visit [clawsec.cc](https://clawsec.cc) | Security audit platform for AI agent skills — automated 5-tier assessments, vulnerability detection, and configuration auditing for 33,000+ skills |
 | [ClawSearch](https://clawsearch.cc) | `npm install -g clawsearch` | Security-first skill discovery engine with Trust Score ratings, knowledge graph, and pre-install guard (`clawsearch-guard`) to vet skills before installation |
 | [Claudify](https://claudify.tech) | `npx create-claudify` | Complete operating system for Claude Code with 1,727 skills across 31 categories, 9 specialist agents with persistent memory, 21 slash commands, and automated quality checks |
@@ -1471,7 +1472,7 @@ cp templates/claude-md/standard.md CLAUDE.md
 
 ## MCP Configs
 
-Ninety-one curated Model Context Protocol server configurations.
+Ninety-two curated Model Context Protocol server configurations.
 
 Enable only the servers you need: merge their `mcpServers` entries into your project's `.mcp.json`, or use `claude mcp add --scope user` with the provider's transport and connection details to make a server available across projects. Prefer Streamable HTTP for remote servers where offered; use stdio for local processes. Set credentials through environment variables or complete OAuth when the provider requires it. See the [Claude Code MCP guide](https://code.claude.com/docs/en/mcp).
 
@@ -1568,6 +1569,7 @@ Enable only the servers you need: merge their `mcpServers` entries into your pro
 | Social Media Data | [`social-media-data.json`](mcp-configs/social-media-data.json) | [SocialScrape](https://socialscrape.dev) hosted MCP (`https://api.socialscrape.dev/mcp`): profiles, posts, comments, search, ad libraries and transcripts from 29 social platforms; OAuth or API key, 100 free credits, then paid |
 | CI Runs & Logs | [`zipline.json`](mcp-configs/zipline.json) | [Zipline](https://zipline.fast/docs/mcp) hosted MCP (`https://zipline.fast/mcp`): list GitHub Actions runs on Zipline's runners, read job logs, rerun jobs, cancel runs and check costs (OAuth through GitHub, account required, closed source) |
 | Job search | [`freshremoteroles.json`](mcp-configs/freshremoteroles.json) | [FreshRemoteRoles](https://freshremoteroles.com/developers/mcp#connect): Jobs checked for fully remote work, directly from company career pages |
+| Multimodal Video, Image & Speech | [`lxmone.json`](mcp-configs/lxmone.json) | [lxmone-mcp-server](https://github.com/wyun100/lxmone-mcp-server) (`v0.3.1`, MIT): remote Streamable HTTP MCP (`https://lxmone.xyz/mcp`), local stdio (`npx -y lxmone-mcp-server`), and companion Claude Code skill (`skills/lxmone-multimodal`) for zero-auth real-time USD pricing and live catalog discovery plus pay-as-you-go (`${LXMONE_API_KEY}`) video (`seedance-2.6-flash`, `wan3.0-video`, `kling-4.5-preview`, `pixverse-v7`), image (`seedream-5.5`, `nano-banana-3`, `gpt-image-2.6`), and speech (`seed-tts-3.0`) generation via [lxmone.xyz](https://lxmone.xyz) ([docs](https://lxmone.xyz/docs/)) |
 
 For a post-deploy check with SafeCLI, substitute your public hostname and actual deployment time in this prompt.
 
@@ -1616,7 +1618,7 @@ bash "$HOME/.claude/plugins/claude-code-toolkit/setup/install.sh"
 ## Project Structure
 
 ```
-claude-code-toolkit/               761 tracked files
+claude-code-toolkit/               762 tracked files
   AGENTS.md                        Repository instructions
   plugins/                         123 plugin directories (220 command files)
   agents/                          136 agents across 10 categories
@@ -1638,7 +1640,7 @@ claude-code-toolkit/               761 tracked files
   rules/                           15 coding rules
   templates/claude-md/             7 CLAUDE.md templates
   templates/agents-md/             1 AGENTS.md starter
-  mcp-configs/                     91 server configurations
+  mcp-configs/                     92 server configurations
   contexts/                        5 context modes
   examples/                        3 walkthrough examples
   setup/                           Interactive installer
