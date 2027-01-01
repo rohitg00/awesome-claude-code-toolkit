@@ -1,0 +1,36 @@
+{
+  "mcpServers": {
+    "crisplo-ada-pdf": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "github:ww1049282751/ada-pdf-mcp#v1.0.1"
+      ],
+      "description": "Zero-dependency local MIT stdio MCP server (v1.0.1) for deterministic ISO 14289-1 (PDF/UA) structural accessibility auditing, DOJ ADA Title II 3-bucket triage, and single-column WCAG 2.1 AA HTML5 + WordPress Gutenberg reflow with SSRF & local-sandbox guards (honestly flags scanned/encrypted/complex-table PDFs for manual review; informational aid only). Companion web tools: https://civicreflow.crisplo.com & https://acrdraft.crisplo.com"
+    },
+    "crisplo-us-tariff-audit": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "github:ww1049282751/us-tariff-audit-mcp#v1.0.1"
+      ],
+      "description": "Zero-dependency offline MIT stdio MCP server (v1.0.1) for US post-$800 de minimis DDP landed-cost estimation, HTS tariff stacking, and carrier brokerage/disbursement invoice auditing. Companion browser tool: https://crisplo.com/free-us-tariff-audit"
+    },
+    "crisplo-eu-epr-packaging": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "github:ww1049282751/eu-epr-packaging-mcp#v1.0.1"
+      ],
+      "description": "Zero-dependency offline MIT stdio MCP server (v1.0.1) for EU 97/129/EC alphanumeric packaging material codes, EU-27 EPR registration thresholds, and German LUCID VerpackG weight rollups. Companion browser tool: https://tareledger.crisplo.com/free-eu-packaging-check"
+    },
+    "crisplo-shopify-csv-preflight": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "github:ww1049282751/shopify-csv-preflight-mcp#v1.0.1"
+      ],
+      "description": "Zero-dependency offline MIT stdio MCP server (v1.0.1) for validating Shopify and WooCommerce product import CSVs before upload (duplicate variant keys, scientific-notation barcodes, locale decimal drift). Companion browser tool: https://rowlatch.crisplo.com/free-csv-check"
+    }
+  }
+}
