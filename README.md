@@ -46,7 +46,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Table of Contents
 
-- [Plugins](#plugins) (431 listed)
+- [Plugins](#plugins) (432 listed)
 - [Agents](#agents) (136 bundled)
 - [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (293 listed)
 - [Commands](#commands) (42)
@@ -68,7 +68,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Plugins
 
-The catalog lists 431 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
+The catalog lists 432 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
 
 ### Featured
 
@@ -388,6 +388,7 @@ GitHub projects are ordered by repository stars; bundled plugins and entries wit
 | [prdmanager](https://github.com/centurionhq/prdmanager) | Self-hosted product graph linking business cases, requirements, architecture, work orders and code. Its Claude Code plugin gives the agent the context of a work order over MCP, ships three skills (new-initiative, implement-wo, close-wo) and hooks that check the `Refs: WO-n` commit trailer. Early stage, web UI in Spanish. Apache-2.0. |
 | [ai-coding-team-kit](https://github.com/nxbeeeel/ai-coding-team-kit) | Agent team for people who build apps but are not developers: a lead, a builder and a read-only reviewer, project notes that carry over to new chats, and hooks that ask helpers for proof and stop exact repeated steps. Needs Node.js. MIT. By [Nabeel](https://github.com/nxbeeeel) |
 | [oh-my-mem](https://github.com/hyunjae-labs/oh-my-mem) | Long-term memory: hands Claude Code its own notes about past mistakes when they fit the step it is working on. Notes are stored on your computer; background calls use your own Claude plan. By hyunjae-labs. MIT |
+| [makersmcp](https://github.com/MakersMCP/makersmcp) | MCP server with kits for launch material: brand assets, screenshots and a launch film from a website, carousels and press pages from your words, and captions, music or a voice track on a finished video. Chrome and ffmpeg on your machine do the rendering (Node 22 or newer). MIT. Install: `/plugin marketplace add MakersMCP/makersmcp` then `/plugin install makersmcp@makersmcp` |
 | [a11y-audit](plugins/a11y-audit/) | Full accessibility audit with WCAG compliance checking |
 | [accessibility-checker](plugins/accessibility-checker/) | Scan for accessibility issues and fix ARIA attributes in web applications |
 | [adr-writer](plugins/adr-writer/) | Architecture Decision Records authoring and management |
