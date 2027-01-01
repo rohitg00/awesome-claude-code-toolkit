@@ -57,7 +57,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
 - [Companion Apps & GUIs](#companion-apps--guis) (218)
-- [Ecosystem](#ecosystem) (238)
+- [Ecosystem](#ecosystem) (239)
 - [Setup](#setup)
 - [Resources](#resources) (31)
 - [Related Awesome Lists](#related-awesome-lists) (15)
@@ -1961,6 +1961,7 @@ Notable projects, directories, and resources across the Claude Code ecosystem. G
 | [rulereceipt](https://github.com/rulereceipt/rulereceipt) | 4 | Reads a Claude Code session transcript from local `~/.claude/projects/*.jsonl` and checks it against the project's CLAUDE.md / AGENTS.md — reports per rule whether it was followed, broken, or could not be determined mechanically, each with quoted evidence. Local, no network calls by default. `npx rulereceipt check` |
 | [claude-lb](https://github.com/softkleenex/claude-lb) | 4 | Self-hosted gateway for pooling Claude subscriptions and Anthropic API keys behind one endpoint. Prefix-hash prompt-cache affinity with per-model savings math, 5h/7d unified quota pacing, isolated native `claude` CLI transport, and a built-in React dashboard. MIT. `uvx claude-lb demo` |
 | [WaitPerk](https://github.com/sammpentz-commits/waitperk-client) | 4 | Sponsored status line for Claude Code. One sponsor message renders in the status bar and developers are paid for the verified time it is on screen, with sponsor payments split 50/50 with the developer pool. Single-file stdlib-only Python client, Ed25519-signed self-updates, byte-exact uninstall. Source-available at the linked repo; live numbers at waitperk.com |
+| [mcpcast](https://github.com/zhaizhoux/mcpcast) | 1 (Jan 1) | Zero-dependency Go CLI & client-side [Live Playground](https://zhaizhoux.github.io/mcpcast/) that compiles one canonical MCP manifest into native configs for Claude Code (`.mcp.json`), Cursor, VS Code Copilot (`${env:VAR}`), Windsurf (`serverUrl`), and OpenAI Codex (`.codex/config.toml`) with 7 secret & drift security gates (`MC001`–`MC007`) |
 | [AgentRules & MCP Guard](https://github.com/yannabadie/agentrules-mcp-guard) | 0 | Zero-dependency offline VS Code / Cursor / Windsurf extension and Node.js CLI with 18 static checks for `CLAUDE.md`, `AGENTS.md`, `.cursorrules`, `.cursor/rules/*.mdc`, and `mcp.json` (invisible Unicode Tag `U+E0000` and Trojan Source bidi prompt injection, hardcoded API keys, unpinned `npx`/`uvx` servers, rule drift, token budget meter) with inline Quick Fixes. MIT core; optional offline Ed25519 Pro/Team key for SARIF 2.1.0, SHA-256 MCP lockfiles, and pre-commit hooks. |
 | [claude-overlay](https://github.com/mzmmoazam/claude-overlay) | 3 | CLI for managing Claude Code project configs across custom providers (Databricks, Bedrock, OpenRouter, LiteLLM, Cloudflare). Overlay merge/remove, MCP web search setup, multi-provider switching, team config export/import |
 | [keenable-claude-plugin](https://github.com/keenableai/keenable-claude-plugin) | 3 | Web search and page fetch for Claude Code from Keenable, an independent web index built for agents. MCP server (`https://api.keenable.ai/mcp`) plus a web lookup skill; 100K free requests/month |
