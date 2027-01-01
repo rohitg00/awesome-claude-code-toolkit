@@ -10,7 +10,7 @@
     <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-2563eb?style=flat-square" alt="Apache 2.0 license"></a>
     <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-15803d?style=flat-square" alt="Pull requests welcome"></a>
     <a href="https://github.com/rohitg00/awesome-claude-code-toolkit/commits/main/README.md"><img src="https://img.shields.io/badge/Updated-Dec%202026-2563eb?style=flat-square" alt="Updated December 2026"></a>
-    <a href="#project-structure"><img src="https://img.shields.io/badge/Files-763-8a63d2?style=flat-square" alt="763 tracked files"></a>
+    <a href="#project-structure"><img src="https://img.shields.io/badge/Files-764-8a63d2?style=flat-square" alt="764 tracked files"></a>
   </p>
   <p>
     <a href="#quick-install">Quick Install</a> ·
@@ -53,7 +53,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
 - [Templates](#templates) (7)
-- [MCP Configs](#mcp-configs) (93)
+- [MCP Configs](#mcp-configs) (94)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
 - [Companion Apps & GUIs](#companion-apps--guis) (230)
@@ -1475,7 +1475,7 @@ cp templates/claude-md/standard.md CLAUDE.md
 
 ## MCP Configs
 
-Ninety-three curated Model Context Protocol server configurations.
+Ninety-four curated Model Context Protocol server configurations.
 
 Enable only the servers you need: merge their `mcpServers` entries into your project's `.mcp.json`, or use `claude mcp add --scope user` with the provider's transport and connection details to make a server available across projects. Prefer Streamable HTTP for remote servers where offered; use stdio for local processes. Set credentials through environment variables or complete OAuth when the provider requires it. See the [Claude Code MCP guide](https://code.claude.com/docs/en/mcp).
 
@@ -1573,6 +1573,7 @@ Enable only the servers you need: merge their `mcpServers` entries into your pro
 | CI Runs & Logs | [`zipline.json`](mcp-configs/zipline.json) | [Zipline](https://zipline.fast/docs/mcp) hosted MCP (`https://zipline.fast/mcp`): list GitHub Actions runs on Zipline's runners, read job logs, rerun jobs, cancel runs and check costs (OAuth through GitHub, account required, closed source) |
 | Job search | [`freshremoteroles.json`](mcp-configs/freshremoteroles.json) | [FreshRemoteRoles](https://freshremoteroles.com/developers/mcp#connect): Jobs checked for fully remote work, directly from company career pages |
 | Paid Media & Ads | [`synter-ads.json`](mcp-configs/synter-ads.json) | [Synter Ads MCP](https://github.com/Synter-Media-AI/mcp-server): hosted Streamable HTTP MCP (`https://mcp.synterai.com`, OAuth 2.1) plus MIT `npx @synterai/mcp-server` and `uvx synter-ads-mcp` for 30+ ad, analytics, and commerce platforms (Google, Meta, LinkedIn, Reddit, TikTok, Amazon, Shopify, GA4), free cross-platform audits, and unlimited $0.00 routine ad writes on paid plans |
+| MCP Code Mode | [`mcp-code-mode.json`](mcp-configs/mcp-code-mode.json) | [mcp-code-mode](https://github.com/sontoriyama/mcp-code-mode) by [sontoriyama](https://github.com/sontoriyama) (MIT): zero-dependency MCP gateway collapsing upstream catalogs into 5 static tools with lazy-spawn, spill search (offset/grep/BM25), governance on by default (secret redaction, `destructiveHint` blocking) plus opt-in `--policy readonly` / `--audit-log`; needs `--mcp-config <absolute-path>` pointing at a separate file with your upstream servers (never this entry), and only compatible upstreams move there — stdio servers (env references in `command`/`args`/`cwd` expand since 2.42.1 as `${VAR}`/`${env:VAR}`, bare `$VAR` only as the whole value, no `${VAR:-default}`; an HTTP/SSE `url` must be literal; aliases must start with a letter) or HTTP/SSE servers with env-backed headers; interactive-OAuth servers (e.g. Zipline) stay in Claude Code's own config |
 | Multimodal Video, Image & Speech | [`lxmone.json`](mcp-configs/lxmone.json) | [lxmone-mcp-server](https://github.com/wyun100/lxmone-mcp-server) (`v0.3.1`, MIT): remote Streamable HTTP MCP (`https://lxmone.xyz/mcp`), local stdio (`npx -y lxmone-mcp-server`), and companion Claude Code skill (`skills/lxmone-multimodal`) for zero-auth real-time USD pricing and live catalog discovery plus pay-as-you-go (`${LXMONE_API_KEY}`) video (`seedance-2.6-flash`, `wan3.0-video`, `kling-4.5-preview`, `pixverse-v7`), image (`seedream-5.5`, `nano-banana-3`, `gpt-image-2.6`), and speech (`seed-tts-3.0`) generation via [lxmone.xyz](https://lxmone.xyz) ([docs](https://lxmone.xyz/docs/)) |
 
 For a post-deploy check with SafeCLI, substitute your public hostname and actual deployment time in this prompt.
@@ -1622,7 +1623,7 @@ bash "$HOME/.claude/plugins/claude-code-toolkit/setup/install.sh"
 ## Project Structure
 
 ```
-claude-code-toolkit/               763 tracked files
+claude-code-toolkit/               764 tracked files
   AGENTS.md                        Repository instructions
   plugins/                         123 plugin directories (220 command files)
   agents/                          136 agents across 10 categories
@@ -1644,7 +1645,7 @@ claude-code-toolkit/               763 tracked files
   rules/                           15 coding rules
   templates/claude-md/             7 CLAUDE.md templates
   templates/agents-md/             1 AGENTS.md starter
-  mcp-configs/                     93 server configurations
+  mcp-configs/                     94 server configurations
   contexts/                        5 context modes
   examples/                        3 walkthrough examples
   setup/                           Interactive installer
