@@ -27,7 +27,7 @@
         "${REDUCE_AI_COSTS_ROOT}",
         "--scan-only"
       ],
-      "description": "Offline inventory of model IDs, SDKs and features. Set REDUCE_AI_COSTS_DIR to a trusted checkout of cheaper-inference/reduce-ai-costs and REDUCE_AI_COSTS_ROOT to the app to scan. Use absolute paths and Node.js 18.3+. Ask Claude to call analyze_ai_costs with {} and list which models use streaming or tools."
+      "description": "Offline inventory of model IDs, SDKs and features. Set REDUCE_AI_COSTS_DIR to a trusted checkout of cheaper-inference/reduce-ai-costs and REDUCE_AI_COSTS_ROOT to the resolved app directory. Use absolute paths and Node.js 18.3+. Call analyze_ai_costs with {} to list models using streaming or tools. Treat unconfirmed_default as a fallback. For dynamic IDs, verify the deployed model and supply a nonsecret mapping to the separate CLI with --scan-only --model-map models.json."
     }
   }
 }
