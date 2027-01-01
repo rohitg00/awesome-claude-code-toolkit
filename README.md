@@ -48,7 +48,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 - [Plugins](#plugins) (439 listed)
 - [Agents](#agents) (136 bundled)
-- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (304 listed)
+- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (305 listed)
 - [Commands](#commands) (42)
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
@@ -1132,6 +1132,7 @@ GitHub projects are ordered by repository stars; entries without a GitHub reposi
 | [delegate-and-verify](https://github.com/mohamedzhioua/delegate-and-verify) | `npx skills add mohamedzhioua/delegate-and-verify` | Hands one coding task to Codex, Claude Code or another agent CLI, then compares the files before and after, runs your checks and gives one verdict. By [mohamedzhioua](https://github.com/mohamedzhioua). MIT |
 | [askvincent](https://github.com/artursopelnik/askvincent) | `npx skills add artursopelnik/askvincent` | Checks German and English texts for filler phrases and AI patterns, has the agent rewrite only the passages found, then checks again. Fixed rules, no language model, no API key. Also a Claude Code plugin with an MCP server. MIT |
 | [sillage-research](https://github.com/HediBannour/sillage-research) | `npx skills add https://github.com/HediBannour/sillage-research/tree/main/en/skills` | 84 working methods for design, motion, video, development, sales and running a company, each with its evaluation cases. In English and French. MIT |
+| [b2b-domain-lead-enrichment](https://github.com/biome-venture/apify-b2b-workflows/tree/main/skills/b2b-domain-lead-enrichment) | `npx skills add biome-venture/apify-b2b-workflows --skill b2b-domain-lead-enrichment` | Pure-HTTP B2B company domain enrichment via Apify (`biomee/b2b-domain-lead-enricher`): deduplicated emails, live DNS MX/SPF/DMARC checks, 40+ tech stack signatures, and hiring/pricing/`llms.txt` signals in ~1-3s per domain (`40/40` live sites enriched, `82.5%` email coverage in 50-domain QA; `$5/mo` free Apify credits, `$0` on dead/404 domains). MIT. |
 | [ClawSec](https://clawsec.cc) | Visit [clawsec.cc](https://clawsec.cc) | Security audit platform for AI agent skills — automated 5-tier assessments, vulnerability detection, and configuration auditing for 33,000+ skills |
 | [ClawSearch](https://clawsearch.cc) | `npm install -g clawsearch` | Security-first skill discovery engine with Trust Score ratings, knowledge graph, and pre-install guard (`clawsearch-guard`) to vet skills before installation |
 | [Claudify](https://claudify.tech) | `npx create-claudify` | Complete operating system for Claude Code with 1,727 skills across 31 categories, 9 specialist agents with persistent memory, 21 slash commands, and automated quality checks |
