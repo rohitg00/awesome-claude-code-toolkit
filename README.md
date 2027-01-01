@@ -1834,6 +1834,7 @@ GitHub projects are ordered by stars; entries without a GitHub repository follow
 | [Folia for Mac](https://www.foliapad.com/) | — | Markdown editor by Maclean-D for working on `CLAUDE.md` and other project notes alongside a Claude chat via the Claude Agent ACP adapter. Paid, with a 3-day trial. |
 
 ---
+
 ## Ecosystem
 
 Notable projects, directories, and resources across the Claude Code ecosystem. GitHub projects are ordered by stars; entries without a GitHub repository follow. Star counts are from December 20, 2026 unless otherwise noted.
