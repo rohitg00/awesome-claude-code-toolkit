@@ -48,7 +48,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 - [Plugins](#plugins) (439 listed)
 - [Agents](#agents) (136 bundled)
-- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (293 listed)
+- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (294 listed)
 - [Commands](#commands) (42)
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
@@ -849,6 +849,7 @@ GitHub projects are ordered by repository stars; entries without a GitHub reposi
 | [claude-blog](https://github.com/AgriciDaniel/claude-blog) | `git clone https://github.com/AgriciDaniel/claude-blog` | Blog engine — 17 commands, 12 templates, 100-point scoring, E-E-A-T, CMS integration. MIT |
 | [claude-real-video](https://github.com/HUANGCHIHHUNGLeo/claude-real-video) | `pip install "claude-real-video[whisper]"` then `npx skills add HUANGCHIHHUNGLeo/claude-real-video` | Lets Claude actually watch a video — extracts scene-aware, deduplicated keyframes plus a timestamped transcript from a URL or local file, all processed locally. Paste a video link into Claude Code and ask about it. MIT, 1.7k+ stars |
 | [edgeone-makers-tools](https://github.com/TencentEdgeOne/edgeone-makers-tools) | `npx skills add TencentEdgeOne/edgeone-makers-tools` | Official Agent Skills plugin (MIT) for EdgeOne Makers: one router SKILL.md loads on-demand references for frameworks, AI agents, edge/cloud functions, KV/Blob storage, middleware, CLI and deployment, with a bundled MCP server that deploys full-stack apps to a public URL. |
+| [contentskills](https://github.com/blotato/contentskills) | `/plugin marketplace add https://github.com/blotato/contentskills.git` then `/plugin install contentskills@contentskills`, then say `set up contentskills` | Makes short vertical videos on your own computer: the agent writes a storyboard, you review and approve it in a local web app, and the video is made from it. Also has skills for writing, grading, repurposing and scheduling social posts. Needs Node.js 22 or newer, FFmpeg and uv. Scheduling goes through Blotato and needs a Blotato account (7-day free trial, then a paid plan). MIT |
 | [iOS Simulator](https://github.com/conorluddy/ios-simulator-skill) | `git clone` | Interact with iOS Simulator for mobile testing and screenshot capture |
 | [StyleSeed](https://github.com/bitjaru/styleseed) | `skills/styleseed/` | Design judgment: 69 visual rules, brand skins, professional UI |
 | [SwarmVault](https://github.com/swarmclawai/swarmvault) | `/plugin marketplace add swarmclawai/swarmvault && /plugin install swarmvault@swarmvault` | Local-first RAG knowledge vault. Compiles raw sources into a durable markdown wiki with a knowledge graph and a hybrid SQLite FTS plus embeddings index. Bundled MCP server (`npx -y @swarmvaultai/cli mcp`) exposes page search, page reads, source listing, query, ingest, compile, and lint tools |
