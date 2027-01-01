@@ -59,7 +59,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Companion Apps & GUIs](#companion-apps--guis) (230)
 - [Ecosystem](#ecosystem) (253)
 - [Setup](#setup)
-- [Resources](#resources) (32)
+- [Resources](#resources) (33)
 - [Related Awesome Lists](#related-awesome-lists) (15)
 - [Star History](#star-history)
 - [Contributing](#contributing)
@@ -2214,6 +2214,7 @@ Tutorials, guides, and deep-dives on Claude Code.
 | [Claude Code Hooks: Deterministic Rules for a Non-Deterministic Agent](https://alexi.sh/en/posts/claude-code-hooks) | Guide | Why hooks are the one part of the harness that always fires, and how to use PreToolUse and other hook points in settings.json to block or shape tool calls |
 | [MCP Stack](https://mcp-stack-directory.vercel.app) | Directory | Searchable directory of 63 MCP servers with GitHub stars, documented transports, authentication notes and setup commands |
 | [These Guys Know AI Coding Harnesses & Benchmarks](https://theseguysknow.io/best-ai-coding-harnesses/) | Reference | Self-funded Top 10 ranking and 18-tool tier list comparing Claude Code, Codex, DeepSeek Harness, Hermes, and other coding agents alongside a 53-model LLM benchmark and Code Mode guide, backed by open Hugging Face and Zenodo datasets ([GitHub](https://github.com/theseguysknow/tgk-ai-benchmarks)) |
+| [Vibe Coders Club](https://www.skool.com/vibe-coders-club-7300) | Community | Free Skool community for people who build apps with Claude Code, Cursor and Codex, with a free Building Apps with Claude Code course and feedback on projects. By Courtney |
 
 ## Related Awesome Lists
 
