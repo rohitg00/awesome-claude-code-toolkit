@@ -48,7 +48,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 - [Plugins](#plugins) (426 listed)
 - [Agents](#agents) (136 bundled)
-- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (293 listed)
+- [Skills](#skills) (47 bundled) and [Community Skills](#community-skills) (293 listed)
 - [Commands](#commands) (42)
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
@@ -745,7 +745,7 @@ Use `~/.claude/agents/` instead to make it available across your projects. [Suba
 
 ## Skills
 
-Browse the [skills directory](skills/) for all 46 bundled skills. Each folder contains a `SKILL.md` that you can read before installing it.
+Browse the [skills directory](skills/) for all 47 bundled skills. Each folder contains a `SKILL.md` that you can read before installing it.
 
 | Skill | Directory | What It Teaches |
 |-------|-----------|-----------------|
@@ -791,6 +791,7 @@ Browse the [skills directory](skills/) for all 46 bundled skills. Each folder co
 | anywrite | `skills/anywrite/` | Drive Anytype from the CLI — objects, properties, tags, types, lists, files, chat, search across all 52 local-API endpoints |
 | url-to-markdown | `skills/url-to-markdown/` | Read public webpages as clean Markdown for LLM context through the ReplyNodes read-only endpoint. |
 | Dual-Width Verify | `skills/dual-width-verify/` | Deterministic 1440px desktop & 390px mobile DOM/visual audit (overflow, headings, images, multi-point occlusion, focus) |
+| [APLAI Job Application](https://github.com/knat01/aplai-free-job-agent) | `skills/aplai-job-application/` | Approval-first job application workflow: live `<=7d` direct ATS discovery, zero-fabrication local 1-page PDFs, ATS Match Score Card, and confirmation receipts. |
 | SaaS Pricing to Signup | `skills/saas-pricing-to-signup/` | Single-source pricing tiers, monthly/annual toggle URL handoffs, validation, and mobile tap-target checks |
 
 ### Installing Skills
@@ -1591,7 +1592,7 @@ claude-code-toolkit/               761 tracked files
     business-product/              12 agents
     orchestration/                 8 agents
     research-analysis/             11 agents
-  skills/                          46 bundled skills, each with a SKILL.md
+  skills/                          47 bundled skills, each with a SKILL.md
   commands/                        42 commands across 8 categories
   hooks/
     hooks.json                     25 hook entries
