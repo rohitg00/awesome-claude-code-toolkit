@@ -48,7 +48,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 - [Plugins](#plugins) (439 listed)
 - [Agents](#agents) (136 bundled)
-- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (311 listed)
+- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (312 listed)
 - [Commands](#commands) (42)
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
@@ -1139,6 +1139,7 @@ GitHub projects are ordered by repository stars; entries without a GitHub reposi
 | [lifecycle-skill](https://github.com/SohamXYZDev/lifecycle-skill) | `npx skills add SohamXYZDev/lifecycle-skill` | Continuous execution workflow for AI coding agents with explicit approval gates before external actions, `AGENT_LOG.md` handoff logs, and anti-bot compliance. Zero dependencies. By Soham Mitra. MIT |
 | [oss-contributor-skill](https://github.com/SohamXYZDev/oss-contributor-skill) | `npx skills add SohamXYZDev/oss-contributor-skill` | Pre-flight workflow for open-source PRs via Git and `gh` CLI: issue/PR collision checks, `CONTRIBUTING.md` and AI-disclosure vetting, surgical diffs, and verification. Zero dependencies. By Soham Mitra. MIT |
 | [nibbo](https://github.com/ntu-zjy/nibbo-ui) | `npx skills add ntu-zjy/nibbo-ui` | Design-first website builder skill (`SKILL.md`), MIT CLI (`nibbo-cli`), and remote MCP (`https://nibbo.jinglan.org/mcp`): owner interview, single-image visual anchor, 1,722 matched open-source React/Tailwind parts, 13,451 icons, 570 CC0 sounds, and 6-viewport screenshot review (`NIBBO_TELEMETRY=0` supported). [Docs](https://nibbo.jinglan.org/docs/) · [Benchmark](https://nibbo.jinglan.org/benchmark/). MIT |
+| [ShipSkeptic](https://github.com/forrestsweet/shipskeptic/tree/main/skills/shipskeptic) | `npx skills add forrestsweet/shipskeptic` | Read-only, zero-dependency launch preflight and Agent Skill for GitHub repositories: a 13-check local score out of 100, a browser preview, and a GitHub Action that reports score and verdict without editing the target. Local scoring requires Python 3.9+ and root-anchored no-follow filesystem support; unsupported platforms exit without a score and direct users to the manual rubric. By forrestsweet. MIT |
 | [ClawSec](https://clawsec.cc) | Visit [clawsec.cc](https://clawsec.cc) | Security audit platform for AI agent skills — automated 5-tier assessments, vulnerability detection, and configuration auditing for 33,000+ skills |
 | [ClawSearch](https://clawsearch.cc) | `npm install -g clawsearch` | Security-first skill discovery engine with Trust Score ratings, knowledge graph, and pre-install guard (`clawsearch-guard`) to vet skills before installation |
 | [Claudify](https://claudify.tech) | `npx create-claudify` | Complete operating system for Claude Code with 1,727 skills across 31 categories, 9 specialist agents with persistent memory, 21 slash commands, and automated quality checks |
