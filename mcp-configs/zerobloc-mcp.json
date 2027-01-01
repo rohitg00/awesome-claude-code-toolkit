@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "zerobloc": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "zerobloc-mcp",
+        "serve"
+      ],
+      "description": "ZeroBloc MCP v1.2.2 by NEANT TV (https://neant.tv/tools/zerobloc-mcp): zero-dependency local stdio MCP server and CLI (18 tools) for browser game development with 6 playable 3D and offline 2D starters with mobile touch, level reachability prover, offline PBR/sprite PNG and WAV SFX/music synthesizers, pure-JS GLB inspector, muted headless Chrome vision playtester, and 1-click itch.io game jam ZIP / .mcpb export. MIT."
+    }
+  }
+}
