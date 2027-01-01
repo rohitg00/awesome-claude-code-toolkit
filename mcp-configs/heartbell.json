@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "heartbell": {
+      "type": "http",
+      "url": "https://heartbell.dev/mcp",
+      "description": "Heartbell hosted MCP: dead man's switch heartbeats for cron jobs and agent loops, timers, a webhook inbox and ask-a-human approvals answered from the phone. No account or API key: the first call creates an anonymous account. For one account across sessions use https://heartbell.dev/mcp/oauth (OAuth sign-in), or your own https://heartbell.dev/mcp/<key> URL: it is a secret like a token, so keep it out of committed files (put it in an env var and set \"url\": \"${HEARTBELL_MCP_URL}\", or add it with claude mcp add --scope user). Docs: https://heartbell.dev/llms.txt"
+    }
+  }
+}
