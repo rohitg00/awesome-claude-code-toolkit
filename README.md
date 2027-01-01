@@ -48,7 +48,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 - [Plugins](#plugins) (426 listed)
 - [Agents](#agents) (136 bundled)
-- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (293 listed)
+- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (294 listed)
 - [Commands](#commands) (42)
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
@@ -828,7 +828,6 @@ GitHub projects are ordered by repository stars; entries without a GitHub reposi
 | [avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing) | `git clone https://github.com/conorbronsdon/avoid-ai-writing ~/.claude/skills/avoid-ai-writing` | AI writing pattern detection and rewriting (21 categories, 43 replacements) |
 | [Wondel.ai Skills](https://github.com/wondelai/skills) | `npx skills add wondelai/skills --all --global` | 67 skills that apply methods from well-known business, design and engineering books to your own product: product strategy, UX, marketing, sales, code quality and architecture. MIT |
 | [n8n-skills](https://github.com/czlonkowski/n8n-skills) | `git clone` | 7 complementary skills for building production-ready n8n workflows. Covers 525+ nodes, 2,653+ templates. 3,400+ stars |
-| [oursmeme-agent-skills](https://github.com/oursmemeg-dev/oursmeme-agent-skills) | `npx -y ours-mcp` | Non-custodial 50x Pyth perpetual futures & market intelligence on BNB Smart Chain (DefiLlama-indexed): keyless remote MCP (`https://api.ours.meme/api/mcp`, 48 tools), local 0-gas EIP-712 sessions (`npx -y ours-mcp`, 56 tools), and ARD 1.0 manifest (`https://ours.meme/.well-known/ard.json`). |
 | [linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | `/plugin marketplace add sergebulaev/linkedin-skills` | 10 LinkedIn marketing skills: viral hook formulas, comment drafting, pre-publish algorithm audit, AI-tell humanizer, profile optimizer, content planner, thread engagement |
 | [md2wechat](https://github.com/geekjourneyx/md2wechat-skill) | See [README](https://github.com/geekjourneyx/md2wechat-skill) | WeChat public account publishing skill for Claude Code. 43 layout modules, 40+ themes, AI image generation, push drafts to WeChat directly from Claude Code. |
 | [Playwright Automation](https://github.com/lackeyjb/playwright-skill) | `git clone` | Browser automation skill for end-to-end testing and web interaction |
@@ -1107,6 +1106,7 @@ GitHub projects are ordered by repository stars; entries without a GitHub reposi
 | [agentpulse-office-mcp](https://github.com/lang-d/agentpulse-office-mcp) | `git clone https://github.com/lang-d/agentpulse-office-mcp.git` then configure `node index.js` (or `.mcpb` bundle) | Zero-dependency local MCP server & `SKILL.md` for native editable `.pptx`, safe `.xlsx`, Word OMML math `.docx`, OpenAPI specs & SQL/Prisma/DBML data dictionaries. |
 | [startup-directory-launch](https://github.com/indiedirs/free-startup-directories) | `npx skills add indiedirs/free-startup-directories` | MIT-licensed startup directory launch skill bundling 50 startup and launch directories with dated verification records (JSON/CSV) and a zero-dependency Python 3.11+ unauthenticated listing verifier (`noindex`/`none`, page-level `nofollow`, `rel`, and login-wall redirect detection). Runs locally with zero signup or API keys. |
 | [automatio-web-research](https://github.com/automatio-co/agent-skills) | `npx skills add automatio-co/agent-skills` | Hands web research to a separate Automatio agent and brings back its written answer; also web search, page reading and screenshots. Needs an Automatio API key (calls cost credits, free to start). MIT |
+| [oursmeme-agent-skills](https://github.com/oursmemeg-dev/oursmeme-agent-skills) | `npx skills add oursmemeg-dev/oursmeme-agent-skills` | Scan perpetual futures markets on BNB Smart Chain and prepare unsigned trades for wallet review. |
 | [ClawSec](https://clawsec.cc) | Visit [clawsec.cc](https://clawsec.cc) | Security audit platform for AI agent skills — automated 5-tier assessments, vulnerability detection, and configuration auditing for 33,000+ skills |
 | [ClawSearch](https://clawsearch.cc) | `npm install -g clawsearch` | Security-first skill discovery engine with Trust Score ratings, knowledge graph, and pre-install guard (`clawsearch-guard`) to vet skills before installation |
 | [Claudify](https://claudify.tech) | `npx create-claudify` | Complete operating system for Claude Code with 1,727 skills across 31 categories, 9 specialist agents with persistent memory, 21 slash commands, and automated quality checks |
