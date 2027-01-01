@@ -57,7 +57,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
 - [Companion Apps & GUIs](#companion-apps--guis) (230)
-- [Ecosystem](#ecosystem) (250)
+- [Ecosystem](#ecosystem) (251)
 - [Setup](#setup)
 - [Resources](#resources) (31)
 - [Related Awesome Lists](#related-awesome-lists) (15)
@@ -1949,6 +1949,7 @@ Notable projects, directories, and resources across the Claude Code ecosystem. G
 | [claude-code-ux](https://github.com/magestican/claude-code-ux) | 0 | Claude Code plugin with UX rules and `ux-audit`, which measures how much of a page's first phone screen is content. A Stop hook asks Claude to look at its own screenshots. Plain Node with one dependency, playwright-core. MIT |
 | [claude-code-seo](https://github.com/magestican/claude-code-seo) | 0 | Claude Code plugin with SEO rules and `seo-audit`, which checks a built static site for lost addresses, copied pages and signals that disagree. A hook speaks up when an edit adds noindex. Plain Node, no dependencies. MIT |
 | [claude-code-house-rules](https://github.com/tj-nova-ltd/claude-code-house-rules) | 0 | Zero-dependency stdlib Python hook pack for multi-session Claude Code setups: blocks Bash commands prone to hanging, enforces `MEMORY.md` load limits, injects rules by topic on demand, and repairs broken-image transcripts. MIT. |
+| [PrefixLock](https://github.com/Smartkamel/prefixlock) | 0 | Zero dependency MCP tool schema lockfile (`prefixlock.json`), semantic JSON Schema breaking change and prompt cache break gate, GitHub Action (`Smartkamel/prefixlock@v0`), and `$0.00` offline cassette replay and stdio mock server for CI (`npx prefixlock demo`, `npx prefixlock lock`, `npx prefixlock check`). By [Smartkamel](https://github.com/Smartkamel). MIT. [npm](https://www.npmjs.com/package/prefixlock) |
 | [dot-agents](https://github.com/hidsp/dot-agents) | 1 (observed Dec 24, 2026) | Single source of truth CLI to sync rules and MCP server configs across Claude Code, OpenAI Codex CLI, and Cursor; skills become Claude Code slash commands. |
 | [cc-statistics](https://github.com/androidZzT/cc-statistics) | 116 | Three-in-one Claude Code stats: CLI + Web + native macOS SwiftUI panel. Token costs, code changes by language, efficiency scoring, weekly reports. Supports Codex and Cursor too |
 | [spartan-ai-toolkit](https://github.com/spartan-stratos/spartan-ai-toolkit) | 113 | Engineering discipline layer for Claude Code -- 67 slash commands, 20 coding rules, 27 skills, 9 agents, quality gates between every step. 8 stack profiles (Go, Python, Java, Kotlin, React, etc.), agent memory across sessions. Install: `npx @c0x12c/spartan-ai-toolkit@latest --local` |
