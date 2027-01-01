@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "openclips": {
+      "type": "http",
+      "url": "https://mcp.openclips.ai",
+      "description": "OpenClips hosted Streamable HTTP MCP server (OAuth 2.1, no API key needed) to create AI video ads, reels, images, audio, and 3D assets across video, image, audio, and 3D models. Free to try with ⚡30 on signup and exact upfront Credit quotes before generating. Docs: https://openclips.ai/mcp"
+    }
+  }
+}
