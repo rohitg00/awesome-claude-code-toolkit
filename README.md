@@ -57,7 +57,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
 - [Companion Apps & GUIs](#companion-apps--guis) (230)
-- [Ecosystem](#ecosystem) (245)
+- [Ecosystem](#ecosystem) (246)
 - [Setup](#setup)
 - [Resources](#resources) (31)
 - [Related Awesome Lists](#related-awesome-lists) (15)
@@ -1944,6 +1944,7 @@ Notable projects, directories, and resources across the Claude Code ecosystem. G
 | [CloneLab](https://github.com/HediBannour/clonelab) | 1 | CLI and MCP server that study an API recording (HAR), a page, an agent, a game or a sound, write original MIT code, run it and score it. `npx clonelab-agents setup` connects Claude Code. Local, no key |
 | [mcpcast](https://github.com/zhaizhoux/mcpcast) | 1 (Jan 1) | Zero-dependency Go CLI & client-side [Live Playground](https://zhaizhoux.github.io/mcpcast/) that compiles one canonical MCP manifest into native configs for Claude Code (`.mcp.json`), Cursor, VS Code Copilot (`${env:VAR}`), Windsurf (`serverUrl`), and OpenAI Codex (`.codex/config.toml`) with 7 secret & drift security gates (`MC001`–`MC007`) |
 | [skillmd-lint](https://github.com/Mine-FNL/skillmd-lint) | 1 (observed Jan 1, 2027) | Linter for the open SKILL.md agent-skills spec: 34 rules plus JSON Schema validation, with a CLI, LSP server, pre-commit hook, GitHub Action and VS Code extension. Offline, no API key. By [Mine-FNL](https://github.com/Mine-FNL). MIT |
+| [mcp-schema-budget](https://github.com/vovanmix-oss/mcp-schema-budget) | 1 | Deterministic MCP tool-schema compatibility linter (Claude, OpenAI strict, Gemini) and token-budget CI gate with live `--stdio` / `--url` server introspection |
 | [dot-agents](https://github.com/hidsp/dot-agents) | 1 (observed Dec 24, 2026) | Single source of truth CLI to sync rules and MCP server configs across Claude Code, OpenAI Codex CLI, and Cursor; skills become Claude Code slash commands. |
 | [cc-statistics](https://github.com/androidZzT/cc-statistics) | 116 | Three-in-one Claude Code stats: CLI + Web + native macOS SwiftUI panel. Token costs, code changes by language, efficiency scoring, weekly reports. Supports Codex and Cursor too |
 | [spartan-ai-toolkit](https://github.com/spartan-stratos/spartan-ai-toolkit) | 113 | Engineering discipline layer for Claude Code -- 67 slash commands, 20 coding rules, 27 skills, 9 agents, quality gates between every step. 8 stack profiles (Go, Python, Java, Kotlin, React, etc.), agent memory across sessions. Install: `npx @c0x12c/spartan-ai-toolkit@latest --local` |
