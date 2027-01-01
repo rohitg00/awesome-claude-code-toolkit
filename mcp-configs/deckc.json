@@ -2,8 +2,8 @@
   "mcpServers": {
     "deckc": {
       "command": "deckc",
-      "args": ["mcp", "--root", "${PROJECT_ROOT}"],
-      "description": "Single-binary (~2.5 MB) pure-Rust Markdown & YAML to native editable PowerPoint (.pptx) compiler with 8 deterministic layout/WCAG lint rules (fix_hint), 5 multi-theme templates, 1-image visual QA grids, lossless .pptx inspect/patch/diff, and canonical --root path sandboxing. Install: brew install longint2/tap/deckc. Docs: https://github.com/longint2/deckc"
+      "args": ["mcp", "--root", "."],
+      "description": "Single-binary (~2.5 MB) pure-Rust Markdown & YAML to native editable PowerPoint (.pptx) compiler with 8 deterministic layout/WCAG lint rules (fix_hint), 5 multi-theme templates, 1-image visual QA grids, and lossless .pptx inspect/patch/diff. Sandboxes file reads and writes to the working directory (\".\"); replace \".\" with an explicit project directory path if needed. Install: brew install longint2/tap/deckc. Docs: https://github.com/longint2/deckc"
     }
   }
 }
