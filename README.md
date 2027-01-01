@@ -46,7 +46,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Table of Contents
 
-- [Plugins](#plugins) (434 listed)
+- [Plugins](#plugins) (435 listed)
 - [Agents](#agents) (136 bundled)
 - [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (293 listed)
 - [Commands](#commands) (42)
@@ -68,7 +68,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Plugins
 
-The catalog lists 434 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
+The catalog lists 435 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
 
 ### Featured
 
@@ -391,6 +391,7 @@ GitHub projects are ordered by repository stars; bundled plugins and entries wit
 | [makersmcp](https://github.com/MakersMCP/makersmcp) | MCP server with kits for launch material: brand assets, screenshots and a launch film from a website, carousels and press pages from your words, and captions, music or a voice track on a finished video. Chrome and ffmpeg on your machine do the rendering (Node 22 or newer). MIT. Install: `/plugin marketplace add MakersMCP/makersmcp` then `/plugin install makersmcp@makersmcp` |
 | [treecreeper](https://github.com/treecreeper-dev/check) | Checks the skills, plugins and MCP servers in a session against a hosted record of their earlier versions and the project's lock file, and warns at session start when one is flagged or has changed since it was approved. Includes a `check-before-install` skill; the same client runs as a GitHub Action. Needs a GitHub sign-in. The client is MIT; the record is a free hosted service and is not open source. Install: `/plugin marketplace add treecreeper-dev/check` then `/plugin install treecreeper@treecreeper` |
 | [little-snitch](https://github.com/Orhan-Said/little-snitch-mcp-server) | Unofficial plugin with an MCP server and a skill for the Little Snitch 6 or 7 firewall on macOS. Claude can read your rules, traffic history and logs. Read-only until you allow changes, and by default macOS asks you to approve each change. Your AI provider receives what Claude reads. Needs Node.js 22.12+, an administrator account and "Allow access via Terminal" in Little Snitch. MIT. By [@Orhan-Said](https://github.com/Orhan-Said). Install (Claude Code 2.1.275 or later): `/plugin install little-snitch --marketplace Orhan-Said/little-snitch-mcp-server` |
+| [giggy-speech](https://github.com/giggy-ai/giggy-mcp) | Remote Streamable HTTP MCP plugin and agent skill for text-to-speech across 230+ languages and recorded-audio transcription. Signs in via OAuth 2.0 under `/mcp` or uses a Giggy API key (`ai.giggy/speech`). |
 | [a11y-audit](plugins/a11y-audit/) | Full accessibility audit with WCAG compliance checking |
 | [accessibility-checker](plugins/accessibility-checker/) | Scan for accessibility issues and fix ARIA attributes in web applications |
 | [adr-writer](plugins/adr-writer/) | Architecture Decision Records authoring and management |
