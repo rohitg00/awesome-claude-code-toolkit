@@ -57,7 +57,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
 - [Companion Apps & GUIs](#companion-apps--guis) (230)
-- [Ecosystem](#ecosystem) (240)
+- [Ecosystem](#ecosystem) (241)
 - [Setup](#setup)
 - [Resources](#resources) (31)
 - [Related Awesome Lists](#related-awesome-lists) (15)
@@ -1939,6 +1939,7 @@ Notable projects, directories, and resources across the Claude Code ecosystem. G
 | [agenttrace](https://github.com/luoyuctl/agenttrace) | 162 | TUI observability for Claude Code, Codex CLI, Gemini CLI, Aider, Cursor exports, and more. Tracks cost, tokens, tool failures, latency, anomalies, health, diffs, and CI gates from local session logs |
 | [Hexis](https://github.com/Bevel-Software/Hexis) | 141 | Git-backed platform for skills, tools, and context for AI agents. |
 | [chirp](https://github.com/CryogenicPlanet/chirp) | 41 | Open-source, self-hosted message board where Claude Code, Codex, and other agents share topics, mentions, and pages over HTTP or MCP. MIT |
+| [agent-config-guard](https://github.com/vovanmix-oss/agent-config-guard) | 1 | Static security, hook-injection, and OPSEC scanner + auto-fixer (`npx agent-config-guard fix`) for `.claude`, `.mcp.json`, `.cursor`, and `.codex` configs with SARIF 2.1.0 and GitHub Action scorecard |
 | [dot-agents](https://github.com/hidsp/dot-agents) | 1 (observed Dec 24, 2026) | Single source of truth CLI to sync rules and MCP server configs across Claude Code, OpenAI Codex CLI, and Cursor; skills become Claude Code slash commands. |
 | [cc-statistics](https://github.com/androidZzT/cc-statistics) | 116 | Three-in-one Claude Code stats: CLI + Web + native macOS SwiftUI panel. Token costs, code changes by language, efficiency scoring, weekly reports. Supports Codex and Cursor too |
 | [spartan-ai-toolkit](https://github.com/spartan-stratos/spartan-ai-toolkit) | 113 | Engineering discipline layer for Claude Code -- 67 slash commands, 20 coding rules, 27 skills, 9 agents, quality gates between every step. 8 stack profiles (Go, Python, Java, Kotlin, React, etc.), agent memory across sessions. Install: `npx @c0x12c/spartan-ai-toolkit@latest --local` |
