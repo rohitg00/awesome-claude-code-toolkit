@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "analyst-ai": {
+      "type": "http",
+      "url": "https://analyze.analyst.ai/mcp/auth"
+    },
+    "analyst-ai-local": {
+      "command": "npx",
+      "args": ["-y", "@analyst-ai/cli@latest", "mcp"]
+    }
+  }
+}
