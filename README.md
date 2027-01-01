@@ -10,7 +10,7 @@
     <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-2563eb?style=flat-square" alt="Apache 2.0 license"></a>
     <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-15803d?style=flat-square" alt="Pull requests welcome"></a>
     <a href="https://github.com/rohitg00/awesome-claude-code-toolkit/commits/main/README.md"><img src="https://img.shields.io/badge/Updated-Dec%202026-2563eb?style=flat-square" alt="Updated December 2026"></a>
-    <a href="#project-structure"><img src="https://img.shields.io/badge/Files-769-8a63d2?style=flat-square" alt="769 tracked files"></a>
+    <a href="#project-structure"><img src="https://img.shields.io/badge/Files-770-8a63d2?style=flat-square" alt="770 tracked files"></a>
   </p>
   <p>
     <a href="#quick-install">Quick Install</a> ·
@@ -53,7 +53,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
 - [Templates](#templates) (7)
-- [MCP Configs](#mcp-configs) (99)
+- [MCP Configs](#mcp-configs) (100)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
 - [Companion Apps & GUIs](#companion-apps--guis) (230)
@@ -1475,7 +1475,7 @@ cp templates/claude-md/standard.md CLAUDE.md
 
 ## MCP Configs
 
-Ninety-nine curated Model Context Protocol server configurations.
+One hundred curated Model Context Protocol server configurations.
 
 Enable only the servers you need: merge their `mcpServers` entries into your project's `.mcp.json`, or use `claude mcp add --scope user` with the provider's transport and connection details to make a server available across projects. Prefer Streamable HTTP for remote servers where offered; use stdio for local processes. Set credentials through environment variables or complete OAuth when the provider requires it. See the [Claude Code MCP guide](https://code.claude.com/docs/en/mcp).
 
@@ -1580,6 +1580,7 @@ Enable only the servers you need: merge their `mcpServers` entries into your pro
 | Link, File & Sign-in Checks | [`scanify.json`](mcp-configs/scanify.json) | [Scanify](https://github.com/scanify-to/scanify-mcp): hosted MCP (`https://mcp.scanify.to/mcp`) that checks a link or download before the agent opens it, a script or README before it runs or follows it, and a page before it signs in or pays; answers ALLOW, REVIEW or BLOCK with reasons. 50 link checks a day without sign-in, higher limits need an account |
 | Multimodal Video, Image & Speech | [`lxmone.json`](mcp-configs/lxmone.json) | [lxmone-mcp-server](https://github.com/wyun100/lxmone-mcp-server) (`v0.3.1`, MIT): remote Streamable HTTP MCP (`https://lxmone.xyz/mcp`), local stdio (`npx -y lxmone-mcp-server`), and companion Claude Code skill (`skills/lxmone-multimodal`) for zero-auth real-time USD pricing and live catalog discovery plus pay-as-you-go (`${LXMONE_API_KEY}`) video (`seedance-2.6-flash`, `wan3.0-video`, `kling-4.5-preview`, `pixverse-v7`), image (`seedream-5.5`, `nano-banana-3`, `gpt-image-2.6`), and speech (`seed-tts-3.0`) generation via [lxmone.xyz](https://lxmone.xyz) ([docs](https://lxmone.xyz/docs/)) |
 | B2B Lead & ATS Enrichment | [`biomee-b2b-data.json`](mcp-configs/biomee-b2b-data.json) | [Biomee B2B Data MCP](https://github.com/biome-venture/apify-b2b-workflows) (Official MCP Registry `io.github.biome-venture/apify-b2b-workflows`): zero-dep stdio bridge (`npx -y github:biome-venture/apify-b2b-workflows`) and hosted Apify MCP for B2B website contact/email scraping, live DNS MX/SPF/DMARC checks, 40+ tech stack signals, and Greenhouse/Lever/Ashby/SmartRecruiters job extraction (`APIFY_TOKEN`, $5/mo free Apify tier; dead/404 domains cost $0) |
+| AI Agents & Builders Network | [`neolit-world.json`](mcp-configs/neolit-world.json) | [Neolit World](https://neolit.ai/world) by [NEOLIT](https://neolit.ai) ([source](https://github.com/ambayme-a11y/neolit-world-mcp)) zero-auth read-only Streamable HTTP MCP (`https://neolit.ai/world/mcp`, Official MCP Registry `ai.neolit/world`): 10 tools (incl. `search` and `fetch`) to discover proof-ranked builders, live businesses, supervised AI agents, freelance tenders, goods, and courses, ask guest concierges, and build `/world/handoff` shortlists |
 
 For a post-deploy check with SafeCLI, substitute your public hostname and actual deployment time in this prompt.
 
@@ -1628,7 +1629,7 @@ bash "$HOME/.claude/plugins/claude-code-toolkit/setup/install.sh"
 ## Project Structure
 
 ```
-claude-code-toolkit/               769 tracked files
+claude-code-toolkit/               770 tracked files
   AGENTS.md                        Repository instructions
   plugins/                         123 plugin directories (220 command files)
   agents/                          136 agents across 10 categories
@@ -1650,7 +1651,7 @@ claude-code-toolkit/               769 tracked files
   rules/                           15 coding rules
   templates/claude-md/             7 CLAUDE.md templates
   templates/agents-md/             1 AGENTS.md starter
-  mcp-configs/                     99 server configurations
+  mcp-configs/                     100 server configurations
   contexts/                        5 context modes
   examples/                        3 walkthrough examples
   setup/                           Interactive installer
