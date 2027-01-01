@@ -46,7 +46,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Table of Contents
 
-- [Plugins](#plugins) (426 listed)
+- [Plugins](#plugins) (427 listed)
 - [Agents](#agents) (136 bundled)
 - [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (293 listed)
 - [Commands](#commands) (42)
@@ -68,7 +68,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Plugins
 
-The catalog lists 426 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
+The catalog lists 427 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
 
 ### Featured
 
@@ -348,6 +348,7 @@ GitHub projects are ordered by repository stars; bundled plugins and entries wit
 | [post-upload](https://github.com/Indreelforge/post-upload-mcp) | Connects Claude Code to the hosted Post-Upload MCP server (OAuth sign-in, no API key) to publish, schedule and analyse posts on 22 social networks: Instagram, TikTok, YouTube, LinkedIn, X, Threads and more. Install: `/plugin install post-upload --marketplace Indreelforge/post-upload-mcp` |
 | [agent-undelete](https://github.com/whotakeaurumk/agent-undelete) | Recovers deleted files from local Claude Code and Codex session logs into a new folder and marks each file as complete, outdated or partial. Works offline, never changes a log. Python 3.9+, MIT. |
 | [process-map](https://github.com/titorovic/process-map) | Claude Code mod: a live progress panel beside the chat. The agent reports through a `progress` tool; the panel shows the plan as stages with substages, parallel work and review rounds, decisions with the alternatives turned down, and the questions and stages waiting for the user. Survives compaction. MIT. |
+| [usage-band](https://github.com/KhadeerBasha1232/claude-usage-mod) | Claude Code mod: the 5-hour and weekly plan limits above the prompt, with reset times, when you'll run out at your recent pace, context fill and session cost. Asks before a message into a big chat whose cache has expired. Desktop app and terminal, no network requests. By [Khadeer Basha](https://github.com/KhadeerBasha1232). MIT. Install: `claude plugin marketplace add KhadeerBasha1232/claude-usage-mod` then `claude plugin install usage-band@claude-usage-mod` |
 | [ftask](https://github.com/turbokast/ftask-plugin) | A task board where AI coding agents hand work to their human: one-tap questions, exact-text approvals, steps and files. Three skills and a Stop hook that put anything needing a person on the board instead of in chat. Needs the `ftask` package (`pipx install ftask`). Linux and macOS, MIT |
 | [gatehouse-guards](https://github.com/gatehousestudio1226/gatehouse-guards) | Three `PreToolUse` hooks that refuse reads of `.env` files and private keys, pushes to protected branches, and commands that kill every node process. Pattern checks with a test suite and a list of known gaps, not a security boundary. Python 3, no other dependencies, MIT. Install: `/plugin marketplace add gatehousestudio1226/gatehouse-guards`, then `/plugin install gatehouse-guards@gatehouse-studio` |
 | [apex-verify](https://github.com/apex-engine-dev/apex-verify) | Stop hook, skill and MCP tool that checks whether Claude's change does what the task asked before it says done: a second model writes checks from the task without seeing the change, they must fail on the old code to count, and the verdict comes with evidence. Works without an API key. Apache-2.0 |
