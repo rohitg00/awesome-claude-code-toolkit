@@ -56,7 +56,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [MCP Configs](#mcp-configs) (92)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
-- [Companion Apps & GUIs](#companion-apps--guis) (227)
+- [Companion Apps & GUIs](#companion-apps--guis) (228)
 - [Ecosystem](#ecosystem) (238)
 - [Setup](#setup)
 - [Resources](#resources) (31)
@@ -1684,6 +1684,7 @@ GitHub projects are ordered by stars; entries without a GitHub repository follow
 | [QuotaWake](https://github.com/jeongjin0/quotawake) | 2 | Local CLI and background daemon by Jeongjin Shin that can send a short readiness prompt to Claude Code or Codex after a usage-window reset, with an optional macOS menu bar app (source-build developer preview, MIT). |
 | [ZyRite](https://github.com/ZYAILLC/zyrite) | 2 | Local-first desktop Markdown editor (Tauri + Rust + React, macOS/Windows/Linux, Apache-2.0) built for reviewing what Claude Code, Cursor, and Codex write: block-level accept/reject diffs, synced source/WYSIWYG editing, and margin annotations over a built-in stdio MCP server (`zyrite mcp`) with per-vault keychain-signed approval grants. |
 | [car-assistant](https://github.com/logan-7743/car-assistant) | 0 | Turns a spare jailbroken iPhone X into a voice car computer with Claude Code running on the phone itself on your own subscription: spoken answers, CarPlay-style dashboard, maps, directions, Spotify. No server. MIT |
+| [T3 Quota Panel](https://github.com/lxwxy62-design/t3code-quota-panel) | 0 | Multi-agent quota & API balance sidebar extension for T3 Code plus standalone Claude Code plugin/skill (`claude plugin marketplace add github:lxwxy62-design/t3code-quota-panel`). Tracks 20+ agents (Claude Code, Codex, Antigravity, OpenCode Go, Copilot) and 26 org billing & relay protocols with zero runtime deps, OS-vault encryption (DPAPI/Keychain/Secret Service, `0600` fallback), tray ring & Webhook alerts. MIT |
 | [MyAgents](https://github.com/hAcKlyc/MyAgents) | 600+ | Open-source, local-first desktop AI agent workbench (Tauri 2 + Rust, macOS 13+ / Windows 10+, [myagents.io](https://myagents.io)). Runs Claude Code alongside built-in Claude SDK, DeepSeek, Codex, and Antigravity CLI with cross-runtime context handoff, zero-token Command Detector task scheduling, MCP tools, unified desktop + IM routing, and local Record notes/transcription. Apache-2.0 |
 | [amux](https://github.com/mixpeek/amux) | 596 | Open-source agent multiplexer for running dozens of parallel Claude Code sessions with web dashboard, self-healing watchdog, kanban board, agent-to-agent REST API, and mobile PWA. Single Python file |
 | [PokeTokenBar](https://github.com/chattymin/PokeTokenBar) | 588 | macOS menu bar app that reads local Claude Code, Codex & Gemini CLI logs to show today's token usage and official 5h/weekly limits — and turns that usage into a collectible companion that hatches, evolves through its real line, and fills a Pokédex. KO/EN/JA UI, MIT |
