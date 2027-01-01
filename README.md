@@ -53,7 +53,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
 - [Templates](#templates) (7)
-- [MCP Configs](#mcp-configs) (91)
+- [MCP Configs](#mcp-configs) (92)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
 - [Companion Apps & GUIs](#companion-apps--guis) (218)
@@ -1533,6 +1533,7 @@ Enable only the servers you need: merge their `mcpServers` entries into your pro
 For a post-deploy check with SafeCLI, substitute your public hostname and actual deployment time in this prompt.
 
 > Run `check_website` for `example.com`. Deployment finished at 2026-12-26T14:35:00Z. Check the exact hostname and compare `checkedAt` with deployment time. If the host differs or the observation is earlier, missing or tied at the available precision, leave the release unconfirmed. Otherwise, report the verified public steps and the first gap. A later check alone cannot identify the build or prove account access.
+| Presentations & PPTX | [`deckc.json`](mcp-configs/deckc.json) | [deckc](https://github.com/longint2/deckc): 2.5 MB pure-Rust local stdio MCP server (`deckc mcp --root`) compiling Markdown or YAML into native editable `.pptx` with 8 layout/WCAG lint rules, 5 templates, 1-image QA grids, and `.pptx` inspect/patch/diff (MIT, `brew install longint2/tap/deckc`) |
 
 The [FLUX MCP source](https://github.com/AceDataCloud/FluxMCP) documents the `uvx` setup and usage. Export the application API key in the environment that launches Claude Code so it can expand `${ACEDATACLOUD_API_TOKEN}` from the sample configuration.
 
@@ -1599,7 +1600,7 @@ claude-code-toolkit/               761 tracked files
   rules/                           15 coding rules
   templates/claude-md/             7 CLAUDE.md templates
   templates/agents-md/             1 AGENTS.md starter
-  mcp-configs/                     91 server configurations
+  mcp-configs/                     92 server configurations
   contexts/                        5 context modes
   examples/                        3 walkthrough examples
   setup/                           Interactive installer
