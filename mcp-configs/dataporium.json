@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "dataporium": {
+      "type": "http",
+      "url": "https://mcp.dataporium.io/mcp",
+      "headers": {
+        "Authorization": "Bearer ${DATAPORIUM_API_KEY}"
+      },
+      "description": "Official DataPorium hosted MCP server with 46 read only tools for US stocks, financial statements, SEC filings, insider trades, short interest, layoff notices, economic indicators, banks and housing data down to the ZIP code. Export DATAPORIUM_API_KEY before starting Claude Code. The key needs the paid Premium plan ($6 a month); there is no free tier for MCP. ETF, crypto and commodity coverage is thinner than stocks. Docs: https://dataporium.tech/mcp"
+    }
+  }
+}
