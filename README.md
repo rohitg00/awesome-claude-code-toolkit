@@ -10,7 +10,7 @@
     <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-2563eb?style=flat-square" alt="Apache 2.0 license"></a>
     <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-15803d?style=flat-square" alt="Pull requests welcome"></a>
     <a href="https://github.com/rohitg00/awesome-claude-code-toolkit/commits/main/README.md"><img src="https://img.shields.io/badge/Updated-Dec%202026-2563eb?style=flat-square" alt="Updated December 2026"></a>
-    <a href="#project-structure"><img src="https://img.shields.io/badge/Files-785-8a63d2?style=flat-square" alt="785 tracked files"></a>
+    <a href="#project-structure"><img src="https://img.shields.io/badge/Files-786-8a63d2?style=flat-square" alt="786 tracked files"></a>
   </p>
   <p>
     <a href="#quick-install">Quick Install</a> ·
@@ -53,7 +53,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
 - [Templates](#templates) (7)
-- [MCP Configs](#mcp-configs) (115)
+- [MCP Configs](#mcp-configs) (116)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
 - [Companion Apps & GUIs](#companion-apps--guis) (230)
@@ -1475,7 +1475,7 @@ cp templates/claude-md/standard.md CLAUDE.md
 
 ## MCP Configs
 
-One hundred fifteen curated Model Context Protocol server configurations.
+One hundred sixteen curated Model Context Protocol server configurations.
 
 Enable only the servers you need: merge their `mcpServers` entries into your project's `.mcp.json`, or use `claude mcp add --scope user` with the provider's transport and connection details to make a server available across projects. Prefer Streamable HTTP for remote servers where offered; use stdio for local processes. Set credentials through environment variables or complete OAuth when the provider requires it. See the [Claude Code MCP guide](https://code.claude.com/docs/en/mcp).
 
@@ -1596,6 +1596,7 @@ Enable only the servers you need: merge their `mcpServers` entries into your pro
 | AI Tools & Launch Directories | [`stepthrough.json`](mcp-configs/stepthrough.json) | [Stepthrough](https://github.com/rbreen983/stepthrough-mcp) by Ynteractive: free remote Streamable HTTP MCP (`https://ynteractive.com/mcp`), no account or API key, to search AI tools and launch directories, startup programs, GPU and LLM API prices, and submit an AI tool or MCP server for a free listing (goes live after the maker confirms by email; the contact email may also be added to the Maker Notes weekly newsletter, unsubscribe anytime, opt-in only in the EU/EEA/UK/Switzerland) |
 | Market Intelligence | [`marketscope.json`](mcp-configs/marketscope.json) | [MarketScope](https://marketscope.windseed.app) ([repo](https://github.com/WooodHead/marketscope-mcp)): hosted Streamable HTTP MCP (`https://marketscope.windseed.app/mcp`, 6 tools) for 259k+ digital products, 31.6k+ SaaS pricing pages, 5.3M iOS apps, 2.57M Android apps, and 310k+ Chrome extensions. No key needed for the free tier (10 calls/day, max 5 rows/call); paid plans raise quotas. |
 | AI Video, Image & Voice Generation | [`ai-video-image-generation.json`](mcp-configs/ai-video-image-generation.json) | [GenMagic](https://genmagic.co/claude-code) hosted Remote MCP (`https://genmagic.co/api/mcp/connect`, OAuth 2.1 or API key) for 460+ video, image, SVG, voice, and music models on one pay-as-you-go balance ($0 failed renders) |
+| App Ideas & App Store Research | [`app-ideas.json`](mcp-configs/app-ideas.json) | [AppOpportunity](https://appopportunity.com/connect): free, read-only remote Streamable HTTP MCP (`https://appopportunity.com/mcp`, no account or API key) that checks an app idea against the App Store in eight countries, lists abandoned and badly rated apps, and reads build plans for iPhone apps |
 
 For a post-deploy check with SafeCLI, substitute your public hostname and actual deployment time in this prompt.
 
@@ -1644,7 +1645,7 @@ bash "$HOME/.claude/plugins/claude-code-toolkit/setup/install.sh"
 ## Project Structure
 
 ```
-claude-code-toolkit/               785 tracked files
+claude-code-toolkit/               786 tracked files
   AGENTS.md                        Repository instructions
   plugins/                         123 plugin directories (220 command files)
   agents/                          136 agents across 10 categories
@@ -1666,7 +1667,7 @@ claude-code-toolkit/               785 tracked files
   rules/                           15 coding rules
   templates/claude-md/             7 CLAUDE.md templates
   templates/agents-md/             1 AGENTS.md starter
-  mcp-configs/                     115 server configurations
+  mcp-configs/                     116 server configurations
   contexts/                        5 context modes
   examples/                        3 walkthrough examples
   setup/                           Interactive installer

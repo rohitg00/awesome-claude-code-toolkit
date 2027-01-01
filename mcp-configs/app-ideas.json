@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "app-ideas": {
+      "type": "http",
+      "url": "https://appopportunity.com/mcp",
+      "description": "AppOpportunity: check an app idea against the App Store in eight countries, find abandoned and badly rated apps, and read build plans for iPhone apps. Free, read-only, no account or API key."
+    }
+  }
+}
