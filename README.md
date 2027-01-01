@@ -10,7 +10,7 @@
     <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-2563eb?style=flat-square" alt="Apache 2.0 license"></a>
     <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-15803d?style=flat-square" alt="Pull requests welcome"></a>
     <a href="https://github.com/rohitg00/awesome-claude-code-toolkit/commits/main/README.md"><img src="https://img.shields.io/badge/Updated-Dec%202026-2563eb?style=flat-square" alt="Updated December 2026"></a>
-    <a href="#project-structure"><img src="https://img.shields.io/badge/Files-766-8a63d2?style=flat-square" alt="766 tracked files"></a>
+    <a href="#project-structure"><img src="https://img.shields.io/badge/Files-767-8a63d2?style=flat-square" alt="767 tracked files"></a>
   </p>
   <p>
     <a href="#quick-install">Quick Install</a> ·
@@ -53,7 +53,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
 - [Templates](#templates) (7)
-- [MCP Configs](#mcp-configs) (96)
+- [MCP Configs](#mcp-configs) (97)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
 - [Companion Apps & GUIs](#companion-apps--guis) (230)
@@ -1475,7 +1475,7 @@ cp templates/claude-md/standard.md CLAUDE.md
 
 ## MCP Configs
 
-Ninety-six curated Model Context Protocol server configurations.
+Ninety-seven curated Model Context Protocol server configurations.
 
 Enable only the servers you need: merge their `mcpServers` entries into your project's `.mcp.json`, or use `claude mcp add --scope user` with the provider's transport and connection details to make a server available across projects. Prefer Streamable HTTP for remote servers where offered; use stdio for local processes. Set credentials through environment variables or complete OAuth when the provider requires it. See the [Claude Code MCP guide](https://code.claude.com/docs/en/mcp).
 
@@ -1576,6 +1576,7 @@ Enable only the servers you need: merge their `mcpServers` entries into your pro
 | MCP Code Mode | [`mcp-code-mode.json`](mcp-configs/mcp-code-mode.json) | [mcp-code-mode](https://github.com/sontoriyama/mcp-code-mode) by [sontoriyama](https://github.com/sontoriyama) (MIT): zero-dependency MCP gateway collapsing upstream catalogs into 5 static tools with lazy-spawn, spill search (offset/grep/BM25), governance on by default (secret redaction, `destructiveHint` blocking) plus opt-in `--policy readonly` / `--audit-log`; needs `--mcp-config <absolute-path>` pointing at a separate file with your upstream servers (never this entry), and only compatible upstreams move there — stdio servers (env references in `command`/`args`/`cwd` expand since 2.42.1 as `${VAR}`/`${env:VAR}`, bare `$VAR` only as the whole value, no `${VAR:-default}`; an HTTP/SSE `url` must be literal; aliases must start with a letter) or HTTP/SSE servers with env-backed headers; interactive-OAuth servers (e.g. Zipline) stay in Claude Code's own config |
 | Browser Game Development | [`zerobloc-mcp.json`](mcp-configs/zerobloc-mcp.json) | [ZeroBloc MCP](https://github.com/GeoffreyKnobloch/zerobloc-mcp) (`v1.2.2`, MIT): zero-dependency local stdio MCP server and CLI (18 tools) for browser game development with 6 playable 3D and offline 2D starters with mobile touch, BFS/jump-arc level reachability prover, offline PBR/sprite PNG and WAV SFX/music synthesizers, pure-JS `.glb` inspector, muted headless Chrome vision playtester, and 1-click itch.io game jam ZIP / `.mcpb` export ([docs](https://neant.tv/tools/zerobloc-mcp)) |
 | Retail Deductions | [`deductiondiff.json`](mcp-configs/deductiondiff.json) | [DeductionDiff](https://deductiondiff.com/mcp-server/) by Jarbas Labs: zero-auth remote Streamable HTTP MCP (`https://deductiondiff.com/mcp`) that explains retailer and distributor deduction codes (Walmart, Amazon, Target, Kroger, Costco, Lowe's, CVS, Macy's, Albertsons, UNFI, KeHE) with what to send, dispute deadlines where sources state them, and dated sources |
+| Presentations & PPTX | [`deckc.json`](mcp-configs/deckc.json) | [deckc](https://github.com/longint2/deckc): 2.5 MB pure-Rust local stdio MCP server (`deckc mcp --root`) compiling Markdown or YAML into native editable `.pptx` with 8 layout/WCAG lint rules, 5 templates, 1-image QA grids, and `.pptx` inspect/patch/diff (MIT, `brew install longint2/tap/deckc`) |
 | Multimodal Video, Image & Speech | [`lxmone.json`](mcp-configs/lxmone.json) | [lxmone-mcp-server](https://github.com/wyun100/lxmone-mcp-server) (`v0.3.1`, MIT): remote Streamable HTTP MCP (`https://lxmone.xyz/mcp`), local stdio (`npx -y lxmone-mcp-server`), and companion Claude Code skill (`skills/lxmone-multimodal`) for zero-auth real-time USD pricing and live catalog discovery plus pay-as-you-go (`${LXMONE_API_KEY}`) video (`seedance-2.6-flash`, `wan3.0-video`, `kling-4.5-preview`, `pixverse-v7`), image (`seedream-5.5`, `nano-banana-3`, `gpt-image-2.6`), and speech (`seed-tts-3.0`) generation via [lxmone.xyz](https://lxmone.xyz) ([docs](https://lxmone.xyz/docs/)) |
 
 For a post-deploy check with SafeCLI, substitute your public hostname and actual deployment time in this prompt.
@@ -1625,7 +1626,7 @@ bash "$HOME/.claude/plugins/claude-code-toolkit/setup/install.sh"
 ## Project Structure
 
 ```
-claude-code-toolkit/               766 tracked files
+claude-code-toolkit/               767 tracked files
   AGENTS.md                        Repository instructions
   plugins/                         123 plugin directories (220 command files)
   agents/                          136 agents across 10 categories
@@ -1647,7 +1648,7 @@ claude-code-toolkit/               766 tracked files
   rules/                           15 coding rules
   templates/claude-md/             7 CLAUDE.md templates
   templates/agents-md/             1 AGENTS.md starter
-  mcp-configs/                     96 server configurations
+  mcp-configs/                     97 server configurations
   contexts/                        5 context modes
   examples/                        3 walkthrough examples
   setup/                           Interactive installer
