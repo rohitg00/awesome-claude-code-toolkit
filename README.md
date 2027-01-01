@@ -46,7 +46,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Table of Contents
 
-- [Plugins](#plugins) (430 listed)
+- [Plugins](#plugins) (431 listed)
 - [Agents](#agents) (136 bundled)
 - [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (293 listed)
 - [Commands](#commands) (42)
@@ -68,7 +68,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Plugins
 
-The catalog lists 430 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
+The catalog lists 431 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
 
 ### Featured
 
@@ -387,6 +387,7 @@ GitHub projects are ordered by repository stars; bundled plugins and entries wit
 | [job-search-autopilot](https://github.com/gehrm-ca/job-search-autopilot) | Job search that starts with people: maps who can refer you at each company, drafts the note for you to send, and tailors a resume and cover letter from facts and numbers you've confirmed. 12 skills, plus local Python scripts that don't use the network. Submits simple employer forms only if you turn that on. MIT. Install: `/plugin install job-search-autopilot --marketplace gehrm-ca/job-search-autopilot` |
 | [prdmanager](https://github.com/centurionhq/prdmanager) | Self-hosted product graph linking business cases, requirements, architecture, work orders and code. Its Claude Code plugin gives the agent the context of a work order over MCP, ships three skills (new-initiative, implement-wo, close-wo) and hooks that check the `Refs: WO-n` commit trailer. Early stage, web UI in Spanish. Apache-2.0. |
 | [ai-coding-team-kit](https://github.com/nxbeeeel/ai-coding-team-kit) | Agent team for people who build apps but are not developers: a lead, a builder and a read-only reviewer, project notes that carry over to new chats, and hooks that ask helpers for proof and stop exact repeated steps. Needs Node.js. MIT. By [Nabeel](https://github.com/nxbeeeel) |
+| [oh-my-mem](https://github.com/hyunjae-labs/oh-my-mem) | Long-term memory: hands Claude Code its own notes about past mistakes when they fit the step it is working on. Notes are stored on your computer; background calls use your own Claude plan. By hyunjae-labs. MIT |
 | [a11y-audit](plugins/a11y-audit/) | Full accessibility audit with WCAG compliance checking |
 | [accessibility-checker](plugins/accessibility-checker/) | Scan for accessibility issues and fix ARIA attributes in web applications |
 | [adr-writer](plugins/adr-writer/) | Architecture Decision Records authoring and management |
