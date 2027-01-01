@@ -48,7 +48,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 - [Plugins](#plugins) (439 listed)
 - [Agents](#agents) (136 bundled)
-- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (299 listed)
+- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (300 listed)
 - [Commands](#commands) (42)
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
@@ -1127,6 +1127,7 @@ GitHub projects are ordered by repository stars; entries without a GitHub reposi
 | [automatio-web-research](https://github.com/automatio-co/agent-skills) | `npx skills add automatio-co/agent-skills` | Hands web research to a separate Automatio agent and brings back its written answer; also web search, page reading and screenshots. Needs an Automatio API key (calls cost credits, free to start). MIT |
 | [usability-audit](https://github.com/artursopelnik/usability-audit-skill) | `npx skills add artursopelnik/usability-audit-skill` | Usability audit of live websites based on ISO 9241-110: walks visitor tasks to the end, finds words missing from the menu, and gives evidence and a severity for every finding. Includes a re-audit of earlier reports. MIT |
 | [bangla-humanizer](https://github.com/mdanikhasan-me/bangla-humanizer) | `npx skills add mdanikhasan-me/bangla-humanizer` | Rewrites robotic Bengali AI text and Banglish into natural Bangladeshi Bangla (`bn-BD`) across casual, professional, and formal registers, with five reference guides, a deterministic Python punctuation and script checker, and an MCP server. MIT. [Docs](https://mdanikhasan-me.github.io/bangla-humanizer/) |
+| [Awesome CLI for Agents (`cli-for-agents`)](https://github.com/PerrinYong/awesome-cli-for-agents) | `npx skills add PerrinYong/awesome-cli-for-agents` or `/plugin marketplace add PerrinYong/awesome-cli-for-agents` then `/plugin install cli-for-agents@awesome-cli-for-agents` | Offline CLI routing skill and catalog by PerrinYong covering 92 link-checked non-interactive CLI tools (`--json`, headless, `--dry-run`, 76 source-checked commands) and 4 workflow guides across 9 software-engineering categories so Claude Code picks compact CLI invocations over heavy multi-tool MCP schemas (MIT skill / CC0-1.0 catalog) |
 | [ClawSec](https://clawsec.cc) | Visit [clawsec.cc](https://clawsec.cc) | Security audit platform for AI agent skills — automated 5-tier assessments, vulnerability detection, and configuration auditing for 33,000+ skills |
 | [ClawSearch](https://clawsearch.cc) | `npm install -g clawsearch` | Security-first skill discovery engine with Trust Score ratings, knowledge graph, and pre-install guard (`clawsearch-guard`) to vet skills before installation |
 | [Claudify](https://claudify.tech) | `npx create-claudify` | Complete operating system for Claude Code with 1,727 skills across 31 categories, 9 specialist agents with persistent memory, 21 slash commands, and automated quality checks |
