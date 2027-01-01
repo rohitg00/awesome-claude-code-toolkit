@@ -56,7 +56,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [MCP Configs](#mcp-configs) (91)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
-- [Companion Apps & GUIs](#companion-apps--guis) (218)
+- [Companion Apps & GUIs](#companion-apps--guis) (219)
 - [Ecosystem](#ecosystem) (238)
 - [Setup](#setup)
 - [Resources](#resources) (31)
@@ -1806,6 +1806,7 @@ GitHub projects are ordered by stars; entries without a GitHub repository follow
 | [Tapopus](https://github.com/jpkbmmm-hue/tapopus) | 0 | Script that installs Claude Code on an Android phone (Termux, no PC, root optional) and lets it operate that phone: reads the screen, taps, types and changes settings. You write from the Claude app through Remote Control. Asks before every task by default. English, Hebrew, Russian and Chinese. MIT |
 | [Wingseat](https://github.com/dante01yoon/wingseat) | 0 | Approve Claude Code and Codex from a phone browser: every command, edit and MCP call waits for a yes, and no answer means no. Also shows the live Mac screen, with takeover and Stop. macOS on Apple silicon, over a LAN or Tailscale, no account or relay. Rust, Apache-2.0 |
 | [WayIsland](https://github.com/waystudio-dev/way-island) | 0 | Native Swift macOS notch monitor and live pixel office for Claude Code, Codex, Cursor, Antigravity, and WorkBuddy -- read-only local SQLite/JSONL scanning (zero hooks, no OAuth scraping), 1-click return to the matching terminal/IDE tab, Pure Quota Mode, and optional fast-API/Ollama AI Secretary summaries. 100% free, MIT. Landing: [island.waystudio.dev](https://island.waystudio.dev/) |
+| [T3 Quota Panel](https://github.com/lxwxy62-design/t3code-quota-panel) | 0 | Multi-agent quota & API balance sidebar extension for T3 Code plus standalone Claude Code plugin/skill (`claude plugin marketplace add github:lxwxy62-design/t3code-quota-panel`). Tracks 20+ agents (Claude Code, Codex, Antigravity, OpenCode Go, Copilot) and 26 org billing & relay protocols with zero runtime deps, OS-vault encryption (DPAPI/Keychain/Secret Service, `0600` fallback), tray ring & Webhook alerts. MIT |
 | [ctrl](https://ctrl.bulletproof.sh) | — | Pixel-art office that visualizes AI coding agents (Claude Code, Codex, Gemini) working in real time. Standalone web app + daemon, relay sharing for remote access, multi-agent support |
 | [Onepilot](https://onepilotapp.com) | — | iOS app for running Claude Code, Codex, and other coding agents on remote servers via SSH from your phone. Full terminal emulator with SwiftTerm, agent session management, mobile access to dev machines |
 | [Valo](https://getvalo.dev) | — | Desktop workspace for Claude Code, Codex, Gemini, Cursor and GLM on Windows/macOS/Linux. Encrypted vault the agent uses without seeing keys, per-tool permissions and Guards, cross-chat orchestration, ValoLink across machines, phone access via Telegram. Closed source, free plan |
@@ -1833,7 +1834,6 @@ GitHub projects are ordered by stars; entries without a GitHub repository follow
 | [Folia for Mac](https://www.foliapad.com/) | — | Markdown editor by Maclean-D for working on `CLAUDE.md` and other project notes alongside a Claude chat via the Claude Agent ACP adapter. Paid, with a 3-day trial. |
 
 ---
-
 ## Ecosystem
 
 Notable projects, directories, and resources across the Claude Code ecosystem. GitHub projects are ordered by stars; entries without a GitHub repository follow. Star counts are from December 20, 2026 unless otherwise noted.
