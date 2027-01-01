@@ -1223,7 +1223,7 @@ Then invoke in Claude Code:
 
 ## Hooks
 
-Twenty bundled hook scripts cover the eight events configured in [`hooks/hooks.json`](hooks/hooks.json). The table also lists eight community scripts.
+Twenty bundled hook scripts cover the eight events configured in [`hooks/hooks.json`](hooks/hooks.json). The table also lists nine community scripts.
 
 ### Hook Scripts
 
@@ -1243,6 +1243,7 @@ Twenty bundled hook scripts cover the eight events configured in [`hooks/hooks.j
 | [`halthook`](https://github.com/DLAte-1201/halthook) | PreToolUse (Bash, PowerShell, Read, Grep), Stop | Pattern-based checks, not a sandbox: deny recursive deletes and git commands that would destroy work git cannot restore (a plain `rm file` still passes), deny reads of `.env` files and private keys, and send back replies that claim passing tests when no tool ran. Install: `npx github:DLAte-1201/halthook install` |
 | [`agent-gate`](https://github.com/mudiadamz/agent-gate) | PreToolUse | Check each matched tool call against one JSON policy file: deny, ask you first, or stay silent so Claude Code's own permission rules still apply. Tools missing from the policy are denied, and an error in the script blocks the call. Not a sandbox: it does not inspect what an approved Bash command does. Python standard library only; reasons are in Indonesian. By [Adam Mudianto](https://mudiadamz.github.io/), MIT |
 | [`agentgate-hooks`](https://github.com/Matteo-Manzoni/agentgate-hooks) | PreToolUse (Bash, Read, Edit, Write) | Zero-dependency Node hook for Claude Code and Cursor. Exits 2 to block destructive shell commands and reads or writes of `.env` files and private keys. By [Matteo Manzoni](https://github.com/Matteo-Manzoni), MIT |
+| [`agent-ship-guard`](https://github.com/Richard-Ewing/agent-ship-guard) | Stop, Git pre-commit | Zero-dependency Node.js 20+ Stop Hook and pre-commit scanner catching hardcoded secrets (Stripe, Anthropic, OpenAI, Google, GitHub, AWS, Cloudflare, Supabase service-role JWTs, PEM keys), silent `catch {}` mock fallbacks, and AI-slop copy. Supports `--json`, `--sarif` (SARIF 2.1.0), and `.shipguardignore`, and fails closed on missing target paths. Runs locally with zero LLM calls. Install: `npx agent-ship-guard --init-hooks`. By [Richard Ewing](https://github.com/Richard-Ewing), MIT |
 | `block-dev-server.js` | PreToolUse (Bash) | Block dev server commands outside tmux |
 | `pre-push-check.js` | PreToolUse (Bash) | Verify branch and remote before push |
 | `block-md-creation.js` | PreToolUse (Write) | Block unnecessary .md file creation |
