@@ -48,7 +48,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 - [Plugins](#plugins) (439 listed)
 - [Agents](#agents) (136 bundled)
-- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (302 listed)
+- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (303 listed)
 - [Commands](#commands) (42)
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
@@ -1130,6 +1130,7 @@ GitHub projects are ordered by repository stars; entries without a GitHub reposi
 | [Awesome CLI for Agents (`cli-for-agents`)](https://github.com/PerrinYong/awesome-cli-for-agents) | `npx skills add PerrinYong/awesome-cli-for-agents` or `/plugin marketplace add PerrinYong/awesome-cli-for-agents` then `/plugin install cli-for-agents@awesome-cli-for-agents` | Offline CLI routing skill and catalog by PerrinYong covering 92 link-checked non-interactive CLI tools (`--json`, headless, `--dry-run`, 76 source-checked commands) and 4 workflow guides across 9 software-engineering categories so Claude Code picks compact CLI invocations over heavy multi-tool MCP schemas (MIT skill / CC0-1.0 catalog) |
 | [project-doctor](https://github.com/Marouane-elfadli/project-doctor) | `claude plugin install project-doctor --marketplace Marouane-elfadli/project-doctor` | Checks whether a project will run on another computer. A local read-only script with 31 checks gives a health score out of 100, with a fix for each problem, and its file and line when there is one: leaked keys, paths that exist on one computer, undeclared packages, missing files. Zero dependencies, Node 18+. MIT. By [Marouane El Fadli](https://github.com/Marouane-elfadli) |
 | [delegate-and-verify](https://github.com/mohamedzhioua/delegate-and-verify) | `npx skills add mohamedzhioua/delegate-and-verify` | Hands one coding task to Codex, Claude Code or another agent CLI, then compares the files before and after, runs your checks and gives one verdict. By [mohamedzhioua](https://github.com/mohamedzhioua). MIT |
+| [askvincent](https://github.com/artursopelnik/askvincent) | `npx skills add artursopelnik/askvincent` | Checks German and English texts for filler phrases and AI patterns, has the agent rewrite only the passages found, then checks again. Fixed rules, no language model, no API key. Also a Claude Code plugin with an MCP server. MIT |
 | [ClawSec](https://clawsec.cc) | Visit [clawsec.cc](https://clawsec.cc) | Security audit platform for AI agent skills — automated 5-tier assessments, vulnerability detection, and configuration auditing for 33,000+ skills |
 | [ClawSearch](https://clawsearch.cc) | `npm install -g clawsearch` | Security-first skill discovery engine with Trust Score ratings, knowledge graph, and pre-install guard (`clawsearch-guard`) to vet skills before installation |
 | [Claudify](https://claudify.tech) | `npx create-claudify` | Complete operating system for Claude Code with 1,727 skills across 31 categories, 9 specialist agents with persistent memory, 21 slash commands, and automated quality checks |
