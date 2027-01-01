@@ -48,7 +48,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 - [Plugins](#plugins) (439 listed)
 - [Agents](#agents) (136 bundled)
-- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (318 listed)
+- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (319 listed)
 - [Commands](#commands) (42)
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
@@ -1146,6 +1146,7 @@ GitHub projects are ordered by repository stars; entries without a GitHub reposi
 | [cre-lease-reading](https://github.com/hellorealize/cre-ai-skills-sample) | `/plugin marketplace add hellorealize/cre-ai-skills-sample` then `/plugin install pere-cre-lease-reading@cre-ai-skills-sample` | Reads commercial real estate leases with amendments, citing page and section for every term and flagging conflicts. Apache-2.0 |
 | [build-ios-app](https://github.com/allen-hsu/build-ios-app) | `npx skills add allen-hsu/build-ios-app` | Builds a whole SwiftUI iPhone app from an idea or a plan without opening Xcode: project, core logic with tests, screens, one-time purchase, UI tests in the simulator, translations and App Store pictures. Needs a Mac with Xcode. MIT |
 | [lxmone-multimodal](https://github.com/wyun100/lxmone-mcp-server/tree/main/skills/lxmone-multimodal) | `npx skills add wyun100/lxmone-mcp-server` (skill); optional MCP server setup: `claude mcp add --transport http lxmone https://lxmone.xyz/mcp --header 'Authorization: Bearer ${LXMONE_API_KEY}'` or [`mcp-configs/lxmone.json`](mcp-configs/lxmone.json) | Companion Claude Code Agent Skill and MIT MCP server (`v0.3.1`, remote Streamable HTTP + `npx -y lxmone-mcp-server` stdio) for zero-auth real-time USD pricing and live catalog discovery (no header needed), plus Bearer-authenticated (`Authorization: Bearer ${LXMONE_API_KEY}`) pay-as-you-go multimodal AI video (`seedance-2.6-flash`, `wan3.0-video`, `kling-4.5-preview`, `pixverse-v7`), image (`seedream-5.5`, `nano-banana-3`, `gpt-image-2.6`), and speech (`seed-tts-3.0`) generation via [lxmone.xyz](https://lxmone.xyz) ([source](https://github.com/wyun100/lxmone-mcp-server)). MIT |
+| [planlock](https://github.com/Richard-Ewing/planlock) | `npx planlock init` (or `npx planlock demo`) | Git-native plan lock, four drop-in workflow skills (`/roadmap`, `/plan`, `/check`, `/ship`), protected-file hashing, JS/TS and Python structural test-tamper checks, static import drift detection, pre-commit hook, and loopback-only local board. Node.js 20+, zero runtime dependencies, runs offline, MIT. |
 | [ClawSec](https://clawsec.cc) | Visit [clawsec.cc](https://clawsec.cc) | Security audit platform for AI agent skills — automated 5-tier assessments, vulnerability detection, and configuration auditing for 33,000+ skills |
 | [ClawSearch](https://clawsearch.cc) | `npm install -g clawsearch` | Security-first skill discovery engine with Trust Score ratings, knowledge graph, and pre-install guard (`clawsearch-guard`) to vet skills before installation |
 | [Claudify](https://claudify.tech) | `npx create-claudify` | Complete operating system for Claude Code with 1,727 skills across 31 categories, 9 specialist agents with persistent memory, 21 slash commands, and automated quality checks |
