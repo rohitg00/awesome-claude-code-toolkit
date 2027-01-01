@@ -1529,6 +1529,7 @@ Enable only the servers you need: merge their `mcpServers` entries into your pro
 | Social Media Data | [`social-media-data.json`](mcp-configs/social-media-data.json) | [SocialScrape](https://socialscrape.dev) hosted MCP (`https://api.socialscrape.dev/mcp`): profiles, posts, comments, search, ad libraries and transcripts from 29 social platforms; OAuth or API key, 100 free credits, then paid |
 | CI Runs & Logs | [`zipline.json`](mcp-configs/zipline.json) | [Zipline](https://zipline.fast/docs/mcp) hosted MCP (`https://zipline.fast/mcp`): list GitHub Actions runs on Zipline's runners, read job logs, rerun jobs, cancel runs and check costs (OAuth through GitHub, account required, closed source) |
 | Job search | [`freshremoteroles.json`](mcp-configs/freshremoteroles.json) | [FreshRemoteRoles](https://freshremoteroles.com/developers/mcp#connect): Jobs checked for fully remote work, directly from company career pages |
+| Remote Computers | [`mcpdesk.json`](mcp-configs/mcpdesk.json) | [MCP Desk](https://mcpdesk.ai/docs) hosted MCP (`https://mcp.mcpdesk.ai/oauth/mcp`): run commands, edit files, manage processes and services, and see the screen on your own Windows, macOS, Linux and Android machines. OAuth sign-in, free account and the MCP Desk agent on each machine required; the agent starts with full access and also has a read-only mode (closed source) |
 
 For a post-deploy check with SafeCLI, substitute your public hostname and actual deployment time in this prompt.
 

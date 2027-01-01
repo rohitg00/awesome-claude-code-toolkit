@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "mcpdesk": {
+      "type": "http",
+      "url": "https://mcp.mcpdesk.ai/oauth/mcp",
+      "description": "MCP Desk: run commands, edit files and manage services on your own computers. OAuth sign-in; needs the MCP Desk agent on each computer."
+    }
+  }
+}
