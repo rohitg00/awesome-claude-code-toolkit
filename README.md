@@ -56,7 +56,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [MCP Configs](#mcp-configs) (92)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
-- [Companion Apps & GUIs](#companion-apps--guis) (219)
+- [Companion Apps & GUIs](#companion-apps--guis) (220)
 - [Ecosystem](#ecosystem) (238)
 - [Setup](#setup)
 - [Resources](#resources) (31)
@@ -1676,6 +1676,7 @@ GitHub projects are ordered by stars; entries without a GitHub repository follow
 | [Diri](https://github.com/cristicretu/diri) | 643 | Native cross-platform desktop app (Odin/Metal; macOS, Linux, Windows, [diri.sh](https://diri.sh)) and iPhone beta companion running Claude Code, Codex, Gemini CLI, and 18 other coding agents in real terminals or native chats across git worktrees and SSH hosts, with persistent sessions across quits and updates, MCP agent orchestration, and session import from T3 Code, Rex, and herdr. AGPL-3.0 |
 | [AgentBox](https://github.com/madarco/agentbox) | 604 | Run Claude Code, Codex or any agent in parallel, in isolated boxes that work as you, with your skills, memories and subscription. On your Mac (Docker or VMs) or in the cloud (Hetzner, DigitalOcean, Daytona, Vercel Sandbox, E2B). MIT |
 | [ScreenBench](https://github.com/xintu1314/screenbench) | 458 | Local-first UI design system library (111 multi-screen kits across Mobile 390px, Desktop SaaS 1280px, 3D Web, and Game UI), 88 zero-dependency CSS/WebGL2 micro-motions, 21 local MCP tools, press-C click-to-annotate DOM feedback canvas (`localhost:4310`), and 1-click editable Figma export for Claude Code, Cursor, Codex, and Antigravity. 36 MIT free systems; `npx -y screenbench@latest setup --dir ./design` |
+| [Kanban Code](https://github.com/langwatch/kanban-code) | 350 | Kanban board for running several Claude Code sessions in parallel on macOS and Windows. Each card links a session to its git worktree, tmux terminals, and GitHub PR, and moves between columns as the session works, waits, or opens a PR. Apache-2.0 |
 | [MyAgents](https://github.com/hAcKlyc/MyAgents) | 600+ | Open-source, local-first desktop AI agent workbench (Tauri 2 + Rust, macOS 13+ / Windows 10+, [myagents.io](https://myagents.io)). Runs Claude Code alongside built-in Claude SDK, DeepSeek, Codex, and Antigravity CLI with cross-runtime context handoff, zero-token Command Detector task scheduling, MCP tools, unified desktop + IM routing, and local Record notes/transcription. Apache-2.0 |
 | [amux](https://github.com/mixpeek/amux) | 596 | Open-source agent multiplexer for running dozens of parallel Claude Code sessions with web dashboard, self-healing watchdog, kanban board, agent-to-agent REST API, and mobile PWA. Single Python file |
 | [PokeTokenBar](https://github.com/chattymin/PokeTokenBar) | 588 | macOS menu bar app that reads local Claude Code, Codex & Gemini CLI logs to show today's token usage and official 5h/weekly limits — and turns that usage into a collectible companion that hatches, evolves through its real line, and fills a Pokédex. KO/EN/JA UI, MIT |
