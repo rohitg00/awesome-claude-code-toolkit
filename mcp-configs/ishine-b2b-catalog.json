@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "ishine-b2b-catalog": {
+      "type": "http",
+      "url": "https://mcp.iplmanufacturer.com/mcp",
+      "description": "iShine B2B Catalog MCP (v0.2.1): zero-auth, read-only Streamable HTTP server with 14 tools exposing the home-use IPL hair-removal and LED light-therapy device catalog of Shenzhen iShine Technology Co., Ltd. - product specs, MOQ, tiered pricing, lead times, certification scope and the buyer qualification workflow, so agents answer sourcing questions from verifiable data instead of guessing. Docs: https://mcp.iplmanufacturer.com/ - source: https://github.com/WHONOTDESIGNIT/ishine-b2b-mcp"
+    }
+  }
+}
