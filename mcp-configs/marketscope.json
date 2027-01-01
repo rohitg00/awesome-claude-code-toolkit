@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "marketscope": {
+      "type": "http",
+      "url": "https://marketscope.windseed.app/mcp",
+      "description": "MarketScope remote Streamable HTTP MCP server (6 tools) to search 259k+ digital products across 33 marketplaces, 31.6k+ commercial SaaS pricing pages, 5.3M Apple App Store apps, 2.57M Google Play apps, and 310k+ Chrome extensions. Free tier works without an API key (10 calls/day, max 5 rows/call); paid plans unlock higher quotas. Docs: https://marketscope.windseed.app"
+    }
+  }
+}
