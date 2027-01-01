@@ -48,7 +48,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 - [Plugins](#plugins) (439 listed)
 - [Agents](#agents) (136 bundled)
-- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (313 listed)
+- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (314 listed)
 - [Commands](#commands) (42)
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
@@ -1141,6 +1141,7 @@ GitHub projects are ordered by repository stars; entries without a GitHub reposi
 | [nibbo](https://github.com/ntu-zjy/nibbo-ui) | `npx skills add ntu-zjy/nibbo-ui` | Design-first website builder skill (`SKILL.md`), MIT CLI (`nibbo-cli`), and remote MCP (`https://nibbo.jinglan.org/mcp`): owner interview, single-image visual anchor, 1,722 matched open-source React/Tailwind parts, 13,451 icons, 570 CC0 sounds, and 6-viewport screenshot review (`NIBBO_TELEMETRY=0` supported). [Docs](https://nibbo.jinglan.org/docs/) · [Benchmark](https://nibbo.jinglan.org/benchmark/). MIT |
 | [ShipSkeptic](https://github.com/forrestsweet/shipskeptic/tree/main/skills/shipskeptic) | `npx skills add forrestsweet/shipskeptic` | Read-only, zero-dependency launch preflight and Agent Skill for GitHub repositories: a 13-check local score out of 100, a browser preview, and a GitHub Action that reports score and verdict without editing the target. Local scoring requires Python 3.9+ and root-anchored no-follow filesystem support; unsupported platforms exit without a score and direct users to the manual rubric. By forrestsweet. MIT |
 | [investing-skills](https://github.com/valuedge-app/investing-skills) | `git clone https://github.com/valuedge-app/investing-skills` | 16 standalone investing skills by ValuEdge: test a priced-in thesis, reverse a DCF, trace cash and review portfolio risk using your own figures. No account or connector required; educational research. |
+| [publish-to-duomika](https://github.com/shijie617/duomika-mcp/tree/main/skills/publish-to-duomika) | `npx -y skills add shijie617/duomika-mcp --skill publish-to-duomika` | Build cross-origin sandbox-safe single-file HTML5 games, web toys & simulators (GPU/rAF guardrails + 1-line Top 10 leaderboard hook) and publish/hot-patch live in 10s via Remote MCP v1.3.0 (`https://duomika.com/api/mcp`). MIT. [Website](https://duomika.com) · [skills.sh](https://skills.sh/shijie617/duomika-mcp) |
 | [ClawSec](https://clawsec.cc) | Visit [clawsec.cc](https://clawsec.cc) | Security audit platform for AI agent skills — automated 5-tier assessments, vulnerability detection, and configuration auditing for 33,000+ skills |
 | [ClawSearch](https://clawsearch.cc) | `npm install -g clawsearch` | Security-first skill discovery engine with Trust Score ratings, knowledge graph, and pre-install guard (`clawsearch-guard`) to vet skills before installation |
 | [Claudify](https://claudify.tech) | `npx create-claudify` | Complete operating system for Claude Code with 1,727 skills across 31 categories, 9 specialist agents with persistent memory, 21 slash commands, and automated quality checks |
