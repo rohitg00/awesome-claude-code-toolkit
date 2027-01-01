@@ -46,7 +46,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Table of Contents
 
-- [Plugins](#plugins) (437 listed)
+- [Plugins](#plugins) (438 listed)
 - [Agents](#agents) (136 bundled)
 - [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (293 listed)
 - [Commands](#commands) (42)
@@ -68,7 +68,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Plugins
 
-The catalog lists 437 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
+The catalog lists 438 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
 
 ### Featured
 
@@ -394,6 +394,7 @@ GitHub projects are ordered by repository stars; bundled plugins and entries wit
 | [giggy-speech](https://github.com/giggy-ai/giggy-mcp) | Remote Streamable HTTP MCP plugin and agent skill for text-to-speech across 230+ languages and recorded-audio transcription. Signs in via OAuth 2.0 under `/mcp` or uses a Giggy API key (`ai.giggy/speech`). |
 | [claude-addons](https://github.com/ZYAILLC/claude-addons) | Plugin marketplace and UI mods for Claude Code (`zy-quota` 5-hour/7-day limit ring gauge and `zy-themes` painted & animated chat backdrops). TypeScript, Apache-2.0. Install: `/plugin marketplace add ZYAILLC/claude-addons`, then `/plugin install <name>@claude-addons`. |
 | [clawadflow](https://github.com/ClawAdFlow/clawadflow-marketplace) | Make ad images, short videos, voice-overs and ad copy from Claude Code: 6 skills plus the hosted ClawAdFlow MCP server (`https://clawadflow.com/mcp`, OAuth). Prices each paid step in credits before it runs and never publishes ads. MIT client plugin, requires a ClawAdFlow account. Install: `/plugin marketplace add ClawAdFlow/clawadflow-marketplace` |
+| [batti](https://github.com/harshece16/claude-batti) | Traffic lights for Claude Code terminals: hooks tint the terminal window of a session that waits on you, pulsing orange for a permission prompt or a question, pulsing red for an error, steady green for a finished turn. `batti scan` lists what is waiting with the lines to read, `batti segment` gives a status-line count, and `tile` grids terminal windows on macOS. One stdlib Python file, zero tokens, MIT. Tested on macOS Terminal.app. Install: `/plugin marketplace add harshece16/claude-batti` then `/plugin install batti@claude-batti` |
 | [a11y-audit](plugins/a11y-audit/) | Full accessibility audit with WCAG compliance checking |
 | [accessibility-checker](plugins/accessibility-checker/) | Scan for accessibility issues and fix ARIA attributes in web applications |
 | [adr-writer](plugins/adr-writer/) | Architecture Decision Records authoring and management |
