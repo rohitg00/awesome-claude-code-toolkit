@@ -46,7 +46,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Table of Contents
 
-- [Plugins](#plugins) (428 listed)
+- [Plugins](#plugins) (429 listed)
 - [Agents](#agents) (136 bundled)
 - [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (293 listed)
 - [Commands](#commands) (42)
@@ -68,7 +68,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Plugins
 
-The catalog lists 428 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
+The catalog lists 429 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
 
 ### Featured
 
@@ -385,6 +385,7 @@ GitHub projects are ordered by repository stars; bundled plugins and entries wit
 | [driftogram](https://github.com/shobhitverma/driftogram) | Reads your Claude Code session history on your own machine and opens a local page: what you use it for as a tree of topics, sessions with cost, the prompts you keep retyping, why actions failed, and what changed this week. Search by meaning, and optional insights from a local model. `uvx driftogram`, or a plugin that keeps the store current at session start. Nothing is uploaded. Python, Apache-2.0. |
 | [frontier-mode](https://github.com/bhaweshtibrewal/frontier-mode) | One skill and ten standard-library hooks that size every ask, brief helper agents with short task cards, save context in `.crew/` and save state before and after compaction. Each hook has an off switch. Apache-2.0. |
 | [job-search-autopilot](https://github.com/gehrm-ca/job-search-autopilot) | Job search that starts with people: maps who can refer you at each company, drafts the note for you to send, and tailors a resume and cover letter from facts and numbers you've confirmed. 12 skills, plus local Python scripts that don't use the network. Submits simple employer forms only if you turn that on. MIT. Install: `/plugin install job-search-autopilot --marketplace gehrm-ca/job-search-autopilot` |
+| [prdmanager](https://github.com/centurionhq/prdmanager) | Self-hosted product graph linking business cases, requirements, architecture, work orders and code. Its Claude Code plugin gives the agent the context of a work order over MCP, ships three skills (new-initiative, implement-wo, close-wo) and hooks that check the `Refs: WO-n` commit trailer. Early stage, web UI in Spanish. Apache-2.0. |
 | [a11y-audit](plugins/a11y-audit/) | Full accessibility audit with WCAG compliance checking |
 | [accessibility-checker](plugins/accessibility-checker/) | Scan for accessibility issues and fix ARIA attributes in web applications |
 | [adr-writer](plugins/adr-writer/) | Architecture Decision Records authoring and management |
