@@ -10,7 +10,7 @@
     <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-2563eb?style=flat-square" alt="Apache 2.0 license"></a>
     <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-15803d?style=flat-square" alt="Pull requests welcome"></a>
     <a href="https://github.com/rohitg00/awesome-claude-code-toolkit/commits/main/README.md"><img src="https://img.shields.io/badge/Updated-Dec%202026-2563eb?style=flat-square" alt="Updated December 2026"></a>
-    <a href="#project-structure"><img src="https://img.shields.io/badge/Files-761-8a63d2?style=flat-square" alt="761 tracked files"></a>
+    <a href="#project-structure"><img src="https://img.shields.io/badge/Files-762-8a63d2?style=flat-square" alt="762 tracked files"></a>
   </p>
   <p>
     <a href="#quick-install">Quick Install</a> ·
@@ -1529,7 +1529,7 @@ Enable only the servers you need: merge their `mcpServers` entries into your pro
 | Social Media Data | [`social-media-data.json`](mcp-configs/social-media-data.json) | [SocialScrape](https://socialscrape.dev) hosted MCP (`https://api.socialscrape.dev/mcp`): profiles, posts, comments, search, ad libraries and transcripts from 29 social platforms; OAuth or API key, 100 free credits, then paid |
 | CI Runs & Logs | [`zipline.json`](mcp-configs/zipline.json) | [Zipline](https://zipline.fast/docs/mcp) hosted MCP (`https://zipline.fast/mcp`): list GitHub Actions runs on Zipline's runners, read job logs, rerun jobs, cancel runs and check costs (OAuth through GitHub, account required, closed source) |
 | Job search | [`freshremoteroles.json`](mcp-configs/freshremoteroles.json) | [FreshRemoteRoles](https://freshremoteroles.com/developers/mcp#connect): Jobs checked for fully remote work, directly from company career pages |
-| Link, File & Sign-in Checks | [`scanify.json`](mcp-configs/scanify.json) | [Scanify](https://github.com/scanify-to/scanify-mcp): hosted MCP (`https://mcp.scanify.to/mcp`) that checks a link, download, script or README before the agent opens it, and a page before it signs in or pays; answers ALLOW, REVIEW or BLOCK with reasons. 50 link checks a day without sign-in, higher limits need an account |
+| Link, File & Sign-in Checks | [`scanify.json`](mcp-configs/scanify.json) | [Scanify](https://github.com/scanify-to/scanify-mcp): hosted MCP (`https://mcp.scanify.to/mcp`) that checks a link or download before the agent opens it, a script or README before it runs or follows it, and a page before it signs in or pays; answers ALLOW, REVIEW or BLOCK with reasons. 50 link checks a day without sign-in, higher limits need an account |
 
 For a post-deploy check with SafeCLI, substitute your public hostname and actual deployment time in this prompt.
 
@@ -1578,7 +1578,7 @@ bash "$HOME/.claude/plugins/claude-code-toolkit/setup/install.sh"
 ## Project Structure
 
 ```
-claude-code-toolkit/               761 tracked files
+claude-code-toolkit/               762 tracked files
   AGENTS.md                        Repository instructions
   plugins/                         123 plugin directories (220 command files)
   agents/                          136 agents across 10 categories
