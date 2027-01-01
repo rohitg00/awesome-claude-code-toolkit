@@ -10,7 +10,7 @@
     <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-2563eb?style=flat-square" alt="Apache 2.0 license"></a>
     <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-15803d?style=flat-square" alt="Pull requests welcome"></a>
     <a href="https://github.com/rohitg00/awesome-claude-code-toolkit/commits/main/README.md"><img src="https://img.shields.io/badge/Updated-Dec%202026-2563eb?style=flat-square" alt="Updated December 2026"></a>
-    <a href="#project-structure"><img src="https://img.shields.io/badge/Files-773-8a63d2?style=flat-square" alt="773 tracked files"></a>
+    <a href="#project-structure"><img src="https://img.shields.io/badge/Files-774-8a63d2?style=flat-square" alt="774 tracked files"></a>
   </p>
   <p>
     <a href="#quick-install">Quick Install</a> ·
@@ -53,7 +53,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
 - [Templates](#templates) (7)
-- [MCP Configs](#mcp-configs) (103)
+- [MCP Configs](#mcp-configs) (104)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
 - [Companion Apps & GUIs](#companion-apps--guis) (230)
@@ -1475,7 +1475,7 @@ cp templates/claude-md/standard.md CLAUDE.md
 
 ## MCP Configs
 
-One hundred three curated Model Context Protocol server configurations.
+One hundred four curated Model Context Protocol server configurations.
 
 Enable only the servers you need: merge their `mcpServers` entries into your project's `.mcp.json`, or use `claude mcp add --scope user` with the provider's transport and connection details to make a server available across projects. Prefer Streamable HTTP for remote servers where offered; use stdio for local processes. Set credentials through environment variables or complete OAuth when the provider requires it. See the [Claude Code MCP guide](https://code.claude.com/docs/en/mcp).
 
@@ -1584,6 +1584,7 @@ Enable only the servers you need: merge their `mcpServers` entries into your pro
 | Web Intelligence & Market Data | [`kestrel-data.json`](mcp-configs/kestrel-data.json) | [Kestrel Data MCP](https://github.com/kestreldatadev-lgtm/kestrel-data-mcp) (MIT, Official MCP Registry `io.github.kestreldatadev-lgtm/kestrel-data-mcp`): zero-auth read-only remote Streamable HTTP MCP (`https://kestreldata.pages.dev/api/mcp`, 6 live tools) for website SEO & AI-visibility audits, US SEC EDGAR Form D operating startup raises, salary-disclosed Greenhouse/Ashby/Lever ATS jobs, Google News signals, App Store reviews, and YouTube metadata ([docs](https://kestreldata.pages.dev/tools/mcp-server/)) |
 | Trade Compliance & Sourcing | [`incodesk.json`](mcp-configs/incodesk.json) | [IncoDesk](https://incodesk.com/) ([source](https://github.com/yinghang815-create/incodesk-mcp)): free zero-auth remote Streamable HTTP MCP (`https://incodesk.com/api/mcp`, 9 tools) for 18-digit China supplier USCC verification, WCO 6-digit HS tariff search, DDP/CIF/FOB landed-cost math, ISO 2859-1 AQL sampling, LCL freight quote audits, and customs document cross-checks |
 | LLM Catalog & ZDR Inference | [`bf16.json`](mcp-configs/bf16.json) | [bf16.ai](https://bf16.ai) ([bf16-mcp-server](https://github.com/BF16-AI/bf16-mcp-server), `0.2.6`, MIT, stdio via `npx -y bf16-mcp-server@0.2.6`, Official MCP Registry `io.github.BF16-AI/bf16-mcp-server`): 4 tools — keyless `bf16_list_models`, `bf16_estimate_cost`, and `bf16_get_client_setup` for live 1M-context model pricing and client configs, plus `bf16_complete` for Zero Data Retention completions (requires `BF16_API_KEY`; paid API, see [docs](https://bf16.ai/docs), [API keys](https://bf16.ai/docs/api-keys), and [pricing JSON](https://bf16.ai/pricing.json)) |
+| Korea & Multi-Country Trip Planning | [`shelf-travel.json`](mcp-configs/shelf-travel.json) | [Shelf Travel](https://tripshelf.pages.dev/connect/) by [@CYSCYS14](https://github.com/CYSCYS14) ([repo](https://github.com/CYSCYS14/seoulshelf-mcp)): free, read-only remote Streamable HTTP MCP (`https://tripshelf.pages.dev/mcp/all`, no account or API key) with 7 tools for day-by-day trip plans in Korea and 21 other countries, estimated costs and travel times, duty-free rules and flagged affiliate booking links |
 
 For a post-deploy check with SafeCLI, substitute your public hostname and actual deployment time in this prompt.
 
@@ -1632,7 +1633,7 @@ bash "$HOME/.claude/plugins/claude-code-toolkit/setup/install.sh"
 ## Project Structure
 
 ```
-claude-code-toolkit/               773 tracked files
+claude-code-toolkit/               774 tracked files
   AGENTS.md                        Repository instructions
   plugins/                         123 plugin directories (220 command files)
   agents/                          136 agents across 10 categories
@@ -1654,7 +1655,7 @@ claude-code-toolkit/               773 tracked files
   rules/                           15 coding rules
   templates/claude-md/             7 CLAUDE.md templates
   templates/agents-md/             1 AGENTS.md starter
-  mcp-configs/                     103 server configurations
+  mcp-configs/                     104 server configurations
   contexts/                        5 context modes
   examples/                        3 walkthrough examples
   setup/                           Interactive installer
