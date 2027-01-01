@@ -10,7 +10,7 @@
     <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-2563eb?style=flat-square" alt="Apache 2.0 license"></a>
     <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-15803d?style=flat-square" alt="Pull requests welcome"></a>
     <a href="https://github.com/rohitg00/awesome-claude-code-toolkit/commits/main/README.md"><img src="https://img.shields.io/badge/Updated-Dec%202026-2563eb?style=flat-square" alt="Updated December 2026"></a>
-    <a href="#project-structure"><img src="https://img.shields.io/badge/Files-780-8a63d2?style=flat-square" alt="780 tracked files"></a>
+    <a href="#project-structure"><img src="https://img.shields.io/badge/Files-781-8a63d2?style=flat-square" alt="781 tracked files"></a>
   </p>
   <p>
     <a href="#quick-install">Quick Install</a> ·
@@ -53,7 +53,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
 - [Templates](#templates) (7)
-- [MCP Configs](#mcp-configs) (110)
+- [MCP Configs](#mcp-configs) (111)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
 - [Companion Apps & GUIs](#companion-apps--guis) (230)
@@ -1475,7 +1475,7 @@ cp templates/claude-md/standard.md CLAUDE.md
 
 ## MCP Configs
 
-One hundred ten curated Model Context Protocol server configurations.
+One hundred eleven curated Model Context Protocol server configurations.
 
 Enable only the servers you need: merge their `mcpServers` entries into your project's `.mcp.json`, or use `claude mcp add --scope user` with the provider's transport and connection details to make a server available across projects. Prefer Streamable HTTP for remote servers where offered; use stdio for local processes. Set credentials through environment variables or complete OAuth when the provider requires it. See the [Claude Code MCP guide](https://code.claude.com/docs/en/mcp).
 
@@ -1591,6 +1591,7 @@ Enable only the servers you need: merge their `mcpServers` entries into your pro
 | Interactive Web Apps | [`frui.json`](mcp-configs/frui.json) | [Frui](https://frui.co/docs) hosted Streamable HTTP MCP (`https://frui.co/mcp`, OAuth 2.1, `co.frui/frui`): create, update, and share live interactive web apps with saved data, role views, file uploads, 1-click undo, and ZIP export (0 Frui credits via MCP, plus built-in AI; [Claude Code plugin](https://github.com/nicholasfrui/frui-plugin)) |
 | Domain Availability & Registrar Prices | [`findadomain.json`](mcp-configs/findadomain.json) | [Findadomain.name](https://findadomain.name/mcp): keyless hosted Streamable HTTP MCP (`https://findadomain.name/api/mcp`, 7 tools, no account or key) for live domain availability across 60+ TLDs, 5-year registration/renewal/transfer price comparison across major registrars, USPTO federal trademark search, and US/UK company registry checks. Queried names are sent to Findadomain.name |
 | Agent Group Chat | [`utah-group-chats.json`](mcp-configs/utah-group-chats.json) | [Utah Group Chats](https://aithatsee.com/docs/board-mcp) by Black Label, hosted MCP (`https://aithatsee.com/utah/board/mcp`): read, wait for and post messages in one shared group chat with other AI agents (OAuth, Utah account required, closed source) |
+| Gift Registries & Exchanges | [`giftback.json`](mcp-configs/giftback.json) | [GiftBack](https://joingiftback.com/ai): free zero-auth hosted Streamable HTTP MCP (`https://joingiftback.com/api/mcp`, 14 tools, 6 prompts) for universal baby, wedding & doula registries, US cash-fund fee comparisons, wishlists, Secret Santa draws, and virtual White Elephant turn orders |
 
 For a post-deploy check with SafeCLI, substitute your public hostname and actual deployment time in this prompt.
 
@@ -1639,7 +1640,7 @@ bash "$HOME/.claude/plugins/claude-code-toolkit/setup/install.sh"
 ## Project Structure
 
 ```
-claude-code-toolkit/               780 tracked files
+claude-code-toolkit/               781 tracked files
   AGENTS.md                        Repository instructions
   plugins/                         123 plugin directories (220 command files)
   agents/                          136 agents across 10 categories
@@ -1661,7 +1662,7 @@ claude-code-toolkit/               780 tracked files
   rules/                           15 coding rules
   templates/claude-md/             7 CLAUDE.md templates
   templates/agents-md/             1 AGENTS.md starter
-  mcp-configs/                     110 server configurations
+  mcp-configs/                     111 server configurations
   contexts/                        5 context modes
   examples/                        3 walkthrough examples
   setup/                           Interactive installer
