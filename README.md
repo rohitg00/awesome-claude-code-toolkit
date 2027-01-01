@@ -53,7 +53,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
 - [Templates](#templates) (7)
-- [MCP Configs](#mcp-configs) (116)
+- [MCP Configs](#mcp-configs) (117)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
 - [Companion Apps & GUIs](#companion-apps--guis) (230)
@@ -1475,7 +1475,7 @@ cp templates/claude-md/standard.md CLAUDE.md
 
 ## MCP Configs
 
-One hundred sixteen curated Model Context Protocol server configurations.
+One hundred seventeen curated Model Context Protocol server configurations.
 
 Enable only the servers you need: merge their `mcpServers` entries into your project's `.mcp.json`, or use `claude mcp add --scope user` with the provider's transport and connection details to make a server available across projects. Prefer Streamable HTTP for remote servers where offered; use stdio for local processes. Set credentials through environment variables or complete OAuth when the provider requires it. See the [Claude Code MCP guide](https://code.claude.com/docs/en/mcp).
 
@@ -1496,6 +1496,7 @@ Enable only the servers you need: merge their `mcpServers` entries into your pro
 | Workflow Automation | [`workflow-automation.json`](mcp-configs/workflow-automation.json) | n8n workflow builder, Pipedream integration |
 | Mobile | [`mobile.json`](mcp-configs/mobile.json) | Android ADB automation, Xcode build tools |
 | Finance | [`finance.json`](mcp-configs/finance.json) | Helium news/markets/options, Chart Library pattern intelligence, [Equibles](https://equibles.com/mcp) SEC filings, call transcripts and 13F/insider holdings, Points & Stays travel fine-print, Fetch, Memory |
+| US Market & Housing Data | [`dataporium.json`](mcp-configs/dataporium.json) | [DataPorium](https://dataporium.tech/mcp) ([setup repo](https://github.com/DataPorium/dataporium-mcp)): hosted Streamable HTTP MCP (`https://mcp.dataporium.io/mcp`, 46 read only tools) for US stocks, SEC filings, layoff notices, economic indicators and housing data down to the ZIP code. API key from a paid plan ($6 a month), no free tier; server code is closed source. |
 | E-Commerce | [`ecommerce.json`](mcp-configs/ecommerce.json) | BuyWhere product search & price comparison, HitPay hosted MCP server for APAC payments & commerce |
 | LLM Cost | [`llm-cost.json`](mcp-configs/llm-cost.json) | llm-prices: look up and compare API costs across 167 models from 23 providers before making calls; [BurnClamp](https://github.com/NGrey9/burnclamp) by [@NGrey9](https://github.com/NGrey9): local-first zero-dep MCP FinOps circuit-breaker (`budget-status` / `config-audit` MCP tools, context-bloat X-Ray, DLP redactor; `ghcr.io/ngrey9/burnclamp:v1.0.0`). [Reduce AI Costs](https://github.com/cheaper-inference/reduce-ai-costs) by Cheaper Inference inventories model calls offline. Set `REDUCE_AI_COSTS_DIR` to its trusted checkout and `REDUCE_AI_COSTS_ROOT` to the resolved app directory (absolute paths, no symlink at the root, Node.js 18.3+).; [PromptBill](https://github.com/danielneuron/promptbill) by [@danielneuron](https://github.com/danielneuron): local-first zero-dep AI coding cost attribution & client invoice MCP server across Claude Code, Codex CLI, Gemini CLI, Cline & Roo Code (Free MIT log scans, Repo Summary CSV & watermarked PDFs; unwatermarked PDFs, Page 2 audit appendix & Xero/QuickBooks CSV exports require a Pro/Agency license; `v1.8.0`, commit-pinned native stdio via `npx`, Node.js >= 18) |
 | Agent Memory | [`lians-memory.json`](mcp-configs/lians-memory.json) | Lians: local SQLite memory with current and point-in-time recall, inspect/correct/delete tools, and memory receipts |
@@ -1667,7 +1668,7 @@ claude-code-toolkit/               786 tracked files
   rules/                           15 coding rules
   templates/claude-md/             7 CLAUDE.md templates
   templates/agents-md/             1 AGENTS.md starter
-  mcp-configs/                     116 server configurations
+  mcp-configs/                     117 server configurations
   contexts/                        5 context modes
   examples/                        3 walkthrough examples
   setup/                           Interactive installer
