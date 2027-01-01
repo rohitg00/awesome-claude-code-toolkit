@@ -48,7 +48,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 - [Plugins](#plugins) (439 listed)
 - [Agents](#agents) (136 bundled)
-- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (316 listed)
+- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (317 listed)
 - [Commands](#commands) (42)
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
@@ -1144,6 +1144,7 @@ GitHub projects are ordered by repository stars; entries without a GitHub reposi
 | [publish-to-duomika](https://github.com/shijie617/duomika-mcp/tree/main/skills/publish-to-duomika) | `npx -y skills add shijie617/duomika-mcp --skill publish-to-duomika` | Build cross-origin sandbox-safe single-file HTML5 games, web toys & simulators (GPU/rAF guardrails + 1-line Top 10 leaderboard hook) and publish/hot-patch live in 10s via Remote MCP v1.3.0 (`https://duomika.com/api/mcp`). MIT. [Website](https://duomika.com) · [skills.sh](https://skills.sh/shijie617/duomika-mcp) |
 | [OnPlusOne Skills](https://github.com/raghavraja5-ops/onplusone-skills) | `npx skills add raghavraja5-ops/onplusone-skills` | Open-source MIT SKILL.md library of 22 skills for Founder's Office, EIR, and 0-to-1 GTM operators. |
 | [cre-lease-reading](https://github.com/hellorealize/cre-ai-skills-sample) | `/plugin marketplace add hellorealize/cre-ai-skills-sample` then `/plugin install pere-cre-lease-reading@cre-ai-skills-sample` | Reads commercial real estate leases with amendments, citing page and section for every term and flagging conflicts. Apache-2.0 |
+| [build-ios-app](https://github.com/allen-hsu/build-ios-app) | `npx skills add allen-hsu/build-ios-app` | Builds a whole SwiftUI iPhone app from an idea or a plan without opening Xcode: project, core logic with tests, screens, one-time purchase, UI tests in the simulator, translations and App Store pictures. Needs a Mac with Xcode. MIT |
 | [ClawSec](https://clawsec.cc) | Visit [clawsec.cc](https://clawsec.cc) | Security audit platform for AI agent skills — automated 5-tier assessments, vulnerability detection, and configuration auditing for 33,000+ skills |
 | [ClawSearch](https://clawsearch.cc) | `npm install -g clawsearch` | Security-first skill discovery engine with Trust Score ratings, knowledge graph, and pre-install guard (`clawsearch-guard`) to vet skills before installation |
 | [Claudify](https://claudify.tech) | `npx create-claudify` | Complete operating system for Claude Code with 1,727 skills across 31 categories, 9 specialist agents with persistent memory, 21 slash commands, and automated quality checks |
