@@ -48,7 +48,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 - [Plugins](#plugins) (439 listed)
 - [Agents](#agents) (136 bundled)
-- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (307 listed)
+- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (308 listed)
 - [Commands](#commands) (42)
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
@@ -1135,6 +1135,7 @@ GitHub projects are ordered by repository stars; entries without a GitHub reposi
 | [b2b-domain-lead-enrichment](https://github.com/biome-venture/apify-b2b-workflows/tree/main/skills/b2b-domain-lead-enrichment) | `npx skills add biome-venture/apify-b2b-workflows --skill b2b-domain-lead-enrichment` | Pure-HTTP B2B company domain enrichment via Apify (`biomee/b2b-domain-lead-enricher`): deduplicated emails, live DNS MX/SPF/DMARC checks, 40+ tech stack signatures, and hiring/pricing/`llms.txt` signals in ~1-3s per domain (`40/40` live sites enriched, `82.5%` email coverage in 50-domain QA; `$5/mo` free Apify credits, `$0` on dead/404 domains). MIT. |
 | [salary-research](https://github.com/thejobsapi/skills/tree/main/skills/salary-research) by The [Jobs API](https://thejobsapi.com) | `npx skills add thejobsapi/skills --skill salary-research --agent claude-code` | Compare advertised pay by currency and pay period. Practice on a free US sample without an API key. |
 | [warerushai-mcp](https://github.com/gastom1987-prog/WareRushAI-Public/tree/main/skills/warerushai-mcp) | `git clone https://github.com/gastom1987-prog/WareRushAI-Public && cp -r WareRushAI-Public/skills/warerushai-mcp ~/.claude/skills/` | Connect Claude Code to WareRushAI's Official OAuth 2.1 Streamable HTTP MCP server (`com.warerushai/warerushai`) to inspect multi-warehouse inventory, multichannel orders, and 60+ European courier shipments. |
+| [lantern-series anime skills](https://github.com/logan-7743/lantern-series/tree/main/skills) | `git clone https://github.com/logan-7743/lantern-series.git` then copy `skills/*` into `~/.claude/skills/` | Three skills for stills-plus-code anime: write a shootable script, build a scene (drawn keyframes, mouth patches, TTS voices, synthesized sound, captions, ffmpeg render, no AI video), and review a render shot by shot before anyone sees it. MIT |
 | [ClawSec](https://clawsec.cc) | Visit [clawsec.cc](https://clawsec.cc) | Security audit platform for AI agent skills — automated 5-tier assessments, vulnerability detection, and configuration auditing for 33,000+ skills |
 | [ClawSearch](https://clawsearch.cc) | `npm install -g clawsearch` | Security-first skill discovery engine with Trust Score ratings, knowledge graph, and pre-install guard (`clawsearch-guard`) to vet skills before installation |
 | [Claudify](https://claudify.tech) | `npx create-claudify` | Complete operating system for Claude Code with 1,727 skills across 31 categories, 9 specialist agents with persistent memory, 21 slash commands, and automated quality checks |
