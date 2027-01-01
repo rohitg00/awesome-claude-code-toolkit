@@ -53,7 +53,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
 - [Templates](#templates) (7)
-- [MCP Configs](#mcp-configs) (91)
+- [MCP Configs](#mcp-configs) (92)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
 - [Companion Apps & GUIs](#companion-apps--guis) (218)
@@ -1432,7 +1432,7 @@ cp templates/claude-md/standard.md CLAUDE.md
 
 ## MCP Configs
 
-Ninety-one curated Model Context Protocol server configurations.
+Ninety-two curated Model Context Protocol server configurations.
 
 Enable only the servers you need: merge their `mcpServers` entries into your project's `.mcp.json`, or use `claude mcp add --scope user` with the provider's transport and connection details to make a server available across projects. Prefer Streamable HTTP for remote servers where offered; use stdio for local processes. Set credentials through environment variables or complete OAuth when the provider requires it. See the [Claude Code MCP guide](https://code.claude.com/docs/en/mcp).
 
@@ -1529,6 +1529,7 @@ Enable only the servers you need: merge their `mcpServers` entries into your pro
 | Social Media Data | [`social-media-data.json`](mcp-configs/social-media-data.json) | [SocialScrape](https://socialscrape.dev) hosted MCP (`https://api.socialscrape.dev/mcp`): profiles, posts, comments, search, ad libraries and transcripts from 29 social platforms; OAuth or API key, 100 free credits, then paid |
 | CI Runs & Logs | [`zipline.json`](mcp-configs/zipline.json) | [Zipline](https://zipline.fast/docs/mcp) hosted MCP (`https://zipline.fast/mcp`): list GitHub Actions runs on Zipline's runners, read job logs, rerun jobs, cancel runs and check costs (OAuth through GitHub, account required, closed source) |
 | Job search | [`freshremoteroles.json`](mcp-configs/freshremoteroles.json) | [FreshRemoteRoles](https://freshremoteroles.com/developers/mcp#connect): Jobs checked for fully remote work, directly from company career pages |
+| Gift Registries & Exchanges | [`giftback.json`](mcp-configs/giftback.json) | [GiftBack](https://joingiftback.com/ai): free zero-auth hosted Streamable HTTP MCP (`https://joingiftback.com/api/mcp`, 14 tools, 6 prompts) for universal baby, wedding & doula registries, US cash-fund fee comparisons, wishlists, Secret Santa draws, and virtual White Elephant turn orders |
 
 For a post-deploy check with SafeCLI, substitute your public hostname and actual deployment time in this prompt.
 
@@ -1599,7 +1600,7 @@ claude-code-toolkit/               761 tracked files
   rules/                           15 coding rules
   templates/claude-md/             7 CLAUDE.md templates
   templates/agents-md/             1 AGENTS.md starter
-  mcp-configs/                     91 server configurations
+  mcp-configs/                     92 server configurations
   contexts/                        5 context modes
   examples/                        3 walkthrough examples
   setup/                           Interactive installer
