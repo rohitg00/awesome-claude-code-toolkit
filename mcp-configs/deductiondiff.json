@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "deductiondiff": {
+      "type": "http",
+      "url": "https://deductiondiff.com/mcp",
+      "description": "Zero-auth remote Streamable HTTP MCP by Jarbas Labs for retailer and distributor deduction codes (Walmart, Amazon, Target, Kroger, Costco, Lowe's, CVS, Macy's, Albertsons, UNFI, KeHE): meaning, what to send and, where a source states one, the dispute deadline; every code cites its sources with the date checked. Read-only tools: lookup_deduction_code, search_deductions, list_retailers. Docs: https://deductiondiff.com/llms.txt"
+    }
+  }
+}
