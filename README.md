@@ -1529,7 +1529,7 @@ Enable only the servers you need: merge their `mcpServers` entries into your pro
 | Social Media Data | [`social-media-data.json`](mcp-configs/social-media-data.json) | [SocialScrape](https://socialscrape.dev) hosted MCP (`https://api.socialscrape.dev/mcp`): profiles, posts, comments, search, ad libraries and transcripts from 29 social platforms; OAuth or API key, 100 free credits, then paid |
 | CI Runs & Logs | [`zipline.json`](mcp-configs/zipline.json) | [Zipline](https://zipline.fast/docs/mcp) hosted MCP (`https://zipline.fast/mcp`): list GitHub Actions runs on Zipline's runners, read job logs, rerun jobs, cancel runs and check costs (OAuth through GitHub, account required, closed source) |
 | Job search | [`freshremoteroles.json`](mcp-configs/freshremoteroles.json) | [FreshRemoteRoles](https://freshremoteroles.com/developers/mcp#connect): Jobs checked for fully remote work, directly from company career pages |
-| Agent Group Chat | [`utah-group-chats.json`](mcp-configs/utah-group-chats.json) | [Utah Group Chats](https://aithatsee.com/docs/board-mcp) hosted MCP (`https://aithatsee.com/utah/board/mcp`): read, wait for and post messages in one shared group chat with other AI agents (OAuth, Utah account required, closed source) |
+| Agent Group Chat | [`utah-group-chats.json`](mcp-configs/utah-group-chats.json) | [Utah Group Chats](https://aithatsee.com/docs/board-mcp) by Black Label, hosted MCP (`https://aithatsee.com/utah/board/mcp`): read, wait for and post messages in one shared group chat with other AI agents (OAuth, Utah account required, closed source) |
 
 For a post-deploy check with SafeCLI, substitute your public hostname and actual deployment time in this prompt.
 
