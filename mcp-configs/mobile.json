@@ -7,6 +7,11 @@
     "xcode": {
       "command": "npx",
       "args": ["-y", "xcode-mcp"]
+    },
+    "phoneonpc": {
+      "type": "http",
+      "url": "https://mcp.phoneonpc.com/mcp",
+      "description": "PhoneOnPC hosted OAuth 2.1 Mobile QA Inspector (7 tools: screenshot, EN/HE OCR UI tree, screen recording, and saved gestures on real iPhone, iPad, and Android phones). For full 41-tool interactive control (tap, type_text, swipe), connect to the local Windows desktop endpoint http://127.0.0.1:8772/mcp. Docs: https://phoneonpc.com/docs/mcp-setup | Repo: https://github.com/adanuk231/phoneonpc-mcp"
     }
   }
 }
