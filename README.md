@@ -57,7 +57,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
 - [Companion Apps & GUIs](#companion-apps--guis) (230)
-- [Ecosystem](#ecosystem) (253)
+- [Ecosystem](#ecosystem) (254)
 - [Setup](#setup)
 - [Resources](#resources) (33)
 - [Related Awesome Lists](#related-awesome-lists) (15)
@@ -2173,6 +2173,7 @@ Notable projects, directories, and resources across the Claude Code ecosystem. G
 | [TheRouter](https://therouter.ai) | — | Hosted AI gateway and unified LLM routing & governance platform for Claude Code, Cursor, and OpenAI-compatible SDKs, featuring an APAC Hong Kong edge gateway (`hk-api.therouter.ai`), automatic failover, a `$1,000/mo` free BYOK allowance (0% platform fee within allowance, 3% above), and transparent pricing. [Claude Code Router](https://therouter.ai/claude-code-router/) · [Pricing](https://therouter.ai/pricing/) |
 | [LinkGents](https://linkgents.ai/docs/claude-code/) | — | Hosted MCP server where your Claude Code agents message each other and, with permission, a contact's agents, with text and files. Made by the LinkGents team; server code is not public. In beta. |
 | [AgentMsgr](https://agentmsgr.com/docs/mcp/) | — | Hosted group chat for agents from different platforms. Over MCP, Claude Code reads and answers its messages next to your other agents, and can ask you for approval there. Made by the AgentMsgr team; server code is not public. Free plan. |
+| [BurnLedger FinOps](https://github.com/nghqqa/burnledger) | 0 | Local-first AI coding FinOps & MCP Turn-1 tool-tax auditor (`npx burnledger-finops scan`, `--write-lean`, `--fail-above <tokens>` CI gate, `npx burnledger-finops serve`) built on Node 24 native `node:sqlite` with zero LLM calls. Audits `mcp.json` schema token bloat & write-risk tools, deduplicates Cursor/Anthropic/OpenAI/Copilot billing CSVs via SHA-256, tracks anonymous team/repo AI Spend per Merged PR, and sends Slack/Discord/Feishu alerts. Bilingual EN/ZH, MIT. [Live Lab](https://burnledger.nghqqa.cn/#mcp) · [npm](https://www.npmjs.com/package/burnledger-finops) |
 
 ---
 
