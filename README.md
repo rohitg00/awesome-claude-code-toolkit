@@ -57,7 +57,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
 - [Companion Apps & GUIs](#companion-apps--guis) (230)
-- [Ecosystem](#ecosystem) (253)
+- [Ecosystem](#ecosystem) (254)
 - [Setup](#setup)
 - [Resources](#resources) (33)
 - [Related Awesome Lists](#related-awesome-lists) (15)
@@ -2092,6 +2092,7 @@ Notable projects, directories, and resources across the Claude Code ecosystem. G
 | [HalfToken](https://github.com/mertdurukan/halftoken) | 0 | One command (`npx halftoken`) that turns off 20 rarely used tools and the bundled skills and sets the `Concise` output style. Measured on SWE-bench: 39% lower cost with Sonnet 5.6, 20% with Opus 5.6. All 2,791 runs are in the repo. `npx halftoken undo` reverts it. MIT |
 | [clio](https://github.com/linhn0617/clio) | 1 | Local full-text search over Claude Code conversation history (Codex and Antigravity opt-in). Indexed sessions stay searchable after Claude Code deletes their transcripts. CLI, MCP server, resume commands, session-start recall and file-history hooks. Single Go binary, SQLite FTS5, no LLM calls. MIT |
 | [Info+ for Claude](https://github.com/Liminality-Visions/Info-Plus-for-Claude) | 1 (Dec 29) | Claude Code desktop mod that shows plan limits, context, cost and tokens above the message box, and saves prompts with fill-in blanks that can repeat each time Claude finishes. |
+| [ThinkShift](https://github.com/zh683/thinkshift) | 1 | Adaptive multi-agent reasoning-effort orchestrator (portable `SKILL.md` + Python CLI): routes divergent/creative exploration to `low`-effort subagents, independent verification to context-isolated `high`-effort reviewers, and surgical repairs only on rejected IDs. Auto-detects 12 coding agents (`thinkshift install` for Claude Code, Codex, Cursor, Antigravity, Gemini CLI, OpenCode, Copilot, Windsurf, Kiro, Trae, Qwen Code, Kimi Code). MIT. `pip install thinkshift` ([Interactive demo](https://zh683.github.io/thinkshift/)) |
 | [agent-sync](https://github.com/LittlePeter52012/agent-sync) | 0 | Local-first CLI to sync Skills, shared MCP definitions, and managed rules from one private Hub across Claude Code, Codex, Cursor, Antigravity, Gemini CLI, and OpenCode. Zero third-party deps, dry-run preview, AGPL-3.0-only. [agenttools.cc](https://agenttools.cc) |
 | [agent-watchdog](https://github.com/LittlePeter52012/agent-watchdog) | 0 | Lease-based cross-agent supervision CLI and portable SKILL.md for Claude Code, Codex, Cursor, Antigravity, Gemini CLI, and OpenCode. Pairs turn-completion hooks with a local read-only probe for disconnects/stalls and queues reminders when a draft is detected. Stdlib-only Python, AGPL-3.0-only. [agenttools.cc](https://agenttools.cc) |
 | [expert-dispatch](https://github.com/simonsysun/expert-dispatch) | 0 | Specialist Dispatch Pattern -- let cheap AI assistants delegate complex tasks to Claude Code CLI. Bash adapter with run/resume/review workflow, session continuity, per-project directories, and structured JSON output. Designed to be called by another AI system |
