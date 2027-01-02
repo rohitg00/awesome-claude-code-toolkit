@@ -1,0 +1,32 @@
+{
+  "mcpServers": {
+    "crisplo-ada-pdf": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "github:ww1049282751/ada-pdf-mcp#85f908fadb63ada3baa36147e9b6e4c2819bd5f1"
+      ]
+    },
+    "crisplo-us-tariff-audit": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "github:ww1049282751/us-tariff-audit-mcp#099ac92058d08443ddd8115c899bb9d593a60066"
+      ]
+    },
+    "crisplo-eu-epr-packaging": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "github:ww1049282751/eu-epr-packaging-mcp#80f1110104d742c95a6e730a13426d2e7dd48820"
+      ]
+    },
+    "crisplo-shopify-csv-preflight": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "github:ww1049282751/shopify-csv-preflight-mcp#6f004d1709f744fa427564d52a430377effd461b"
+      ]
+    }
+  }
+}
