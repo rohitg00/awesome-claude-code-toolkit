@@ -53,7 +53,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
 - [Templates](#templates) (7)
-- [MCP Configs](#mcp-configs) (116)
+- [MCP Configs](#mcp-configs) (117)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
 - [Companion Apps & GUIs](#companion-apps--guis) (231)
@@ -1488,7 +1488,7 @@ cp templates/claude-md/standard.md CLAUDE.md
 
 ## MCP Configs
 
-One hundred sixteen curated Model Context Protocol server configurations.
+One hundred seventeen curated Model Context Protocol server configurations.
 
 Enable only the servers you need: merge their `mcpServers` entries into your project's `.mcp.json`, or use `claude mcp add --scope user` with the provider's transport and connection details to make a server available across projects. Prefer Streamable HTTP for remote servers where offered; use stdio for local processes. Set credentials through environment variables or complete OAuth when the provider requires it. See the [Claude Code MCP guide](https://code.claude.com/docs/en/mcp).
 
@@ -1611,6 +1611,8 @@ Enable only the servers you need: merge their `mcpServers` entries into your pro
 | AI Video, Image & Voice Generation | [`ai-video-image-generation.json`](mcp-configs/ai-video-image-generation.json) | [GenMagic](https://genmagic.co/claude-code) hosted Remote MCP (`https://genmagic.co/api/mcp/connect`, OAuth 2.1 or API key) for 460+ video, image, SVG, voice, and music models on one pay-as-you-go balance ($0 failed renders) |
 | App Ideas & App Store Research | [`app-ideas.json`](mcp-configs/app-ideas.json) | [AppOpportunity](https://appopportunity.com/connect): free, read-only remote Streamable HTTP MCP (`https://appopportunity.com/mcp`, no account or API key) that checks an app idea against the App Store in eight countries, lists abandoned and badly rated apps, and reads build plans for iPhone apps |
 
+| Browser-Native Social Publishing | [`posttab-social.json`](mcp-configs/posttab-social.json) | [PostTab](https://github.com/posttab/posttab-mcp): local-first stdio MCP server (`npx -y posttab-mcp@2.3.4`, 22 tools) to publish and read metrics across 11 social platforms via real browser tabs with zero social API keys; native scheduling on 5 platforms (X, LinkedIn, Substack, YouTube Shorts, TikTok; local queue reminders on 6), social listening/engagement on X, LinkedIn, Reddit, and Substack (free unlimited publishing, optional Pro/Lifetime) |
+
 For a post-deploy check with SafeCLI, substitute your public hostname and actual deployment time in this prompt.
 
 > Run `check_website` for `example.com`. Deployment finished at 2026-12-26T14:35:00Z. Check the exact hostname and compare `checkedAt` with deployment time. If the host differs or the observation is earlier, missing or tied at the available precision, leave the release unconfirmed. Otherwise, report the verified public steps and the first gap. A later check alone cannot identify the build or prove account access.
@@ -1680,7 +1682,7 @@ claude-code-toolkit/               786 tracked files
   rules/                           15 coding rules
   templates/claude-md/             7 CLAUDE.md templates
   templates/agents-md/             1 AGENTS.md starter
-  mcp-configs/                     116 server configurations
+  mcp-configs/                     117 server configurations
   contexts/                        5 context modes
   examples/                        3 walkthrough examples
   setup/                           Interactive installer
