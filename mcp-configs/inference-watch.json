@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "inference-watch": {
+      "type": "http",
+      "url": "https://inference.watch/api/mcp",
+      "description": "inference.watch: keyless, read-only remote Streamable HTTP MCP server (7 tools) for live cross-venue LLM pricing, 24h uncached token throughput, hardware TEE attestation, Verifiability Rosette v2 stages, and market anomalies across 137 decentralized AI inference networks. No account or API key required."
+    }
+  }
+}
