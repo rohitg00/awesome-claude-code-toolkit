@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "verpeak": {
+      "type": "http",
+      "url": "https://verpeak.com/api/mcp",
+      "headers": {
+        "Authorization": "Bearer ${VERPEAK_API_KEY}"
+      },
+      "description": "Verpeak hosted Streamable HTTP MCP server (6 read-only tools) for AI search visibility metrics, claim verdicts, competitor battlemaps, pricing drift detection, remediation fix packs, and community leads. Auth: Bearer workspace API key (cl_live_...). Docs: https://verpeak.com/mcp"
+    }
+  }
+}
