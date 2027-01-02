@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "opendesign": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mishafyi/opendesign-mcp@0.4.1"
+      ],
+      "description": "Your coding agent picks from 200,000 design components instead of writing its own. Local stdio server (Node.js 22.18+). Searches work offline, as the index comes with the package. No API key. Anonymous usage events go to Google Analytics unless DO_NOT_TRACK=1."
+    }
+  }
+}
