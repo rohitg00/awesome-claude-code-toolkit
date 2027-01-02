@@ -53,7 +53,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
 - [Templates](#templates) (7)
-- [MCP Configs](#mcp-configs) (116)
+- [MCP Configs](#mcp-configs) (117)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
 - [Companion Apps & GUIs](#companion-apps--guis) (230)
@@ -1475,7 +1475,7 @@ cp templates/claude-md/standard.md CLAUDE.md
 
 ## MCP Configs
 
-One hundred sixteen curated Model Context Protocol server configurations.
+One hundred seventeen curated Model Context Protocol server configurations.
 
 Enable only the servers you need: merge their `mcpServers` entries into your project's `.mcp.json`, or use `claude mcp add --scope user` with the provider's transport and connection details to make a server available across projects. Prefer Streamable HTTP for remote servers where offered; use stdio for local processes. Set credentials through environment variables or complete OAuth when the provider requires it. See the [Claude Code MCP guide](https://code.claude.com/docs/en/mcp).
 
@@ -1515,6 +1515,7 @@ Enable only the servers you need: merge their `mcpServers` entries into your pro
 | Skill & MCP Security | [`skill-security.json`](mcp-configs/skill-security.json) | [CanaryCell](https://github.com/redpeak-software/canarycell-action): offline read-only stdio MCP server (`uvx --from canarycell canarycell-mcp`) for auditing `SKILL.md` files and MCP servers before install |
 | Supabase & Next.js Security | [`supabase-nextjs-security.json`](mcp-configs/supabase-nextjs-security.json) | [PatchGuard](https://github.com/zaca-afk/patchguard) by [@zaca-afk](https://github.com/zaca-afk): zero-dep offline stdio MCP server (`npx -y github:zaca-afk/patchguard#616fe85ebc3aa5ff9e897aeb5a2fad0bf6cd402c mcp`, `v0.2.2`) with 5 tools and 25 rules for Supabase RLS, Edge Functions, Next.js auth/webhooks, secrets, and MCP configs |
 | YouTube Research | [`youtube-research.json`](mcp-configs/youtube-research.json) | [Arcmira](https://arcmira.com): YouTube transcript search and monitoring for your AI: exact quotes, full transcripts and speakers. [API docs](https://arcmira.com/docs) |
+| YouTube Comments, Transcripts & Videos | [`forge-data-youtube.json`](mcp-configs/forge-data-youtube.json) | [Forge Data](https://apify.com/forge-data): hosted Streamable HTTP MCP via Apify for public YouTube [comments and replies](https://apify.com/forge-data/youtube-comments-scraper), [transcripts](https://apify.com/forge-data/youtube-transcript-scraper), and [video data](https://apify.com/forge-data/youtube-video-scraper). Requires an Apify account; set `APIFY_TOKEN` before starting Claude Code. Paid per result; independent of YouTube and Google. |
 | PDF Redaction & Voice Benchmarks | [`pdf-redaction-audit.json`](mcp-configs/pdf-redaction-audit.json) | [Sophon MCP](https://github.com/Sophon-LLC/sophon-mcp) (`v1.0.5`, commit-pinned tarball): zero-dependency read-only MIT MCP server inspecting raw PDF bytes and standard `/FlateDecode` streams (does not decode encrypted, non-FlateDecode, or image-only PDFs; pair with `pdftotext`/visual review) plus querying 16 open voice-agent benchmarks & 25 PDF/OOXML fixtures |
 | SEO Research | [`seobyagents.json`](mcp-configs/seobyagents.json) | SeoByAgents keyword, SERP and AI-visibility research; OAuth, activated account and paid credits required ([setup](https://seobyagents.com/docs)) |
 | Social Publishing | [`social-publishing.json`](mcp-configs/social-publishing.json) | [Zumpo](https://zumpo.io/mcp) public API docs and OAuth 2.1 workspace with browser approval for changes; [Spreadcast](https://spreadcast.app/docs/connect-ai-assistant) hosted server to design, write and schedule posts to 11 social networks (OAuth 2.1, account needed, posts save as drafts by default); [Postkey](https://postkey.pro/docs/mcp) official-API Instagram/Messenger DM automation, comment-to-DM funnels, and 21-network post scheduling (OAuth 2.1 + PKCE, human-in-the-loop approvals by default, free tier available); [Songguo Board](https://github.com/co-pine/songguo) (`npx -y songguo@1.0.0 mcp`, MIT) for offline WeChat Markdown formatting & copy validation with zero login, plus multi-platform analytics and draft-only syndication when `SONGGUO_TOKEN` is set ([setup](https://songguo.lzkz.top/agents)); [Publora](https://docs.publora.com/mcp/client-setup#claude-code-cli) hosted server to draft, schedule and publish posts to LinkedIn, X, Instagram, Threads, TikTok, YouTube, Facebook, Bluesky, Mastodon and Telegram (OAuth 2.1 or API key, free Starter plan, posting to X needs a paid plan) |
@@ -1667,7 +1668,7 @@ claude-code-toolkit/               786 tracked files
   rules/                           15 coding rules
   templates/claude-md/             7 CLAUDE.md templates
   templates/agents-md/             1 AGENTS.md starter
-  mcp-configs/                     116 server configurations
+  mcp-configs/                     117 server configurations
   contexts/                        5 context modes
   examples/                        3 walkthrough examples
   setup/                           Interactive installer
