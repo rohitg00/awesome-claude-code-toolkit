@@ -56,7 +56,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [MCP Configs](#mcp-configs) (116)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
-- [Companion Apps & GUIs](#companion-apps--guis) (231)
+- [Companion Apps & GUIs](#companion-apps--guis) (232)
 - [Ecosystem](#ecosystem) (257)
 - [Setup](#setup)
 - [Resources](#resources) (34)
@@ -1741,6 +1741,7 @@ GitHub projects are ordered by stars; entries without a GitHub repository follow
 | [Godbot](https://github.com/renjiegod/godbot) | 166 | Self-hosted workbench by renjiegod for Claude Code and Codex on macOS and Linux. It sends test jobs to a Linux worker and returns reports to the original task card. |
 | [clideck](https://github.com/rustykuntz/clideck) | 161 | WhatsApp-like dashboard for managing AI coding agents (Claude Code, Codex, Gemini CLI, OpenCode) in one browser window. Live status, session resume, autopilot routing between agents, mobile remote |
 | [ccswarm](https://github.com/nwiizo/ccswarm) | 157 | Rust-based multi-agent orchestration with specialized agent pools, Git worktree isolation, 93% token reduction |
+| [VM Bridge](https://github.com/vkpdeveloper/vmbridge) | 138 | Self-hosted gateway that runs Claude Code (`vb claude`), Codex, OpenCode and T3 Code on cloud VMs from your own accounts across 18 providers. Each `vb claude` session gets its own git worktree and keeps running when your laptop closes. Repositories share VMs; idle VMs sleep and wake on your next message. macOS, Linux, Cloudflare Workers or Railway. MIT |
 | [Helicon](https://github.com/HarjjotSinghh/helicon) | 123 | Free, MIT-licensed desktop and web client for Muse Code, Meta's terminal coding agent (unofficial, not affiliated with Meta) |
 | [Claw](https://github.com/jamesrochabrun/Claw) | 106 | Native macOS app wrapping Claude Code SDK in Swift. Plan Mode, MCP Integration, Custom System Prompts |
 | [OctoAlly](https://github.com/ai-genius-automations/octoally) | 104 | AI coding session orchestration dashboard -- multi-agent hive-mind via RuFlo, Whisper voice dictation, tmux session persistence, built-in git source control, Electron desktop app |
