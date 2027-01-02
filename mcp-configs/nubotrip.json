@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "nubotrip": {
+      "type": "http",
+      "url": "https://nubotrip.com/mcp",
+      "description": "NuboTrip remote Streamable HTTP MCP server (MIT repo, Official MCP Registry io.github.YANW-RGB/nubotrip) for bilateral visa & official digital arrival card rules across 11 passports and 14 destinations, carrier roaming vs 5G eSIM benchmarks, arrival survival kits, and EU261/UK261/US DOT flight delay compensation. Free, read-only, no account or API key. Docs: https://nubotrip.com/llms.txt"
+    }
+  }
+}
