@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "openfigma": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mishafyi/openfigma-mcp@0.10.0"
+      ],
+      "description": "Claude Code, Cursor or any AI agent reads and edits your Figma files, with no monthly limit. Local stdio server (Node.js 18+). Runs with its plugin in the Figma desktop app: `npx -y @mishafyi/openfigma-mcp@0.10.0 plugin`, run once with Figma closed, adds it. No API key. Anonymous usage events go to Google Analytics unless DO_NOT_TRACK=1."
+    }
+  }
+}
