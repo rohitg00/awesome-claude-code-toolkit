@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "ishine-b2b": {
+      "type": "http",
+      "url": "https://mcp.iplmanufacturer.com/mcp",
+      "description": "iShine B2B MCP remote Streamable HTTP server for B2B sourcing of home-use IPL hair-removal and LED light-therapy devices (Shenzhen iShine Technology Co., Ltd.). 10 keyless read-only tools (catalogue, MOQ, order terms, return policy, certifications, company profile, pricing-access guide, application status, custom-project guide); 2 keyless tools that forward buyer contact details to the vendor and need explicit buyer consent (submit_pricing_application, submit_agent_feedback); 2 tools that need a vendor-issued key (submit_custom_project_brief, submit_mockup_revision), and factory EXW quotes through get_factory_pricing. Published prices are suggested retail. Source: https://github.com/WHONOTDESIGNIT/ishine-b2b-mcp"
+    }
+  }
+}
