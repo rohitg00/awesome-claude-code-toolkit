@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "skipcalls": {
+      "type": "http",
+      "url": "https://be.skipcalls.com/mcp",
+      "description": "Official hosted SkipCalls MCP server (streamable HTTP, OAuth 2.1). Configure AI phone receptionists, read call transcripts and recordings, manage SMS threads, calendar bookings, transfers, and webhooks. Requires a SkipCalls account (Starter $29.99/mo with a 7-day trial, PRO $49.99/mo, Business $129/mo)."
+    }
+  }
+}
