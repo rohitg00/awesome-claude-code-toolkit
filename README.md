@@ -10,7 +10,7 @@
     <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-2563eb?style=flat-square" alt="Apache 2.0 license"></a>
     <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-15803d?style=flat-square" alt="Pull requests welcome"></a>
     <a href="https://github.com/rohitg00/awesome-claude-code-toolkit/commits/main/README.md"><img src="https://img.shields.io/badge/Updated-Dec%202026-2563eb?style=flat-square" alt="Updated December 2026"></a>
-    <a href="#project-structure"><img src="https://img.shields.io/badge/Files-786-8a63d2?style=flat-square" alt="786 tracked files"></a>
+    <a href="#project-structure"><img src="https://img.shields.io/badge/Files-788-8a63d2?style=flat-square" alt="788 tracked files"></a>
   </p>
   <p>
     <a href="#quick-install">Quick Install</a> ·
@@ -48,7 +48,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 - [Plugins](#plugins) (439 listed)
 - [Agents](#agents) (136 bundled)
-- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (319 listed)
+- [Skills](#skills) (47 bundled) and [Community Skills](#community-skills) (319 listed)
 - [Commands](#commands) (42)
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
@@ -760,7 +760,7 @@ Use `~/.claude/agents/` instead to make it available across your projects. [Suba
 
 ## Skills
 
-Browse the [skills directory](skills/) for all 46 bundled skills. Each folder contains a `SKILL.md` that you can read before installing it.
+Browse the [skills directory](skills/) for all 47 bundled skills. Each folder contains a `SKILL.md` that you can read before installing it.
 
 | Skill | Directory | What It Teaches |
 |-------|-----------|-----------------|
@@ -807,6 +807,7 @@ Browse the [skills directory](skills/) for all 46 bundled skills. Each folder co
 | url-to-markdown | `skills/url-to-markdown/` | Read public webpages as clean Markdown for LLM context through the ReplyNodes read-only endpoint. |
 | Dual-Width Verify | `skills/dual-width-verify/` | Deterministic 1440px desktop & 390px mobile DOM/visual audit (overflow, headings, images, multi-point occlusion, focus) |
 | SaaS Pricing to Signup | `skills/saas-pricing-to-signup/` | Single-source pricing tiers, monthly/annual toggle URL handoffs, validation, and mobile tap-target checks |
+| First Background Worker | `skills/first-background-worker/` | Move a slow report out of a request and test recovery after a lost reply |
 
 ### Installing Skills
 
@@ -1645,7 +1646,7 @@ bash "$HOME/.claude/plugins/claude-code-toolkit/setup/install.sh"
 ## Project Structure
 
 ```
-claude-code-toolkit/               786 tracked files
+claude-code-toolkit/               788 tracked files
   AGENTS.md                        Repository instructions
   plugins/                         123 plugin directories (220 command files)
   agents/                          136 agents across 10 categories
@@ -1659,7 +1660,7 @@ claude-code-toolkit/               786 tracked files
     business-product/              12 agents
     orchestration/                 8 agents
     research-analysis/             11 agents
-  skills/                          46 bundled skills, each with a SKILL.md
+  skills/                          47 bundled skills, each with a SKILL.md
   commands/                        42 commands across 8 categories
   hooks/
     hooks.json                     25 hook entries
