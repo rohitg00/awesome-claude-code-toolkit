@@ -515,6 +515,12 @@
       "description": "Database seeding script generation with realistic data"
     },
     {
+      "name": "skill-auto-installer",
+      "source": "./plugins/skill-auto-installer",
+      "description": "Natural language intent analysis → skill recommendation → source inspection → confirmed install. Claude detects what you want, finds matching skills from local marketplaces, inspects the resolved source, and asks for explicit confirmation before installing. Never installs silently or auto-executes installed skills.",
+      "version": "1.1.0"
+    },
+    {
       "name": "slack-notifier",
       "source": "./plugins/slack-notifier",
       "description": "Slack integration for deployment and build notifications"

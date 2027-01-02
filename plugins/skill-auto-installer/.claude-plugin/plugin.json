@@ -1,0 +1,19 @@
+{
+  "name": "skill-auto-installer",
+  "description": "Natural language intent analysis → skill recommendation → source inspection → confirmed install. Claude detects what you want, finds matching skills from local marketplaces, inspects the resolved source, and asks for explicit confirmation before installing. Never installs silently or auto-executes installed skills.",
+  "version": "1.1.0",
+  "author": {
+    "name": "QM152"
+  },
+  "homepage": "https://github.com/maimai-dot/skill-auto-installer",
+  "repository": "https://github.com/maimai-dot/skill-auto-installer",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "skill",
+    "auto-install",
+    "intent-analysis",
+    "meta-skill",
+    "marketplace"
+  ]
+}
