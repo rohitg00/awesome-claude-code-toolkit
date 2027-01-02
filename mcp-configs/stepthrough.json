@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "stepthrough": {
+      "type": "http",
+      "url": "https://ynteractive.com/mcp",
+      "description": "Stepthrough AI Tools Directory by Ynteractive: free remote MCP server, no account or API key. Search AI tools and launch directories, look up startup programs, GPU and LLM API prices, and submit an AI tool or MCP server for a free listing (a listing goes live only after the maker confirms by email). A submitted contact email may also be added to the Maker Notes weekly newsletter (unsubscribe anytime; opt-in only in the EU/EEA/UK/Switzerland)."
+    }
+  }
+}

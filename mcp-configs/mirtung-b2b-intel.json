@@ -6,7 +6,7 @@
       "env": {
         "APIFY_TOKEN": "${APIFY_TOKEN}"
       },
-      "description": "Mirtung Labs B2B Intelligence MCP (MIT): EU TED & UK public procurement tenders, US SEC EDGAR (10-K, 8-K, Form 4, 13F, startup Form D), OpenAlex/arXiv/PubMed academic RAG, and Yahoo Finance via 256MB pure-HTTP Apify Actors."
+      "description": "Mirtung Labs B2B Intelligence MCP (MIT): US SEC EDGAR (10-K, 8-K, Form 4, 13F, startup Form D), OpenAlex/arXiv/PubMed academic RAG, Eventbrite/Meetup events, Chrome Web Store developer leads, and Hacker News via 256MB pure-HTTP Apify Actors."
     }
   }
 }

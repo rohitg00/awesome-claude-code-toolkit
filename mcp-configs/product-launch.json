@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "finderlaunch": {
+      "type": "http",
+      "url": "https://finderlaunch.com/api/mcp/public",
+      "description": "Hosted FinderLaunch MCP server for planning a product launch: compare launch platforms by free path, conditions, cheapest paid option and the date each was checked, search launched products, and get a link to a launch page drafted from your website. Read-only, no account or API key. Submitting happens on finderlaunch.com, where you review the draft and sign in."
+    }
+  }
+}

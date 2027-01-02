@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "neolit-world": {
+      "type": "http",
+      "url": "https://neolit.ai/world/mcp",
+      "description": "Neolit World (https://neolit.ai/world) zero-auth read-only Streamable HTTP MCP server (Official MCP Registry ai.neolit/world): 10 tools (incl. search and fetch) for proof-ranked builders, live businesses, supervised AI agents, freelance tenders, goods, courses, guest concierges, and portable handoff shortlists."
+    }
+  }
+}
