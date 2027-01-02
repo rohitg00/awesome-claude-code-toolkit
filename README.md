@@ -807,6 +807,7 @@ Browse the [skills directory](skills/) for all 46 bundled skills. Each folder co
 | url-to-markdown | `skills/url-to-markdown/` | Read public webpages as clean Markdown for LLM context through the ReplyNodes read-only endpoint. |
 | Dual-Width Verify | `skills/dual-width-verify/` | Deterministic 1440px desktop & 390px mobile DOM/visual audit (overflow, headings, images, multi-point occlusion, focus) |
 | SaaS Pricing to Signup | `skills/saas-pricing-to-signup/` | Single-source pricing tiers, monthly/annual toggle URL handoffs, validation, and mobile tap-target checks |
+| [thsfund](https://github.com/Hithink-Tech-Org/ThsFund-Skill) | `git clone https://github.com/Hithink-Tech-Org/ThsFund-Skill ~/.claude/skills/thsfund` | Official Tonghuashun iFund skill for China OTC mutual fund portfolio queries, subscriptions, redemptions, and order cancellation with configurable per-order and risk-tier confirmation thresholds (defaulting to null and returning to explicit confirmation when exceeded) and order-status verification before resubmitting uncertain orders via bundled `aijijin-sdk` CLI. MIT. |
 
 ### Installing Skills
 
