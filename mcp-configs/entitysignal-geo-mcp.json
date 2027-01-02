@@ -4,10 +4,10 @@
       "command": "uvx",
       "args": [
         "--from",
-        "git+https://github.com/torkild-alstad/entitysignal-geo-mcp.git",
+        "git+https://github.com/torkild-alstad/entitysignal-geo-mcp.git@93cec0fcdf11d85e1b289ffdc630a24a41d0015b",
         "entitysignal-geo-mcp"
       ],
-      "description": "Zero-dependency pure-Python stdio MCP server for AI-search (GEO) readiness audits (/llms.txt soft-404 traps, RFC 9309 robots.txt rules for 6 AI crawlers, non-JS H1/CSR shell, and Schema.org JSON-LD validity with P0-P2 fix tickets), safe Cloudflare cf.client.bot WAF Skip rules, /llms.txt starter templates, and JSON-LD starters. Strict IPv4 SSRF guard (DNS pinning + redirect re-validation). MIT, no API key or signup required."
+      "description": "Zero-dependency pure-Python stdio MCP server for AI-search (GEO) readiness audits (/llms.txt soft-404 traps, RFC 9309 robots.txt rules for 6 AI crawlers, non-JS H1/CSR shell, and Schema.org JSON-LD validity with P0-P2 fix tickets), safe Cloudflare cf.client.bot WAF Skip rules, /llms.txt starter templates, and JSON-LD starters. Strict IPv4 SSRF guard (DNS pinning + redirect re-validation). Pinned to commit 93cec0fc. MIT, no API key or signup required."
     }
   }
 }
