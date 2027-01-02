@@ -46,7 +46,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Table of Contents
 
-- [Plugins](#plugins) (439 listed)
+- [Plugins](#plugins) (440 listed)
 - [Agents](#agents) (136 bundled)
 - [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (319 listed)
 - [Commands](#commands) (42)
@@ -68,7 +68,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Plugins
 
-The catalog lists 439 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
+The catalog lists 440 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
 
 ### Featured
 
@@ -396,6 +396,7 @@ GitHub projects are ordered by repository stars; bundled plugins and entries wit
 | [clawadflow](https://github.com/ClawAdFlow/clawadflow-marketplace) | Make ad images, short videos, voice-overs and ad copy from Claude Code: 6 skills plus the hosted ClawAdFlow MCP server (`https://clawadflow.com/mcp`, OAuth). Prices each paid step in credits before it runs and never publishes ads. MIT client plugin, requires a ClawAdFlow account. Install: `/plugin marketplace add ClawAdFlow/clawadflow-marketplace` |
 | [batti](https://github.com/harshece16/claude-batti) | Traffic lights for Claude Code terminals: hooks tint the terminal window of a session that waits on you, pulsing orange for a permission prompt or a question, pulsing red for an error, steady green for a finished turn. `batti scan` lists what is waiting with the lines to read, `batti segment` gives a status-line count, and `tile` grids terminal windows on macOS. One stdlib Python file, zero tokens, MIT. Tested on macOS Terminal.app. Install: `/plugin marketplace add harshece16/claude-batti` then `/plugin install batti@claude-batti` |
 | [webship-js](https://github.com/webship/webship-js-claude-plugin) | The expert in automated functional testing with Cucumber.js and Playwright, through webship-js. Four agents write, run, debug and gate BDD tests; skills carry the webship-js docs, the steps of 150 step packs and the indexes of two books; eight MCP tools run a suite, a tag or a feature and list each failure with its screenshot and failure page. Node 24, no dependencies, MIT |
+| [web-design-kit](https://github.com/Pranavraut033/web-design-kit) | Eighteen skills for building websites: brand, page copy, components, motion, accessibility, privacy, speed and launch. Describe an interaction, such as "a button that fills while you hold it", and it finds the name among 219, each with a [live demo](https://webdesignkit.pranavraut.dev/). Session hooks load a short page of design rules in web and app projects. MIT. Install: `/plugin marketplace add Pranavraut033/web-design-kit` then `/plugin install web-design-kit@web-design-kit` |
 | [a11y-audit](plugins/a11y-audit/) | Full accessibility audit with WCAG compliance checking |
 | [accessibility-checker](plugins/accessibility-checker/) | Scan for accessibility issues and fix ARIA attributes in web applications |
 | [adr-writer](plugins/adr-writer/) | Architecture Decision Records authoring and management |
