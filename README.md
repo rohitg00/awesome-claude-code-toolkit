@@ -46,7 +46,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Table of Contents
 
-- [Plugins](#plugins) (443 listed)
+- [Plugins](#plugins) (444 listed)
 - [Agents](#agents) (136 bundled)
 - [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (324 listed)
 - [Commands](#commands) (42)
@@ -68,7 +68,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Plugins
 
-The catalog lists 443 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
+The catalog lists 444 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
 
 ### Featured
 
@@ -399,6 +399,7 @@ GitHub projects are ordered by repository stars; bundled plugins and entries wit
 | [webship-js](https://github.com/webship/webship-js-claude-plugin) | The expert in automated functional testing with Cucumber.js and Playwright, through webship-js. Four agents write, run, debug and gate BDD tests; skills carry the webship-js docs, the steps of 150 step packs and the indexes of two books; eight MCP tools run a suite, a tag or a feature and list each failure with its screenshot and failure page. Node 24, no dependencies, MIT |
 | [Jig Core](https://github.com/HammaRidgeVentures/jig-core) | Works your GitHub issues one at a time: `/jig:next` takes the top `ready` issue, builds it, runs the checks, ships it and closes it. House rules load into every session: an agent decides what you could undo with one word and asks only at a written line (money, data, security, speaking for you), and every session ends done, waiting on you, or still working. A lock, labels, a queue meter and a guard on main. MIT. Install: `/plugin marketplace add HammaRidgeVentures/jig-core` then `/plugin install jig@jig-core` |
 | [agent-checks](https://github.com/capmasa/agent-checks) | Six small checks that run on your machine: Python tests a change made weaker (skill and Stop hook), disk and memory before another Git worktree, tokens loaded at startup, what a directory says about AI-written submissions before an agent posts there, store orders missing from a GA4 export, and gaps in a Japanese condo listing. Python 3.9+ (Node.js 18.3+ for the order check), MIT. Install: `/plugin marketplace add capmasa/agent-checks` then, for example, `/plugin install test-weakening-check@tsukaeru-checks` |
+| [web-design-kit](https://github.com/Pranavraut033/web-design-kit) | Eighteen skills for building websites: brand, page copy, components, motion, accessibility, privacy, speed and launch. Describe an interaction, such as "a button that fills while you hold it", and it finds the name among 219, each with a [live demo](https://webdesignkit.pranavraut.dev/). Session hooks load a short page of design rules in web and app projects. MIT. Install: `/plugin marketplace add Pranavraut033/web-design-kit` then `/plugin install web-design-kit@web-design-kit` |
 | [ungone](https://github.com/Fibilisim-Tekno/ungone) | Saves a copy before each Claude Code command or edit and restores deleted or changed files when asked, in the project and in Desktop, Documents, Downloads, Pictures, Videos and Music. Protection starts with your next session; see [what it cannot do](https://github.com/Fibilisim-Tekno/ungone#what-it-cannot-do). Windows, macOS and Linux. Node.js 20+, MIT. Install: `/plugin install ungone --marketplace Fibilisim-Tekno/ungone` |
 | [a11y-audit](plugins/a11y-audit/) | Full accessibility audit with WCAG compliance checking |
 | [accessibility-checker](plugins/accessibility-checker/) | Scan for accessibility issues and fix ARIA attributes in web applications |
