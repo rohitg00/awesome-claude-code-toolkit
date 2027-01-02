@@ -59,7 +59,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Companion Apps & GUIs](#companion-apps--guis) (231)
 - [Ecosystem](#ecosystem) (257)
 - [Setup](#setup)
-- [Resources](#resources) (33)
+- [Resources](#resources) (34)
 - [Related Awesome Lists](#related-awesome-lists) (15)
 - [Star History](#star-history)
 - [Contributing](#contributing)
@@ -2226,6 +2226,7 @@ Tutorials, guides, and deep-dives on Claude Code.
 | [MCP Stack](https://mcp-stack-directory.vercel.app) | Directory | Searchable directory of 63 MCP servers with GitHub stars, documented transports, authentication notes and setup commands |
 | [These Guys Know AI Coding Harnesses & Benchmarks](https://theseguysknow.io/best-ai-coding-harnesses/) | Reference | Self-funded Top 10 ranking and 18-tool tier list comparing Claude Code, Codex, DeepSeek Harness, Hermes, and other coding agents alongside a 53-model LLM benchmark and Code Mode guide, backed by open Hugging Face and Zenodo datasets ([GitHub](https://github.com/theseguysknow/tgk-ai-benchmarks)) |
 | [Vibe Coders Club](https://www.skool.com/vibe-coders-club-7300) | Community | Free Skool community for people who build apps with Claude Code, Cursor and Codex, with a free Building Apps with Claude Code course and feedback on projects. By Courtney |
+| [The Claude Code Memory System](https://whatismikeworkingon.com/guides/the-claude-code-memory-system) | Guide | Free guide to shared memory for Claude Code, built from plain text files and hooks. How it works: you name a project in a prompt, a hook points Claude at that project's notes and plan, and lessons from one session show up when the next one starts. By Mike Beletz, [more free guides](https://whatismikeworkingon.com/guides/) |
 
 ## Related Awesome Lists
 
