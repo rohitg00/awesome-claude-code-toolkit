@@ -2,15 +2,24 @@
   "mcpServers": {
     "ghidra": {
       "command": "npx",
-      "args": ["-y", "@anthropic/mcp-ghidra"]
+      "args": [
+        "-y",
+        "@anthropic/mcp-ghidra"
+      ]
     },
     "snyk": {
       "command": "npx",
-      "args": ["-y", "snyk-mcp-server"]
+      "args": [
+        "-y",
+        "snyk-mcp-server"
+      ]
     },
     "airgap": {
       "command": "npx",
-      "args": ["-y", "airgap-mcp"],
+      "args": [
+        "-y",
+        "airgap-mcp"
+      ],
       "env": {
         "GMI_AGENTBOX_API_KEY": "<your-gmi-agentbox-key>"
       }
@@ -19,6 +28,23 @@
       "type": "http",
       "url": "https://quorumproof.com/mcp",
       "description": "Hosted read-only MCP server for DNS and DMARC checks, C# and SQL Server rounding comparisons, and AWS RDS Extended Support cost estimates. No authentication required. Submitted domains go to QuorumProof. Docs at https://quorumproof.com/docs/"
+    },
+    "nerdkit-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "github:JangYS0/nerdkit-mcp#2ce841c751829701eb0f0902ba88eb1d170d4b4c"
+      ],
+      "description": "Zero-dependency MIT stdio MCP server (runs locally after initial GitHub package fetch) for scrubbing common Chrome HAR 1.2 secrets (headers, cookies, query/hash tokens, repeated-key form bodies, JSON/plain-text/base64 textual responses; non-text base64 payloads may remain unchanged and dropResponseBodies: true omits response bodies only — always inspect all output before sharing), analyzing PostgreSQL EXPLAIN JSON hotspots, and sizing local LLM GPU VRAM."
+    },
+    "auditdeck": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "git+https://github.com/danielneuron/auditdeck.git#c4d5d8d5b7a9e9e5e04138c5a40362d2eef6ddc9",
+        "mcp"
+      ],
+      "description": "Local-first, zero-dependency 5-pillar Git repository & masked-secret auditor MCP server (v1.2.0, pinned to commit c4d5d8d, MIT): audits secrets, lockfiles, CI/tests, Git bus-factor, and handover docs on the host, reporting traversal-cap and unreadable-file/dir coverage (note: individual files > 512 KiB are skipped by the secret scanner without marking coverage incomplete), with exclusive collision-safe Markdown and 2-page watermarked PDF exports (Jira/Linear-ready CSV exports and white-label 3-page handover PDFs with remediation roadmap & sign-off require a Pro/Agency license; Node.js >= 18; Official MCP Registry: io.github.danielneuron/auditdeck)."
     }
   }
 }

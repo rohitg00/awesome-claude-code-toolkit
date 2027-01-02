@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "giftback": {
+      "type": "http",
+      "url": "https://joingiftback.com/api/mcp",
+      "description": "Free public Streamable HTTP MCP server (14 tools, 6 prompts, zero auth) for building universal baby, wedding & doula registries, birthday wishlists, Secret Santa draws, virtual White Elephant games, and comparing US registry cash-fund fees."
+    }
+  }
+}

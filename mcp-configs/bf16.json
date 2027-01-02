@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "bf16": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "bf16-mcp-server@0.2.6"
+      ],
+      "env": {
+        "BF16_API_KEY": "${BF16_API_KEY:-}"
+      },
+      "description": "Official bf16.ai stdio MCP server (MIT, Official MCP Registry: io.github.BF16-AI/bf16-mcp-server) with 4 tools: keyless bf16_list_models, bf16_estimate_cost, and bf16_get_client_setup (read-only live 1M-context catalog, pricing, and client setup lookups from api.bf16.ai), plus bf16_complete for Zero Data Retention (ZDR) chat completions (requires BF16_API_KEY and account balance; paid API). Leave BF16_API_KEY unset for keyless tools, or export it before starting Claude Code. Docs: https://bf16.ai/docs | API keys: https://bf16.ai/docs/api-keys | Pricing: https://bf16.ai/pricing.json"
+    }
+  }
+}

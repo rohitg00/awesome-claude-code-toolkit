@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "biomee-b2b-data": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "github:biome-venture/apify-b2b-workflows"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${APIFY_TOKEN}"
+      },
+      "description": "Zero-dependency pure-HTTP MCP server for B2B domain lead enrichment (emails, live DNS MX/SPF/DMARC, 40+ tech stack signatures, hiring/pricing signals) and multi-ATS job extraction (Greenhouse, Lever, Ashby, SmartRecruiters) via Apify ($5/mo free credits; dead domains cost $0)."
+    }
+  }
+}

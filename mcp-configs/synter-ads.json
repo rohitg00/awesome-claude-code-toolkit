@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "synter-ads": {
+      "type": "http",
+      "url": "https://mcp.synterai.com",
+      "description": "Official hosted Synter Ads MCP server covering 30+ paid media, analytics, and commerce platforms (Google Ads, Meta, LinkedIn, Reddit, TikTok, Amazon Ads, X, Microsoft Ads, Shopify, GA4). Browser OAuth 2.1 with zero-account free local tools via npx @synterai/mcp-server or uvx synter-ads-mcp, read-only cross-platform audits, and unlimited $0.00 routine ad writes on paid plans (draft-first paused by default). Docs: https://synterai.com/mcp"
+    }
+  }
+}
