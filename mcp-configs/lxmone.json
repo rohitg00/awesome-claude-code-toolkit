@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "lxmone": {
+      "type": "http",
+      "url": "https://lxmone.xyz/mcp",
+      "headers": {
+        "Authorization": "Bearer ${LXMONE_API_KEY}"
+      },
+      "description": "lxmone-mcp-server (v0.3.1, MIT; also available over local stdio via npx -y lxmone-mcp-server): zero-auth real-time USD pricing and live catalog discovery (list_multimodal_models, get_model_pricing, recommend_video_workflow), plus Bearer-authenticated pay-as-you-go multimodal AI video (seedance-2.6-flash, wan3.0-video, kling-4.5-preview, pixverse-v7), image (seedream-5.5, nano-banana-3, gpt-image-2.6), and speech (seed-tts-3.0) generation via lxmone.xyz. Repo: https://github.com/wyun100/lxmone-mcp-server"
+    }
+  }
+}

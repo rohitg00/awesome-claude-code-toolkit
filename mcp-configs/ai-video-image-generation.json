@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "genmagic": {
+      "type": "http",
+      "url": "https://genmagic.co/api/mcp/connect",
+      "description": "Hosted GenMagic MCP server for pay-as-you-go AI video (Veo 3.1, Seedance 2.6, Kling 4.5, Muse Video 2, Wan 3.0, Grok Imagine), images (Nano Banana 3, FLUX 3.1, GPT Image 2.6, Recraft SVG/cutouts), voiceovers, and Lyria 4 music across 460+ models on one prepaid balance ($0.50 verified starter credit, $0 failed renders, no subscription). Browser sign-in (OAuth 2.1) or Bearer API key. Docs: https://genmagic.co/claude-code"
+    }
+  }
+}

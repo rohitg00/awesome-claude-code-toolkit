@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "scanify": {
+      "type": "http",
+      "url": "https://mcp.scanify.to/mcp",
+      "description": "Checks a link or download before the agent opens it, a script or README before it runs or follows it, and a page before it signs in or pays. Answers ALLOW, REVIEW or BLOCK with reasons. No sign-in for the free daily checks."
+    }
+  }
+}

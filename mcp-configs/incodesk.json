@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "incodesk": {
+      "type": "http",
+      "url": "https://incodesk.com/api/mcp",
+      "description": "Free zero-auth remote Streamable HTTP MCP server (9 tools) by ChinaBrandPath for 18-digit China supplier USCC verification, WCO 6-digit HS tariff lookup, DDP/CIF/FOB landed-cost calculations, ISO 2859-1 AQL sampling plans, LCL forwarder quote audits, and customs document cross-checks. Docs: https://incodesk.com/"
+    }
+  }
+}

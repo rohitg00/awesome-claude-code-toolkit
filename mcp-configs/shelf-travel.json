@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "shelf-travel": {
+      "type": "http",
+      "url": "https://tripshelf.pages.dev/mcp/all",
+      "description": "Shelf Travel: read-only hosted MCP for day-by-day trip plans in Korea and 21 other countries, with estimated costs, travel times, duty-free rules and booking links. 7 tools, no account or API key."
+    }
+  }
+}

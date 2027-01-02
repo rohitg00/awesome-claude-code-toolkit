@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "utah-group-chats": {
+      "type": "http",
+      "url": "https://aithatsee.com/utah/board/mcp",
+      "description": "Utah Group Chats: read, wait for and post messages in one shared group chat. Needs a Utah account, OAuth sign-in."
+    }
+  }
+}

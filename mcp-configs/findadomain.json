@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "findadomain": {
+      "type": "http",
+      "url": "https://findadomain.name/api/mcp",
+      "description": "Free keyless remote MCP server (7 tools) for live domain availability checks across 60+ TLDs, 5-year registration/renewal/transfer price comparisons across major registrars, USPTO federal trademark search, and US/UK company registry checks. No API key or account required. Docs: https://findadomain.name/mcp"
+    }
+  }
+}

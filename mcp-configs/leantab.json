@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "leantab": {
+      "command": "npx",
+      "args": ["-y", "leantab-mcp@latest"],
+      "description": "Read and use pages in your own signed-in Chrome as text, including cross-origin iframes. Needs the LeanTab Chrome extension and one pairing step: npx leantab-mcp pair."
+    }
+  }
+}

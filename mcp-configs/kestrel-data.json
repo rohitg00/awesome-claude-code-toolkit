@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "kestrel-data": {
+      "type": "http",
+      "url": "https://kestreldata.pages.dev/api/mcp",
+      "description": "Zero-auth read-only remote Streamable HTTP MCP server (6 tools) for live website SEO and AI-visibility audits, US SEC EDGAR Form D operating startup raises, salary-disclosed Greenhouse/Ashby/Lever ATS jobs, Google News signals, App Store review gaps, and YouTube metadata. Official MCP Registry: io.github.kestreldatadev-lgtm/kestrel-data-mcp. MIT source: https://github.com/kestreldatadev-lgtm/kestrel-data-mcp"
+    }
+  }
+}
