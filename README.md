@@ -48,7 +48,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 - [Plugins](#plugins) (442 listed)
 - [Agents](#agents) (136 bundled)
-- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (323 listed)
+- [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (324 listed)
 - [Commands](#commands) (42)
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
@@ -1156,6 +1156,7 @@ GitHub projects are ordered by repository stars; entries without a GitHub reposi
 | [game-product-design](https://github.com/AIKitLLC/game-product-design-skills) | `npx skills add AIKitLLC/game-product-design-skills` | Game and product design guidance for coding agents: tactics, player psychology, economy balancing, UI polish, one-page design maps and 3D prompting, with a searchable knowledge base. MIT |
 | [session2md](https://github.com/GitGuru-sudo/session2md/tree/main/skills/session2md) | `npx skills add GitGuru-sudo/session2md --skill session2md` | Export, list, and search local Claude Code, Codex CLI, and Cursor sessions as readable, redacted Markdown. Zero runtime dependencies, no network calls. By [GitGuru-sudo](https://github.com/GitGuru-sudo). MIT. [Website](https://www.session2md.xyz) |
 | [batchgate](https://github.com/samupitto/batchgate) | `npx skills add samupitto/batchgate` | Batch independent gated tasks into one cheap-model call, gate each with a deterministic check, escalate only failures pooled with a short handoff. Measured token reduction 49 to 63 percent across Claude Code, agy and Codex, limits in the repo benchmark. By samupitto. MIT |
+| [marketing-prism](https://github.com/ringofai/marketing-prism) | `npx skills add ringofai/marketing-prism` | Token-light (~1.1K input) marketing stress test with 4 hard gates, 100 silent commercial checks, GATED compliance rule, ABORT rule, and zero-token local Python calculators for DTC/SaaS contribution margin and A/B test sizing. Runs locally with Claude Code, Cursor, Codex, Gemini CLI, and Antigravity. MIT |
 | [ClawSec](https://clawsec.cc) | Visit [clawsec.cc](https://clawsec.cc) | Security audit platform for AI agent skills — automated 5-tier assessments, vulnerability detection, and configuration auditing for 33,000+ skills |
 | [ClawSearch](https://clawsearch.cc) | `npm install -g clawsearch` | Security-first skill discovery engine with Trust Score ratings, knowledge graph, and pre-install guard (`clawsearch-guard`) to vet skills before installation |
 | [Claudify](https://claudify.tech) | `npx create-claudify` | Complete operating system for Claude Code with 1,727 skills across 31 categories, 9 specialist agents with persistent memory, 21 slash commands, and automated quality checks |
