@@ -1264,7 +1264,7 @@ Then invoke in Claude Code:
 
 ## Hooks
 
-Twenty bundled hook scripts cover the eight events configured in [`hooks/hooks.json`](hooks/hooks.json). The table also lists ten community scripts.
+Twenty bundled hook scripts cover the eight events configured in [`hooks/hooks.json`](hooks/hooks.json). The table also lists eleven community scripts.
 
 ### Hook Scripts
 
@@ -1300,7 +1300,7 @@ Twenty bundled hook scripts cover the eight events configured in [`hooks/hooks.j
 | `prompt-check.js` | UserPromptSubmit | Detect vague prompts, suggest clarification |
 | [`aftermath`](https://github.com/ostapondo/agent-aftermath) | SessionStart, PostToolUse and PostToolUseFailure (Bash, Edit, Write), Stop | Compare the computer before and after a session, and ask Claude once to clean up or explain the dotfile changes, packages, processes and git worktrees it left behind. Never deletes anything by itself. Python, Linux and macOS. By [ostapondo](https://github.com/ostapondo), MIT |
 | [`agent-ship-guard`](https://github.com/Richard-Ewing/agent-ship-guard) | Stop, Git pre-commit | Zero-dependency Node.js 20+ Stop Hook and pre-commit scanner catching hardcoded secrets (Stripe, Anthropic, OpenAI, Google, GitHub, AWS, Cloudflare, Supabase service-role JWTs, PEM keys), silent `catch {}` mock fallbacks, and AI-slop copy. Supports `--json`, `--sarif` (SARIF 2.1.0), and `.shipguardignore`, and fails closed on missing target paths. Runs locally with zero LLM calls. Install: `npx agent-ship-guard --init-hooks`. By [Richard Ewing](https://github.com/Richard-Ewing), MIT |
-| [`mojiguard`](https://github.com/zhaizhoux/mojiguard) | PreToolUse (Edit, Write, MultiEdit, AskUserQuestion, TodoWrite) | Zero-dependency Go binary (< 5ms) that inspects raw stdin JSON before `json.Unmarshal` to block `\uXXXX` Hangul/CJK escape leaks (e.g. `claude-code#83033`), single-nibble codepoint drift, CP1252/UTF-8 mojibake, and Trojan Source BiDi overrides (`brew install zhaizhoux/tap/mojiguard`) |
+| [`mojiguard`](https://github.com/zhaizhoux/mojiguard) | PreToolUse (Edit, Write, MultiEdit, AskUserQuestion, TodoWrite) | Zero-dependency Go binary (< 5ms) that inspects raw stdin JSON before `json.Unmarshal` to block `\uXXXX` Hangul/CJK escape leaks (e.g. `claude-code#83033`), CP1252/UTF-8 mojibake, replacement characters, and Trojan Source BiDi overrides (MG001–MG006); also ships a separate diff check (`mojiguard diff --staged --fail-on medium`) for single-nibble codepoint drift (MG007). MIT (`brew install zhaizhoux/tap/mojiguard`) |
 
 ### Related SDKs
 
