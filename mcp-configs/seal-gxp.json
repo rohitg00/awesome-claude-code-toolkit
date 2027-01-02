@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "seal-gxp": {
+      "type": "http",
+      "url": "https://seal.run/api/mcp",
+      "description": "Seal GxP free zero-auth remote Streamable HTTP MCP server (v1.17.0, 40 tools, 11 resources, Official MCP Registry io.github.opvia/seal-gxp) for 471 FDA CRLs, 9,485 510(k)s, 50 CDMO FDA dossiers, FY26 QMSR Form 483s, 89 EU/UK GMP NCRs, Orange/Purple Book, bioprocess calculators, and GxP stack recommendations. MIT. Docs: https://seal.run/developers/mcp"
+    }
+  }
+}
