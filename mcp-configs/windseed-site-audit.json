@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "windseed-site-audit": {
+      "type": "http",
+      "url": "https://mcp.windtask.com/mcp",
+      "description": "Free zero-auth remote Streamable HTTP MCP server (4 read-only tools): live MX/SPF/DMARC/MTA-STS email deliverability checks via Cloudflare DoH, technical SEO audits, Shopify CRO storefront readiness checks, and 40 curated commercial SaaS pricing benchmarks. Docs: https://mcp.windtask.com"
+    }
+  }
+}
