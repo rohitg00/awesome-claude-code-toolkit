@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "chronovm": {
+      "type": "http",
+      "url": "https://chronovm.com/mcp",
+      "description": "ChronoVM hosted Streamable HTTP MCP server (io.github.apenugon/chronovm@0.4.21, 17 tools, 7 prompts, 39 resources) for Linux 6.12 KVM microVM sandboxes built for parallel AI agent swarms: ~12 ms public TTI, ~11 ms live Merkle CoW forks, live 1-32 vCPU burst, 50 ms 3-way merge, and $0/hr idle sleep. Four zero-auth discovery/cost tools + mint_agent_trial_key ($0.25 24h trial) work without signup; $5 free starter credit via GitHub OAuth (no card). Docs: https://chronovm.com/docs/mcp"
+    }
+  }
+}
