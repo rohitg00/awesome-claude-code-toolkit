@@ -57,7 +57,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
 - [Companion Apps & GUIs](#companion-apps--guis) (230)
-- [Ecosystem](#ecosystem) (253)
+- [Ecosystem](#ecosystem) (254)
 - [Setup](#setup)
 - [Resources](#resources) (33)
 - [Related Awesome Lists](#related-awesome-lists) (15)
@@ -1940,6 +1940,7 @@ Notable projects, directories, and resources across the Claude Code ecosystem. G
 | [claude-code-system-prompts](https://github.com/Piebald-AI/claude-code-system-prompts) | 13,361 | Extracted system prompts from Claude Code, updated for each release |
 | [claude-context](https://github.com/zilliztech/claude-context) | 12,790 | Semantic code search MCP by Zilliz -- hybrid BM25 + vector search, ~40% token reduction |
 | [ccpm](https://github.com/automazeio/ccpm) | 8,518 | Project management with GitHub Issues + Git worktrees for parallel agent execution |
+| [Manifest](https://github.com/mnfst/manifest) | 7,751 (observed Jan 2, 2027) | Self-hosted LLM gateway with an Anthropic-compatible `/v1/messages` endpoint: run Claude Code on your own API keys, subscriptions or local models, with fallbacks, request logs and spending limits per key. By [mnfst](https://github.com/mnfst). MIT |
 | [n8n-skills](https://github.com/czlonkowski/n8n-skills) | 6,823 | Skills for building production-ready n8n workflows |
 | [peon-ping](https://github.com/PeonPing/peon-ping) | 5,139 | Warcraft III Peon voice notifications for Claude Code and other agents |
 | [claude-hooks-mastery](https://github.com/disler/claude-code-hooks-mastery) | 4,015 | Complete mastery guide for Claude Code hooks with production-ready scripts |
