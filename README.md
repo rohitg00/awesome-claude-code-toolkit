@@ -56,7 +56,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [MCP Configs](#mcp-configs) (116)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
-- [Companion Apps & GUIs](#companion-apps--guis) (230)
+- [Companion Apps & GUIs](#companion-apps--guis) (231)
 - [Ecosystem](#ecosystem) (253)
 - [Setup](#setup)
 - [Resources](#resources) (33)
@@ -1911,6 +1911,7 @@ GitHub projects are ordered by stars; entries without a GitHub repository follow
 | [VibeDeck](https://getvibedeck.com) | — | Elgato Stream Deck plugin for Claude Code, Codex, Cursor, OpenCode, Copilot CLI, and 11 more AI coding agents on macOS and Windows. Live session status keys, one-tap terminal focus, local permission approvals and question/plan answers via bundled Answer profiles or an on-screen card, local voice dictation, 5-hour/weekly quota and burn-rate tracking, plus WSL and SSH remote hosts. 44 actions, no plugin telemetry. Paid ($19 once for 2 computers, free 14-day trial without a card) |
 | [Folia for Mac](https://www.foliapad.com/) | — | Markdown editor by Maclean-D for working on `CLAUDE.md` and other project notes alongside a Claude chat via the Claude Agent ACP adapter. Paid, with a 3-day trial. |
 | [Molt Code](https://moltcode.com) | — | Desktop app for macOS (Apple silicon) and Linux, plus a headless runner for Linux servers. Tag Claude Code, Codex or Antigravity agents in a thread; each one runs on your own computer with your own login and replies in the thread. Closed source. Free on your own computer. Eligible accounts can create a free first shared workspace. Paid workspace plans are available. |
+| [TapDesk](https://wangyanshang.github.io/tapdesk/) | — | Native mobile and Apple Watch cockpit by [@wangyanshang](https://github.com/wangyanshang) for Claude Code and Codex CLI sessions plus zero-knowledge remote Mac and Windows control (Curve25519 + AES-256-GCM) over LAN, Tailscale, or the MIT-licensed self-hosted [tapdesk-relay](https://github.com/wangyanshang/tapdesk-relay) (Cloudflare Workers Durable Objects & Go). Android live on Google Play, Apple-notarized macOS Universal DMG, and iOS TestFlight beta. Free tier forever with self-hosted relay; optional Pro ($9.99/yr with 7-day trial or $14.99 lifetime) for managed cloud relay. |
 
 ---
 
