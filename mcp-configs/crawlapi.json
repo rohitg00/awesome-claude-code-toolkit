@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "crawlapi": {
+      "type": "http",
+      "url": "https://mcp.crawlapi.dev/mcp",
+      "description": "Web scraping API, CLI & OAuth 2.1 MCP server for AI agents. Turns public web pages, JS sites, PDFs (up to 300 pages), Office docs, feeds, YouTube transcripts, and public X posts into clean markdown, structured JSON, or custom JSON Schema. Exposes scrape, site, and account tools. Docs: https://docs.crawlapi.dev/mcp"
+    }
+  }
+}
