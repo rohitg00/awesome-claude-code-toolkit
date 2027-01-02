@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "gamemcp": {
+      "type": "http",
+      "url": "https://gamemcp.dev/mcp",
+      "headers": {
+        "Authorization": "Bearer ${GAMEMCP_API_KEY}"
+      },
+      "description": "Hosted game asset server: 2D sprites, 3D models, motion, audio and video, plus custom multi-step jobs (15 tools). initialize and tools/list work without a key; tool calls need an API key from https://gamemcp.dev/account/apikeys and prepaid credits. Separate endpoints cover browser QA (https://gamemcp.dev/craft/mcp) and playable web build hosting (https://gamemcp.dev/play/mcp)."
+    }
+  }
+}
