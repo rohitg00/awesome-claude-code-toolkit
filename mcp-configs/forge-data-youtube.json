@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "forge-data-youtube": {
+      "type": "http",
+      "url": "https://mcp.apify.com/?tools=forge-data/youtube-transcript-scraper,forge-data/youtube-comments-scraper,forge-data/youtube-video-scraper",
+      "headers": {
+        "Authorization": "Bearer ${APIFY_TOKEN}"
+      },
+      "description": "Forge Data YouTube tools via Apify MCP: public YouTube comments and replies, transcripts, and video and channel data. Set APIFY_TOKEN to your Apify API token before starting Claude Code. Paid per result; see https://apify.com/forge-data. Independent of YouTube and Google."
+    }
+  }
+}
