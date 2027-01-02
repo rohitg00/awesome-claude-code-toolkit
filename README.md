@@ -56,7 +56,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [MCP Configs](#mcp-configs) (116)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
-- [Companion Apps & GUIs](#companion-apps--guis) (230)
+- [Companion Apps & GUIs](#companion-apps--guis) (231)
 - [Ecosystem](#ecosystem) (253)
 - [Setup](#setup)
 - [Resources](#resources) (33)
@@ -1846,6 +1846,7 @@ GitHub projects are ordered by stars; entries without a GitHub repository follow
 | [MCP-Guard](https://github.com/saintose1/mcp-guard) | 0 | Local zero-trust MCP firewall, `stdio`/HTTP proxy, embedded `127.0.0.1` security console, and pure-Go Windows system tray by `saintose1` for Claude Code (`~/.claude.json`, `.mcp.json`), Codex, Antigravity, OpenCode, and Cursor. Enforces SHA-256 tool pinning (Rug Pull diffs), tool-poisoning & Unicode smuggling checks, bidirectional DLP secret redaction, filesystem/shell/SQL/SSRF guards, and fail-closed HITL approvals. Pure Go (`CGO_ENABLED=0`), no telemetry, MIT |
 | [Velo](https://github.com/Cogit-prog/velo) | 1 | Native macOS app for giving Claude Code everyday Mac tasks by voice or typing. It looks at the screen, clicks and types, asks before it sends, pays or deletes, and runs up to three background workers. Uses your signed-in Claude Code; screenshots go to Claude. macOS 14+, build from source, MIT, experimental |
 | [Session Control](https://github.com/Tempuskg/session-control) | 1 | VS Code and Cursor extension that saves Claude Code, Cursor, Codex, and Copilot chats as JSON in your repo, linked to branch and commit. Browse saved sessions in the sidebar, resume one in a new chat, or list and resume them from Claude Code through the bundled stdio MCP server. By [Tempuskg](https://github.com/Tempuskg). MIT |
+| [Werkbote](https://github.com/Zivi-KDE/werkbote) | 1 | Python CLI that lets Claude on the web or phone hand tasks to Claude Code on your own Linux PC through a private GitHub repo. Per-project approval, sandboxed runs, results on a separate branch, no server or open port. Beta, MIT |
 | [ClawDesk](https://github.com/acr-yazilim/ClawDesk) | 0 | Self-hosted client portal and local desktop runner for Claude Code and Codex (macOS, Linux) -- keeps source code local, isolates untrusted client requests behind owner approval and `admin_note`, enforces `claude-guard.py` sandboxing, and sends Telegram decision prompts. AGPLv3 (free for <10 teams) |
 | [Floqix](https://github.com/floqix/floqix) | 0 | Cross-platform desktop app that runs many Claude Code sessions side by side on the claude CLI you already have. Live tool calls and subagent map, permission prompts with the diff, forks into Git worktrees, rollback to before a turn, sessions in containers or on SSH hosts. Apache-2.0, no telemetry, in early development |
 | [Clawd on KDE](https://github.com/Zivi-KDE/clawd-on-kde) | 0 | Native PyQt6 desktop companion for KDE Plasma (Wayland) that reacts to Claude Code hooks with 66 animations — no Electron, local-only, MIT |
