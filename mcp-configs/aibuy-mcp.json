@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "aibuy": {
+      "type": "http",
+      "url": "https://mcp.aibuy.top/v1",
+      "description": "AIBuy MCP (top.aibuy/aibuy-mcp@1.3.0): hosted Streamable HTTP MCP server with OAuth 2.1 + PKCE (RFC 7591 dynamic client registration) exposing 102 tools for live denoised AI subscription/account prices, API relay rates, anti-scam blacklist lookup, and community supply/demand search."
+    }
+  }
+}
