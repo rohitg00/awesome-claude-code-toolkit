@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "devwebui": {
+      "command": "/absolute/path/to/devwebui",
+      "args": ["mcp"],
+      "description": "Local-first GUI dashboard and 45-tool stdio MCP server for local dev servers (start, stop, restart, live logs, de-duplicated error log, port-conflict rescue, and opt-in browser tab inspection). Source-available (PolyForm Noncommercial 1.0.0; releases <= 1.2.0 were MIT). Website: https://devwebui.lunarwerx.com/ | Repo: https://github.com/LunarWerxs/DevWebUI"
+    }
+  }
+}
