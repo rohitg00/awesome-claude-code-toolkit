@@ -6,7 +6,7 @@
         "-y",
         "apple-docs-2.0-mcp@3.3.4"
       ],
-      "description": "Your agent reads Apple's docs before writing Swift, then checks its code for outdated APIs. Local stdio server (Node.js 22.22, 24.15 or 26). No API key or account. Anonymous usage events go to Google Analytics unless DO_NOT_TRACK=1."
+      "description": "Your agent reads Apple's docs before writing Swift, then checks its code for outdated APIs. Local stdio server (Node.js 22.22.2, 24.15 or 26). No API key or account. Anonymous usage events go to Google Analytics unless DO_NOT_TRACK=1."
     }
   }
 }
