@@ -53,7 +53,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
 - [Templates](#templates) (7)
-- [MCP Configs](#mcp-configs) (116)
+- [MCP Configs](#mcp-configs) (117)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
 - [Companion Apps & GUIs](#companion-apps--guis) (230)
@@ -1597,6 +1597,7 @@ Enable only the servers you need: merge their `mcpServers` entries into your pro
 | Market Intelligence | [`marketscope.json`](mcp-configs/marketscope.json) | [MarketScope](https://marketscope.windseed.app) ([repo](https://github.com/WooodHead/marketscope-mcp)): hosted Streamable HTTP MCP (`https://marketscope.windseed.app/mcp`, 6 tools) for 259k+ digital products, 31.6k+ SaaS pricing pages, 5.3M iOS apps, 2.57M Android apps, and 310k+ Chrome extensions. No key needed for the free tier (10 calls/day, max 5 rows/call); paid plans raise quotas. |
 | AI Video, Image & Voice Generation | [`ai-video-image-generation.json`](mcp-configs/ai-video-image-generation.json) | [GenMagic](https://genmagic.co/claude-code) hosted Remote MCP (`https://genmagic.co/api/mcp/connect`, OAuth 2.1 or API key) for 460+ video, image, SVG, voice, and music models on one pay-as-you-go balance ($0 failed renders) |
 | App Ideas & App Store Research | [`app-ideas.json`](mcp-configs/app-ideas.json) | [AppOpportunity](https://appopportunity.com/connect): free, read-only remote Streamable HTTP MCP (`https://appopportunity.com/mcp`, no account or API key) that checks an app idea against the App Store in eight countries, lists abandoned and badly rated apps, and reads build plans for iPhone apps |
+| Static HTML SEO & GEO Audit | [`agentseo-guard.json`](mcp-configs/agentseo-guard.json) | [AgentSEO Guard](https://agentseo.locafact.com): free public-sandbox Streamable HTTP MCP (`https://agentseo.locafact.com/mcp`, no API key) that audits static HTML for 6 SEO/GEO signals and emits reviewable Git patches with SHA-256 inverse revert diffs |
 
 For a post-deploy check with SafeCLI, substitute your public hostname and actual deployment time in this prompt.
 

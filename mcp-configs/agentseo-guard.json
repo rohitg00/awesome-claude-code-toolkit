@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "agentseo-guard": {
+      "type": "http",
+      "url": "https://agentseo.locafact.com/mcp",
+      "description": "AgentSEO Guard remote Streamable HTTP MCP server (4 tools: audit_page_seo, propose_seo_diff, approve_and_export_patch, revert_seo_patch) to audit raw static HTML for 6 technical SEO/GEO metadata signals and emit reviewable Git patches with SHA-256 inverse revert diffs. Public sandbox works without an API key. Docs: https://agentseo.locafact.com"
+    }
+  }
+}
