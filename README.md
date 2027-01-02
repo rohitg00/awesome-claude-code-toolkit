@@ -46,7 +46,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Table of Contents
 
-- [Plugins](#plugins) (444 listed)
+- [Plugins](#plugins) (445 listed)
 - [Agents](#agents) (136 bundled)
 - [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (324 listed)
 - [Commands](#commands) (42)
@@ -68,7 +68,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Plugins
 
-The catalog lists 444 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
+The catalog lists 445 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
 
 ### Featured
 
@@ -222,6 +222,7 @@ GitHub projects are ordered by repository stars; bundled plugins and entries wit
 | [mindpowers](https://github.com/rohitgehe05/mindpowers) | Problem-first knowledge-work plugin: validates problem claims against evidence, shapes rough ideas into locked specs, drafts and reviews documents, and remembers preferences. Five skills, nine document templates, and support for Claude Code, Cowork, Codex, ChatGPT desktop, and Cursor. Install: `/plugin marketplace add rohitgehe05/mindpowers` then `/plugin install mindpowers@mindpowers`. MIT |
 | [ashlr-plugin](https://github.com/ashlrai/ashlr-plugin) | Open-source Claude Code plugin replacing the built-in Read/Grep/Edit/Bash tools with token-efficient versions backed by `@ashlr/core-efficiency`. Independently benchmarked at 57% token reduction on real codebases. 70+ tools across glob, grep, structural diff/edit, and an opt-in genome (LSP-style codebase index). Install: `curl -fsSL plugin.ashlr.ai/install.sh \| bash` |
 | [black-hole-theme](https://github.com/MrBruceKing/claude-black-hole-theme) | Live GPU-shader black hole behind the Claude desktop app's Code tab. Glows amber when Claude needs approval, turns red as context fills, keeps subagents in orbit, and chimes when a turn is done. Status line, no network calls, MIT, [browser demo](https://mrbruceking.github.io/claude-black-hole-theme/web/) |
+| [poise](https://github.com/gcuder/poise) | Generates a harness fitted to your repository: `AGENTS.md`, import-boundary checks for Python, TypeScript, JavaScript, Go and Rust that tell Claude how to fix each finding, and a hook that asks for a written plan before a third source file is edited. Rules live in one `poise.json`. The plugin also installs a `poise` command that opens a local dashboard of plans, docs and findings. Also works with Codex, OpenCode and Pi. Needs Python 3.10+. Apache-2.0. Install: `/plugin marketplace add gcuder/poise`, then `/plugin install poise@poise` |
 | [claude-agentic-coding-playbook](https://github.com/john-wilmes/claude-agentic-coding-playbook) | Evidence-based practices for LLM-assisted development -- hooks, skills, scripts, and a best-practices guide with 58 citations. Includes 19+ guard/lifecycle hooks, investigation workflow, fleet indexing, and claude-loop for autonomous task queues. |
 | [claude-scaffold](https://github.com/pyramidheadshark/claude-scaffold) | npx CLI that deploys CLAUDE.md, hooks, and 18 domain skills to any repository in one command. Skills auto-activate via hooks based on project context. Cross-repo sync via `update --all`. Install: `npx claude-scaffold init` |
 | [faf-skills](https://github.com/Wolfe-Jam/faf-skills) | 31 Claude Code skills for persistent project context (.faf, `application/vnd.faf+yaml`). Scoring, sync, testing, publishing, MCP server creation, architecture docs. Anthropic MCP #2759. |
