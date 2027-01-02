@@ -2,5 +2,5 @@
   "name": "update-branch",
   "version": "1.0.0",
   "description": "Rebase and update feature branches with conflict resolution",
-  "commands": ["commands/rebase.md"]
+  "commands": ["./commands/rebase.md"]
 }

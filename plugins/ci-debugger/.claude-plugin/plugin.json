@@ -2,5 +2,5 @@
   "name": "ci-debugger",
   "version": "1.0.0",
   "description": "Debug CI/CD pipeline failures and fix configurations",
-  "commands": ["commands/analyze-ci-failure.md", "commands/fix-pipeline.md"]
+  "commands": ["./commands/analyze-ci-failure.md", "./commands/fix-pipeline.md"]
 }
