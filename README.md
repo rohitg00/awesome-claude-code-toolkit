@@ -764,6 +764,7 @@ Browse the [skills directory](skills/) for all 46 bundled skills. Each folder co
 
 | Skill | Directory | What It Teaches |
 |-------|-----------|-----------------|
+| [wigtryai-affiliate](skills/wigtryai-affiliate/SKILL.md) | `skills/wigtryai-affiliate/` | Join WigTryAI's affiliate program with a no-key link or Remote MCP (OAuth 2.1 + PKCE), with honest AI try-on boundaries and required commission disclosures. |
 | agent-lsp | [`blackwell-systems/agent-lsp`](https://github.com/blackwell-systems/agent-lsp) | 24 LSP-backed code intelligence skills (refactor, rename, impact, verify, test-correlation, cross-repo, simulate) across 30 languages. Provides semantic understanding of code structure, references, type hierarchies, and call graphs. |
 | TDD Mastery | `skills/tdd-mastery/` | Red-green-refactor, test-first design, coverage targets |
 | API Design Patterns | `skills/api-design-patterns/` | RESTful conventions, versioning, pagination, error responses |
