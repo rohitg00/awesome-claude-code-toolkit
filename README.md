@@ -46,7 +46,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Table of Contents
 
-- [Plugins](#plugins) (441 listed)
+- [Plugins](#plugins) (442 listed)
 - [Agents](#agents) (136 bundled)
 - [Skills](#skills) (46 bundled) and [Community Skills](#community-skills) (319 listed)
 - [Commands](#commands) (42)
@@ -68,7 +68,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 
 ## Plugins
 
-The catalog lists 441 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
+The catalog lists 442 bundled and community plugins. The Claude Code marketplace registers 122 installable plugins; community listings can have their own installation instructions.
 
 ### Featured
 
@@ -398,6 +398,7 @@ GitHub projects are ordered by repository stars; bundled plugins and entries wit
 | [batti](https://github.com/harshece16/claude-batti) | Traffic lights for Claude Code terminals: hooks tint the terminal window of a session that waits on you, pulsing orange for a permission prompt or a question, pulsing red for an error, steady green for a finished turn. `batti scan` lists what is waiting with the lines to read, `batti segment` gives a status-line count, and `tile` grids terminal windows on macOS. One stdlib Python file, zero tokens, MIT. Tested on macOS Terminal.app. Install: `/plugin marketplace add harshece16/claude-batti` then `/plugin install batti@claude-batti` |
 | [webship-js](https://github.com/webship/webship-js-claude-plugin) | The expert in automated functional testing with Cucumber.js and Playwright, through webship-js. Four agents write, run, debug and gate BDD tests; skills carry the webship-js docs, the steps of 150 step packs and the indexes of two books; eight MCP tools run a suite, a tag or a feature and list each failure with its screenshot and failure page. Node 24, no dependencies, MIT |
 | [Jig Core](https://github.com/HammaRidgeVentures/jig-core) | Works your GitHub issues one at a time: `/jig:next` takes the top `ready` issue, builds it, runs the checks, ships it and closes it. House rules load into every session: an agent decides what you could undo with one word and asks only at a written line (money, data, security, speaking for you), and every session ends done, waiting on you, or still working. A lock, labels, a queue meter and a guard on main. MIT. Install: `/plugin marketplace add HammaRidgeVentures/jig-core` then `/plugin install jig@jig-core` |
+| [ungone](https://github.com/Fibilisim-Tekno/ungone) | Saves a copy before each Claude Code command or edit and restores deleted or changed files when asked, in the project and in Desktop, Documents, Downloads, Pictures, Videos and Music. Protection starts with your next session; see [what it cannot do](https://github.com/Fibilisim-Tekno/ungone#what-it-cannot-do). Windows, macOS and Linux. Node.js 20+, MIT. Install: `/plugin install ungone --marketplace Fibilisim-Tekno/ungone` |
 | [a11y-audit](plugins/a11y-audit/) | Full accessibility audit with WCAG compliance checking |
 | [accessibility-checker](plugins/accessibility-checker/) | Scan for accessibility issues and fix ARIA attributes in web applications |
 | [adr-writer](plugins/adr-writer/) | Architecture Decision Records authoring and management |
