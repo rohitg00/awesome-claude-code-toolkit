@@ -56,7 +56,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [MCP Configs](#mcp-configs) (116)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
-- [Companion Apps & GUIs](#companion-apps--guis) (230)
+- [Companion Apps & GUIs](#companion-apps--guis) (231)
 - [Ecosystem](#ecosystem) (253)
 - [Setup](#setup)
 - [Resources](#resources) (33)
@@ -1855,6 +1855,7 @@ GitHub projects are ordered by stars; entries without a GitHub repository follow
 | [Beehaus](https://github.com/iterbase-eu/beehaus) | 1 | Local search over past chats with Claude Code, Codex, Antigravity and Gemini CLI, plus project notes, for your coding agent. Recognized secrets are removed before anything is stored. No account, no network. Linux and macOS, Apache-2.0 |
 | [flipper-agent-bridge](https://github.com/nikheal25/flipper-agent-bridge) | 0 | Shows Claude Code, Cursor and pi sessions on a Flipper Zero over Bluetooth, one row per session with its state. The Flipper alerts on a Claude Code permission prompt, and you can answer Allow or Deny with its buttons. Includes a local MCP server, so the agent can use the Flipper's screen, buttons, apps and SD card files. Python daemon and Flipper app, tested on macOS, MIT |
 | [Wilds](https://github.com/nuance-dev/wilds) | 1 | Local 3D world for macOS, Windows and Linux where each Claude Code, Codex or OpenCode session is a masked spirit and each project an island. The one waiting for you stands up; answer or stop it from there. MIT |
+| [Werkbote](https://github.com/Zivi-KDE/werkbote) | 1 | Python CLI that lets Claude on the web or phone hand tasks to Claude Code on your own Linux PC through a private GitHub repo. Per-project approval, sandboxed runs, results on a separate branch, no server or open port. By [Zivi-KDE](https://github.com/Zivi-KDE). Beta, MIT |
 | [claude-code-notifier](https://github.com/saiso/claude-code-notifier) | 0 | Native macOS notifier for Claude Code. Swift + UserNotifications, custom Heroicons-derived icon (SF Symbols–free), click-through to your IDE (VS Code, Cursor, Windsurf, JetBrains, iTerm2, Terminal) via bundle ID swap, per-event sound labels, hardened inputs (allowlists, length caps, control-character stripping). Universal binary (arm64 + x86_64), macOS 12+, MIT |
 | [CooCoo](https://github.com/zzunaid/coo-coo) | 0 | Native macOS menu bar companion for Claude Code -- 6 animated characters, floating widget, sound + notification alerts via Claude Code's hook system (not PTY parsing). Core alerting is local-only; anonymous Firebase Analytics events also sent. Swift/SwiftUI, MIT |
 | [SlimePulse](https://github.com/waterdolphinkiller/slimepulse) | 0 | Lightweight (<10 MB) Tauri 2 + WebGL2 3D desktop pet and companion for Claude Code, Codex CLI, OpenCode, Gemini CLI, and Cursor. One-click `~/.claude/settings.json` hook installer, passive `~/.claude/projects/*.jsonl` token/spend watcher, dangerous-command `NEED_APPROVAL` alert (`rm -rf`, `git push --force`, `DROP TABLE`), multi-session mitosis, auto-stealth melt on Zoom/OBS screen shares, and zero-dependency stdio MCP server. macOS/Windows/Linux, zero telemetry, MIT |
