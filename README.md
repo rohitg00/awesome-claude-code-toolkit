@@ -53,7 +53,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Hooks](#hooks) (20 bundled scripts)
 - [Rules](#rules) (15)
 - [Templates](#templates) (7)
-- [MCP Configs](#mcp-configs) (116)
+- [MCP Configs](#mcp-configs) (117)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
 - [Companion Apps & GUIs](#companion-apps--guis) (231)
@@ -1488,7 +1488,7 @@ cp templates/claude-md/standard.md CLAUDE.md
 
 ## MCP Configs
 
-One hundred sixteen curated Model Context Protocol server configurations.
+One hundred seventeen curated Model Context Protocol server configurations.
 
 Enable only the servers you need: merge their `mcpServers` entries into your project's `.mcp.json`, or use `claude mcp add --scope user` with the provider's transport and connection details to make a server available across projects. Prefer Streamable HTTP for remote servers where offered; use stdio for local processes. Set credentials through environment variables or complete OAuth when the provider requires it. See the [Claude Code MCP guide](https://code.claude.com/docs/en/mcp).
 
@@ -1610,6 +1610,7 @@ Enable only the servers you need: merge their `mcpServers` entries into your pro
 | Market Intelligence | [`marketscope.json`](mcp-configs/marketscope.json) | [MarketScope](https://marketscope.windseed.app) ([repo](https://github.com/WooodHead/marketscope-mcp)): hosted Streamable HTTP MCP (`https://marketscope.windseed.app/mcp`, 6 tools) for 259k+ digital products, 31.6k+ SaaS pricing pages, 5.3M iOS apps, 2.57M Android apps, and 310k+ Chrome extensions. No key needed for the free tier (10 calls/day, max 5 rows/call); paid plans raise quotas. |
 | AI Video, Image & Voice Generation | [`ai-video-image-generation.json`](mcp-configs/ai-video-image-generation.json) | [GenMagic](https://genmagic.co/claude-code) hosted Remote MCP (`https://genmagic.co/api/mcp/connect`, OAuth 2.1 or API key) for 460+ video, image, SVG, voice, and music models on one pay-as-you-go balance ($0 failed renders) |
 | App Ideas & App Store Research | [`app-ideas.json`](mcp-configs/app-ideas.json) | [AppOpportunity](https://appopportunity.com/connect): free, read-only remote Streamable HTTP MCP (`https://appopportunity.com/mcp`, no account or API key) that checks an app idea against the App Store in eight countries, lists abandoned and badly rated apps, and reads build plans for iPhone apps |
+| GEO & AI-Search Readiness | [`entitysignal-geo-mcp.json`](mcp-configs/entitysignal-geo-mcp.json) | [EntitySignal GEO MCP](https://github.com/torkild-alstad/entitysignal-geo-mcp) by [Torkild Alstad](https://github.com/torkild-alstad): zero-dependency pure-Python stdio MCP (`uvx`, pinned commit `93cec0fc`, MIT, no API key) with 4 tools for `/llms.txt` soft-404 traps, RFC 9309 AI crawler rules, non-JS HTML/JSON-LD audits (strict IPv4 SSRF guard), Cloudflare `cf.client.bot` WAF Skip rules, `/llms.txt` templates, and Schema.org starters. |
 
 For a post-deploy check with SafeCLI, substitute your public hostname and actual deployment time in this prompt.
 
@@ -1680,7 +1681,7 @@ claude-code-toolkit/               786 tracked files
   rules/                           15 coding rules
   templates/claude-md/             7 CLAUDE.md templates
   templates/agents-md/             1 AGENTS.md starter
-  mcp-configs/                     116 server configurations
+  mcp-configs/                     117 server configurations
   contexts/                        5 context modes
   examples/                        3 walkthrough examples
   setup/                           Interactive installer
