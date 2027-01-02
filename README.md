@@ -57,7 +57,7 @@ Then [install a skill](#installing-skills) in your project or run the [interacti
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
 - [Companion Apps & GUIs](#companion-apps--guis) (231)
-- [Ecosystem](#ecosystem) (256)
+- [Ecosystem](#ecosystem) (257)
 - [Setup](#setup)
 - [Resources](#resources) (33)
 - [Related Awesome Lists](#related-awesome-lists) (15)
@@ -2153,6 +2153,7 @@ Notable projects, directories, and resources across the Claude Code ecosystem. G
 | [AgentShunt](https://github.com/Smartkamel/agentshunt) | 0 | Local DevTools proxy and runtime firewall for Claude Code, Codex, and Gemini CLI. Pinpoints prompt cache breaks and MCP tool schema drift, scrubs `.env` secrets outbound while restoring placeholders inside streamed SSE responses, trips a circuit breaker on repeated tool loops, and ships an offline JSONL session auditor (`npx agentshunt audit --share`). By AgentShunt Contributors ([Smartkamel](https://github.com/Smartkamel)). Zero runtime dependencies, MIT. |
 | [agent-quota-governor](https://github.com/kutuplabs/agent-quota-governor) | 0 | Checks the remaining Claude Code and Codex quota before a scheduled run, then starts the job, falls back to another model or exits with 75 to retry later. `npm install -g agent-quota-governor`. By [Kutup Labs](https://github.com/kutuplabs). |
 | [BurnLedger FinOps](https://github.com/nghqqa/burnledger) | 0 | Local-first AI coding FinOps & MCP Turn-1 tool-tax auditor (`npx burnledger-finops scan`, `--write-lean`, `--fail-above <tokens>` CI gate, `npx burnledger-finops serve`) built on Node 24 native `node:sqlite` with zero LLM calls. Audits `mcp.json` schema token bloat & write-risk tools, deduplicates Cursor/Anthropic/OpenAI/Copilot billing CSVs via SHA-256, tracks anonymous team/repo AI Spend per Merged PR, and sends Slack/Discord/Feishu alerts. Bilingual EN/ZH, MIT. [Live Lab](https://burnledger.nghqqa.cn/#mcp) · [npm](https://www.npmjs.com/package/burnledger-finops) |
+| [Claude Code Guardrails Kit](https://github.com/wei1212wei/claude-code-guardrails-kit) | 0 | Drop-in `.claude/settings.json` permission matrix, fail-closed branch-aware `PreToolUse` safety hooks (`exit 2`), lean `AGENTS.md` / `SKILL.md` / Cursor `.mdc` templates, and a browser-local [Hooks & Permissions Studio](https://wei1212wei.github.io/claude-hooks-builder/). MIT |
 | [claude-code-cheat-sheet](https://cc.storyfox.cz/) | — | Complete one-page printable reference — all shortcuts, commands, CLI flags, MCP config, memory, skills, agents. Auto-updated daily from official docs. [EN](https://cc.storyfox.cz/) · [ZH](https://cc.storyfox.cz/zh/) · [JA](https://cc.storyfox.cz/jp/) · [KO](https://cc.storyfox.cz/kr/) |
 | [Not Human Search MCP](https://nothumansearch.ai/) | — | Agent-first search engine for AI-accessible tools — 9,000+ sites indexed. Search by category, check agentic scores, verify MCP endpoints. MCP server at `nothumansearch.ai/mcp`, REST API at `/api/v1/search`. Go. |
 | [AI Dev Jobs MCP](https://aidevboard.com/) | — | AI/ML job board with 5,200+ roles across 260+ companies. Search jobs, filter by tags/salary/location, post listings programmatically. MCP server at `aidevboard.com/mcp`, REST API at `/api/v1/jobs`. Go. |
